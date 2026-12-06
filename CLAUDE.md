@@ -11,6 +11,7 @@ Was trotzdem gilt:
 - **Textstellen sind Pflicht.** Jede Aussage über das Werk braucht einen Beleg aus dem Drama. Das ist die wichtigste Regel.
 - **Verstehen.** Im Gespräch am Do 10.12. werden Joel, Justin und Luis geprüft. Alles, was auf der Seite steht, müssen sie erklären können. Claude erklärt deshalb die Inhalte mit, nennt die Figuren und Stellen genau und fragt nach, ob es verstanden wurde.
 - **Prüfen.** Zitate müssen **wortwörtlich** im Drama stehen (in `00_buch/` nachschlagen, nichts aus dem Gedächtnis zitieren). Fakten zu Autor und Epoche gegenprüfen. Die Schüler lesen jeden Text durch und korrigieren Fehler.
+- **Menschlich schreiben.** Die Texte sollen klingen, als hätten Joel, Justin oder Luis sie selbst geschrieben: einfache, natürliche Sprache, keine typischen KI-Floskeln, keine Aufzählungs-Romane. Die Schüler überarbeiten jeden Text, bis er für sie verständlich ist und nach ihnen klingt.
 - **Podcast selbst aufnehmen.** Die Skripte darf Claude schreiben, eingesprochen wird von den Schülern.
 - **Label.** Unten auf der Website steht ein kurzes KI-Label (z. B. «Texte entstanden mit Unterstützung von Claude, von uns geprüft»). Genaue Prozentzahlen und Einzelnachweise sind nicht nötig. `KI-DEKLARATION.md` ist optional.
 
