@@ -1,9 +1,11 @@
-# KI-Deklaration
+# KI-Deklaration (optional)
 
-Die Lehrperson verlangt: KI nur für **Ideensammlung und Überarbeitung**, Anteil **angeben**, gesamthaft **max. 20 %**. Am Ende der Website steht ein **KI-Label**.
+Mit der Lehrperson besprochen: Die 20-%-Grenze vom Arbeitsblatt gilt nicht mehr. KI darf viel und auch alles übernehmen, solange wir es **prüfen und verstehen**. Einzelnachweise sind nicht nötig.
 
-Jede Nutzung hier eintragen, damit wir am Schluss das KI-Label ehrlich ausfüllen können.
+Auf der Website steht unten ein kurzes **KI-Label**, z. B.:
+> Diese Seite wurde mit Unterstützung von Claude (Anthropic) erstellt. Alle Inhalte wurden von uns gelesen, geprüft und mit Textstellen aus dem Drama belegt. Die Podcasts haben wir selbst aufgenommen.
 
-| Datum | Wer | Text / Teil | KI-Tool | Was die KI gemacht hat | Geschätzter Anteil |
-|---|---|---|---|---|---|
-| 2026-12-06 | Luis | Repo-Organisation, Zusammenfassung des Auftrags | Claude | Ordnerstruktur und Checklisten erstellt (kein Inhalt für die Website) | – |
+Wer will, kann hier freiwillig vermerken, wo KI viel gemacht hat:
+
+| Datum | Wer | Teil | Notiz |
+|---|---|---|---|

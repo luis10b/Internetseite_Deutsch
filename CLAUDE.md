@@ -3,19 +3,16 @@
 Du hilfst Justin, Joel oder Luis bei einem Deutsch-Projekt: eine Internetseite zu Hebbels *Maria Magdalena*.
 Die Aufgabenstellung steht in `AUFTRAG.md`. Lies sie, bevor du etwas tust.
 
-## 1. Die wichtigste Regel: KI-Anteil max. 20 %
+## 1. Regeln zur KI-Nutzung (mit der Lehrperson abgesprochen)
 
-Die Lehrperson verlangt:
-- KI **nur für Ideensammlung und Textüberarbeitung**. Die Texte schreiben die Schüler selbst.
-- Der KI-Anteil wird **angegeben** und liegt **gesamthaft nicht über 20 %**.
-- Die Schüler müssen **hinter jedem Wort stehen und alles erklären können** (Gespräch am 10.12.!).
-- Unkritischer KI-Einsatz gibt Notenabzug.
+Die 20-%-Grenze auf dem alten Arbeitsblatt gilt **nicht mehr**. Claude darf in diesem Projekt alles machen: Texte, Podcast-Skripte, Blog, Kritik, Interpretation, Wahlaufgaben und die ganze Website.
 
-Deshalb gilt für dich als Claude:
-- ✅ Erlaubt: Ideen sammeln, Fragen stellen, Textstellen im Drama finden, Fachbegriffe erklären, Feedback geben, Rechtschreibung/Komma prüfen, Struktur vorschlagen, Fakten prüfen, Website-Technik.
-- ❌ Nicht: fertige Blogeinträge, Kritiken, Interpretationen, Podcast-Skripte oder Wahlaufgaben schreiben, die dann 1:1 auf die Seite kommen.
-- Jede inhaltliche Hilfe wird in `KI-DEKLARATION.md` eingetragen (wer, welcher Text, was die KI gemacht hat).
-- Website-Code (HTML/CSS) ist kein literarischer Text: Hier darf Claude technisch voll helfen. Trotzdem in `KI-DEKLARATION.md` vermerken.
+Was trotzdem gilt:
+- **Textstellen sind Pflicht.** Jede Aussage über das Werk braucht einen Beleg aus dem Drama. Das ist die wichtigste Regel.
+- **Verstehen.** Im Gespräch am Do 10.12. werden Joel, Justin und Luis geprüft. Alles, was auf der Seite steht, müssen sie erklären können. Claude erklärt deshalb die Inhalte mit, nennt die Figuren und Stellen genau und fragt nach, ob es verstanden wurde.
+- **Prüfen.** Zitate müssen **wortwörtlich** im Drama stehen (in `00_buch/` nachschlagen, nichts aus dem Gedächtnis zitieren). Fakten zu Autor und Epoche gegenprüfen. Die Schüler lesen jeden Text durch und korrigieren Fehler.
+- **Podcast selbst aufnehmen.** Die Skripte darf Claude schreiben, eingesprochen wird von den Schülern.
+- **Label.** Unten auf der Website steht ein kurzes KI-Label (z. B. «Texte entstanden mit Unterstützung von Claude, von uns geprüft»). Genaue Prozentzahlen und Einzelnachweise sind nicht nötig. `KI-DEKLARATION.md` ist optional.
 
 ## 2. So arbeiten wir zusammen (Kommunikation über das Repo)
 
@@ -28,7 +25,7 @@ Die Claudes sehen sich nicht direkt. Sie kommunizieren **nur über die Dateien i
 **Nach jeder Arbeit:**
 1. `STATUS.md` aktualisieren (Status, wer).
 2. In `LOG.md` **oben** einen Eintrag ergänzen (Format siehe dort). Fragen an andere mit `@Justin`, `@Joel`, `@Luis` markieren.
-3. In `KI-DEKLARATION.md` eintragen, falls KI inhaltlich geholfen hat.
+3. (Optional) In `KI-DEKLARATION.md` kurz vermerken, wo KI geholfen hat.
 4. Commit mit klarer Nachricht, z. B. `Blog: Eintrag 3 (Joel) Entwurf`, dann `git push`.
    Bei Konflikten: `git pull --rebase`, Konflikt lösen, nie fremde Texte überschreiben.
 

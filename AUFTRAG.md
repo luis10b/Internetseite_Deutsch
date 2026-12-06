@@ -4,7 +4,7 @@ Quelle: OneNote-Seite «26Internetseiten» und Arbeitsblatt *«Das Bild der Frau
 
 ## Ziele des Projekts
 - Ein literarisches Werk selbstständig erarbeiten (Handlung, Figuren, Themen, Aussagen), auch als Vorbereitung für die **mündliche Matura**.
-- Eine eigene Internetseite erstellen (vorgeschlagen: Webador, Weebly, Jimdo oder WordPress).
+- Eine eigene Internetseite erstellen (Webador, Weebly, Jimdo, WordPress sind nur Vorschläge. Mit der Lehrperson besprochen: Die Seite mit Claude zu bauen ist okay.)
 - Podcast und Blog als «moderne» Medien anregend und vielseitig gestalten.
 - Quellen korrekt verwenden und zitieren, KI sinnvoll einsetzen und deklarieren.
 
@@ -16,9 +16,11 @@ Quelle: OneNote-Seite «26Internetseiten» und Arbeitsblatt *«Das Bild der Frau
 - Wenn die Seite keine Persönlichkeitsrechte verletzt, veröffentlicht die Lehrperson sie auf ihrer Weebly-Seite.
 
 ## KI-Regeln
-- KI nur für **Ideensammlung und Überarbeitung**, kritisch und zielführend.
-- KI-Anteile **angeben**, gesamthaft **max. 20 %**. Am Ende der Seite ein **KI-Label**.
-- Wir müssen hinter jedem Wort stehen und alles erklären können.
+*Das Arbeitsblatt verlangt max. 20 % KI-Anteil, Ideen und Überarbeitung nur, plus Deklaration. Das ist veraltet: Mit der Lehrperson wurde besprochen, dass deutlich mehr KI erlaubt ist, auch alles, solange wir es prüfen und verstehen.*
+- KI darf Texte, Skripte und die Website erstellen. Wir müssen alles **verstehen und im Gespräch erklären** können (dort werden wir geprüft).
+- **Podcast-Aufnahme: selbst einsprechen** (Mindestanforderung).
+- Unten auf der Seite ein kurzes KI-Label. Genaue Anteile angeben ist nicht nötig.
+- Es bleibt dabei: **Textstellen als Belege sind Pflicht.**
 
 ## Bewertung (3 Noten)
 | Teil | Koeffizient |
@@ -103,7 +105,7 @@ Fehlende Textstellen und unkritischer KI-Einsatz: bis −1 Note.
 
 ## Letzte Hinweise der Lehrperson
 - Texte gemeinsam in Google Docs/Word schreiben, erst dann auf die Seite kopieren.
-- KI-, Bild- und Textquellen immer angeben, CC-Lizenzen anstreben.
+- Bild- und Textquellen immer angeben, CC-Lizenzen anstreben. (KI-Angaben: siehe «KI-Regeln», gelockert.)
 - Quellen aus dem Netz kritisch übernehmen **und** angeben.
 - Vorsichtig mit privaten Daten.
 - Rechtschreibung gegenseitig prüfen: Wir schreiben für die Öffentlichkeit.

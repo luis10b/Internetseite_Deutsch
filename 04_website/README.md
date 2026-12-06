@@ -3,10 +3,10 @@
 Zuständig: **Justin** (Grundstruktur bereits erstellt, wird hier hochgeladen).
 
 ## Anforderungen aus dem Auftrag
-- Vorgeschlagene Tools: Webador, Weebly, Jimdo oder WordPress. Abgabe ist ein **öffentlicher Link**.
+- Webador, Weebly, Jimdo, WordPress sind nur Standardvorschläge. Mit der Lehrperson besprochen: Die Seite darf komplett mit Claude gebaut werden. Abgabe ist ein **öffentlicher Link**.
 - Alle Pflicht- und Wahlaufgaben, Podcast (YouTube-Einbettung) und Blog müssen drauf.
 - **Quellen und Bildquellen** sichtbar angeben.
-- **KI-Label** am Ende der Seite (KI-Anteil, max. 20 %, siehe `KI-DEKLARATION.md`).
+- Kurzes **KI-Label** am Ende der Seite (Vorschlag in `KI-DEKLARATION.md`).
 - Layout sorgfältig, Rechtschreibung geprüft, keine privaten Daten.
 - Abgabe: **Fr 11.12.26, 24 Uhr**, Link in TEAMS.
 

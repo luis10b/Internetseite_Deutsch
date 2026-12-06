@@ -33,8 +33,8 @@ Volle Aufgabenstellung in eigenen Worten: [`AUFTRAG.md`](AUFTRAG.md) · Stand al
 | `04_website/` | Code/Struktur der Website (Justin) |
 | `05_quellen/` | Quellen- und Bildquellenliste |
 | `LOG.md` | Änderungsprotokoll + Nachrichten (auch zwischen den Claudes) |
-| `KI-DEKLARATION.md` | Wo und wie KI geholfen hat (Pflicht, max. 20 %) |
+| `KI-DEKLARATION.md` | Optional: wo KI geholfen hat (KI-Label unten auf der Seite genügt) |
 
 ## 🤖 Mit Claude arbeiten?
 
-Jeder Claude liest zuerst [`CLAUDE.md`](CLAUDE.md). Dort stehen die Regeln (vor allem: **max. 20 % KI-Anteil**, nur Ideen + Überarbeitung).
+Jeder Claude liest zuerst [`CLAUDE.md`](CLAUDE.md). Dort stehen die Regeln (vor allem: **Textstellen sind Pflicht**, alles muss verstanden und prüfbar sein, Podcast selbst aufnehmen).

@@ -12,6 +12,8 @@ Muss abdecken:
 - Bezüge zu Autor, Epoche, zeithistorischem Hintergrund
 - (aus der Aspektliste) Handlungsverlauf, Zeitgestaltung, Figurenkonstellation, sprachliche Mittel, Besonderheiten der Gattung, intertextuelle Bezüge
 
+**Die Skripte darf Claude schreiben. Eingesprochen und aufgenommen wird von uns selbst** (Mindestanforderung).
+
 ## Folgen (Vorschlag zum Diskutieren, nicht verbindlich)
 | Folge | Thema | Wer | Skript | YouTube-Link |
 |---|---|---|---|---|
