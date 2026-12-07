@@ -7,11 +7,11 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Pflicht | 1 Kritik | | offen |
 | Pflicht | 2 Kommunikationsmodell | | offen |
 | Pflicht | 3 Interpretation | | offen |
-| Pflicht | 4 Podcast Folge 1 | | offen |
-| Pflicht | 4 Podcast Folge 2 | | offen |
-| Pflicht | 4 Podcast Folge 3 | | offen |
-| Pflicht | 4 Podcast Folge 4 | | offen |
-| Pflicht | 4 Podcast Folge 5 | | offen |
+| Pflicht | 4 Podcast Folge 1 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
+| Pflicht | 4 Podcast Folge 2 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
+| Pflicht | 4 Podcast Folge 3 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
+| Pflicht | 4 Podcast Folge 4 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
+| Pflicht | 4 Podcast Folge 5 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 5 Blog Einträge 1–9 | | offen (0/9) |
 | Pflicht | 6 Eigene Inhalte | | offen |
 | Wahl | Wahlaufgabe A (welche?) | | offen |

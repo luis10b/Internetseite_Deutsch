@@ -1,0 +1,8 @@
+sounds_synth/
+sounds_real/
+voices/
+out/
+test/
+*.wav
+*.mp3
+*.mp4

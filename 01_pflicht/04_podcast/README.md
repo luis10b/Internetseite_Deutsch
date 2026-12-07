@@ -1,6 +1,6 @@
 # Pflicht 4: Podcast – 5 Folgen
 
-**Verantwortlich:** _offen_ · **Status:** offen (Stand und Zuteilung: `STATUS.md`)
+**Verantwortlich:** Luis (alle Folgen werden zu dritt aufgenommen: Luis, Justin, Joel) · **Status:** Skripte als Entwurf fertig (Stand: `STATUS.md`)
 
 ## Auftrag
 Podcast-Serie mit **5 Folgen**, auf **YouTube veröffentlichen (nicht gelistet)** und in die Seite einbinden. Inhalt: ein **Überblick** über das Werk, wiederverwendbar für die Matura.
@@ -14,14 +14,16 @@ Muss abdecken:
 
 **Die Skripte darf Claude schreiben. Eingesprochen und aufgenommen wird von uns selbst** (Mindestanforderung).
 
-## Folgen (Vorschlag zum Diskutieren, nicht verbindlich)
-| Folge | Thema | Wer | Skript | YouTube-Link |
+## Folgen
+Struktur und Rollen: `struktur.md`. Aufnahme: `AUFNAHME.md`. Geräusche: `TONPLAN.md`. Schnitt: `schnitt/README.md`.
+
+| Folge | Thema | Sprecher (Erklärer / Nachfrager / Textstellen) | Skript | YouTube-Link |
 |---|---|---|---|---|
-| 1 | Autor, Entstehung, Epoche, Gattung | | | |
-| 2 | Handlungsverlauf (3 Akte), Raum und Zeit | | | |
-| 3 | Figuren und Figurenkonstellation | | | |
-| 4 | Motive, Symbole, Sprache | | | |
-| 5 | Themen, Aussagen, Frauenbild, Aktualität | | | |
+| 1 | Autor, Epoche, Gattung | Joel / Luis / Justin | `folge-01-skript.md` | |
+| 2 | Handlung (3 Akte), Raum und Zeit | Luis / Justin / Joel | `folge-02-skript.md` | |
+| 3 | Figuren und Figurenkonstellation | Justin / Joel / Luis | `folge-03-skript.md` | |
+| 4 | Motive, Symbole, Sprache | Joel / Luis / Justin | `folge-04-skript.md` | |
+| 5 | Themen, Frauenbild, Aktualität | Luis / Justin / Joel | `folge-05-skript.md` | |
 
 ## Bewertung (Teil von Podcast+Blog, Koeff. 1.5)
 Aspekte kompetent abgehandelt (0–5) · fachliche Tiefe (0–4) · Kreativität (0–3) · Aufnahmequalität und Sprache (0–3).

@@ -10,6 +10,12 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 · Luis (mit Claude)
+- Podcast: Struktur (`01_pflicht/04_podcast/struktur.md`) und **alle 5 Skripte als Entwurf** (`folge-01-skript.md` bis `folge-05-skript.md`) für Luis, Justin und Joel. Alle 58 Zitate sind automatisch **wörtlich** gegen `00_buch/` geprüft und mit Akt, Szene, Seite versehen.
+- Dazu: `AUFNAHME.md` (Anleitung), `TONPLAN.md` (Geräusche und Quellen), `schnitt/` (Werkzeuge für den Schnitt, getestet mit Testspuren).
+- **Noch nicht gemacht:** Fakten zu Hebbel/Epoche gegenprüfen (Liste am Ende von Folge 1); Texte in eigene Worte umschreiben; Geräusche (echte Dateien) herunterladen; aufnehmen.
+- Offene Fragen: @Justin @Joel Skripte lesen und Feedback in `01_pflicht/04_podcast/FEEDBACK.md` schreiben. Jeweils den Kasten «Das musst du erklären können» am Ende jeder Folge durchgehen.
+
 ## 2026-12-06 18:50 · Luis (mit Claude)
 - KI-Regeln geändert (mit der Lehrperson abgesprochen): 20-%-Grenze entfällt, Claude darf alles schreiben. Bleibt: **Textstellen Pflicht**, alles verstehen (Gespräch 10.12.), Podcast selbst aufnehmen, kurzes KI-Label unten auf der Seite. Siehe `CLAUDE.md` Abschnitt 1.
 
