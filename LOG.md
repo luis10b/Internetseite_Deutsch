@@ -10,6 +10,11 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-08 02:00 · Justin (mit Claude)
+- Übergang Intro → Auftakt wieder wie vorher (Überlappung 100vh, Papier-Fläche, Überspringen ans Bühnenende). Titel «Maria» / «Magdalena» auf zwei Zeilen, deutlich grösser.
+- Menü neu: Lesezeichen aus Stoffband mit Nähten in Braun, fährt beim Öffnen von oben herunter (leichtes Nachschwingen), danach klappt ein Papierblatt mit den Abschnitten auf; ohne Gelb. Esc, Fokus, Tab-Verlassen, reduced-motion.
+- Offen: echtes iPhone/Safari prüfen.
+
 ## 2026-12-08 01:10 · Justin (mit Claude)
 - Auftakt: schiebt sich schon ins weiss werdende Intro (keine leere Zwischenfläche), Titel «Maria Magdalena» in einer Zeile, darunter Friedrich Hebbel, «Projekt von Justin, Luis und Joel», Untertitel; Inhaltsverzeichnis entfernt. «Intro überspringen» landet direkt auf dem Titelblatt.
 - Neues Menü als Lesezeichen-Band oben rechts (Braun/Gold, springt zu allen Abschnitten, Esc/Aussenklick schliesst, im Saal ausgeblendet). Kommentar unter dem Saal im Farbton des Saals.
