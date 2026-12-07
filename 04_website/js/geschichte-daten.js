@@ -15,7 +15,7 @@ window.GESCHICHTE = {
       art: 'gegenstand', titel: 'Das Kleid', ort: 'Sonntagmorgen · die Stube', ton: 'tag',
       text: [
         'Mutter steht mitten im Raum und trägt ihr Hochzeitskleid. Du wolltest es zuletzt gar nicht mehr sehen. Es hing jahrelang an der Wand, weiss und still, und sie hat es nie angezogen, weil sie sagt, es sei jetzt ihr Leichenkleid. Heute passt es ihr, als wäre es für diesen Tag gemacht.',
-        'Sie ist wieder gesund und geht heute zum Abendmahl. Dort will sie in Weiss erscheinen. In ihrer Krankheit hat sie von dir gesagt, du hättest ein Gemüt, wie es nicht viele gibt.',
+        'Sie ist wieder gesund und geht heute zum Abendmahl. Dort will sie in Weiss erscheinen. Als sie krank war, hat sie dich angesehen und gesagt: «welch ein Gemüt!»',
         'In dir liegt etwas, das sie nicht wissen darf. Es liegt dort seit jenem Abend in der Laube, und es wird nicht kleiner.'
       ],
       fund: {
@@ -147,7 +147,7 @@ window.GESCHICHTE = {
       ],
       fund: {
         z: [{ wer: 'Klara', z: 'Nein, darüber kann kein Mann weg! Und wenn – Könntest du selbst darüber hinweg?', s: '76' }, { wer: 'Klara', z: 'Du müsstest dich selbst einriegeln in deine Hölle, wenn man dir von außen die Tore öffnen wollte', s: '77' }],
-        warum: 'Im Stück sagt Klara das selbst. Sie fragt Friedrich, ob er darüber hinwegkäme, und dann fragt sie sich: «Könntest du selbst darüber hinweg?» (S. 76). Auch Klara misst sich an den Massstäben ihrer Stadt. Das Bild vom Einriegeln in die eigene Hölle (S. 77) passt dazu.'
+        warum: 'Im Stück sagt Friedrich: «Darüber kann kein Mann weg!» (S. 76). Danach ist Klara allein und wiederholt den Satz. Sie fragt sich sogar, ob sie selbst darüber hinwegkäme (S. 76 f.). Dass sie sich dann «selbst einriegeln» müsste «in deine Hölle», zeigt, dass sie die Massstäbe ihrer Stadt längst selbst trägt.'
       },
       weiter: 'gang', weiterLabel: 'Du schiebst den Gedanken weg'
     },
@@ -221,7 +221,7 @@ window.GESCHICHTE = {
       ],
       fund: {
         z: [{ wer: 'Leonhard', z: 'Noch heut Abend verlobe ich mich mit ihr!', s: '86' }, { wer: 'Friedrich', z: 'Das tu ich, oder keiner.', s: '86' }],
-        warum: 'Im Stück sagt Leonhard den Satz tatsächlich aus Angst, und Friedrich geht nicht darauf ein (S. 86). Später kommt er tödlich verwundet zurück und erzählt, dass Leonhard gefallen ist (S. 93 f.). Ein Ja unter Todesangst wäre ohnehin kaum etwas wert.'
+        warum: 'Im Stück sagt Leonhard den Satz tatsächlich aus Angst, und Friedrich geht nicht darauf ein (S. 85 f.). Später kommt er tödlich verwundet zurück und erzählt, dass Leonhard gefallen ist (S. 93 f.). Ein Ja unter Todesangst wäre ohnehin kaum etwas wert.'
       },
       weiter: 'ende_ehe', weiterLabel: 'Weiterlesen'
     },
@@ -301,7 +301,7 @@ window.GESCHICHTE = {
         { id: 'b', label: '«Hol es dir selbst, Karl. Ich warte auf den Vater.»', kurz: 'Du bleibst und wartest auf den Vater.', ziel: 'ende_vater',
           folge: 'Karl zuckt die Schultern. Er hat gesungen, er singt weiter.',
           beleg: { z: [{ wer: 'Meister Anton', z: 'Aber ich werde ihr Platz machen, und sie weiß das, ich hab’s ihr gesagt!', s: '94' }],
-            warum: 'Im Stück sagt Anton diesen Satz erst ganz am Ende zum sterbenden Friedrich, der darüber entsetzt ist (S. 94). Kurz davor steckt Anton beide Hände in die Taschen, als Friedrich ihn bittet, die Tochter nicht zu verstossen.' } }
+            warum: 'Im Stück sagt Anton diesen Satz erst ganz am Ende zum sterbenden Friedrich. Friedrich bittet ihn um die Hand darauf, dass er seine Tochter nicht verstossen will. Anton steckt beide Hände in die Tasche und sagt, er werde ihr «Platz machen». Friedrich ist entsetzt (S. 94).' } }
       ]
     },
 
@@ -310,7 +310,7 @@ window.GESCHICHTE = {
       art: 'ende', titel: 'Der Brunnen', ort: 'Nacht', ton: 'nacht', ende: 'brunnen',
       text: [
         'Du gehst mit dem Krug hinaus. Der Mond steht hoch, die Gasse ist still. Die Tür zur Stube bleibt hinter dir angelehnt, und Karl singt noch.',
-        'Hier endet die Geschichte für dich, und das Stück macht es genauso. Es zeigt nicht, was am Brunnen geschieht. Es zeigt, wie die anderen es erfahren: Karl, der Sekretär und zuletzt der Vater.'
+        'Hier endet die Geschichte für dich, und das Stück macht es genauso. Es zeigt nicht, was am Brunnen geschieht. Es zeigt, wie die anderen es erfahren: der Sekretär, Karl und zuletzt der Vater.'
       ],
       fund: {
         z: [{ wer: 'Meister Anton', z: 'Ich verstehe die Welt nicht mehr!', s: '95' }],

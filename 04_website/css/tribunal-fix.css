@@ -1,0 +1,23 @@
+/* Gerichtssaal: Beweisblätter sauber nebeneinander, nichts überlappt, nichts verschwindet hinter der Leiste */
+#site .tribunal .tr-faecher { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; padding: 4px 0 8px; }
+#site .tribunal .tr-fach { flex: none; margin: 0; min-height: 88px; transform: none; z-index: auto !important; padding: 12px 14px; }
+#site .tribunal .tr-fach:hover:not(:disabled), #site .tribunal .tr-fach:focus-visible { transform: translateY(-3px); }
+#site .tribunal .tr-fach-t { font-size: 17px; }
+#site .tribunal .tr-fach-s { font-size: 13px; }
+#site .tribunal .tr-fach-u { position: static; font-size: 12px; margin-top: 4px; }
+#site .tribunal.gs-an .tr-flaeche { padding-bottom: 96px; }
+#site .tribunal .tr-akte-kopf, #site .tribunal .tr-akte-leer, #site .tribunal .tr-fach-s, #site .tribunal .tr-fach-u { text-transform: none; letter-spacing: 0; }
+/* Mehr Platz für die Aufgabe: Tisch nimmt rund drei Viertel der Höhe ein, der Saal bleibt oben sichtbar */
+#site .tribunal.gs-an .tr-tisch { height: 76vh; height: 76dvh; }
+#site .tribunal.gs-an .tr-flaeche { padding-top: 8px; }
+#site .tribunal.gs-an .tr-blatt { padding: 16px 28px 20px; }
+#site .tribunal .tr-flaeche > .tr-akte { position: sticky; top: 8px; align-self: start; }
+/* Nachtrag (Neues Beweisstück) kompakter, damit die Frage darunter schneller erreichbar ist */
+#site .tribunal.gs-an .tr-blatt.beweisstueck .tr-titel { font-size: clamp(21px, 2vw, 26px); margin-bottom: 8px; }
+#site .tribunal.gs-an .tr-blatt.beweisstueck .tr-text { font-size: 17px; line-height: 1.45; }
+#site .tribunal.gs-an .tr-blatt.beweisstueck .tr-zitat blockquote { font-size: 17px; line-height: 1.45; }
+/* Drei Momente: kompakter, damit alle Antworten ohne langes Scrollen erreichbar sind */
+#site .tribunal.gs-an .tr-blatt.moment { padding: 14px 18px 16px; }
+#site .tribunal.gs-an .tr-blatt.moment .tr-zitat blockquote { font-size: 16px; line-height: 1.4; }
+#site .tribunal.gs-an .tr-blatt.moment .tr-aufgabe { font-size: 16px; margin-top: 8px; }
+#site .tribunal.gs-an .tr-blatt.moment .tr-wahl { font-size: 15px; min-height: 40px; padding: 7px 10px; }

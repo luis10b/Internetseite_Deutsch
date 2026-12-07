@@ -164,7 +164,7 @@ window.TRIBUNAL = {
     { typ: 'twist', name: 'Neues Beweisstück', kopf: 'Neues Beweisstück: wohin die tausend Taler gegangen sind',
       text: 'Leonhard wirft Anton später vor, er habe Klaras Aussteuer «weggeschenkt». Im ersten Akt erzählt Anton ihm, wohin das Geld gegangen ist.',
       items: [
-        { s: '54', z: 'Jetzt weiß Er, wo das Geld geblieben ist, heute konnt ich es Ihm sagen, denn mein alter Meister ist begraben, vor einem Monat hätt ich’s noch auf dem Sterbebett bei mir behalten. Die Verschreibung hab ich dem Toten, bevor sie den Sarg zunagelten, unter den Kopf geschoben', wer: 'Meister Anton zu Leonhard' },
+        { s: '54', z: 'Jetzt weiß Er, wo das Geld geblieben ist, … mein alter Meister ist begraben, … Die Verschreibung hab ich dem Toten, bevor sie den Sarg zunagelten, unter den Kopf geschoben', wer: 'Meister Anton zu Leonhard' },
         { s: '51 f.', z: 'Also doch weg! Nun, so brauch ich mir von dem alten Werwolf auch nichts gefallen zu lassen, wenn er mein Schwiegervater ist!', wer: 'Leonhard, beiseite' }
       ],
       frage: 'Anton hat die tausend Taler nicht verprasst, sondern seinem alten Meister gegeben und ihm die Schuldverschreibung mit in den Sarg gelegt. Leonhard sagt dazu nur beiseite: «Also doch weg!» Ändert das deine Verteilung?',
@@ -229,7 +229,7 @@ window.TRIBUNAL = {
       ] },
     { typ: 'fenster', name: 'Drei Momente', kopf: 'Drei Momente',
       items: [
-        { wer: 'Der Sekretär', s: '76', frage: 'Klara sagt ihm, was los ist. Wusste er es?',
+        { wer: 'Der Sekretär', s: '76', frage: 'Klara sagt, sie müsse zu Leonhard und ihn um Gnade bitten. Der Sekretär fragt, ob er sie richtig verstehe, und sie sagt Ja. Wusste er, was mit ihr los ist?',
           z: 'Darüber kann kein Mann weg! Vor dem Kerl, dem man ins Gesicht spucken möchte, die Augen niederschlagen müssen?',
           richtig: 'ja',
           befund: 'Er weiss es, denn Klara bestätigt auf seine Frage «versteh ich dich?» mit «Ja!». Er macht daraus aber eine Frage der Männerehre und nicht der Hilfe.' },
@@ -270,7 +270,7 @@ window.TRIBUNAL = {
       ] }
   ],
   befund: [
-    'Der Sekretär bittet Anton, «Seine Tochter nicht» zu verstossen. Anton antwortet mit Nein und steckt die Hände in die Tasche. Danach ruft er doch nach der Leiter, aber da ist es schon zu spät.',
+    'Der sterbende Sekretär bittet Anton um die Hand darauf, dass er seine Tochter nicht verstossen will. Anton antwortet mit Nein und steckt die Hände in die Tasche. Danach ruft er doch nach der Leiter, aber da ist es schon zu spät.',
     'Das Motiv der Hand verbindet das Ende des ersten Aktes mit dem Schluss des Stücks. Das kann man im Gespräch als These vertreten, wenn man die Belege zeigen kann.'
   ],
   these: 'Anton verlangt eine Hand, wo er Gehorsam will, und verweigert sie, wo sie Halt gäbe. Daran sieht man, was seine Ehre ihm bedeutet.',

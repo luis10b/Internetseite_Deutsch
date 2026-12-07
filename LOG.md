@@ -3,6 +3,11 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 00:30 · Claude (Luis) · Gerichtssaal und Buch nochmals geprüft
+- Gerichtssaal: Beweisblätter liegen jetzt nebeneinander (vorher überlappten sie und lagen teils unter der Leiste), Tisch grösser, Akte bleibt sichtbar (`css/tribunal-fix.css`). Im Browser Fall I bis III durchgeklickt.
+- Buch und Tribunal gegen das Drama nachgeprüft. Korrigiert: Szene Sekretär/Klara (S. 76: Friedrich sagt «Darüber kann kein Mann weg!», Klara wiederholt es allein), Reihenfolge am Schluss (Sekretär vor Karl), «Welch ein Gemüt!» (S. 43), Seitenangabe Pistolen (S. 85 f.).
+- Schriften lokal: Playfair Display und Source Sans 3. @Justin: bitte lesen. Branch `luis-vorschau`, nicht in main.
+
 ## 2026-12-07 23:45 · Claude (Luis) · Website: Texte und Schrift überarbeitet
 - Alle Texte in `geschichte-daten.js`, `tribunal-daten.js` und `index.html` gegen das Drama geprüft und menschlicher geschrieben (keine Doppelpunkte, keine Gedankenstriche ausser in Zitaten). Fehler korrigiert (z. B. Pistolen-Szene: Friedrich schiesst, er legt sie nicht weg; Herrmann-Stelle im Kassierer-Fall; «Sarg» wird «Leiche»).
 - Schrift vereinfacht: nur Cormorant Garamond und Inter, keine Kicker mehr (`css/schlicht.css`).
