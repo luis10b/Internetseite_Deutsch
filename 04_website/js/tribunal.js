@@ -519,7 +519,7 @@
   function oeffnen() {
     if (Z !== 'zu') return;
     var mit3d = sek.classList.contains('gs-an');
-    setze(mit3d && !gesehen() ? 'faehrt' : 'drin');
+    setze('drin');   // mit 3D läuft der Weg in den Saal scrollgesteuert (gerichtssaal.js); hier wird nur noch eingetreten
   }
   function schliessen() { setze('zu'); }
   // Sicherheitsnetz: bei einem Fehler im Saal sauber schliessen und die Seite entsperren
@@ -529,7 +529,7 @@
     html.style.overflow = ''; html.style.scrollbarGutter = ''; document.body.style.overflow = ''; inertAn(false);
   }
   addEventListener('error', function (e) { if (/gerichtssaal|tribunal/.test(e.filename || '')) notfall(); });
-  var Steuer = window.__saalSteuer = { setze: setze, zustand: function () { return Z; }, scharf: function () { return scharf; }, onSkip: null, notfall: notfall };
+  var Steuer = window.__saalSteuer = { setze: setze, zustand: function () { return Z; }, scharf: function () { return scharf; }, scharfSetze: function (v) { if (Z === 'zu') { scharf = !!v; zeigeKnopf(); } }, onSkip: null, notfall: notfall };
 
   if (betreten) betreten.addEventListener('click', oeffnen);
   var verlassen = ov.querySelector('.gs-verlassen');
@@ -542,7 +542,7 @@
   var lastY = scrollY, sprung = 0, nutzerT = 0;
   // Nur ein vom Nutzer ausgelöstes Scrollen zählt (Rad, Touch, Taste, Scrollbalken); die Scroll-Wiederherstellung nach dem Neuladen nicht.
   ['wheel', 'touchstart', 'touchmove', 'touchend', 'keydown', 'pointerdown'].forEach(function (n) { addEventListener(n, function () { nutzerT = Date.now(); }, { passive: true, capture: true }); });
-  function schwelle(ratio, runter) { return ratio >= 0.4 && runter && scharf && Z === 'zu' && !document.hidden; }
+  function schwelle(ratio, runter) { return !sek.classList.contains('gs-an') && ratio >= 0.4 && runter && scharf && Z === 'zu' && !document.hidden; }
   if (teaser && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (es) {
       var e = es[es.length - 1], y = scrollY, jetzt = Date.now(), runter = (y > lastY && jetzt - nutzerT < 3000) || jetzt < sprung; lastY = y;
@@ -555,7 +555,7 @@
     sprung = Date.now() + 2500;
     if (Z === 'zu' && !scharf) { scharf = true; zeigeKnopf(); }   // ausdrücklicher Menüsprung = Wille zum Betreten
     setTimeout(function () {   // liegt der Block schon im Bild, kommt kein Beobachter-Ereignis: einmal nachsehen
-      if (Z !== 'zu' || !scharf || !teaser) return;
+      if (Z !== 'zu' || !scharf || !teaser || sek.classList.contains('gs-an')) return;
       var r = teaser.getBoundingClientRect(), sicht = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
       if (sicht / r.height >= 0.4) oeffnen();
     }, 900);

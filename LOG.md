@@ -10,6 +10,10 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 23:59 · Justin (mit Claude)
+- Redesign Runde 3: Saal als scrollgesteuerter Gang (Tür, Mittelgang, Bogen über die Bank, Richterstuhl), rastet am Ende ein, «Saal verlassen» scrollt sauber weiter; Auftakt als Titelblatt, das Intro blendet in Papier (kein Weiss), Seite gleitet über die Bühne; Farben in Braun und Gold (kein Rot), kleine Radien, flache Abschnitte mit langen Verläufen als Übergänge.
+- Offen: echtes iPhone/Safari prüfen.
+
 ## 2026-12-07 23:30 · Justin (mit Claude)
 - Redesign Runde 2: Gerichtssaal öffnet jetzt auch im schmalen Fenster/Handy als 3D-Saal (vorher nur ab 700 px, sonst altes Hintergrundbild); CSS-Saalbild-Brücke entfernt, Auslöser schon ab 40 % des Teasers; Dateien in index.html mit Versionsnummer (?v=), damit Browser nie alte Stile laden.
 - Auftakt nach dem Intro: warmes Licht statt Weiss, Titel entsteht aus dem Kerzenlicht. Lesebändchen ersetzt durch Kerze (brennt beim Scrollen ab, Haltepunkte = Abschnitte). Alle Übergänge als lange, runde Verläufe. «Auf einen Blick» steht jetzt zwischen Geschichte und Saal.

@@ -38,3 +38,7 @@ tools/tribunal-pruefen.mjs, tools/geschichte-pruefen.mjs; echte Scrolls bei 1440
 Gebaut nach Justins Vorgabe «clean statt viel»: Basis (Papier/Leder/Bernstein, Bricolage, runde Seiten-Sektionen), Auftakt mit Kerze, Lesebändchen, vier Übergänge (Papier-Verlauf, Papier→Leder zum Buch, Saal-Schmelzen mit sticky Saalbild, Saal→Papier). NICHT gebaut (bewusst gestrichen): Regalreihe, Staub, Hobel/Schleier/Wasserringe/Hand, fallende Flamme im Schlusswort.
 Geprüft: beide Prüfskripte grün, Konsole leer, kein Quer-Scroll bei 375 px, Saal öffnet nur per echtem Scroll nach unten (offen sichtbar), Farbkanten gemessen. Kritiker-Befunde 1,2,3,5,6 und .wende-Rundung behoben.
 Offen: echtes iPhone, Safari <26 (Fallback per .in vorhanden), Saalbild-CSS vs. 3D-Saal (Kritik: evtl. nur Lichtkegel), Fonts Inter/Cinzel evtl. überflüssig, Brücke-Teaser nicht verschränkt.
+
+## Runde 2 (7.12. spät): erledigt / offen
+Erledigt: Saal immer 3D (auch schmal), Brücke-Bild entfernt, Auslöser 40 %, ?v= an Assets (Cache war Ursache für «altes Bild»); Auftakt im Kerzenlicht; Kerze statt Bändchen; Bänder rund; Blick vor Saal.
+Offen: echtes iPhone/Safari; weitere Animationen (Faden, Linienmotive) bewusst nicht gebaut; Intro-Ladezeit im Vorschau-Browser lang.

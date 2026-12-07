@@ -197,7 +197,7 @@ async function start() {
       vec3 srgb(vec3 c){ return mix(c*12.92, 1.055*pow(c, vec3(1.0/2.4))-0.055, step(0.0031308, c)); }
       void main(){
         vec3 col = texture2D(tDiffuse, vUv).rgb;
-        col = aces(mix(col, vec3(6.0), uWeiss));
+        col = mix(aces(col), vec3(0.905, 0.823, 0.672), uWeiss);   // Durchblendung ins warme Papier der Seite (#f4ead6), nicht ins Weiss
         float l = dot(col, vec3(0.2126,0.7152,0.0722));
         col *= mix(mix(vec3(0.88,0.97,1.16), vec3(1.03,1.0,0.94), smoothstep(0.015, 0.4, l)), vec3(1.0), uWeiss);
         vec2 c = vUv-0.5;
@@ -384,7 +384,7 @@ async function start() {
   let pGlatt = festP ?? 0, zuletzt = performance.now(), bereit = false;
   const rohP = () => {
     if (festP !== null) return festP;
-    const lang = intro.offsetHeight - innerHeight;
+    const lang = intro.offsetHeight - 2 * innerHeight;   // letzte 100vh: Nachlauf, in dem die Seite über die stehende Bühne hochgleitet
     return lang > 0 ? sat(scrollY / lang) : 1;
   };
 
@@ -643,7 +643,7 @@ async function start() {
 
   elSkip.addEventListener('click', (e) => {
     e.preventDefault();
-    scrollTo(0, intro.offsetTop + intro.offsetHeight);
+    scrollTo(0, intro.offsetTop + intro.offsetHeight - innerHeight);
   });
   // Prüfstand: rendert n Bilder am Stück und wartet auf die Grafikkarte. Ergebnis = Millisekunden je Bild,
   // unabhängig davon, ob das Fenster sichtbar ist (requestAnimationFrame wird in versteckten Fenstern gedrosselt).
@@ -658,7 +658,7 @@ async function start() {
     window.__bankTeile = { figur: +(zeitFigur / n).toFixed(2), cpu: +(cpu / n).toFixed(2) };
     return (performance.now() - t0) / n;
   };
-  window.__intro = { bank, fest: (v) => { festP = v; pGlatt = v; }, setP: (v) => scrollTo(0, v * (intro.offsetHeight - innerHeight)), renderer, scene, kamera, licht, figur: fig };
+  window.__intro = { bank, fest: (v) => { festP = v; pGlatt = v; }, setP: (v) => scrollTo(0, v * (intro.offsetHeight - 2 * innerHeight)), renderer, scene, kamera, licht, figur: fig };
   // Vorwärmen: Jede Station einmal unsichtbar rendern. So werden alle Shader und Texturen jetzt übersetzt
   // und nicht erst mitten im Scrollen, wo es sonst jedes Mal stockt (Tür offen, Schatten, Kerze in der Hand, Leiter, Nah, Buch).
   await lade(0.7, 'Kerzen werden angezündet');

@@ -3,7 +3,7 @@
    und endet in einer runden Kuppel (::after) in der Farbe des Nachfolgers. Reines CSS, keine Animation, kein Scroll-Handler.
    Das frühere CSS-Saalbild (Brücke) ist entfernt: der Saal ist nur noch der 3D-Saal (js/gerichtssaal.js). */
 #site {
-  --ue-papier: #f4ead6; --ue-papier-hell: #f7efdf;
+  --ue-papier: #f4ead6; --ue-papier-hell: #f4ead6;
   --ue-buch: #1d120d;        /* Ende von #geschichte */
   --ue-saal: #2e1b13;        /* Anfang von #tribunal */
   --ue-saal-ende: #1a110c;   /* Ende von #tribunal */
@@ -11,26 +11,19 @@
   --ue-holz-ende: #3a1c15;   /* Ende von #schluss */
 }
 #site .ue { display: block; position: relative; margin: 0; padding: 0; border: 0; pointer-events: none; overflow: hidden; --nach: var(--ue-papier); }
-/* Kuppel: rundet die Kante zum Nachfolger, weich überlappend */
-#site .ue::after {
-  content: ""; position: absolute; left: -8%; right: -8%; bottom: -1px; height: clamp(40px, 7vw, 96px);
-  border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: var(--nach);
-}
-
 /* Auftakt → Projekt: Papier hellt sich auf */
-#site .ue-auftakt { --nach: var(--ue-papier-hell); height: clamp(110px, 14vw, 170px);
-  background: linear-gradient(180deg, var(--ue-papier) 0%, #f5ecd9 45%, var(--ue-papier-hell) 100%); }
+#site .ue-auftakt { height: clamp(40px, 6vw, 80px); }
 
 /* Projekt → Buch: Papier verläuft in warmes Leder und Dunkel, Lampenglanz wie am Kopf der Geschichte */
 #site .ue-buch { --nach: var(--ue-buch); height: clamp(260px, 30vw, 360px);
   background:
     radial-gradient(ellipse 46% 70% at 50% 100%, rgba(226, 140, 88, .30), rgba(226, 140, 88, 0) 72%),
-    linear-gradient(180deg, #f7efdf 0%, #e9d9bd 14%, #c9ab86 30%, #a47958 44%, #7a4a35 58%, #4d2c1f 76%, #2d1912 90%, var(--ue-buch) 100%); }
+    linear-gradient(180deg, #f4ead6 0%, #e9d9bd 14%, #c9ab86 30%, #a47958 44%, #7a4a35 58%, #4d2c1f 76%, #2d1912 90%, var(--ue-buch) 100%); }
 
 /* Buch → Auf einen Blick: aus dem Dunkel ans Licht, Kerzenschein in der Mitte */
 #site .ue-aus-buch { --nach: var(--ue-papier); height: clamp(240px, 28vw, 340px);
   background:
-    radial-gradient(ellipse 42% 60% at 50% 70%, rgba(240, 160, 78, .30), rgba(240, 160, 78, 0) 72%),
+    radial-gradient(ellipse 42% 60% at 50% 70%, rgba(227, 166, 63, .30), rgba(227, 166, 63, 0) 72%),
     linear-gradient(180deg, var(--ue-buch) 0%, #3b2118 22%, #7a4a35 42%, #b79a77 62%, #e3d2b3 82%, var(--ue-papier) 100%); }
 
 /* Auf einen Blick → Saal: Papier dämmert in Holz und Kerzenlicht */
@@ -40,19 +33,17 @@
 /* Saal → Handlung: Holz verläuft in Papier, Kerzenschein */
 #site .ue-blick { --nach: var(--ue-papier); height: clamp(220px, 26vw, 320px);
   background:
-    radial-gradient(ellipse 40% 58% at 50% 58%, rgba(240, 160, 78, .34), rgba(240, 160, 78, 0) 70%),
+    radial-gradient(ellipse 40% 58% at 50% 58%, rgba(227, 166, 63, .34), rgba(227, 166, 63, 0) 70%),
     linear-gradient(180deg, var(--ue-saal-ende) 0%, #3a2418 22%, #6b4a33 42%, #b79a77 66%, #e3d2b3 84%, var(--ue-papier) 100%); }
 
 /* Hebbel → Schlusswort: Papier wird Holz */
 #site .ue-schluss-vor { --nach: var(--ue-holz); height: clamp(220px, 26vw, 300px);
-  background: linear-gradient(180deg, var(--ue-papier-hell) 0%, #e3d2b3 16%, #b79a77 34%, #7a4a35 54%, #4d2c1f 74%, #35201a 90%, var(--ue-holz) 100%); }
+  background: linear-gradient(180deg, var(--ue-papier) 0%, #e3d2b3 16%, #b79a77 34%, #7a4a35 54%, #4d2c1f 74%, #35201a 90%, var(--ue-holz) 100%); }
 
 /* Schlusswort → Quellen: Holz wird Papier */
-#site .ue-schluss-nach { --nach: var(--ue-papier-hell); height: clamp(200px, 24vw, 280px);
-  background: linear-gradient(180deg, var(--ue-holz-ende) 0%, #55352a 20%, #8c6a52 42%, #c4a984 62%, #e9dcc3 82%, var(--ue-papier-hell) 100%); }
+#site .ue-schluss-nach { --nach: var(--ue-papier); height: clamp(200px, 24vw, 280px);
+  background: linear-gradient(180deg, var(--ue-holz-ende) 0%, #55352a 20%, #8c6a52 42%, #c4a984 62%, #e9dcc3 82%, var(--ue-papier) 100%); }
 
-/* Abschnitte nach einem Band überlappen nicht (das Band übernimmt die Rundung) */
-#site .sek:not(.geschichte):not(.tribunal).blick, #site .sek:not(.geschichte):not(.tribunal).handlung, #site .sek:not(.geschichte):not(.tribunal).quellen, #site .schluss {
-  margin-top: 0; box-shadow: none; border-radius: 0; padding-top: var(--luft);
-}
-#site .schluss { padding-top: clamp(96px, 14vw, 200px); }
+
+/* Quellen → Fuss: Papier dunkelt in den Fuss */
+#site .ue-fuss { height: clamp(140px, 16vw, 220px); background: linear-gradient(180deg, var(--ue-papier) 0%, #d9c6a4 24%, #a98863 48%, #5d3b2a 74%, #2e1b13 90%, #1d120d 100%); }

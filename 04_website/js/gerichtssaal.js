@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import { toon, flach } from './intro/stil.js';
 
 // Farben und Stimmung der Bibliothek (intro/stil.js): Rotbraun, Mahagoni, Leder, Messing, warmes Licht
-const FARBE = { tinte: 0x0a0807, wand: 0x4a2c1c, wand2: 0x56301f, holz: 0x2a1a12, holz2: 0x6b4126, bank: 0x6a3426, stein: 0x1f1915, messing: 0x8a6a30, licht: 0xffc68a, fenster: 0xf0c890, tuch: 0x3e1f18, polster: 0x5c2a1f, laeufer: 0x6a2a1e, nebel: 0x1c120d, robe: 0x0a0807 };
+const FARBE = { tinte: 0x0a0807, wand: 0x4a2c1c, wand2: 0x56301f, holz: 0x2a1a12, holz2: 0x6b4126, bank: 0x5e3b25, stein: 0x1f1915, messing: 0x8a6a30, licht: 0xffc68a, fenster: 0xf0c890, tuch: 0x3a2a1c, polster: 0x5a3b24, laeufer: 0x6a4a2a, nebel: 0x1c120d, robe: 0x0a0807 };
 const FAHRT_MS = 5600, ZURUECK_MS = 1700, SPRUNG_MS = 900;   // Einfahrt, Rückweg zur Tür, Überspringen
 
 const sek = document.getElementById('tribunal');
@@ -41,7 +41,7 @@ function start() {
   laden.innerHTML = '<div class="gs-laden-k"><p class="gs-laden-t">Der Gerichtssaal wird aufgeschlossen</p><div class="gs-laden-b"><i></i></div><p class="gs-laden-z">0 %</p></div>';
   saalBox.appendChild(laden);
   const ladeFuell = laden.querySelector('i'), ladeZahl = laden.querySelector('.gs-laden-z'), ladeText = laden.querySelector('.gs-laden-t');
-  const skipBtn = document.createElement('button'); skipBtn.type = 'button'; skipBtn.className = 'gs-skip'; skipBtn.textContent = 'Überspringen';
+  const skipBtn = document.createElement('button'); skipBtn.type = 'button'; skipBtn.className = 'gs-skip'; skipBtn.textContent = 'Überspringen'; skipBtn.hidden = true;   // der Weg in den Saal ist jetzt Scrollen, nichts zu überspringen
   const eingangBtn = document.createElement('button'); eingangBtn.type = 'button'; eingangBtn.className = 'gs-nochmal'; eingangBtn.textContent = 'Zurück zum Eingang';
   const knoepfe = sek.querySelector('.gs-knoepfe'); knoepfe.prepend(eingangBtn, skipBtn);
   function zeigeLaden(a, text) { ladeFuell.style.transform = `scaleX(${a.toFixed(3)})`; ladeZahl.textContent = Math.round(a * 100) + ' %'; if (text) ladeText.textContent = text; }
@@ -57,7 +57,20 @@ function start() {
   const ease = (t) => t * t * t * (t * (t * 6 - 15) + 10);   // weich anfahren, weich bremsen
   function fahrt(phasen) { anim = { phasen, i: 0, t: 0, skip: false }; }
   skipBtn.addEventListener('click', () => ueberspringen());
-  eingangBtn.addEventListener('click', () => { if (Steuer.zustand() === 'drin') Steuer.setze('faehrt'); });
+  eingangBtn.addEventListener('click', () => { if (Steuer.zustand() === 'drin') { weg = 'zurueck'; Steuer.setze('zu'); } });
+  /* ───────── Gang: scrollgesteuerter Weg von der Tür zum Richterstuhl ─────────
+     Die Brücke (#tr-teaser, hoch) liefert nur die Scrollstrecke. Fortschritt p kommt aus ihrer Lage im Bild, ein Lerp führt ihn weich nach (schnelles Scrollen überspringt nichts).
+     Am Ende der Strecke (Halteweg) setzt der Gang den Zustand «drin»; danach gehört alles tribunal.js (Sperre, Papiere, «Saal verlassen»). */
+  const ov = document.getElementById('tr-overlay'), bruecke = document.getElementById('tr-teaser'), kommentar = sek.querySelector('.tr-kommentar');
+  let weg = '', gangSichtbar = false, gangVis = 0, gangP = 0, dwell = 0, nutzerT = 0, gpA = -1, endeA = -1;
+  ['wheel', 'touchstart', 'touchmove', 'keydown', 'pointerdown'].forEach((n) => addEventListener(n, () => { nutzerT = performance.now(); }, { passive: true, capture: true }));
+  ov.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('.gs-verlassen')) weg = 'weiter'; }, true);
+  const glatt0 = (x) => { x = sat(x); return x * x * (3 - 2 * x); };
+  function gangMessen() {   // eine Rechteck-Messung je Bild, vor allen Schreibzugriffen
+    const r = bruecke.getBoundingClientRect(), vh = innerHeight, T = Math.max(1, r.height - vh), strecke = 0.7 * T;
+    return { tiefe: -r.top / strecke, ziel: sat(-r.top / strecke), vis: glatt0((0.6 * vh - r.top) / (0.6 * vh)) * glatt0((r.bottom - 0.4 * vh) / (0.6 * vh)) };
+  }
+  new IntersectionObserver((es) => { gangSichtbar = es[es.length - 1].isIntersecting; if (Steuer.zustand() !== 'zu') return; if (gangSichtbar) starteBild(); else { stoppeBild(); ov.classList.remove('gang'); } }, { rootMargin: '30% 0px' }).observe(bruecke);
   function ueberspringen() {
     if (Steuer.zustand() !== 'faehrt') return;
     if (!bereit || !anim) { Steuer.setze('drin'); return; }   // Saal noch nicht gebaut: Fahrt entfällt
@@ -71,7 +84,7 @@ function start() {
   function abgleich(alt) {
     const z = Steuer.zustand();
     if (alt) letzteAlt = alt;
-    if (z === 'zu') { anim = null; stoppeBild(); return; }
+    if (z === 'zu') { anim = null; if (gangSichtbar && bereit && !abgebaut) starteBild(); else stoppeBild(); return; }
     if (abgebaut) { if (z === 'faehrt') Steuer.setze('drin'); return; }   // ohne 3D gibt es keine Fahrt
     if (!bereit) { if (!gestartet) starteBau(); return; }
     starteBild();
@@ -81,9 +94,28 @@ function start() {
       const p = letzteAlt === 'drin' ? aktuellesP() : 0;
       if (letzteAlt !== 'drin') setzeP(0);
       fahrt(p > 0.001 ? [{ von: p, nach: 0, ms: ZURUECK_MS }, { von: 0, nach: 1, ms: FAHRT_MS }] : [{ von: 0, nach: 1, ms: FAHRT_MS }]);
-    } else { anim = null; setzeP(festP ?? 1); }
+    } else { anim = null; if (festP !== null) setzeP(festP); }   // drin: die Kamera läuft weich auf p = 1 zu (Schleife)
   }
-  document.addEventListener('saal-zustand', (e) => { try { abgleich(e.detail && e.detail.alt); } catch (err) { console.error('Saal:', err); fehler(); } });
+  document.addEventListener('saal-zustand', (e) => {
+    try {
+      const d = e.detail || {};
+      if (d.zustand !== 'zu') ov.classList.remove('gang');
+      if (d.zustand === 'drin' && d.alt === 'zu' && !abgebaut) {   // ein Schwung darf nicht hinter das Ende der Strecke tragen: der Saal sitzt immer am Ende des Halteweges
+        const r = bruecke.getBoundingClientRect(), T = r.height - innerHeight;
+        if (-r.top > T) scrollTo({ top: scrollY + r.top + T, left: 0, behavior: 'instant' });
+      }
+      if (d.zustand === 'zu') {   // Verlassen: der Gang übernimmt sofort wieder die Anzeige, dann sauber weiter (oder zurück zur Tür)
+        ov.style.setProperty('--gv', String(gangVis)); ov.classList.add('gang');
+        if (d.alt === 'drin' && !abgebaut) {
+          const sanft = ruhig ? 'auto' : 'smooth', abs = (n) => n.getBoundingClientRect().top + scrollY;
+          const ziel = weg === 'zurueck' ? abs(bruecke) : (kommentar ? abs(kommentar) - innerHeight * 0.08 : abs(bruecke) + bruecke.offsetHeight);
+          scrollTo({ top: Math.max(0, ziel), left: 0, behavior: sanft });
+        }
+        weg = '';
+      }
+      abgleich(d.alt);
+    } catch (err) { console.error('Saal:', err); fehler(); }
+  });
   function fehler() { abbauen(); Steuer.notfall(); }
 
   /* ───────── Bau vorab, wenn der Teaser im Anflug ist (nur Vorbereitung, keine Einfahrt) oder beim Öffnen ───────── */
@@ -325,21 +357,23 @@ function start() {
     await pause(); zeigeLaden(0.6, 'Die Zuschauer nehmen Platz');
 
     /* ───────── Kamera: Tür → Mittelgang → über die Bank in den Stuhl → Blick in den Saal. Alles hängt nur an p. ───────── */
-    const Z0 = 12.1, ZB = -2.6, ZS = -7.0, YS = 2.55;
+    const Z0 = 12.1, ZB = -0.8, ZS = -7.0, YS = 2.55;
     const MAXW = 3 * Math.PI / 180, mitt = { x: 0, y: 0 }, soll = { x: 0, y: 0 };
     const onMaus = (e) => { soll.x = (e.clientX / innerWidth - 0.5) * 2; soll.y = (e.clientY / innerHeight - 0.5) * 2; };
     const onNeigen = (e) => { if (e.gamma == null) return; soll.x = Math.max(-1, Math.min(1, e.gamma / 20)); soll.y = Math.max(-1, Math.min(1, ((e.beta || 0) - 45) / 20)); };
     const pos = new THREE.Vector3(), blick = new THREE.Vector3();
     function kameraSetzen(p) {
-      const gang = sat(p / 0.68);                           // Mittelgang (das weiche Anfahren und Bremsen kommt von der Zeitkurve)
-      const anstieg = glatt(0.62, 0.84, p);                 // über die Bank hinweg in den Stuhl
-      const dreh = glatt(0.8, 1, p);                        // Wendung zum Saal: durchgehend, kein Schnitt
+      // Weg (Runde 3, scrollgesteuert): Tür → Mittelgang → in weitem Bogen über die Richterbank hinweg in den Stuhl.
+      // Der Bogen hebt die Kamera über die Bankfront (sonst stünde man beim Scrollen vor einer vollen Holzwand) und senkt sie wieder in den Sitz.
+      const gang = sat(p / 0.5);                            // Mittelgang, linear mit dem Scrollen
+      const anstieg = glatt(0.5, 0.88, p);                  // Bogen über die Bank in den Stuhl
+      const dreh = glatt(0.82, 1, p);                       // Wendung zum Saal: durchgehend, kein Schnitt
       const z = lerp(Z0, ZB, gang);
-      pos.set(0, 1.72 + (YS - 1.72) * anstieg, lerp(z, ZS, anstieg));
+      pos.set(0, 1.72 + 0.35 * gang + (YS - 1.72 - 0.35) * anstieg + 1.05 * Math.sin(Math.PI * anstieg), lerp(z, ZS, anstieg));
       // Blickrichtung: erst zur Richterwand, dann dreht sie sich um 180° zum Saal
       const w = Math.PI * eio(dreh);
-      const pitch = lerp(-0.02, -0.095, dreh);
-      const mix = glatt(0.96, 1, p);                         // Parallax nur im Sitzen
+      const pitch = lerp(-0.04, -0.095, dreh) - 0.3 * Math.sin(Math.PI * anstieg) * (1 - dreh);
+      const mix = glatt(0.97, 1, p);                         // Parallax nur im Sitzen
       const yaw = w + mitt.x * MAXW * mix, nick = pitch - mitt.y * MAXW * mix;
       blick.set(Math.sin(yaw) * Math.cos(nick), Math.sin(nick) + lerp(0.04, 0, anstieg), -Math.cos(yaw) * Math.cos(nick));
       pos.y -= zuck * Math.sin(zuck * Math.PI) * 0.035 * glatt(0.96, 1, p);
@@ -349,7 +383,7 @@ function start() {
       // Der Tisch deckt unten den Rest des Bildes: der Blick wandert so, dass die Mitte des Saals im oberen Teil liegt
       const off = (1 - SAAL_ANTEIL) / 2 * glatt(0.7, 1, p);
       if (off > 0.001) kamera.setViewOffset(bw, bh, 0, off * bh, bw, bh); else kamera.clearViewOffset();
-      richter.visible = p < 0.84; mRichter.opacity = 1 - glatt(0.6, 0.78, p);
+      richter.visible = p < 0.7; mRichter.opacity = 1 - glatt(0.5, 0.68, p);
     }
 
     /* ───────── Grösse, Schleife ───────── */
@@ -380,8 +414,23 @@ function start() {
         const u = sat(anim.t / ph.ms);
         pGlatt = lerp(ph.von, ph.nach, ease(u));
         if (u >= 1) { pGlatt = ph.nach; if (++anim.i >= anim.phasen.length) ankunft(); else anim.t = 0; }
+      } else if (festP === null) {
+        // Scrollgesteuert: Ziel aus der Lage der Brücke, Lerp führt weich nach (nie ein Sprung, nie übersprungener Weg)
+        const zst = Steuer.zustand(), g = gangMessen(), ziel = zst === 'zu' ? g.ziel : 1;
+        pGlatt += (ziel - pGlatt) * (1 - Math.exp(-dt * (zst === 'zu' ? 6 : 3)));
+        if (Math.abs(ziel - pGlatt) < 0.0004) pGlatt = ziel;
+        gangVis = g.vis; gangP = g.ziel;
+        if (zst === 'zu') {
+          if (!Steuer.scharf() && g.ziel < 0.9) Steuer.scharfSetze(true);
+          // Einlass: am Ende der Strecke, nur nach echter Eingabe, mit kurzem Verweilen (oder tief im Halteweg, damit ein Schwung nichts überspringt)
+          const echt = performance.now() - nutzerT < 5000 && g.vis > 0.6 && bereit;
+          if (echt && Steuer.scharf() && g.tiefe >= 1 && (pGlatt > 0.97 || g.tiefe > 1.1)) { dwell += dt; if (dwell > 0.3 || g.tiefe > 1.1) { dwell = 0; Steuer.setze('drin'); } } else dwell = 0;
+          if (Steuer.zustand() === 'zu') { ov.classList.toggle('gang', g.vis > 0.002); ov.style.setProperty('--gv', g.vis.toFixed(3)); }
+        }
       }
       const p = pGlatt;
+      if (gpA < 0 || Math.abs(p - gpA) > 0.004) { gpA = p; sek.style.setProperty('--gp', p.toFixed(3)); }
+      const en = (p > 0.93 && Steuer.zustand() === 'zu') ? 1 : 0; if (en !== endeA) { endeA = en; sek.classList.toggle('gs-ende', !!en); }
       mitt.x += (soll.x - mitt.x) * Math.min(dt * 2.5, 1); mitt.y += (soll.y - mitt.y) * Math.min(dt * 2.5, 1);
       if (hammerT >= 0) {
         // Anheben (0,35 s, weich), fallen (0,15 s, beschleunigend), Aufprall bei 0,5 s, kleiner Rückprall, ruhen
@@ -410,8 +459,8 @@ function start() {
       setzeLicht(Math.min(dt * 1.1, 1), gesamt);   // Lichtwechsel langsam und weich (rund 2 s)
       kameraSetzen(p);
       // DOM nur bei Änderung schreiben: Papiere und Aktendeckel blenden per CSS weich ein, sobald man fast sitzt
-      const ti = p > 0.88 ? 1 : 0; if (ti !== tischA) { tischA = ti; sek.classList.toggle('gs-tisch', !!ti); }
-      const et = p > 0.9 ? 1 : 0; if (et !== etikA) { etikA = et; sek.classList.toggle('gs-etikett', !!et); }
+      const drin = Steuer.zustand() === 'drin', ti = drin && p > 0.88 ? 1 : 0; if (ti !== tischA) { tischA = ti; sek.classList.toggle('gs-tisch', !!ti); }
+      const et = drin && p > 0.9 ? 1 : 0; if (et !== etikA) { etikA = et; sek.classList.toggle('gs-etikett', !!et); }
       if (kostePruefen && einmal !== true) {
         kostePruefen = false;
         const gl = renderer.getContext(), a = performance.now();

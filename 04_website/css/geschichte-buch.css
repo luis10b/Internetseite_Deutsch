@@ -2,7 +2,7 @@
    Kein Grün, kein Gelb. Rund statt eckig, alle Übergänge sanft. Buch in CSS gebaut, nicht das 3D-Buch aus dem Intro. */
 #geschichte {
   --g-wand: #1a110c; --g-wand2: #2e1b13; --g-holz: #2a1812;
-  --g-papier: #f4ecdd; --g-papier2: #ece1cd; --g-tinte: #1d1410; --g-leise: #5b4a3f; --g-siegel: #c3262b; --g-lampe: 226, 140, 88;
+  --g-papier: #f4ecdd; --g-papier2: #ece1cd; --g-tinte: #1d1410; --g-leise: #5b4a3f; --g-siegel: #7a4a2e; --g-lampe: 226, 140, 88;
   --g-linie: rgba(29, 20, 16, .16);
   --g-d: 'Bricolage Grotesque', system-ui, sans-serif;
   --g-t: 'Instrument Sans', system-ui, sans-serif;
@@ -30,7 +30,7 @@
     repeating-linear-gradient(180deg, rgba(255, 235, 215, .016) 0 3px, rgba(0, 0, 0, .06) 3px 4px, rgba(0, 0, 0, 0) 4px 11px),
     linear-gradient(180deg, #1d120d 0%, #2e1b13 100%);
 }
-#geschichte :focus-visible { outline: 3px solid var(--g-siegel); outline-offset: 3px; box-shadow: 0 0 0 5px var(--g-papier); border-radius: 12px; }
+#geschichte :focus-visible { outline: 3px solid var(--g-siegel); outline-offset: 3px; box-shadow: 0 0 0 5px var(--g-papier); border-radius: 4px; }
 #geschichte .gb-pg :focus-visible, #geschichte .gb-dunkel :focus-visible { box-shadow: 0 0 0 5px var(--g-papier); }
 #geschichte .gs-rahmen {
   display: grid; gap: 14px; justify-items: center; width: 100%; max-width: 1280px; margin-inline: auto;
@@ -41,7 +41,7 @@
 #geschichte .gs-kopf h2 { font: 700 clamp(24px, 2.4vw, 32px)/1 var(--g-d); letter-spacing: -.02em; color: var(--g-papier); margin: 0; }
 #geschichte .gs-steuer { grid-area: steuer; display: flex; gap: 10px; }
 #geschichte .gs-steuer button {
-  font: 500 15px/1 var(--g-t); min-height: 44px; padding: 0 20px; border-radius: 999px; cursor: pointer; color: var(--g-papier);
+  font: 500 15px/1 var(--g-t); min-height: 44px; padding: 0 20px; border-radius: 4px; cursor: pointer; color: var(--g-papier);
   background: rgba(244, 236, 221, .08); border: 1.5px solid rgba(244, 236, 221, .34); transition: background-color .3s ease, border-color .3s ease, transform .3s ease;
 }
 #geschichte .gs-steuer button:hover { background: rgba(244, 236, 221, .16); border-color: rgba(244, 236, 221, .6); }
@@ -50,18 +50,18 @@
 /* ───────── Das Buch: Einband ───────── */
 #geschichte .gb {
   grid-area: buch; position: relative; height: var(--h); width: min(100%, calc(var(--h) * 1.64), 1240px);
-  padding: 14px; border-radius: 26px;
+  padding: 14px; border-radius: 4px;
   background:
     radial-gradient(120% 90% at 30% 0%, rgba(255, 190, 150, .13), rgba(255, 190, 150, 0) 55%),
     linear-gradient(135deg, #6d2c20 0%, #4e1f16 55%, #3a150f 100%);
   box-shadow: 0 2px 0 rgba(255, 214, 180, .16) inset, 0 -2px 0 rgba(0, 0, 0, .35) inset, 0 40px 60px -18px rgba(0, 0, 0, .75), 0 12px 22px rgba(0, 0, 0, .5);
 }
 #geschichte .gb::before { /* geprägte Kante */
-  content: ""; position: absolute; inset: 5px; border-radius: 21px; pointer-events: none;
+  content: ""; position: absolute; inset: 5px; border-radius: 4px; pointer-events: none;
   border: 1px solid rgba(255, 214, 180, .17); box-shadow: 0 0 0 1px rgba(0, 0, 0, .25);
 }
 #geschichte .gb::after { /* Rücken: Rille in der Mitte des Einbands */
-  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 22px; margin-left: -11px; border-radius: 12px; pointer-events: none;
+  content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 22px; margin-left: -11px; border-radius: 4px; pointer-events: none;
   background: linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, .34) 50%, rgba(0, 0, 0, 0)); z-index: 0;
 }
 #geschichte .gb-deckel { display: none; }
@@ -77,9 +77,9 @@
     linear-gradient(180deg, rgba(255, 255, 255, .35), rgba(120, 80, 40, .05));
 }
 /* Seitenstapel an den Rändern */
-#geschichte .gb-links { border-radius: 16px 3px 3px 16px;
+#geschichte .gb-links { border-radius: 4px 3px 3px 4px;
   box-shadow: -1.5px 1.5px 0 #eadfca, -3px 3px 0 #bfae92, -4.5px 4.5px 0 #ece1cc, -6px 6px 0 #bfae92, -7.5px 7.5px 0 #e9ddc7, -9px 9px 0 #a99879, -4px 12px 22px rgba(0, 0, 0, .5); }
-#geschichte .gb-rechts { border-radius: 3px 16px 16px 3px;
+#geschichte .gb-rechts { border-radius: 3px 4px 4px 3px;
   box-shadow: 1.5px 1.5px 0 #eadfca, 3px 3px 0 #bfae92, 4.5px 4.5px 0 #ece1cc, 6px 6px 0 #bfae92, 7.5px 7.5px 0 #e9ddc7, 9px 9px 0 #a99879, 4px 12px 22px rgba(0, 0, 0, .5); }
 /* Bund: Schatten zur Mitte */
 #geschichte .gb-links::after, #geschichte .gb-rechts::after, #geschichte .gb-vorn::before, #geschichte .gb-hinten::before {
@@ -94,7 +94,7 @@
 /* Leseband */
 #geschichte .gb-band {
   position: absolute; z-index: 3; left: calc(50% + 34px); top: calc(100% - 24px); width: 15px; height: 58px; pointer-events: none;
-  background: linear-gradient(90deg, #a51d22, #c3262b 45%, #8f171c); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+  background: linear-gradient(90deg, #5e3a24, #7a4a2e 45%, #4a2c1c); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
   filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .45));
 }
 #geschichte .gb-bar { position: absolute; z-index: 2; left: 50%; bottom: 4px; width: 110px; height: 4px; margin-left: -55px; border-radius: 4px; background: rgba(255, 214, 180, .2); overflow: hidden; }
@@ -134,12 +134,12 @@
 #geschichte .gb-text p.leise { color: var(--g-leise); }
 #geschichte .gb-text p.wenn-satz { font-weight: 600; }
 #geschichte .gb-abweichung { font: 500 12px/1.2 var(--g-m); letter-spacing: .06em; text-transform: uppercase; color: var(--g-siegel); margin: -2px 0 10px; }
-#geschichte .gb-hinweis { margin: 6px 0 0; padding: 12px 16px; border-radius: 16px; background: rgba(29, 20, 16, .06); font-size: max(var(--minpx), .88em); line-height: 1.5; color: var(--g-leise); }
+#geschichte .gb-hinweis { margin: 6px 0 0; padding: 12px 16px; border-radius: 4px; background: rgba(29, 20, 16, .06); font-size: max(var(--minpx), .88em); line-height: 1.5; color: var(--g-leise); }
 #geschichte .gb-folge { font: 700 1.28em/1.3 var(--g-d); letter-spacing: -.01em; margin: 0 0 .6em; }
 #geschichte .gb-nachricht { font-size: .95em; color: var(--g-siegel); font-weight: 600; margin: 0 0 .6em; }
 #geschichte .gb-stueck-satz { margin: .4em 0 0; color: var(--g-leise); font-size: .98em; line-height: 1.5; }
 #geschichte .gb-stueck-satz em { font-style: normal; color: var(--g-tinte); font-weight: 600; }
-#geschichte .gb-gewaehlt { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 1em; padding: 12px 16px 12px 12px; border-radius: 22px; background: var(--g-tinte); color: var(--g-papier); font-weight: 500; line-height: 1.4; }
+#geschichte .gb-gewaehlt { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 1em; padding: 12px 16px 12px 12px; border-radius: 4px; background: var(--g-tinte); color: var(--g-papier); font-weight: 500; line-height: 1.4; }
 #geschichte .gb-gewaehlt .gb-ziffer { background: rgba(244, 236, 221, .16); color: var(--g-papier); }
 
 /* Optionen: grosse, runde, klare Auswahl */
@@ -147,7 +147,7 @@
 #geschichte .gb-optionen { display: grid; gap: clamp(8px, 1.3vh, 12px); }
 #geschichte .gb-opt {
   display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; cursor: pointer; font: 500 max(var(--minpx), .98em)/1.4 var(--g-t); color: var(--g-tinte);
-  min-height: 56px; padding: 10px 20px 10px 10px; border-radius: 30px; background: rgba(255, 255, 255, .5); border: 1.5px solid rgba(29, 20, 16, .24);
+  min-height: 56px; padding: 10px 20px 10px 10px; border-radius: 4px; background: rgba(255, 255, 255, .5); border: 1.5px solid rgba(29, 20, 16, .24);
   transition: background-color .3s ease, border-color .3s ease, color .3s ease, transform .3s ease, box-shadow .3s ease;
 }
 #geschichte .gb-opt:hover { background: var(--g-tinte); color: var(--g-papier); border-color: var(--g-tinte); transform: translateY(-1px); box-shadow: 0 8px 18px rgba(29, 20, 16, .22); }
@@ -164,7 +164,7 @@
 /* Knöpfe */
 #geschichte .gb-zeile { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 #geschichte .gb-knopf {
-  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 999px; cursor: pointer; text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 4px; cursor: pointer; text-decoration: none;
   font: 600 1.02em/1.1 var(--g-t); font-size: max(16px, 1em); transition: background-color .3s ease, transform .3s ease, box-shadow .3s ease, color .3s ease;
 }
 #geschichte .gb-knopf.voll { background: var(--g-tinte); color: var(--g-papier); border: 1.5px solid var(--g-tinte); }
@@ -179,7 +179,7 @@
 #geschichte .gb-bild { --bildh: calc(var(--h) * .5 * var(--tx, 1)); width: min(100%, calc(var(--bildh) * 1.3333)); margin: 0 auto; }
 #geschichte .gb-bild.mit-akt { --bildh: calc(var(--h) * .42 * var(--tx, 1)); }
 #geschichte .gb-tafel { margin: 0; }
-#geschichte .gb-flaeche { border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--papier); box-shadow: 0 0 0 1px rgba(29, 20, 16, .28), 0 10px 22px rgba(60, 30, 12, .24); }
+#geschichte .gb-flaeche { border-radius: 4px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--papier); box-shadow: 0 0 0 1px rgba(29, 20, 16, .28), 0 10px 22px rgba(60, 30, 12, .24); }
 #geschichte .gb-flaeche .panel-svg, #geschichte .gb-flaeche svg { display: block; width: 100%; height: 100%; }
 #geschichte .gb-tafel figcaption { font: 500 12px/1.3 var(--g-m); letter-spacing: .06em; text-transform: uppercase; color: var(--g-leise); text-align: center; margin-top: 10px; }
 #geschichte .gb-akt { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
@@ -195,17 +195,17 @@
 #geschichte .gb-bild + .gb-fund { margin-top: 18px; }
 #geschichte .gb-kopfzeile { font: 500 12px/1.3 var(--g-m); letter-spacing: .08em; text-transform: uppercase; color: var(--g-leise); margin: 0 0 10px; }
 #geschichte h4.gb-kopfzeile { margin: 22px 0 8px; }
-#geschichte .gb-zitat { margin: 0 0 12px; padding: 14px 18px 12px 20px; border-radius: 20px; background: rgba(29, 20, 16, .06); border-left: 4px solid var(--g-siegel); }
+#geschichte .gb-zitat { margin: 0 0 12px; padding: 14px 18px 12px 20px; border-radius: 4px; background: rgba(29, 20, 16, .06); border-left: 4px solid var(--g-siegel); }
 #geschichte .gb-zitat blockquote { margin: 0; font: 500 max(var(--minpx), 1.02em)/1.5 var(--g-t); }
 #geschichte .gb-zitat figcaption { margin-top: 8px; font-size: 14px; color: var(--g-leise); }
 #geschichte .gb-stelle { font-family: var(--g-m); font-size: 13px; letter-spacing: .02em; }
 #geschichte .gb-warum { padding: 14px 4px 0; }
 #geschichte .gb-warum p:last-child { margin: 0; font-size: max(var(--minpx), .96em); line-height: 1.55; }
-#geschichte .gb-brief { margin: 16px 0 0; padding: 14px 18px; border-radius: 20px; background: rgba(195, 38, 43, .07); border: 1.5px solid rgba(195, 38, 43, .28); font-size: max(var(--minpx), .94em); line-height: 1.5; }
+#geschichte .gb-brief { margin: 16px 0 0; padding: 14px 18px; border-radius: 4px; background: rgba(122, 74, 46, .07); border: 1.5px solid rgba(122, 74, 46, .28); font-size: max(var(--minpx), .94em); line-height: 1.5; }
 #geschichte .gb-brief p { margin: 0 0 .5em; }
 #geschichte .gb-brief figcaption { font-size: 13px; color: var(--g-leise); }
 #geschichte .gb-brief.eigen { margin-top: 4px; }
-#geschichte .gb-hilfe { margin: 14px 0 0; padding: 12px 16px; border-radius: 18px; border: 1.5px solid rgba(29, 20, 16, .24); font-size: max(var(--minpx), .9em); line-height: 1.5; }
+#geschichte .gb-hilfe { margin: 14px 0 0; padding: 12px 16px; border-radius: 4px; border: 1.5px solid rgba(29, 20, 16, .24); font-size: max(var(--minpx), .9em); line-height: 1.5; }
 #geschichte .gb-hilfe p { margin: 0 0 .4em; }
 #geschichte .gb-hilfe-zeile { font-weight: 700; margin: 0 !important; }
 #geschichte .gb-hilfe a { color: var(--g-tinte); text-underline-offset: 4px; }
@@ -213,7 +213,7 @@
 /* Auflösung */
 #geschichte .gb-streifen { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 8px; }
 #geschichte .gb-streifen figure { margin: 0; }
-#geschichte .gb-streifen .gb-flaeche { border-radius: 12px; box-shadow: 0 0 0 1px rgba(29, 20, 16, .25), 0 4px 10px rgba(60, 30, 12, .18); }
+#geschichte .gb-streifen .gb-flaeche { border-radius: 4px; box-shadow: 0 0 0 1px rgba(29, 20, 16, .25), 0 4px 10px rgba(60, 30, 12, .18); }
 #geschichte .gb-streifen .panel-svg * { animation: none !important; }
 #geschichte .gb-streifen figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 #geschichte .gb-wege { list-style: none; margin: 4px 0 0; padding: 0; border-top: 1px solid var(--g-linie); }
@@ -224,14 +224,14 @@
 #geschichte .gb-weg-zeile.leise { color: var(--g-leise); }
 #geschichte .gb-marke { flex: 0 0 3.4em; font: 500 11px/1 var(--g-m); letter-spacing: .06em; text-transform: uppercase; color: var(--g-leise); padding-top: .4em; }
 #geschichte .gb-these { font: 700 1.2em/1.35 var(--g-d); letter-spacing: -.01em; margin: 0; }
-#geschichte .gb-kommentar { border: 2px dashed rgba(29, 20, 16, .28); border-radius: 20px; padding: 12px 16px; font-size: max(var(--minpx), .92em); line-height: 1.45; }
+#geschichte .gb-kommentar { border: 2px dashed rgba(29, 20, 16, .28); border-radius: 4px; padding: 12px 16px; font-size: max(var(--minpx), .92em); line-height: 1.45; }
 #geschichte .gb-platzhalter { margin: 0 0 .4em; font-weight: 700; }
 #geschichte .gb-kommentar ul { margin: 0; padding-left: 1.1em; list-style: disc; }
 #geschichte .gb-kommentar li { margin: .25em 0; }
 
 /* Hinweis «So geht’s» */
-#geschichte .gb-dunkel { position: absolute; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; border-radius: 26px; background: rgba(26, 17, 12, .66); animation: gb-ein .4s ease both; }
-#geschichte .gb-so { width: 100%; max-width: 27rem; background: var(--g-papier); color: var(--g-tinte); border-radius: 28px; padding: 22px 24px 18px; box-shadow: 0 24px 50px rgba(0, 0, 0, .5); outline: none; font-size: 17px; }
+#geschichte .gb-dunkel { position: absolute; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; border-radius: 4px; background: rgba(26, 17, 12, .66); animation: gb-ein .4s ease both; }
+#geschichte .gb-so { width: 100%; max-width: 27rem; background: var(--g-papier); color: var(--g-tinte); border-radius: 4px; padding: 22px 24px 18px; box-shadow: 0 24px 50px rgba(0, 0, 0, .5); outline: none; font-size: 17px; }
 #geschichte .gb-so-kopf { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
 #geschichte .gb-so-kopf .gb-ort { margin: 0; }
 #geschichte .gb-punkte { display: flex; gap: 6px; }
@@ -239,12 +239,12 @@
 #geschichte .gb-punkte i.an { background: var(--g-tinte); transform: scale(1.2); }
 #geschichte .gb-so h3 { font: 700 24px/1.1 var(--g-d); margin: 0 0 8px; letter-spacing: -.01em; }
 #geschichte .gb-so p { margin: 0 0 16px; line-height: 1.55; }
-#geschichte .gb-so-bild { display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; min-height: 84px; margin-bottom: 16px; padding: 12px; border-radius: 20px; background: rgba(29, 20, 16, .06); }
-#geschichte .gb-mini { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px 8px 8px; border-radius: 999px; border: 1.5px solid rgba(29, 20, 16, .3); font-size: 15px; background: rgba(255, 255, 255, .5); }
+#geschichte .gb-so-bild { display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; min-height: 84px; margin-bottom: 16px; padding: 12px; border-radius: 4px; background: rgba(29, 20, 16, .06); }
+#geschichte .gb-mini { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px 8px 8px; border-radius: 4px; border: 1.5px solid rgba(29, 20, 16, .3); font-size: 15px; background: rgba(255, 255, 255, .5); }
 #geschichte .gb-mini b { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: rgba(29, 20, 16, .1); font: 500 12px/1 var(--g-m); }
 #geschichte .gb-mini.an { background: var(--g-tinte); color: var(--g-papier); }
 #geschichte .gb-mini.an b { background: rgba(244, 236, 221, .18); }
-#geschichte .gb-mini.zit { border-radius: 20px; border-left: 4px solid var(--g-siegel); padding: 10px 16px; }
+#geschichte .gb-mini.zit { border-radius: 4px; border-left: 4px solid var(--g-siegel); padding: 10px 16px; }
 #geschichte .gb-rund.zeig { position: static; translate: none; cursor: default; }
 #geschichte .gb-so .gb-zeile { justify-content: space-between; }
 
@@ -253,9 +253,9 @@
 #geschichte .gb-blatt[hidden] { display: none; }
 #geschichte .gb-blatt.rueck { left: 0; transform-origin: 100% 50%; }
 #geschichte .gb-blatt .gb-papier { position: absolute; inset: 0; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
-#geschichte .gb-vorn { border-radius: 3px 16px 16px 3px; }
-#geschichte .gb-hinten { border-radius: 3px 16px 16px 3px; transform: rotateY(180deg); }
-#geschichte .gb-blatt.rueck .gb-vorn, #geschichte .gb-blatt.rueck .gb-hinten { border-radius: 16px 3px 3px 16px; }
+#geschichte .gb-vorn { border-radius: 3px 4px 4px 3px; }
+#geschichte .gb-hinten { border-radius: 3px 4px 4px 3px; transform: rotateY(180deg); }
+#geschichte .gb-blatt.rueck .gb-vorn, #geschichte .gb-blatt.rueck .gb-hinten { border-radius: 4px 3px 3px 4px; }
 #geschichte .gb-blatt .gb-papier::after { content: ""; position: absolute; inset: 0; z-index: 7; border-radius: inherit; background: rgba(46, 24, 10, .8); opacity: 0; pointer-events: none; }
 #geschichte .gb-blatt.los { transform: rotateY(-180deg); transition: transform 780ms cubic-bezier(.5, .05, .25, 1); }
 #geschichte .gb-blatt.rueck.los { transform: rotateY(180deg); }
@@ -337,13 +337,13 @@
   #geschichte .gs-nr { display: none; }
   #geschichte .gs-steuer { width: 100%; }
   #geschichte .gs-steuer button { flex: 1; min-height: 48px; font-size: 16px; }
-  #geschichte .gb { width: 100%; padding: 9px; border-radius: 22px; }
-  #geschichte .gb::before { inset: 3px; border-radius: 19px; }
+  #geschichte .gb { width: 100%; padding: 9px; border-radius: 4px; }
+  #geschichte .gb::before { inset: 3px; border-radius: 4px; }
   #geschichte .gb::after { display: none; }
   #geschichte .gb-block { grid-template-columns: 1fr; perspective: none; }
   #geschichte .gb-mess { width: 100%; }
   #geschichte .gb-links { display: none; }
-  #geschichte .gb-rechts { border-radius: 14px; box-shadow: 3px 3px 0 #eadfca, 5px 5px 0 #bfae92, 7px 7px 0 #e9ddc7, 8px 8px 0 #a99879, 3px 10px 18px rgba(0, 0, 0, .5); overflow: hidden; }
+  #geschichte .gb-rechts { border-radius: 4px; box-shadow: 3px 3px 0 #eadfca, 5px 5px 0 #bfae92, 7px 7px 0 #e9ddc7, 8px 8px 0 #a99879, 3px 10px 18px rgba(0, 0, 0, .5); overflow: hidden; }
   #geschichte .gb-rechts::after { display: none; }
   #geschichte .gb-blatt { display: none; }
   #geschichte .gb-pg { padding: 18px 20px 6px; }
@@ -352,7 +352,7 @@
   #geschichte .gb-pg.einzel .gb-bild { --bildh: min(21svh, 168px); margin: 0 auto 12px; }
   #geschichte .gb-pg.einzel .gb-bild.mit-akt { --bildh: min(18svh, 148px); }
   #geschichte .gb-pg.einzel .gb-tafel figcaption { display: none; }
-  #geschichte .gb-pg.einzel .gb-flaeche { border-radius: 16px; }
+  #geschichte .gb-pg.einzel .gb-flaeche { border-radius: 4px; }
   #geschichte .gb-pg.einzel .gb-vorsatz { margin-bottom: 8px; }
   #geschichte .gb-pg.einzel .gb-vorsatz .akt-kerze { width: 64px; margin-bottom: 6px; }
   #geschichte .gb-pg.einzel .gb-vorsatz-zeile { font-size: 18px; }

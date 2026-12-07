@@ -2,7 +2,7 @@
    Vier Töne plus ein Signal: Rotbraun (Wand), Mahagoni (Tisch), warmes Papier, Braunschwarz (Tinte); Siegelrot nur für Stempel, Hammer, Auswahl. */
 #site .tribunal {
   --tr-wand: #1a110c; --tr-wand2: #2e1b13; --tr-holz: #2a1812;
-  --tr-papier: #f5efe4; --tr-tinte: #1d1410; --tr-siegel: #c3262b; --tr-leise: #5b4a3f;
+  --tr-papier: #f5efe4; --tr-tinte: #1d1410; --tr-siegel: #8a5a2b; --tr-leise: #5b4a3f;
   --tr-linie: rgba(29, 20, 16, .22);
   --tr-d: 'Bricolage Grotesque', system-ui, sans-serif;
   --tr-t: 'Instrument Sans', system-ui, sans-serif;
@@ -206,7 +206,7 @@
 #site .tribunal .tr-mappen { display: grid; gap: 28px; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 6px 0 0; }
 #site .tribunal .tr-mappe {
   --r: 0deg; appearance: none; position: relative; display: grid; gap: 12px; align-content: start; width: 100%; min-height: 330px; margin: 0; padding: 62px 28px 28px; text-align: left; cursor: pointer; border: 0;
-  background: #e3d9c4; color: var(--tr-tinte); border-radius: 2px 14px 2px 2px; transform: rotate(var(--r)); font: 400 19px/1.4 var(--tr-t);
+  background: #e3d9c4; color: var(--tr-tinte); border-radius: 2px 4px 2px 2px; transform: rotate(var(--r)); font: 400 19px/1.4 var(--tr-t);
   box-shadow: inset 0 0 0 1px rgba(29, 20, 16, .1), 0 3px 6px rgba(0, 0, 0, .3), 0 24px 40px rgba(0, 0, 0, .42); transition: transform .2s ease-out, box-shadow .2s;
 }
 #site .tribunal .tr-mappe::before { content: ""; position: absolute; left: 0; top: -22px; width: 46%; height: 24px; background: #e3d9c4; border-radius: 8px 8px 0 0; }
@@ -298,34 +298,34 @@
 
 /* Rundungen */
 #site .tribunal .tr-blatt { border-radius: var(--tr-r); box-shadow: 0 1px 2px rgba(0, 0, 0, .18), 0 10px 24px rgba(0, 0, 0, .22), 0 28px 60px rgba(0, 0, 0, .28); }
-#site .tribunal .tr-etikett { border-radius: 20px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); }
-#site .tribunal .tr-siegel { border-radius: 10px; }
-#site .tribunal .tr-btn { border-radius: 999px; }
-#site .tribunal .tr-btn.blatt-knopf.klein { border-radius: 999px; }
-#site .tribunal .tr-wahl { border-radius: 18px; border-bottom-color: transparent; position: relative; }
+#site .tribunal .tr-etikett { border-radius: 4px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); }
+#site .tribunal .tr-siegel { border-radius: 4px; }
+#site .tribunal .tr-btn { border-radius: 4px; }
+#site .tribunal .tr-btn.blatt-knopf.klein { border-radius: 4px; }
+#site .tribunal .tr-wahl { border-radius: 4px; border-bottom-color: transparent; position: relative; }
 #site .tribunal .tr-wahl::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 1px; background: var(--tr-linie); }
 #site .tribunal .tr-zeilen { border-top: 0; }
 #site .tribunal .tr-wahl.kasten .tr-box { border-radius: 8px; }
-#site .tribunal .tr-wahl.gewaehlt { background: rgba(163, 38, 42, .06); }
-#site .tribunal .tr-notiz.da { border-radius: 4px 16px 16px 4px; background: rgba(29, 51, 80, .05); padding: 12px 18px; }
+#site .tribunal .tr-wahl.gewaehlt { background: rgba(122, 74, 46, .06); }
+#site .tribunal .tr-notiz.da { border-radius: 4px 4px 4px 4px; background: rgba(29, 51, 80, .05); padding: 12px 18px; }
 #site .tribunal .tr-zitat { border-left-width: 3px; border-radius: 3px; }
-#site .tribunal .tr-akte-blatt, #site .tribunal .tr-fach, #site .tribunal .tr-akte-leer, #site .tribunal .tr-lese-leer { border-radius: 16px; }
+#site .tribunal .tr-akte-blatt, #site .tribunal .tr-fach, #site .tribunal .tr-akte-leer, #site .tribunal .tr-lese-leer { border-radius: 4px; }
 #site .tribunal .tr-blatt.lese { border-radius: var(--tr-r); }
-#site .tribunal .tr-frei-streifen { border-radius: 14px; border-top-width: 0; }
-#site .tribunal .tr-balken, #site .tribunal .tr-balken i { border-radius: 999px; }
-#site .tribunal .tr-mappe { border-radius: 24px 30px 24px 24px; box-shadow: inset 0 0 0 1px rgba(29, 20, 16, .08), 0 6px 14px rgba(0, 0, 0, .22), 0 28px 54px rgba(0, 0, 0, .3); }
-#site .tribunal .tr-mappe::before { border-radius: 16px 16px 0 0; }
-#site .tribunal .tr-chip { border-radius: 999px; }
-#site .tribunal .tr-stempel-gross { border-radius: 16px; }
-#site .tribunal .tr-hammer-t { border-radius: 999px; padding: 14px 26px; }
-#site .tribunal .tr-nav { border-radius: 28px; margin: 0 var(--rand, 16px) 10px; background: rgba(28, 22, 18, .94); border: 1px solid rgba(245, 239, 228, .12); box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
-#site .tribunal .tr-kommentar-blatt { border-radius: 24px; box-shadow: 0 8px 20px rgba(0, 0, 0, .22), 0 28px 56px rgba(0, 0, 0, .3); }
-#site .tribunal .tr-ungehoert-liste summary { border-radius: 14px; }
-#site .tribunal .tr-these { border-radius: 18px; border: 0; background: rgba(29, 20, 16, .05); }
-#site .tribunal .tr-urteil { border-radius: 4px 16px 16px 4px; }
-#site .tribunal .tr-hammer { border-radius: 28px; }
-#site .tribunal :focus-visible { border-radius: 14px; }
-#site .tribunal .tr-btn:focus-visible, #site .tribunal .tr-hammer-t:focus-visible { border-radius: 999px; }
+#site .tribunal .tr-frei-streifen { border-radius: 4px; border-top-width: 0; }
+#site .tribunal .tr-balken, #site .tribunal .tr-balken i { border-radius: 4px; }
+#site .tribunal .tr-mappe { border-radius: 4px 4px 4px 4px; box-shadow: inset 0 0 0 1px rgba(29, 20, 16, .08), 0 6px 14px rgba(0, 0, 0, .22), 0 28px 54px rgba(0, 0, 0, .3); }
+#site .tribunal .tr-mappe::before { border-radius: 4px 4px 0 0; }
+#site .tribunal .tr-chip { border-radius: 4px; }
+#site .tribunal .tr-stempel-gross { border-radius: 4px; }
+#site .tribunal .tr-hammer-t { border-radius: 4px; padding: 14px 26px; }
+#site .tribunal .tr-nav { border-radius: 4px; margin: 0 var(--rand, 16px) 10px; background: rgba(28, 22, 18, .94); border: 1px solid rgba(245, 239, 228, .12); box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+#site .tribunal .tr-kommentar-blatt { border-radius: 4px; box-shadow: 0 8px 20px rgba(0, 0, 0, .22), 0 28px 56px rgba(0, 0, 0, .3); }
+#site .tribunal .tr-ungehoert-liste summary { border-radius: 4px; }
+#site .tribunal .tr-these { border-radius: 4px; border: 0; background: rgba(29, 20, 16, .05); }
+#site .tribunal .tr-urteil { border-radius: 4px 4px 4px 4px; }
+#site .tribunal .tr-hammer { border-radius: 4px; }
+#site .tribunal :focus-visible { border-radius: 4px; }
+#site .tribunal .tr-btn:focus-visible, #site .tribunal .tr-hammer-t:focus-visible { border-radius: 4px; }
 
 /* Sanfte Übergänge: weiche Kurve, 280 bis 500 ms */
 #site .tribunal .tr-btn, #site .tribunal .tr-wahl, #site .tribunal .tr-fach, #site .tribunal .tr-mappe, #site .tribunal .tr-akte-blatt, #site .tribunal .tr-box, #site .tribunal .tr-notiz { transition: transform .38s var(--tr-e), background-color .38s var(--tr-e), opacity .38s var(--tr-e), box-shadow .38s var(--tr-e), border-color .38s var(--tr-e); }
@@ -350,7 +350,7 @@
 #site .tribunal.gs-an .tr-etikett h2 { font-size: 24px; margin-bottom: 0; }
 
 /* Kompakte Blätter: nur ein kleiner Teil des Bildes */
-#site .tribunal.gs-an .tr-blatt { padding: 18px 30px 22px; border-radius: 24px; }
+#site .tribunal.gs-an .tr-blatt { padding: 18px 30px 22px; border-radius: 4px; }
 #site .tribunal.gs-an .tr-titel { font-size: clamp(25px, 2.5vw, 33px); margin-bottom: 12px; }
 #site .tribunal.gs-an .tr-text { font-size: 19px; line-height: 1.5; max-width: 58ch; color: #120c09; }
 #site .tribunal.gs-an .tr-aufgabe { font-size: 20px; margin-top: 12px; max-width: 58ch; }
@@ -370,7 +370,7 @@
 #site .tribunal .gs-knoepfe { position: absolute; z-index: 4; right: clamp(16px, 3vw, 48px); top: clamp(16px, 3vh, 32px); display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
 #site .tribunal .gs-skip, #site .tribunal .gs-nochmal, #site .tribunal .gs-verlassen {
   display: inline-flex; align-items: center; justify-content: center; min-height: 52px; min-width: 52px; padding: 0 26px; cursor: pointer;
-  font: 500 14px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-tinte); background: rgba(245, 239, 228, .95); border: 0; border-radius: 999px;
+  font: 500 14px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-tinte); background: rgba(245, 239, 228, .95); border: 0; border-radius: 4px;
   box-shadow: 0 8px 26px rgba(0, 0, 0, .4); transition: opacity .45s var(--tr-e), transform .3s var(--tr-e), background-color .3s var(--tr-e), visibility 0s;
 }
 #site .tribunal .gs-skip:hover:not(:disabled), #site .tribunal .gs-nochmal:hover:not(:disabled), #site .tribunal .gs-verlassen:hover { transform: translateY(-1px); background: #fff; }
@@ -382,21 +382,21 @@
 #site .tribunal .gs-laden.fertig { opacity: 0; pointer-events: none; }
 #site .tribunal .gs-laden-k { width: min(380px, 74vw); display: grid; gap: 14px; }
 #site .tribunal .gs-laden-t { font: 700 26px/1.15 var(--tr-d); letter-spacing: -.015em; color: var(--tr-papier); margin: 0; }
-#site .tribunal .gs-laden-b { height: 4px; border-radius: 999px; background: rgba(245, 239, 228, .16); overflow: hidden; }
-#site .tribunal .gs-laden-b i { display: block; height: 100%; width: 100%; background: var(--tr-papier); border-radius: 999px; transform: scaleX(0); transform-origin: left; transition: transform .3s var(--tr-e); }
+#site .tribunal .gs-laden-b { height: 4px; border-radius: 4px; background: rgba(245, 239, 228, .16); overflow: hidden; }
+#site .tribunal .gs-laden-b i { display: block; height: 100%; width: 100%; background: var(--tr-papier); border-radius: 4px; transform: scaleX(0); transform-origin: left; transition: transform .3s var(--tr-e); }
 #site .tribunal .gs-laden-z { font: 500 13px/1 var(--tr-m); letter-spacing: .1em; color: rgba(245, 239, 228, .7); margin: 0; }
 #site .tribunal .gs-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
 #site .tribunal .gs-bg canvas { display: block; width: 100%; height: 100%; }
 
 /* Handy: Saal als fester Streifen oben (ca. 35 %), das Blatt liegt darunter */
 @media (max-width: 699px) {
-  #site .tribunal:not(.gs-an) .tr-saal { position: sticky; top: 0; z-index: 4; height: 35vh; height: 35svh; min-height: 0; padding: 14px 14px 0; display: flex; align-items: flex-end; background: radial-gradient(90% 120% at 50% 0%, #4a2a1c 0%, var(--tr-wand2) 45%, var(--tr-wand) 100%); border-radius: 0 0 28px 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+  #site .tribunal:not(.gs-an) .tr-saal { position: sticky; top: 0; z-index: 4; height: 35vh; height: 35svh; min-height: 0; padding: 14px 14px 0; display: flex; align-items: flex-end; background: radial-gradient(90% 120% at 50% 0%, #4a2a1c 0%, var(--tr-wand2) 45%, var(--tr-wand) 100%); border-radius: 0 0 4px 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
   #site .tribunal:not(.gs-an) .tr-etikett { width: 100%; padding: 12px 16px; margin-bottom: 14px; }
   #site .tribunal:not(.gs-an) .tr-etikett h2 { font-size: 24px; margin-bottom: 0; }
   #site .tribunal:not(.gs-an) .tr-tisch { border-radius: 0; }
   #site .tribunal:not(.gs-an) .tr-flaeche { scroll-margin-top: 35svh; }
-  #site .tribunal .tr-wahl { border-radius: 18px; }
-  #site .tribunal .tr-blatt { border-radius: 20px; }
+  #site .tribunal .tr-wahl { border-radius: 4px; }
+  #site .tribunal .tr-blatt { border-radius: 4px; }
 }
 @media (max-width: 1024px) { #site .tribunal.gs-an .tr-flaeche { --breit: min(780px, 72vw); } }
 @media (max-width: 1100px) {
@@ -428,13 +428,13 @@
 #site .tribunal .tr-m-kopf { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0; }
 #site .tribunal .tr-m-kopf strong { font: 700 20px/1.2 var(--tr-d); letter-spacing: -.01em; }
 #site .tribunal .tr-m-beleg { font: 500 12px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-leise); }
-#site .tribunal .tr-m-seite { padding: 12px 14px 14px; border-radius: 16px; background: rgba(29, 20, 16, .05); font: 400 17px/1.45 var(--tr-t); }
+#site .tribunal .tr-m-seite { padding: 12px 14px 14px; border-radius: 4px; background: rgba(29, 20, 16, .05); font: 400 17px/1.45 var(--tr-t); }
 #site .tribunal .tr-m-seite.rechts { background: rgba(29, 20, 16, .09); }
 #site .tribunal .tr-m-seite .tr-label { margin: 0 0 6px; }
 #site .tribunal .tr-m-seite p { margin: 0; }
 #site .tribunal .tr-m-seite ul, #site .tribunal .tr-m-spalte ul, #site .tribunal .tr-tragend { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 #site .tribunal .tr-m-mitte { align-self: center; }
-#site .tribunal .tr-urt { display: inline-block; font: 500 13px/1 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; padding: 9px 14px 8px; border-radius: 999px; border: 2px solid var(--tr-tinte); white-space: nowrap; }
+#site .tribunal .tr-urt { display: inline-block; font: 500 13px/1 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; padding: 9px 14px 8px; border-radius: 4px; border: 2px solid var(--tr-tinte); white-space: nowrap; }
 #site .tribunal .tr-urt.gleich { background: var(--tr-tinte); color: var(--tr-papier); }
 #site .tribunal .tr-urt.etwas { border-style: solid; }
 #site .tribunal .tr-urt.anders { border-style: dashed; }
@@ -446,7 +446,7 @@
 #site .tribunal .tr-m-reihe .tr-wert { font: 500 14px/1 var(--tr-m); min-width: 0; display: block; text-align: right; }
 #site .tribunal .tr-m-reihe.wir .tr-balken i { background: #6b2d1e; }
 #site .tribunal .tr-m-reihe.du .tr-balken i { background: rgba(29, 20, 16, .45); }
-#site .tribunal .tr-tragend li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-radius: 14px; background: rgba(29, 20, 16, .05); font: 400 17px/1.35 var(--tr-t); }
+#site .tribunal .tr-tragend li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-radius: 4px; background: rgba(29, 20, 16, .05); font: 400 17px/1.35 var(--tr-t); }
 #site .tribunal .tr-m-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; }
 #site .tribunal .tr-m-spalte li { font: 400 16px/1.45 var(--tr-t); padding-left: 14px; position: relative; }
 #site .tribunal .tr-m-spalte li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--tr-tinte); }
@@ -460,7 +460,7 @@
 /* ───────── Navigationsleiste: leise und durchsichtig, der Saal und die Blätter bleiben die Hauptsache ───────── */
 #site .tribunal .tr-nav { background: rgba(26, 17, 12, .36); -webkit-backdrop-filter: blur(10px) saturate(1.1); backdrop-filter: blur(10px) saturate(1.1); border: 1px solid rgba(245, 239, 228, .10); box-shadow: 0 6px 20px rgba(0, 0, 0, .18); padding: 7px 14px; gap: 12px; }
 #site .tribunal .tr-nav .tr-btn { min-height: 38px; padding: 0 18px; font-size: 14px; font-weight: 500; background: transparent; color: rgba(245, 239, 228, .72); border: 1px solid rgba(245, 239, 228, .22); }
-#site .tribunal .tr-nav .tr-btn.weiter { padding: 0 22px; background: rgba(195, 38, 43, .16); color: rgba(245, 239, 228, .92); border-color: rgba(195, 38, 43, .55); }
+#site .tribunal .tr-nav .tr-btn.weiter { padding: 0 22px; background: rgba(122, 74, 46, .16); color: rgba(245, 239, 228, .92); border-color: rgba(122, 74, 46, .55); }
 #site .tribunal .tr-nav .tr-btn:hover:not(:disabled), #site .tribunal .tr-nav .tr-btn:focus-visible { color: #fff; background: rgba(245, 239, 228, .16); border-color: rgba(245, 239, 228, .6); transform: none; }
 #site .tribunal .tr-nav .tr-btn.weiter:hover:not(:disabled), #site .tribunal .tr-nav .tr-btn.weiter:focus-visible { background: var(--tr-siegel); border-color: var(--tr-siegel); }
 #site .tribunal .tr-nav .tr-btn:disabled { opacity: .3; }
@@ -478,7 +478,7 @@
 #site .tribunal .tr-hinweis-scroll::after { content: "↓"; display: block; margin-top: 10px; font-size: 20px; animation: tr-hinweis-pulsen 2.4s ease-in-out infinite; }
 @keyframes tr-hinweis-pulsen { 0%, 100% { transform: translateY(0); opacity: .5; } 50% { transform: translateY(5px); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { #site .tribunal .tr-hinweis-scroll::after { animation: none; } }
-#site .tribunal .tr-betreten { appearance: none; cursor: pointer; margin-top: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: transparent; color: rgba(245, 239, 228, .85); border: 1px solid rgba(245, 239, 228, .3); font: 500 14px/1 var(--tr-t); transition: transform .3s var(--tr-e), background-color .3s var(--tr-e), border-color .3s var(--tr-e); }
+#site .tribunal .tr-betreten { appearance: none; cursor: pointer; margin-top: 10px; min-height: 48px; padding: 0 22px; border-radius: 4px; background: transparent; color: rgba(245, 239, 228, .85); border: 1px solid rgba(245, 239, 228, .3); font: 500 14px/1 var(--tr-t); transition: transform .3s var(--tr-e), background-color .3s var(--tr-e), border-color .3s var(--tr-e); }
 #site .tribunal .tr-betreten:hover { transform: translateY(-1px); background: rgba(245, 239, 228, .12); border-color: rgba(245, 239, 228, .6); }
 
 /* ───────── Vollbild-Overlay: der Saal ist kein Teil des Scrollflusses ───────── */
@@ -486,7 +486,7 @@
 #site .tribunal .tr-overlay.offen { display: block; }
 #site .tribunal .tr-overlay.sichtbar { opacity: 1; }
 #site .tribunal:not(.gs-an) .tr-overlay.offen { display: flex; flex-direction: column; }
-#site .tribunal:not(.gs-an) .tr-overlay .tr-saal { position: relative; top: auto; z-index: 4; flex: 0 0 auto; height: 35vh; height: 35dvh; min-height: 0; padding: 14px 14px 0; display: flex; align-items: flex-end; background: radial-gradient(90% 120% at 50% 0%, #4a2a1c 0%, var(--tr-wand2) 45%, var(--tr-wand) 100%); border-radius: 0 0 28px 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-saal { position: relative; top: auto; z-index: 4; flex: 0 0 auto; height: 35vh; height: 35dvh; min-height: 0; padding: 14px 14px 0; display: flex; align-items: flex-end; background: radial-gradient(90% 120% at 50% 0%, #4a2a1c 0%, var(--tr-wand2) 45%, var(--tr-wand) 100%); border-radius: 0 0 4px 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
 #site .tribunal:not(.gs-an) .tr-overlay .tr-etikett { position: relative; left: auto; top: auto; transform: none; width: min(520px, 100%); padding: 12px 16px; margin-bottom: 14px; }
 #site .tribunal:not(.gs-an) .tr-overlay .tr-etikett h2 { font-size: 24px; margin: 0; }
 #site .tribunal:not(.gs-an) .tr-overlay .tr-tisch { flex: 1 1 0; min-height: 0; perspective: none; overflow: hidden; border-radius: 0; box-shadow: none; }
@@ -498,3 +498,22 @@
 
 #site .tribunal .tr-overlay .tr-app { touch-action: pan-y; }
 #site .tribunal .tr-overlay:not(.sichtbar) { pointer-events: none; }
+
+/* ───────── Gang in den Saal (Runde 3): hohe Brücke = Scrollstrecke, der 3D-Saal liegt als Vollbild darüber ─────────
+   Nur mit 3D (.gs-an). Ohne 3D bleibt der ruhige Teaser. Der Fortschritt p steht als --gp am Abschnitt. */
+#site section.tribunal.gs-an { padding-top: 0; }
+#site .tribunal.gs-an .tr-teaser { display: block; height: 380vh; height: 380svh; min-height: 0; padding: 0; }
+@media (max-width: 699px) { #site .tribunal.gs-an .tr-teaser { height: 330vh; height: 330svh; } }
+#site .tribunal.gs-an .tr-teaser-mitte {
+  position: sticky; top: 0; z-index: 9100; height: 100vh; height: 100svh; display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center;
+  padding: 0 var(--rand, 24px) clamp(40px, 12vh, 120px); pointer-events: none;
+}
+#site .tribunal.gs-an .tr-teaser-kopf { display: grid; justify-items: center; gap: 14px; opacity: max(0, calc(1 - var(--gp, 0) * 7)); transform: translateY(calc(var(--gp, 0) * -60px)); text-shadow: 0 2px 24px rgba(10, 6, 4, .8); }
+#site .tribunal.gs-an .tr-betreten { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .7s var(--tr-e), visibility 0s linear .7s, transform .24s var(--tr-e), background-color .24s var(--tr-e); }
+#site .tribunal.gs-an.gs-ende .tr-betreten { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity .7s var(--tr-e), visibility 0s, transform .24s var(--tr-e), background-color .24s var(--tr-e); }
+/* im Saal selbst tritt die Brücken-Beschriftung zurück */
+#site .tribunal[data-zustand="drin"] .tr-teaser-mitte, #site .tribunal[data-zustand="faehrt"] .tr-teaser-mitte { visibility: hidden; }
+/* Gang-Anzeige: Overlay als Vollbild ohne Sperre, Deckkraft aus der Scrollposition */
+#site .tribunal .tr-overlay.gang:not(.sichtbar) { display: block; opacity: var(--gv, 0); transition: none; pointer-events: none; }
+#site .tribunal .tr-overlay.gang:not(.sichtbar) .gs-knoepfe, #site .tribunal .tr-overlay.gang:not(.sichtbar) .tr-tisch { display: none; }
+@media (prefers-reduced-motion: reduce) { #site .tribunal.gs-an .tr-teaser-kopf { transform: none; } }

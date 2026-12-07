@@ -11,7 +11,7 @@ html { background: #050403; }
 body { margin: 0; background: var(--papier); color: var(--tinte); }
 [hidden] { display: none !important; }
 
-#intro { position: relative; height: 600vh; background: #050403; }
+#intro { position: relative; height: 700vh; background: #050403; }
 .intro-stage {
   position: sticky; top: 0; height: 100vh; height: 100svh;
   overflow: hidden; background: #050403;
@@ -22,10 +22,8 @@ body { margin: 0; background: var(--papier); color: var(--tinte); }
   position: absolute; inset: 0; pointer-events: none; opacity: 0;
 }
 .intro-black { background: #050403; }
-/* Ende des Intros: kein Weiss, sondern warmes Licht auf Papier; der Lichtschein sitzt links unten, wo die Seite oben links weiterglimmt (Auftakt) */
-.intro-white { z-index: 6; background:
-  radial-gradient(ellipse 62% 52% at 8% 100%, rgba(240,160,78,.30), rgba(240,160,78,0) 72%),
-  radial-gradient(ellipse 80% 70% at 50% 46%, #fbf3e2 0%, var(--papier) 64%, var(--papier) 100%); }
+/* Ende des Intros: das Buch geht auf und blendet in das Papier der Seite (gleiche Farbe wie der Auftakt, kein Weiss) */
+.intro-white { z-index: 6; background: var(--papier); }
 
 .intro-texts {
   position: absolute; left: 0; right: 0; bottom: 13vh; z-index: 3;
