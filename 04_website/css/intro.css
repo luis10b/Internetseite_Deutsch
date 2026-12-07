@@ -1,0 +1,153 @@
+/* Intro: die Bibliothek. Eigene Datei, damit die Inhaltsseite unabhängig bleibt. */
+:root {
+  --tinte: #14110d;
+  --papier: #ffffff;
+  --gelb: #f2c200;
+  --serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: #050403; }
+body { margin: 0; background: var(--papier); color: var(--tinte); }
+[hidden] { display: none !important; }
+
+#intro { position: relative; height: 600vh; background: #050403; }
+.intro-stage {
+  position: sticky; top: 0; height: 100vh; height: 100svh;
+  overflow: hidden; background: #050403;
+}
+#intro-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+.intro-black, .intro-white {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0;
+}
+.intro-black { background: #050403; }
+.intro-white { background: var(--papier); z-index: 6; }
+
+.intro-texts {
+  position: absolute; left: 0; right: 0; bottom: 13vh; z-index: 3;
+  display: grid; justify-items: center; pointer-events: none;
+}
+.intro-line {
+  grid-area: 1 / 1; margin: 0; padding: 0 28px; max-width: 26em;
+  font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: clamp(22px, 2.5vw, 38px); line-height: 1.25; text-align: center;
+  letter-spacing: .01em; color: #f1e6cf;
+  text-shadow: 0 2px 30px rgba(0,0,0,.9), 0 0 2px rgba(0,0,0,.8);
+  opacity: 0; transform: translateY(14px); filter: blur(6px);
+  will-change: opacity, transform, filter;
+}
+
+.intro-hint {
+  position: absolute; left: 50%; bottom: 30px; transform: translateX(-50%); z-index: 3;
+  display: grid; justify-items: center; gap: 10px;
+  font-family: var(--sans); font-size: 10.5px; letter-spacing: .34em; text-transform: uppercase;
+  color: rgba(241,230,207,.62); transition: opacity .6s;
+}
+.intro-hint i {
+  width: 1px; height: 38px; background: linear-gradient(rgba(241,230,207,.7), transparent);
+  transform-origin: top; animation: hint 2.2s cubic-bezier(.6,0,.2,1) infinite;
+}
+@keyframes hint { 0% { transform: scaleY(0); } 55% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+
+.intro-skip {
+  position: absolute; right: 22px; top: 20px; z-index: 7;
+  font-family: var(--sans); font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
+  color: rgba(241,230,207,.5); text-decoration: none; padding: 10px 6px;
+  transition: color .3s, opacity .5s;
+}
+.intro-skip:hover, .intro-skip:focus-visible { color: #f1e6cf; }
+
+
+/* Wer keine Bewegung will, bekommt die Seite direkt. */
+@media (prefers-reduced-motion: reduce) {
+  #intro { display: none; }
+}
+
+/* Auftakt-Text über der Tür: steht beim Laden da und verblasst langsam mit dem ersten Scrollen */
+.intro-auftakt {
+  position: absolute; left: 0; right: 0; top: 50%; z-index: 3; margin: 0; padding: 0 24px;
+  translate: 0 -54%; max-width: none; display: grid; justify-items: center; gap: 14px;
+  font-style: normal; pointer-events: none;
+}
+.intro-auftakt p { margin: 0; text-align: center; color: #f1e6cf; text-shadow: 0 2px 34px rgba(0,0,0,.95), 0 0 3px rgba(0,0,0,.9); }
+.ia-label { font-family: var(--sans); font-size: 11px; letter-spacing: .34em; text-transform: uppercase; opacity: .75; }
+.ia-titel { font-family: var(--serif); font-weight: 500; font-size: clamp(46px, 8.6vw, 132px); line-height: .95; letter-spacing: -.01em; }
+.ia-text { font-family: var(--serif); font-style: italic; font-size: clamp(17px, 1.7vw, 25px); line-height: 1.4; max-width: 34em; opacity: .9; }
+.intro-line small { display: block; margin-top: 10px; font-family: var(--sans); font-style: normal; font-size: 10.5px; letter-spacing: .28em; text-transform: uppercase; opacity: .7; }
+
+
+/* Kein Weichzeichner mehr auf den Texten: ein animierter Filter über der 3D-Fläche kostet jedes Bild */
+.intro-line { filter: none; }
+
+/* Messfeld (?mess): schlicht, oben links, über allem */
+#mess {
+  position: absolute; left: 16px; top: 16px; z-index: 9; margin: 0; padding: 14px 16px;
+  font: 12px/1.5 ui-monospace, Menlo, monospace; color: #f1e6cf; background: rgba(5,4,3,.86);
+  border: 1px solid rgba(241,230,207,.25); white-space: pre; max-width: calc(100% - 32px); overflow-x: auto;
+}
+
+/* Anfangsschrift: Cinzel (Inschrift) für den Titel, Cormorant kursiv für den Satz */
+.ia-titel { font-family: 'Cinzel', serif; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; font-size: clamp(34px, 6.4vw, 100px); }
+
+/* ---------- Ladebildschirm: das gelbe Buch bekommt Farbe, dann wird es zur Flamme, die die Kerze anzündet ---------- */
+.intro-load { position: absolute; inset: 0; z-index: 8; pointer-events: none; --p: 0; }
+.intro-load.fertig { display: none; }
+.il-dunkel { position: absolute; inset: 0; background: #050403; }
+.il-kasten {
+  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: clamp(20px, 4vh, 34px);
+  color: #f1e6cf;
+}
+.il-schwebe { animation: il-schwebe 5.5s ease-in-out infinite; }
+@keyframes il-schwebe { 50% { transform: translateY(-5px); } }
+.il-buch {
+  position: relative; height: min(46vh, 420px); aspect-ratio: 125 / 193; overflow: hidden; border-radius: 2px 5px 5px 2px;
+  opacity: 0; transition: opacity .8s ease;
+  transform: perspective(1100px) rotateY(calc(-11deg * (1 - var(--p)))) rotateX(calc(3deg * (1 - var(--p))));
+  box-shadow: 0 34px 70px -22px rgba(0,0,0,.9), 0 0 calc(var(--p) * 90px) rgba(242,194,0, calc(var(--p) * .2));
+}
+.intro-load.buch-da .il-buch { opacity: 1; }
+.il-buch img { position: absolute; left: 0; top: 0; width: 1050px; height: 1400px; max-width: none; transform-origin: 0 0; display: block; }
+.il-grau { position: absolute; inset: 0; filter: grayscale(1) brightness(.6) contrast(1.1); }
+.il-farbe {
+  position: absolute; inset: 0;
+  -webkit-mask-image: linear-gradient(to top, #000 calc(var(--p) * 114% - 14%), transparent calc(var(--p) * 114%));
+          mask-image: linear-gradient(to top, #000 calc(var(--p) * 114% - 14%), transparent calc(var(--p) * 114%));
+}
+.il-front {
+  position: absolute; left: 0; right: 0; bottom: calc(var(--p) * 100%); height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255,222,150,.95), transparent);
+  box-shadow: 0 0 14px 2px rgba(255,200,110,.55); opacity: calc(1 - var(--p) * var(--p) * var(--p));
+}
+.il-buch::after {                                    /* Buchrücken: dunkler Falz links, feiner Glanz daneben */
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(0,0,0,.5), rgba(0,0,0,0) 5%, rgba(255,255,255,.07) 7%, rgba(255,255,255,0) 11%);
+}
+.il-fuss { width: min(420px, 74vw); display: grid; gap: 12px; }
+.il-balken { height: 1px; background: rgba(241,230,207,.18); overflow: hidden; }
+.il-balken i { display: block; height: 100%; width: 100%; background: var(--gelb); transform: scaleX(0); transform-origin: left; }
+.il-zeile { margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; font-family: var(--sans); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+.il-zeile span { opacity: .7; }
+.il-zeile span { min-width: 0; }
+.il-zeile b { white-space: nowrap; font-family: var(--serif); font-weight: 500; font-size: 26px; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+
+/* Übergang (von laden.js Bild für Bild gesteuert): Das Buch glüht, wird dunkel wie Glut und verschwindet; an seiner Stelle wächst im
+   Bild (Schader in main.js) die Flamme, die zur Kerze fliegt. Variablen: --glut (Aufglühen), --dkl (Verdunkeln), --buch (Deckkraft), --dunkel (Ladeschirm). */
+.il-schwebe { position: relative; isolation: isolate; }
+.il-schwebe::before {                                  /* Schein hinter dem Buch, wächst mit --glut */
+  content: ''; position: absolute; inset: -55%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(255,214,130, calc(var(--glut, 0) * .5)), rgba(255,190,100, calc(var(--glut, 0) * .14)) 55%, transparent);
+}
+.intro-load { --glut: 0; --dkl: 0; --buch: 1; --dunkel: 1; }
+.il-dunkel { opacity: var(--dunkel); }
+.intro-load.auf .il-kasten { transform: translateY(calc(var(--glut) * -9px)) scale(calc(1 + var(--glut) * .035)); }
+.intro-load.auf .il-schwebe { opacity: var(--buch); scale: calc(1 + var(--dkl) * .03); }
+.intro-load.auf .il-buch { filter: brightness(calc(1 + var(--glut) * .3 - var(--dkl) * .75)) saturate(calc(1 + var(--glut) * .15 - var(--dkl) * .5)); }
+.intro-load.auf .il-front { opacity: 0; }
+
+/* Justin (17.11.): nur das Buch und die Prozentzahl, keine Leiste, kein Ladetext; alles Helle weiss statt gelb */
+.il-balken, .il-zeile span { display: none; }
+.il-fuss { width: auto; }
+.il-zeile { justify-content: center; }
+.il-zeile b { color: #fff; font-size: clamp(30px, 4.2vh, 40px); letter-spacing: .06em; }
+.il-front { background: linear-gradient(90deg, transparent, rgba(255,255,255,.95), transparent); box-shadow: 0 0 14px 2px rgba(255,255,255,.5); }

@@ -1,0 +1,3 @@
+Quaternius, Universal Base Characters [Standard], CC0 1.0 — https://quaternius.com (mann.*, haar-*.*, haut.jpg, auge.png)
+Mesh2Motion, Animationen, CC0 — https://github.com/Mesh2Motion/mesh2motion-app (walk, walk-relaxed, idle-subtle, climb-ladder, ladder-idle)
+Mesh2Motion, weitere Animationen (16.11.2026), CC0 — https://github.com/Mesh2Motion/mesh2motion-app/tree/main/static/assets/human/animations (m2m/open-door, walk-carry, walk-cautious, idle-lantern, pickup-table, push, interact, tired-hunched)

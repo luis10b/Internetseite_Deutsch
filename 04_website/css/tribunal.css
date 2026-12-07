@@ -1,0 +1,500 @@
+/* Tribunal (W2): Papier auf dem Tisch. Sicht aus dem Richterstuhl: oben der Saal (Canvas), unten die Tischplatte mit den Blättern.
+   Vier Töne plus ein Signal: Rotbraun (Wand), Mahagoni (Tisch), warmes Papier, Braunschwarz (Tinte); Siegelrot nur für Stempel, Hammer, Auswahl. */
+#site .tribunal {
+  --tr-wand: #1a110c; --tr-wand2: #2e1b13; --tr-holz: #2a1812;
+  --tr-papier: #f5efe4; --tr-tinte: #1d1410; --tr-siegel: #c3262b; --tr-leise: #5b4a3f;
+  --tr-linie: rgba(29, 20, 16, .22);
+  --tr-d: 'Bricolage Grotesque', system-ui, sans-serif;
+  --tr-t: 'Instrument Sans', system-ui, sans-serif;
+  --tr-m: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+#site section.tribunal {
+  position: relative; display: block; min-height: 0;
+  padding: clamp(72px, 12vh, 140px) 0 0; border: 0; background: linear-gradient(180deg, var(--tr-wand2), var(--tr-wand)); color: var(--tr-papier);
+  font-family: var(--tr-t); font-size: 19px; line-height: 1.5;
+}
+#site .tribunal :focus-visible { outline: 2px solid var(--tr-siegel); outline-offset: 3px; box-shadow: 0 0 0 3px var(--tr-papier); }
+
+/* ───────── Saal oben (klebt, die Tischplatte schiebt sich später darüber) ───────── */
+#site .tribunal .tr-saal {
+  position: sticky; top: 0; z-index: 1; flex: 0 0 auto; height: clamp(300px, 42vh, 520px); overflow: hidden;
+  background: linear-gradient(180deg, var(--tr-wand2), var(--tr-wand));
+}
+#site .tribunal .tr-etikett {
+  position: absolute; z-index: 2; left: clamp(16px, 4vw, 64px); top: clamp(14px, 3vh, 28px); width: min(360px, calc(100% - 32px));
+  padding: 14px 18px 16px; background: var(--tr-papier); color: var(--tr-tinte); transform: rotate(-.7deg);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 26px rgba(0, 0, 0, .4);
+}
+#site .tribunal .tr-etikett-nr { font: 500 12px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-leise); margin-bottom: 8px; }
+#site .tribunal .tr-etikett h2 { font: 700 30px/1.05 var(--tr-d); letter-spacing: -.02em; margin-bottom: 8px; color: var(--tr-tinte); }
+#site .tribunal .tr-intro { font: 400 14px/1.5 var(--tr-t); color: var(--tr-leise); max-width: 46ch; margin: 0; }
+
+/* ───────── Tisch ───────── */
+#site .tribunal .tr-tisch {
+  position: relative; z-index: 2; flex: 1 0 auto; background: var(--tr-holz); perspective: 2400px; perspective-origin: 50% 0;
+  box-shadow: 0 -16px 36px rgba(0, 0, 0, .5); overflow-x: clip; display: flex; flex-direction: column;
+}
+#site .tribunal .tr-tisch.zuckt { animation: tr-zuck .22s ease-out; }
+@keyframes tr-zuck { 0% { transform: translateY(0); } 35% { transform: translateY(5px); } 100% { transform: translateY(0); } }
+#site .tribunal .tr-app { flex: 1 0 auto; display: flex; flex-direction: column; }
+#site .tribunal .tr-app.sperrt { pointer-events: none; }
+#site .tribunal .tr-platte { position: relative; flex: 1 0 auto; transform-origin: 50% 0; transform: rotateX(16deg); isolation: isolate; }
+/* Nussbaum: Maserung quer, weicher Verlauf, nach hinten dunkler (Tiefe) */
+#site .tribunal .tr-platte::before {
+  content: ""; position: absolute; z-index: -1; inset: -2px -40% -80% -40%;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, .42), rgba(0, 0, 0, 0) 38%),
+    linear-gradient(90deg, rgba(0, 0, 0, .22), rgba(0, 0, 0, 0) 28%, rgba(255, 235, 215, .03) 52%, rgba(0, 0, 0, 0) 76%, rgba(0, 0, 0, .22)),
+    repeating-linear-gradient(180deg, rgba(255, 235, 215, .02) 0 3px, rgba(0, 0, 0, .07) 3px 4px, rgba(0, 0, 0, 0) 4px 11px, rgba(0, 0, 0, .05) 11px 12px, rgba(255, 235, 215, .015) 12px 19px),
+    var(--tr-holz);
+}
+#site .tribunal .tr-flaeche {
+  --breit: 720px; position: relative; padding: 40px var(--rand, 24px) 72px; display: grid; gap: 30px 32px; align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, var(--breit)) minmax(0, 1fr);
+}
+#site .tribunal .tr-flaeche > * { grid-column: 2; min-width: 0; }
+#site .tribunal .tr-flaeche.breit > * { grid-column: 1 / -1; }
+#site .tribunal .tr-flaeche.breit > .tr-blatt.haupt { max-width: var(--breit); width: 100%; justify-self: center; }
+#site .tribunal .tr-flaeche > .tr-akte { grid-column: 1; justify-self: end; }
+#site .tribunal .tr-flaeche > .tr-hammer-box { grid-column: 3; grid-row: 1; justify-self: start; align-self: center; }
+
+/* ───────── Blatt ───────── */
+#site .tribunal .tr-blatt {
+  --r: -.3deg; position: relative; color: var(--tr-tinte); padding: 26px 46px 40px; transform: rotate(var(--r)); animation: tr-auflegen .26s ease-out both;
+  background-color: var(--tr-papier);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/><feColorMatrix values='0 0 0 0 .06  0 0 0 0 .11  0 0 0 0 .16  0 0 0 .05 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");
+  box-shadow: 0 1px 1px rgba(0, 0, 0, .3), 0 3px 6px rgba(0, 0, 0, .28), 0 22px 44px rgba(0, 0, 0, .42);
+}
+@keyframes tr-auflegen { from { opacity: 0; transform: translateY(14px) rotate(calc(var(--r) - .8deg)); } to { opacity: 1; transform: translateY(0) rotate(var(--r)); } }
+#site .tribunal .tr-blatt.fliegt { animation: tr-fliegt .28s cubic-bezier(.2, .8, .25, 1) both; margin-bottom: -6px; }
+@keyframes tr-fliegt { from { opacity: 0; transform: translateX(140px) rotate(calc(var(--r) + 5deg)); } to { opacity: 1; transform: translateX(0) rotate(var(--r)); } }
+#site .tribunal .tr-blatt-kopf { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 22px; }
+#site .tribunal .tr-az { font: 500 12px/1.4 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; color: var(--tr-leise); margin: 0; }
+#site .tribunal .tr-az.leise { margin: -6px 0 18px; }
+#site .tribunal .tr-siegel {
+  flex: none; font: 500 12px/1 var(--tr-m); letter-spacing: .1em; text-transform: uppercase; color: var(--tr-siegel);
+  border: 2px solid var(--tr-siegel); padding: 7px 10px 6px; transform: rotate(2.4deg); opacity: .92; text-align: center;
+}
+#site .tribunal .tr-titel { font: 700 clamp(30px, 3.4vw, 42px)/1.06 var(--tr-d); letter-spacing: -.02em; margin: 0 0 18px; outline: none; color: var(--tr-tinte); }
+#site .tribunal .tr-text { font: 400 20px/1.55 var(--tr-t); max-width: 60ch; margin: 0 0 14px; }
+#site .tribunal .tr-text.klein { font-size: 18px; }
+#site .tribunal .tr-aufgabe { font: 500 21px/1.4 var(--tr-t); max-width: 60ch; margin: 22px 0 6px; }
+#site .tribunal .tr-aufgabe.gross { font: 600 clamp(22px, 2.3vw, 26px)/1.3 var(--tr-d); margin-top: 0; letter-spacing: -.01em; }
+#site .tribunal .tr-label { display: block; font: 500 12px/1.4 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-leise); margin: 28px 0 8px; }
+#site .tribunal .tr-zeigt { font: 400 16px/1.5 var(--tr-t); color: var(--tr-leise); max-width: 60ch; margin: 10px 0 0; }
+#site .tribunal .tr-zitat { margin: 14px 0 16px; padding: 2px 0 2px 20px; border-left: 2px solid var(--tr-tinte); max-width: 60ch; }
+#site .tribunal .tr-zitat blockquote { font: 500 clamp(21px, 2vw, 23px)/1.42 var(--tr-t); }
+#site .tribunal .tr-zitat figcaption { font: 500 12px/1.4 var(--tr-m); letter-spacing: .05em; text-transform: uppercase; color: var(--tr-leise); margin-top: 8px; }
+
+/* Knöpfe (Papier) */
+#site .tribunal .tr-btn { appearance: none; border: 0; margin: 0; cursor: pointer; font: 600 17px/1 var(--tr-t); min-height: 52px; padding: 0 28px; border-radius: 2px; transition: transform .15s, background .15s, opacity .15s; }
+#site .tribunal .tr-btn:disabled { opacity: .4; cursor: not-allowed; }
+#site .tribunal .tr-btn.blatt-knopf { background: var(--tr-tinte); color: var(--tr-papier); margin-top: 20px; }
+#site .tribunal .tr-btn.blatt-knopf.klein { min-height: 44px; padding: 0 18px; font-size: 15px; background: transparent; color: var(--tr-tinte); border: 1.5px solid var(--tr-tinte); }
+#site .tribunal .tr-btn.blatt-knopf:hover:not(:disabled) { transform: translateY(-1px); }
+
+/* ───────── Formularzeilen (Wahl) ───────── */
+#site .tribunal .tr-zeilen { margin-top: 18px; border-top: 1px solid var(--tr-linie); }
+#site .tribunal .tr-wahl {
+  appearance: none; width: 100%; display: flex; align-items: flex-start; gap: 16px; margin: 0; padding: 16px 12px; min-height: 60px;
+  background: transparent; border: 0; border-bottom: 1px solid var(--tr-linie); color: var(--tr-tinte); text-align: left; cursor: pointer;
+  font: 400 20px/1.4 var(--tr-t); transition: background .15s, transform .15s;
+}
+#site .tribunal .tr-wahl:hover:not(:disabled) { background: rgba(29, 20, 16, .05); transform: translateY(-1px); }
+#site .tribunal .tr-wahl:disabled { cursor: default; opacity: .55; }
+#site .tribunal .tr-wahl.gewaehlt:disabled { opacity: 1; }
+#site .tribunal .tr-box { flex: none; position: relative; width: 26px; height: 26px; margin-top: 1px; border: 2px solid var(--tr-tinte); border-radius: 50%; background: var(--tr-papier); }
+#site .tribunal .tr-wahl.kasten .tr-box { border-radius: 3px; }
+#site .tribunal .tr-wahl.gewaehlt .tr-box { background: var(--tr-siegel); border-color: var(--tr-siegel); }
+#site .tribunal .tr-wahl.gewaehlt .tr-box::after { content: ""; position: absolute; left: 7px; top: 2px; width: 6px; height: 12px; border: solid var(--tr-papier); border-width: 0 2.5px 2.5px 0; transform: rotate(40deg); }
+#site .tribunal .tr-wahl.gewaehlt { font-weight: 500; }
+/* Randnotiz: Tinte, Linie links, kein Schreibschrift-Font */
+#site .tribunal .tr-notiz { margin: 0; font: 400 18px/1.5 var(--tr-t); color: #6b2d1e; max-width: 60ch; }
+#site .tribunal .tr-notiz.da { margin-top: 20px; padding: 6px 0 6px 18px; border-left: 3px solid #6b2d1e; animation: tr-auflegen .22s ease-out both; }
+#site .tribunal .tr-notiz strong { font: 500 12px/1 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; display: block; margin-bottom: 6px; }
+#site .tribunal .tr-notiz.daneben { border-left-style: dashed; }
+
+/* ───────── Beweisaufnahme ───────── */
+#site .tribunal .tr-mitte { display: grid; gap: 22px; }
+#site .tribunal .tr-zaehler { font: 500 13px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-siegel); margin: 14px 0 0; }
+#site .tribunal .tr-akte { width: 210px; display: grid; gap: 8px; }
+#site .tribunal .tr-akte-kopf { font: 500 12px/1 var(--tr-m); letter-spacing: .1em; text-transform: uppercase; color: rgba(245, 239, 228, .78); margin: 0 0 4px; }
+#site .tribunal .tr-akte-blatt {
+  appearance: none; display: flex; gap: 10px; text-align: left; width: 100%; min-height: 52px; padding: 10px 12px; border: 0; cursor: pointer; border-radius: 1px;
+  background: var(--tr-papier); color: var(--tr-tinte); font: 500 15px/1.3 var(--tr-t); box-shadow: 0 8px 16px rgba(0, 0, 0, .4);
+  transform: rotate(-.6deg); transition: transform .15s;
+}
+#site .tribunal .tr-akte-blatt:nth-of-type(odd) { transform: rotate(.7deg); }
+#site .tribunal .tr-akte-blatt.offen { outline: 2px solid var(--tr-papier); outline-offset: 2px; }
+#site .tribunal .tr-akte-nr { font: 500 12px/1.5 var(--tr-m); color: var(--tr-siegel); }
+#site .tribunal .tr-akte-leer { font: 500 12px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: rgba(245, 239, 228, .6); border: 1.5px dashed rgba(245, 239, 228, .35); padding: 17px 12px; margin: 0; border-radius: 1px; }
+#site .tribunal .tr-lese-slot { min-height: 40px; }
+#site .tribunal .tr-blatt.lese { padding: 22px 40px 30px; }
+#site .tribunal .tr-lese-t { font: 700 24px/1.15 var(--tr-d); letter-spacing: -.01em; margin: 6px 0 4px; }
+#site .tribunal .tr-lese-leer { font: 400 16px/1.5 var(--tr-t); color: rgba(245, 239, 228, .78); border: 1.5px dashed rgba(245, 239, 228, .3); padding: 20px 24px; margin: 0; }
+#site .tribunal .tr-faecher { display: flex; flex-wrap: wrap; justify-content: center; padding: 6px 8px 14px; }
+#site .tribunal .tr-fach {
+  --r: 0deg; --dy: 0px; appearance: none; position: relative; text-align: left; cursor: pointer; flex: 0 0 34%; margin: 0 -1.5% -14px; min-height: 112px; padding: 14px 16px 18px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 10px; border: 0; border-radius: 1px;
+  background: var(--tr-papier); color: var(--tr-tinte); box-shadow: 0 2px 4px rgba(0, 0, 0, .35), 0 14px 26px rgba(0, 0, 0, .4);
+  transform: translateY(var(--dy)) rotate(var(--r)); transform-origin: 50% 100%; transition: transform .2s ease-out, box-shadow .2s;
+}
+#site .tribunal .tr-fach:hover:not(:disabled), #site .tribunal .tr-fach:focus-visible { transform: translateY(-12px) rotate(0deg); z-index: 20 !important; }
+#site .tribunal .tr-fach-t { font: 600 17px/1.25 var(--tr-d); letter-spacing: -.005em; }
+#site .tribunal .tr-fach-s { font: 500 12px/1 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; color: var(--tr-leise); }
+#site .tribunal .tr-fach.gesperrt { cursor: default; background: #9a8a7c; color: #1a2530; opacity: .55; box-shadow: none; }
+#site .tribunal .tr-fach-u { position: absolute; right: 10px; top: 10px; font: 500 11px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; }
+
+/* ───────── Momente (Fall III) ───────── */
+#site .tribunal .tr-momente { display: grid; gap: 28px; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+#site .tribunal .tr-blatt.moment { padding: 24px 28px 26px; }
+#site .tribunal .tr-blatt.moment .tr-zitat blockquote { font-size: 20px; }
+#site .tribunal .tr-blatt.moment .tr-aufgabe { font-size: 19px; margin-top: 14px; }
+#site .tribunal .tr-blatt.moment .tr-wahl { font-size: 18px; padding: 14px 8px; }
+#site .tribunal .tr-blatt.moment .tr-az { margin-bottom: 14px; }
+
+/* ───────── Verteilung ───────── */
+#site .tribunal .tr-frei-streifen { margin: 20px 0 6px; padding: 12px 14px 12px; background: rgba(29, 20, 16, .06); border-top: 2px solid var(--tr-tinte); }
+#site .tribunal .tr-frei { font: 500 14px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; }
+#site .tribunal .tr-balken { display: block; height: 4px; background: rgba(29, 20, 16, .14); }
+#site .tribunal .tr-balken i { display: block; height: 100%; background: var(--tr-tinte); transition: width .12s; }
+#site .tribunal .tr-vzeile { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; align-items: center; padding: 18px 0 12px; border-bottom: 1px solid var(--tr-linie); }
+#site .tribunal .tr-vzeile label { display: flex; flex-direction: column; cursor: pointer; }
+#site .tribunal .tr-vzeile label strong { font: 600 20px/1.2 var(--tr-t); }
+#site .tribunal .tr-vzeile label small { font: 400 15px/1.35 var(--tr-t); color: var(--tr-leise); }
+#site .tribunal .tr-wert { font: 700 40px/1 var(--tr-d); letter-spacing: -.02em; text-align: right; display: flex; align-items: baseline; gap: 8px; justify-content: flex-end; min-width: 100px; }
+#site .tribunal .tr-delta { font: 500 13px/1 var(--tr-m); color: var(--tr-leise); letter-spacing: .02em; }
+#site .tribunal .tr-vzeile input[type=range] { grid-column: 1 / -1; width: 100%; height: 44px; margin: 4px 0 0; background: transparent; cursor: pointer; appearance: none; -webkit-appearance: none; }
+#site .tribunal .tr-vzeile input[type=range]::-webkit-slider-runnable-track { height: 3px; background: var(--tr-tinte); }
+#site .tribunal .tr-vzeile input[type=range]::-moz-range-track { height: 3px; background: var(--tr-tinte); }
+#site .tribunal .tr-vzeile input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -10px; border-radius: 50%; background: var(--tr-tinte); border: 3px solid var(--tr-papier); box-shadow: 0 0 0 1.5px var(--tr-tinte); }
+#site .tribunal .tr-vzeile input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--tr-tinte); border: 3px solid var(--tr-papier); box-shadow: 0 0 0 1.5px var(--tr-tinte); }
+#site .tribunal .tr-vzeile .tr-balken { grid-column: 1 / -1; height: 3px; margin-top: -2px; display: none; }
+
+/* ───────── Urteil und Hammer ───────── */
+#site .tribunal .tr-hammer-box { width: min(340px, calc(100% + 56px)); }
+#site .tribunal .tr-hammer { appearance: none; border: 0; background: transparent; padding: 0; margin: 0; cursor: pointer; color: var(--tr-papier); display: grid; gap: 6px; justify-items: center; width: 100%; }
+#site .tribunal .tr-hammer svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 14px 18px rgba(0, 0, 0, .5)); }
+#site .tribunal .tr-hammer .hh { transform-box: view-box; transform-origin: 338px 167px; transform: rotate(24deg); transition: transform .25s ease-out; }
+#site .tribunal .tr-hammer:hover:not(:disabled) .hh { transform: rotate(30deg); }
+#site .tribunal .tr-hammer:disabled { cursor: not-allowed; opacity: .45; }
+#site .tribunal .tr-hammer:disabled .hh { transform: rotate(24deg); }
+#site .tribunal .tr-hammer.schlaegt .hh { animation: tr-schlag .35s cubic-bezier(.5, 0, .9, .6) both; }
+@keyframes tr-schlag { 0% { transform: rotate(30deg); } 46% { transform: rotate(0deg); } 68% { transform: rotate(8deg); } 100% { transform: rotate(0deg); } }
+#site .tribunal .tr-hammer-t { font: 500 13px/1 var(--tr-m); letter-spacing: .1em; text-transform: uppercase; background: var(--tr-siegel); color: var(--tr-papier); padding: 14px 20px; min-height: 48px; display: inline-flex; align-items: center; }
+#site .tribunal .tr-stempel-gross {
+  position: absolute; right: 30px; top: 50px; z-index: 3; display: grid; justify-items: center; gap: 4px; padding: 10px 22px 8px; transform: rotate(-9deg);
+  border: 4px double var(--tr-siegel); color: var(--tr-siegel); mix-blend-mode: multiply; background: rgba(245, 239, 228, .0);
+  animation: tr-stempel .22s cubic-bezier(.2, .9, .3, 1) both;
+}
+#site .tribunal .tr-stempel-gross span { font: 500 38px/1 var(--tr-m); letter-spacing: .12em; text-transform: uppercase; }
+#site .tribunal .tr-stempel-gross small { font: 500 15px/1 var(--tr-m); letter-spacing: .08em; }
+@keyframes tr-stempel { from { opacity: 0; transform: rotate(-9deg) scale(1.9); } to { opacity: .95; transform: rotate(-9deg) scale(1); } }
+
+/* ───────── Auflösung ───────── */
+#site .tribunal .tr-urteil { margin: 0 0 14px; padding: 12px 0 12px 18px; border-left: 3px solid var(--tr-tinte); font: 500 19px/1.45 var(--tr-t); max-width: 60ch; }
+#site .tribunal .tr-urteil .tr-label { margin: 0 0 6px; }
+#site .tribunal .tr-azeile { display: grid; grid-template-columns: minmax(110px, 190px) 1fr 44px; gap: 14px; align-items: center; padding: 6px 0; font: 500 17px/1.3 var(--tr-t); }
+#site .tribunal .tr-azeile .tr-wert { font: 500 17px/1 var(--tr-m); min-width: 0; display: block; }
+#site .tribunal .tr-ungehoert-liste { margin: 22px 0 0; border-top: 1px solid var(--tr-linie); padding: 14px 0 0; }
+#site .tribunal .tr-ungehoert-liste summary { cursor: pointer; font: 500 13px/1.4 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; min-height: 44px; display: flex; align-items: center; }
+#site .tribunal .tr-ungehoert-liste .tr-lese-t { font-size: 19px; margin-top: 18px; }
+#site .tribunal .tr-these { margin: 28px 0 0; padding: 18px 20px 20px; border-top: 2px solid var(--tr-tinte); border-bottom: 1px solid var(--tr-linie); font: 600 clamp(21px, 2.1vw, 25px)/1.35 var(--tr-d); letter-spacing: -.01em; max-width: 60ch; }
+#site .tribunal .tr-these .tr-label { margin: 0 0 8px; color: var(--tr-siegel); }
+
+/* ───────── Übersicht: Akten-Mappen ───────── */
+#site .tribunal .tr-mappen { display: grid; gap: 28px; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 6px 0 0; }
+#site .tribunal .tr-mappe {
+  --r: 0deg; appearance: none; position: relative; display: grid; gap: 12px; align-content: start; width: 100%; min-height: 330px; margin: 0; padding: 62px 28px 28px; text-align: left; cursor: pointer; border: 0;
+  background: #e3d9c4; color: var(--tr-tinte); border-radius: 2px 14px 2px 2px; transform: rotate(var(--r)); font: 400 19px/1.4 var(--tr-t);
+  box-shadow: inset 0 0 0 1px rgba(29, 20, 16, .1), 0 3px 6px rgba(0, 0, 0, .3), 0 24px 40px rgba(0, 0, 0, .42); transition: transform .2s ease-out, box-shadow .2s;
+}
+#site .tribunal .tr-mappe::before { content: ""; position: absolute; left: 0; top: -22px; width: 46%; height: 24px; background: #e3d9c4; border-radius: 8px 8px 0 0; }
+#site .tribunal .tr-mappe::after { content: ""; position: absolute; left: 12px; right: 12px; top: 12px; height: 1px; background: rgba(29, 20, 16, .18); }
+#site .tribunal .tr-mappe:hover, #site .tribunal .tr-mappe:focus-visible { transform: translateY(-8px) rotate(calc(var(--r) * .4)); }
+#site .tribunal .tr-mappe-reiter { position: absolute; left: 20px; top: -17px; font: 500 12px/1 var(--tr-m); letter-spacing: .1em; text-transform: uppercase; color: var(--tr-tinte); }
+#site .tribunal .tr-mappe-titel { font: 700 clamp(32px, 3vw, 42px)/1.02 var(--tr-d); letter-spacing: -.025em; }
+#site .tribunal .tr-mappe-frage { font: 500 19px/1.4 var(--tr-t); }
+#site .tribunal .tr-mappe-meta { font: 500 12px/1.5 var(--tr-m); letter-spacing: .05em; text-transform: uppercase; color: var(--tr-leise); align-self: end; }
+#site .tribunal .tr-chip { justify-self: start; font: 500 12px/1 var(--tr-m); letter-spacing: .1em; text-transform: uppercase; padding: 7px 10px 6px; border: 2px solid var(--tr-tinte); color: var(--tr-tinte); }
+#site .tribunal .tr-chip.verhandelt { color: var(--tr-siegel); border-color: var(--tr-siegel); transform: rotate(-3deg); }
+#site .tribunal .tr-hinweis { grid-column: 1 / -1; font: 400 16px/1.5 var(--tr-t); color: rgba(245, 239, 228, .78); max-width: 60ch; margin: 0 auto; text-align: center; }
+#site .tribunal .tr-thesen { display: grid; gap: 0; margin: 4px 0 8px; }
+#site .tribunal .tr-thesen li { padding: 14px 0; border-bottom: 1px solid var(--tr-linie); font-size: 19px; }
+#site .tribunal .tr-blatt.abschluss { max-width: 760px; justify-self: center; width: 100%; }
+
+/* ───────── Navigation unten auf dem Tisch ───────── */
+#site .tribunal .tr-nav {
+  position: sticky; bottom: 0; z-index: 6; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px;
+  padding: 12px var(--rand, 24px); background: #1c1612; border-top: 1px solid rgba(245, 239, 228, .14);
+}
+#site .tribunal .tr-nav > :first-child { justify-self: start; } #site .tribunal .tr-nav > :last-child { justify-self: end; }
+#site .tribunal .tr-btn.zurueck { background: #d6dad5; color: var(--tr-tinte); }
+#site .tribunal .tr-btn.weiter { background: var(--tr-siegel); color: var(--tr-papier); padding: 0 34px; }
+#site .tribunal .tr-btn.zurueck:hover:not(:disabled), #site .tribunal .tr-btn.weiter:hover:not(:disabled) { transform: translateY(-1px); }
+#site .tribunal .tr-nav-hinweis { font: 500 12px/1.3 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: rgba(245, 239, 228, .78); text-align: right; }
+#site .tribunal .tr-punkte { display: flex; gap: 10px; list-style: none; margin: 0; padding: 0; }
+#site .tribunal .tr-punkte li { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid rgba(245, 239, 228, .55); }
+#site .tribunal .tr-punkte li.durch { background: rgba(245, 239, 228, .55); }
+#site .tribunal .tr-punkte li.jetzt { background: var(--tr-papier); border-color: var(--tr-papier); }
+#site .tribunal .tr-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ───────── Kommentar: schlichtes Blatt unterhalb ───────── */
+#site .tribunal .tr-kommentar { position: relative; z-index: 2; background: var(--tr-holz); padding: 56px var(--rand, 24px) 96px; }
+#site .tribunal .tr-kommentar-blatt { max-width: 720px; margin: 0 auto; padding: 28px 40px 32px; background: var(--tr-papier); color: var(--tr-tinte); box-shadow: 0 3px 6px rgba(0, 0, 0, .3), 0 20px 40px rgba(0, 0, 0, .4); }
+#site .tribunal .tr-kommentar h3 { font: 700 26px/1.1 var(--tr-d); letter-spacing: -.015em; margin: 0 0 10px; }
+#site .tribunal .tr-kommentar p { font: 400 18px/1.55 var(--tr-t); color: var(--tr-leise); max-width: 60ch; margin: 0; }
+
+/* ───────── Schmale Bildschirme ───────── */
+@media (max-width: 1360px) {
+  #site .tribunal .tr-flaeche { grid-template-columns: minmax(0, var(--breit)); justify-content: center; }
+  #site .tribunal .tr-flaeche > *, #site .tribunal .tr-flaeche.breit > * { grid-column: 1; }
+  #site .tribunal .tr-flaeche > .tr-akte { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-self: stretch; order: 0; }
+  #site .tribunal .tr-flaeche > .tr-akte .tr-akte-kopf { grid-column: 1 / -1; }
+  #site .tribunal .tr-flaeche > .tr-mitte { order: 1; }
+  #site .tribunal .tr-flaeche > * { order: 1; }
+  #site .tribunal .tr-flaeche > .tr-akte { order: 0; }
+  #site .tribunal .tr-flaeche > .tr-hammer-box { grid-column: 1; grid-row: auto; justify-self: center; width: min(340px, 100%); }
+  #site .tribunal .tr-momente { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; width: 100%; }
+}
+@media (max-width: 699px) {
+  #site section.tribunal { font-size: 18px; }
+  #site .tribunal .tr-saal { position: relative; height: auto; min-height: 0; padding: 18px 16px 28px; background: linear-gradient(180deg, var(--tr-wand2) 0%, var(--tr-wand) 100%); }
+  #site .tribunal .tr-etikett { position: relative; left: auto; top: auto; width: 100%; transform: none; }
+  #site .tribunal .tr-intro { display: block; }
+  #site .tribunal .tr-tisch { perspective: none; box-shadow: none; }
+  #site .tribunal .tr-platte { transform: none; }
+  #site .tribunal .tr-platte::before { inset: 0; }
+  #site .tribunal .tr-flaeche { padding: 24px 14px 36px; gap: 22px; }
+  #site .tribunal .tr-blatt { padding: 22px 20px 28px; }
+  #site .tribunal .tr-text, #site .tribunal .tr-wahl { font-size: 18px; }
+  #site .tribunal .tr-mappen { grid-template-columns: minmax(0, 1fr); }
+  #site .tribunal .tr-mappe { min-height: 0; }
+  #site .tribunal .tr-faecher { flex-direction: column; flex-wrap: nowrap; padding: 0; gap: 10px; }
+  #site .tribunal .tr-fach { flex: none; margin: 0; min-height: 64px; transform: none; flex-direction: row; align-items: center; }
+  #site .tribunal .tr-flaeche > .tr-akte { grid-template-columns: minmax(0, 1fr); }
+  #site .tribunal .tr-btn, #site .tribunal .tr-wahl { min-height: 48px; }
+  #site .tribunal .tr-nav { grid-template-columns: auto 1fr auto; gap: 10px; padding: 10px 14px; }
+  #site .tribunal .tr-punkte { justify-content: center; gap: 6px; }
+  #site .tribunal .tr-punkte li { width: 8px; height: 8px; }
+  #site .tribunal .tr-btn { padding: 0 18px; }
+  #site .tribunal .tr-azeile { grid-template-columns: 110px 1fr 36px; }
+  #site .tribunal .tr-kommentar-blatt { padding: 22px 20px 26px; }
+  #site .tribunal .tr-stempel-gross { right: 14px; top: 70px; }
+  #site .tribunal .tr-stempel-gross span { font-size: 28px; }
+  #site .tribunal .tr-hammer-box { width: min(300px, 100%); }
+}
+
+/* Ruhige Seite: nur der Stempel, keine Bewegung */
+@media (prefers-reduced-motion: reduce) {
+  #site .tribunal .tr-blatt, #site .tribunal .tr-blatt.fliegt, #site .tribunal .tr-notiz.da, #site .tribunal .tr-stempel-gross, #site .tribunal .tr-hammer.schlaegt .hh, #site .tribunal .tr-tisch.zuckt { animation: none; }
+  #site .tribunal .tr-wahl, #site .tribunal .tr-fach, #site .tribunal .tr-mappe, #site .tribunal .tr-btn, #site .tribunal .tr-hammer .hh, #site .tribunal .tr-balken i { transition: none; }
+}
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   Runde Formen, weiche Übergänge, Fahrt-Layout (spätere Regeln überschreiben die oben bewusst)
+   ═════════════════════════════════════════════════════════════════════════════ */
+#site .tribunal { --tr-e: cubic-bezier(.22, .61, .36, 1); --tr-r: 22px; }
+
+/* Rundungen */
+#site .tribunal .tr-blatt { border-radius: var(--tr-r); box-shadow: 0 1px 2px rgba(0, 0, 0, .18), 0 10px 24px rgba(0, 0, 0, .22), 0 28px 60px rgba(0, 0, 0, .28); }
+#site .tribunal .tr-etikett { border-radius: 20px; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); }
+#site .tribunal .tr-siegel { border-radius: 10px; }
+#site .tribunal .tr-btn { border-radius: 999px; }
+#site .tribunal .tr-btn.blatt-knopf.klein { border-radius: 999px; }
+#site .tribunal .tr-wahl { border-radius: 18px; border-bottom-color: transparent; position: relative; }
+#site .tribunal .tr-wahl::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 1px; background: var(--tr-linie); }
+#site .tribunal .tr-zeilen { border-top: 0; }
+#site .tribunal .tr-wahl.kasten .tr-box { border-radius: 8px; }
+#site .tribunal .tr-wahl.gewaehlt { background: rgba(163, 38, 42, .06); }
+#site .tribunal .tr-notiz.da { border-radius: 4px 16px 16px 4px; background: rgba(29, 51, 80, .05); padding: 12px 18px; }
+#site .tribunal .tr-zitat { border-left-width: 3px; border-radius: 3px; }
+#site .tribunal .tr-akte-blatt, #site .tribunal .tr-fach, #site .tribunal .tr-akte-leer, #site .tribunal .tr-lese-leer { border-radius: 16px; }
+#site .tribunal .tr-blatt.lese { border-radius: var(--tr-r); }
+#site .tribunal .tr-frei-streifen { border-radius: 14px; border-top-width: 0; }
+#site .tribunal .tr-balken, #site .tribunal .tr-balken i { border-radius: 999px; }
+#site .tribunal .tr-mappe { border-radius: 24px 30px 24px 24px; box-shadow: inset 0 0 0 1px rgba(29, 20, 16, .08), 0 6px 14px rgba(0, 0, 0, .22), 0 28px 54px rgba(0, 0, 0, .3); }
+#site .tribunal .tr-mappe::before { border-radius: 16px 16px 0 0; }
+#site .tribunal .tr-chip { border-radius: 999px; }
+#site .tribunal .tr-stempel-gross { border-radius: 16px; }
+#site .tribunal .tr-hammer-t { border-radius: 999px; padding: 14px 26px; }
+#site .tribunal .tr-nav { border-radius: 28px; margin: 0 var(--rand, 16px) 10px; background: rgba(28, 22, 18, .94); border: 1px solid rgba(245, 239, 228, .12); box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+#site .tribunal .tr-kommentar-blatt { border-radius: 24px; box-shadow: 0 8px 20px rgba(0, 0, 0, .22), 0 28px 56px rgba(0, 0, 0, .3); }
+#site .tribunal .tr-ungehoert-liste summary { border-radius: 14px; }
+#site .tribunal .tr-these { border-radius: 18px; border: 0; background: rgba(29, 20, 16, .05); }
+#site .tribunal .tr-urteil { border-radius: 4px 16px 16px 4px; }
+#site .tribunal .tr-hammer { border-radius: 28px; }
+#site .tribunal :focus-visible { border-radius: 14px; }
+#site .tribunal .tr-btn:focus-visible, #site .tribunal .tr-hammer-t:focus-visible { border-radius: 999px; }
+
+/* Sanfte Übergänge: weiche Kurve, 280 bis 500 ms */
+#site .tribunal .tr-btn, #site .tribunal .tr-wahl, #site .tribunal .tr-fach, #site .tribunal .tr-mappe, #site .tribunal .tr-akte-blatt, #site .tribunal .tr-box, #site .tribunal .tr-notiz { transition: transform .38s var(--tr-e), background-color .38s var(--tr-e), opacity .38s var(--tr-e), box-shadow .38s var(--tr-e), border-color .38s var(--tr-e); }
+#site .tribunal .tr-hammer .hh { transition: transform .45s var(--tr-e); }
+#site .tribunal .tr-app > * { transition: opacity .26s var(--tr-e); }
+#site .tribunal .tr-app.weg > * { opacity: 0; }
+#site .tribunal .tr-blatt { animation-duration: .42s; animation-timing-function: var(--tr-e); }
+#site .tribunal .tr-blatt.fliegt { animation-duration: .5s; }
+#site .tribunal .tr-notiz.da { animation-duration: .4s; animation-timing-function: var(--tr-e); }
+#site .tribunal .tr-tisch.zuckt { animation-timing-function: var(--tr-e); }
+
+/* Saal-Overlay (3D): Saal füllt 100 % der Fläche, die Papiere liegen als kleine Fläche darüber (Oberkante bei ca. 45 %) */
+#site .tribunal .tr-spur { display: none; }
+#site .tribunal.gs-an .tr-saal { position: absolute; inset: 0; z-index: 1; height: auto; background: #0d0806; }
+#site .tribunal.gs-an .tr-tisch { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; height: 55vh; height: 55dvh; min-height: 0; perspective: none; display: flex; flex-direction: column; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .7s var(--tr-e), visibility 0s linear .7s; }
+#site .tribunal.gs-tisch .tr-tisch { opacity: 1; visibility: visible; pointer-events: none; transition: opacity .7s var(--tr-e), visibility 0s; }
+#site .tribunal.gs-an .tr-app { flex: 1 1 0; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; pointer-events: auto; scrollbar-width: thin; scrollbar-color: rgba(245, 239, 228, .35) transparent; }
+#site .tribunal.gs-an .tr-platte { transform: none; flex: none; }
+#site .tribunal.gs-an .tr-flaeche { --breit: min(780px, 56vw); padding: 14px var(--rand, 24px) 20px; gap: 18px 28px; }
+#site .tribunal.gs-an .tr-etikett { opacity: 0; visibility: hidden; width: min(300px, calc(100% - 32px)); padding: 12px 16px 14px; transition: opacity .6s var(--tr-e), visibility 0s linear .6s; }
+#site .tribunal.gs-etikett .tr-etikett { opacity: 1; visibility: visible; transition: opacity .6s var(--tr-e), visibility 0s; }
+#site .tribunal.gs-an .tr-etikett h2 { font-size: 24px; margin-bottom: 0; }
+
+/* Kompakte Blätter: nur ein kleiner Teil des Bildes */
+#site .tribunal.gs-an .tr-blatt { padding: 18px 30px 22px; border-radius: 24px; }
+#site .tribunal.gs-an .tr-titel { font-size: clamp(25px, 2.5vw, 33px); margin-bottom: 12px; }
+#site .tribunal.gs-an .tr-text { font-size: 19px; line-height: 1.5; max-width: 58ch; color: #120c09; }
+#site .tribunal.gs-an .tr-aufgabe { font-size: 20px; margin-top: 12px; max-width: 58ch; }
+#site .tribunal.gs-an .tr-wahl { font-size: 18px; padding: 11px 12px; min-height: 50px; }
+#site .tribunal.gs-an .tr-zitat blockquote { font-size: 21px; line-height: 1.5; max-width: 52ch; }
+#site .tribunal.gs-an .tr-blatt-kopf { margin-bottom: 14px; }
+#site .tribunal.gs-an .tr-mappe { min-height: 0; padding: 48px 22px 22px; }
+#site .tribunal.gs-an .tr-mappe-titel { font-size: clamp(26px, 2.4vw, 34px); }
+#site .tribunal.gs-an .tr-mappe-frage { font-size: 17px; }
+#site .tribunal.gs-an .tr-mappen { gap: 22px; }
+#site .tribunal.gs-an .tr-nav { bottom: 8px; padding: 8px 14px; }
+#site .tribunal.gs-an .tr-btn { min-height: 46px; }
+#site .tribunal.gs-an .tr-hammer-box { width: min(260px, calc(100% + 40px)); }
+
+/* Bedienelemente im Saal */
+#site .tribunal .gs-vig { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(120% 95% at 50% 40%, rgba(10, 6, 4, 0) 55%, rgba(10, 6, 4, .5) 100%); }
+#site .tribunal .gs-knoepfe { position: absolute; z-index: 4; right: clamp(16px, 3vw, 48px); top: clamp(16px, 3vh, 32px); display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
+#site .tribunal .gs-skip, #site .tribunal .gs-nochmal, #site .tribunal .gs-verlassen {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px; min-width: 52px; padding: 0 26px; cursor: pointer;
+  font: 500 14px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-tinte); background: rgba(245, 239, 228, .95); border: 0; border-radius: 999px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .4); transition: opacity .45s var(--tr-e), transform .3s var(--tr-e), background-color .3s var(--tr-e), visibility 0s;
+}
+#site .tribunal .gs-skip:hover:not(:disabled), #site .tribunal .gs-nochmal:hover:not(:disabled), #site .tribunal .gs-verlassen:hover { transform: translateY(-1px); background: #fff; }
+#site .tribunal .gs-skip::after { content: "→"; margin-left: 10px; font-size: 16px; }
+#site .tribunal .gs-nochmal::before { content: "↺"; margin-right: 10px; font-size: 16px; }
+#site .tribunal .gs-skip:disabled, #site .tribunal .gs-nochmal:disabled { opacity: .35; cursor: default; box-shadow: none; }
+#site .tribunal .gs-knoepfe button { visibility: visible; }
+#site .tribunal .gs-laden { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; background: #0d0806; transition: opacity .9s var(--tr-e); }
+#site .tribunal .gs-laden.fertig { opacity: 0; pointer-events: none; }
+#site .tribunal .gs-laden-k { width: min(380px, 74vw); display: grid; gap: 14px; }
+#site .tribunal .gs-laden-t { font: 700 26px/1.15 var(--tr-d); letter-spacing: -.015em; color: var(--tr-papier); margin: 0; }
+#site .tribunal .gs-laden-b { height: 4px; border-radius: 999px; background: rgba(245, 239, 228, .16); overflow: hidden; }
+#site .tribunal .gs-laden-b i { display: block; height: 100%; width: 100%; background: var(--tr-papier); border-radius: 999px; transform: scaleX(0); transform-origin: left; transition: transform .3s var(--tr-e); }
+#site .tribunal .gs-laden-z { font: 500 13px/1 var(--tr-m); letter-spacing: .1em; color: rgba(245, 239, 228, .7); margin: 0; }
+#site .tribunal .gs-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+#site .tribunal .gs-bg canvas { display: block; width: 100%; height: 100%; }
+
+/* Handy: Saal als fester Streifen oben (ca. 35 %), das Blatt liegt darunter */
+@media (max-width: 699px) {
+  #site .tribunal:not(.gs-an) .tr-saal { position: sticky; top: 0; z-index: 4; height: 35vh; height: 35svh; min-height: 0; padding: 14px 14px 0; display: flex; align-items: flex-end; background: radial-gradient(90% 120% at 50% 0%, #4a2a1c 0%, var(--tr-wand2) 45%, var(--tr-wand) 100%); border-radius: 0 0 28px 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+  #site .tribunal:not(.gs-an) .tr-etikett { width: 100%; padding: 12px 16px; margin-bottom: 14px; }
+  #site .tribunal:not(.gs-an) .tr-etikett h2 { font-size: 24px; margin-bottom: 0; }
+  #site .tribunal:not(.gs-an) .tr-tisch { border-radius: 0; }
+  #site .tribunal:not(.gs-an) .tr-flaeche { scroll-margin-top: 35svh; }
+  #site .tribunal .tr-wahl { border-radius: 18px; }
+  #site .tribunal .tr-blatt { border-radius: 20px; }
+}
+@media (max-width: 1024px) { #site .tribunal.gs-an .tr-flaeche { --breit: min(780px, 72vw); } }
+@media (max-width: 1100px) {
+  #site .tribunal.gs-an .tr-etikett { width: min(240px, 30vw); padding: 10px 14px 12px; }
+  #site .tribunal.gs-an .tr-etikett h2 { font-size: 20px; margin-bottom: 0; }
+  #site .tribunal.gs-an .tr-etikett .tr-etikett-nr { display: none; }
+  #site .tribunal .gs-skip, #site .tribunal .gs-nochmal, #site .tribunal .gs-verlassen { padding: 0 16px; font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #site .tribunal .tr-app > * { transition: opacity .15s linear; }
+  #site .tribunal .tr-btn, #site .tribunal .tr-wahl, #site .tribunal .tr-fach, #site .tribunal .tr-mappe, #site .tribunal .tr-akte-blatt, #site .tribunal .tr-box, #site .tribunal .tr-notiz { transition: opacity .15s linear, background-color .15s linear; }
+}
+
+/* ───────── Papiere schweben über der 3D-Bank: keine HTML-Tischplatte, kein eigener Hintergrund ───────── */
+#site .tribunal.gs-an .tr-tisch { background: transparent; box-shadow: none; border-radius: 0; }
+#site .tribunal.gs-an .tr-platte::before { display: none; }
+#site .tribunal.gs-an .tr-app { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22px, #000 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 22px, #000 100%); padding-top: 6px; }
+#site .tribunal.gs-an .tr-flaeche { animation: tr-atmen 8s ease-in-out infinite alternate; }
+@keyframes tr-atmen { from { translate: 0 0; } to { translate: 0 -3px; } }
+#site .tribunal.gs-an .tr-blatt { box-shadow: 0 1px 2px rgba(0, 0, 0, .2), 0 12px 26px rgba(0, 0, 0, .28), 0 30px 60px rgba(0, 0, 0, .3); }
+#site .tribunal.gs-an .tr-akte-kopf, #site .tribunal.gs-an .tr-hinweis, #site .tribunal.gs-an .tr-lese-leer { text-shadow: 0 1px 10px rgba(0, 0, 0, .7); }
+#site .tribunal.gs-an .tr-tisch.zuckt { animation: tr-zuck .22s var(--tr-e); }
+@media (prefers-reduced-motion: reduce) { #site .tribunal.gs-an .tr-flaeche { animation: none; } }
+
+/* ───────── Musterlösung ───────── */
+#site .tribunal .tr-blatt.muster { --r: .25deg; }
+#site .tribunal .tr-m-zeile { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 10px 16px; align-items: start; padding: 18px 0 16px; border-top: 1px solid var(--tr-linie); margin-top: 6px; }
+#site .tribunal .tr-m-kopf { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0; }
+#site .tribunal .tr-m-kopf strong { font: 700 20px/1.2 var(--tr-d); letter-spacing: -.01em; }
+#site .tribunal .tr-m-beleg { font: 500 12px/1 var(--tr-m); letter-spacing: .08em; text-transform: uppercase; color: var(--tr-leise); }
+#site .tribunal .tr-m-seite { padding: 12px 14px 14px; border-radius: 16px; background: rgba(29, 20, 16, .05); font: 400 17px/1.45 var(--tr-t); }
+#site .tribunal .tr-m-seite.rechts { background: rgba(29, 20, 16, .09); }
+#site .tribunal .tr-m-seite .tr-label { margin: 0 0 6px; }
+#site .tribunal .tr-m-seite p { margin: 0; }
+#site .tribunal .tr-m-seite ul, #site .tribunal .tr-m-spalte ul, #site .tribunal .tr-tragend { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+#site .tribunal .tr-m-mitte { align-self: center; }
+#site .tribunal .tr-urt { display: inline-block; font: 500 13px/1 var(--tr-m); letter-spacing: .06em; text-transform: uppercase; padding: 9px 14px 8px; border-radius: 999px; border: 2px solid var(--tr-tinte); white-space: nowrap; }
+#site .tribunal .tr-urt.gleich { background: var(--tr-tinte); color: var(--tr-papier); }
+#site .tribunal .tr-urt.etwas { border-style: solid; }
+#site .tribunal .tr-urt.anders { border-style: dashed; }
+#site .tribunal .tr-m-erkl { grid-column: 1 / -1; margin: 2px 0 0; padding: 4px 0 4px 16px; border-left: 3px solid #6b2d1e; font: 400 17px/1.5 var(--tr-t); color: #6b2d1e; max-width: 62ch; }
+#site .tribunal .tr-m-balken { grid-column: 1 / -1; display: grid; gap: 12px; padding-top: 6px; }
+#site .tribunal .tr-m-name { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 4px; gap: 10px; font: 500 16px/1.3 var(--tr-t); }
+#site .tribunal .tr-m-name small { font: 500 12px/1 var(--tr-m); letter-spacing: .04em; color: var(--tr-leise); }
+#site .tribunal .tr-m-reihe { display: grid; grid-template-columns: 38px 1fr 40px; gap: 10px; align-items: center; font: 500 13px/1.2 var(--tr-m); }
+#site .tribunal .tr-m-reihe .tr-wert { font: 500 14px/1 var(--tr-m); min-width: 0; display: block; text-align: right; }
+#site .tribunal .tr-m-reihe.wir .tr-balken i { background: #6b2d1e; }
+#site .tribunal .tr-m-reihe.du .tr-balken i { background: rgba(29, 20, 16, .45); }
+#site .tribunal .tr-tragend li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; border-radius: 14px; background: rgba(29, 20, 16, .05); font: 400 17px/1.35 var(--tr-t); }
+#site .tribunal .tr-m-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; }
+#site .tribunal .tr-m-spalte li { font: 400 16px/1.45 var(--tr-t); padding-left: 14px; position: relative; }
+#site .tribunal .tr-m-spalte li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--tr-tinte); }
+@media (max-width: 760px) {
+  #site .tribunal .tr-m-zeile { grid-template-columns: minmax(0, 1fr); }
+  #site .tribunal .tr-m-mitte { justify-self: start; }
+  #site .tribunal .tr-m-zwei { grid-template-columns: minmax(0, 1fr); }
+}
+/* Nach der Ankunft bleibt der Saal mit den Papieren noch ein Stück stehen, bevor der Kommentar nachrückt */
+
+/* ───────── Navigationsleiste: leise und durchsichtig, der Saal und die Blätter bleiben die Hauptsache ───────── */
+#site .tribunal .tr-nav { background: rgba(26, 17, 12, .36); -webkit-backdrop-filter: blur(10px) saturate(1.1); backdrop-filter: blur(10px) saturate(1.1); border: 1px solid rgba(245, 239, 228, .10); box-shadow: 0 6px 20px rgba(0, 0, 0, .18); padding: 7px 14px; gap: 12px; }
+#site .tribunal .tr-nav .tr-btn { min-height: 38px; padding: 0 18px; font-size: 14px; font-weight: 500; background: transparent; color: rgba(245, 239, 228, .72); border: 1px solid rgba(245, 239, 228, .22); }
+#site .tribunal .tr-nav .tr-btn.weiter { padding: 0 22px; background: rgba(195, 38, 43, .16); color: rgba(245, 239, 228, .92); border-color: rgba(195, 38, 43, .55); }
+#site .tribunal .tr-nav .tr-btn:hover:not(:disabled), #site .tribunal .tr-nav .tr-btn:focus-visible { color: #fff; background: rgba(245, 239, 228, .16); border-color: rgba(245, 239, 228, .6); transform: none; }
+#site .tribunal .tr-nav .tr-btn.weiter:hover:not(:disabled), #site .tribunal .tr-nav .tr-btn.weiter:focus-visible { background: var(--tr-siegel); border-color: var(--tr-siegel); }
+#site .tribunal .tr-nav .tr-btn:disabled { opacity: .3; }
+#site .tribunal .tr-nav .tr-punkte li { width: 7px; height: 7px; border-width: 1px; border-color: rgba(245, 239, 228, .4); }
+#site .tribunal .tr-nav .tr-punkte li.durch { background: rgba(245, 239, 228, .4); }
+#site .tribunal .tr-nav .tr-punkte li.jetzt { background: rgba(245, 239, 228, .9); border-color: rgba(245, 239, 228, .9); }
+#site .tribunal .tr-nav-hinweis { color: rgba(245, 239, 228, .6); }
+
+/* ───────── Teaser im Seitenfluss: ruhiges Eingangsblatt ───────── */
+#site .tribunal .tr-teaser { display: grid; place-items: center; min-height: 80vh; min-height: 80svh; padding: 0 var(--rand, 24px) clamp(48px, 8vh, 96px); text-align: center; }
+#site .tribunal .tr-teaser-mitte { display: grid; justify-items: center; gap: 14px; }
+#site .tribunal .tr-teaser .tr-etikett-nr { font: 500 13px/1 var(--tr-m); letter-spacing: .14em; text-transform: uppercase; color: rgba(245, 239, 228, .55); margin: 0; }
+#site .tribunal .tr-teaser h2 { font: 700 clamp(30px, 4.4vw, 44px)/1.05 var(--tr-d); letter-spacing: -.02em; margin: 0; color: var(--tr-papier); }
+#site .tribunal .tr-hinweis-scroll { font: 400 15px/1 var(--tr-t); color: rgba(245, 239, 228, .55); margin: 0; }
+#site .tribunal .tr-hinweis-scroll::after { content: "↓"; display: block; margin-top: 10px; font-size: 20px; animation: tr-hinweis-pulsen 2.4s ease-in-out infinite; }
+@keyframes tr-hinweis-pulsen { 0%, 100% { transform: translateY(0); opacity: .5; } 50% { transform: translateY(5px); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { #site .tribunal .tr-hinweis-scroll::after { animation: none; } }
+#site .tribunal .tr-betreten { appearance: none; cursor: pointer; margin-top: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: transparent; color: rgba(245, 239, 228, .85); border: 1px solid rgba(245, 239, 228, .3); font: 500 14px/1 var(--tr-t); transition: transform .3s var(--tr-e), background-color .3s var(--tr-e), border-color .3s var(--tr-e); }
+#site .tribunal .tr-betreten:hover { transform: translateY(-1px); background: rgba(245, 239, 228, .12); border-color: rgba(245, 239, 228, .6); }
+
+/* ───────── Vollbild-Overlay: der Saal ist kein Teil des Scrollflusses ───────── */
+#site .tribunal .tr-overlay { position: fixed; inset: 0; z-index: 9000; height: 100vh; height: 100dvh; display: none; overflow: hidden; overscroll-behavior: contain; background: var(--tr-wand); color: var(--tr-papier); opacity: 0; transition: opacity .4s var(--tr-e); outline: none; touch-action: none; }
+#site .tribunal .tr-overlay.offen { display: block; }
+#site .tribunal .tr-overlay.sichtbar { opacity: 1; }
+#site .tribunal:not(.gs-an) .tr-overlay.offen { display: flex; flex-direction: column; }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-saal { position: relative; top: auto; z-index: 4; flex: 0 0 auto; height: 35vh; height: 35dvh; min-height: 0; padding: 14px 14px 0; display: flex; align-items: flex-end; background: radial-gradient(90% 120% at 50% 0%, #4a2a1c 0%, var(--tr-wand2) 45%, var(--tr-wand) 100%); border-radius: 0 0 28px 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-etikett { position: relative; left: auto; top: auto; transform: none; width: min(520px, 100%); padding: 12px 16px; margin-bottom: 14px; }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-etikett h2 { font-size: 24px; margin: 0; }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-tisch { flex: 1 1 0; min-height: 0; perspective: none; overflow: hidden; border-radius: 0; box-shadow: none; }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-app { flex: 1 1 0; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
+#site .tribunal:not(.gs-an) .tr-overlay .tr-platte { transform: none; }
+#site .tribunal:not(.gs-an) .tr-overlay .gs-knoepfe { top: 10px; right: 10px; }
+@media (max-width: 699px) { #site .tribunal .gs-verlassen { min-height: 48px; } }
+@media (max-width: 899px) { #site .tribunal.gs-an .tr-etikett { display: none; } }
+
+#site .tribunal .tr-overlay .tr-app { touch-action: pan-y; }
+#site .tribunal .tr-overlay:not(.sichtbar) { pointer-events: none; }

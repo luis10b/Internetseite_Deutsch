@@ -10,6 +10,16 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 20:30 · Justin (mit Claude)
+- Website nach `04_website/` hochgeladen (Intro, Übersicht «Unsere Arbeiten», Geschichte als Buch, Tribunal im 3D-Saal). Ansehen: im Ordner `04_website` `python3 -m http.server 8761`, dann `http://localhost:8761/`.
+- **W1 «Du bist Klara»:** interaktive Geschichte als Buch, 4 Enden, Zitate geprüft (`tools/geschichte-pruefen.mjs`).
+- **W2 «Wer ist schuld?»:** 3 Gerichtsfälle (Schwur, Kassierer, Hand) mit Musterlösung, Zitate geprüft (`tools/tribunal-pruefen.mjs`).
+- **Entwürfe von Claude, müssen von uns geprüft und überarbeitet werden.** Die Deutungen (z. B. Motiv der Hand) im Text nachprüfen. Der Kommentar zu W1 und W2 ist ein Platzhalter und von uns zu schreiben.
+- Nicht auf echten Geräten getestet (iPhone-Safari, Touchpad). Bitte einmal am Handy und in Chrome öffnen.
+- Offen: Podcast, Blog, Kritik, Kommunikationsmodell, Interpretation, Wahlaufgaben W3/W4, Quellen + KI-Label auf der Seite. @Luis @Joel
+
+---
+
 ## 2026-12-07 19:00 · Luis (mit Claude)
 - Podcast: Skripte 1–5 **neu geschrieben** (zweite Fassung): mehr Dreier-Dialog, je eine **Schlüsselstelle** (Raster: «Schlüsselstellen benannt und erklärt»), Alltagsbilder, Zwischenfazit, Rätselpause, Rahmen. `STILANALYSE.md` Teil 3 (Drei-Sprecher-Format Baywatch Berlin, Gesamtauswertung, Abgleich mit Bewertungsraster).
 - Fehler in der ersten Fassung korrigiert: Folge 3, «Er oder der Tod!» sagt Klara zum Sekretär (II,5), nicht über «den Mann, den sie nicht mehr liebt». Folge 3: Karl ist im Text nicht als «Geselle» belegt, gestrichen.

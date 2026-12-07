@@ -1,0 +1,2 @@
+/* Gerichtssaal: Canvas, Ladebildschirm und Bedienelemente stehen in css/tribunal.css (Abschnitt «Fahrt-Layout»), damit alles unter #site .tribunal bleibt. */
+#site .tribunal.gs-an .tr-app { transition: opacity .8s ease; }

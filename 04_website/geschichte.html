@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Du bist Klara</title>
+<meta name="description" content="Interaktive Geschichte zu Hebbels «Maria Magdalena»: Du spielst Klara und entscheidest selbst. Zu jeder Entscheidung die Originalstelle.">
+<meta name="theme-color" content="#e9eff1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap">
+<link rel="stylesheet" href="css/geschichte.css">
+</head>
+<body data-ton="tag">
+<a class="skip" href="#buehne">Zum Inhalt</a>
+<header class="leiste">
+  <div class="fortschritt" role="progressbar" aria-label="Fortschritt der Geschichte" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="fortschritt"></span></div>
+  <div class="leiste-innen">
+    <a class="marke" href="index.html" aria-label="Zur Webseite zu Maria Magdalena">Du bist Klara</a>
+    <div class="steuer">
+      <button type="button" id="so" aria-haspopup="dialog" aria-label="So liest du das">So geht’s</button>
+      <button type="button" id="zurueck" disabled>Zurück</button>
+      <button type="button" id="neu">Neu beginnen</button>
+    </div>
+  </div>
+</header>
+<main id="buehne" tabindex="-1" aria-live="polite">
+  <noscript><p class="noscript">Diese Geschichte braucht JavaScript.</p></noscript>
+</main>
+<footer class="fuss">
+  <p>Wahlaufgabe W1 · Interaktive Geschichte zu Friedrich Hebbel, «Maria Magdalena» (1844). Zitate nach Reclam UB 3173, Seitenangaben im Format (Hebbel, S. n).</p>
+  <p>Texte entstanden mit Unterstützung von Claude, von uns geprüft.</p>
+</footer>
+<script src="js/geschichte-daten.js"></script>
+<script src="js/geschichte-szenen.js"></script>
+<script src="js/geschichte.js"></script>
+</body>
+</html>
