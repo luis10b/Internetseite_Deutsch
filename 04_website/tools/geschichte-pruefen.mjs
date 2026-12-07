@@ -32,7 +32,8 @@ for (const [id, k] of Object.entries(K)) {
 }
 // Hinweis: wörtliche Rede in «…» im Fliesstext, die im Drama vorkommen sollte (≥3 Wörter), prüfen
 let warn = 0;
-for (const [ort, t] of alleStrings) for (const m of t.matchAll(/«([^»]+)»/g)) {
+// Auswahl-Texte (label) sind Klaras eigene, erfundene Sätze, keine Zitate: kein Warnen
+for (const [ort, t] of alleStrings.filter(([o]) => !o.endsWith(' label'))) for (const m of t.matchAll(/«([^»]+)»/g)) {
   const s = m[1].replace(/[,.!?]+$/, '').trim(); if (s.split(/\s+/).length < 3) continue;
   const teile = s.split('…').map(x => x.trim());
   if (teile.some(x => plain.indexOf(x) === -1)) { warn++; console.log('WARNUNG (nicht wörtlich im Drama, eigene Rede?)', ort, '→', s.slice(0, 80)); }

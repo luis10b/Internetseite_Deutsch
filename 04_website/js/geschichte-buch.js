@@ -345,10 +345,19 @@
   function passe(e) {
     if (!e) return;
     var f = e.querySelector('.gb-fluss'); if (!f) return;
+    e.style.removeProperty('--minpx');
     var stufen = mobil() ? [1, .96, .92] : [1, .94, .88, .82, .74, .66];
     for (var i = 0; i < stufen.length; i++) {
       e.style.setProperty('--tx', String(stufen[i]));
       if (f.scrollHeight <= f.clientHeight + 1) break;
+    }
+    /* Niedrige Fenster (z. B. 1024 × 768): reicht auch die kleinste Stufe nicht, sinkt die Untergrenze der Schrift auf 14 px, dann auf 13 px */
+    if (!mobil() && f.scrollHeight > f.clientHeight + 1) {
+      var boeden = ['14px', '13px'];
+      for (var b = 0; b < boeden.length; b++) {
+        e.style.setProperty('--minpx', boeden[b]);
+        if (f.scrollHeight <= f.clientHeight + 1) break;
+      }
     }
     /* Reicht es trotzdem nicht (kleines Fenster), scrollt nur die Seite selbst, mit weichem Rand als Hinweis */
     f.classList.toggle('mehr', f.scrollHeight > f.clientHeight + 1 && f.scrollTop + f.clientHeight < f.scrollHeight - 2);

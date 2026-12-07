@@ -18,6 +18,13 @@ Neueste Einträge **oben**. Format:
 - Noch offen aus dem Feedback: Referat-Blöcke kürzen, Nachfrager lebendiger machen, Aktualität mit eigenem Beispiel, Sprache (Fachbegriffe), Mauerschau und Dramenform. @Joel @Justin: lest die Feedback-Dateien.
 - OneNote-Seiten 1 und 2 nennen noch die 20-%-KI-Grenze. Die Lockerung ist laut CLAUDE.md abgesprochen, bitte schriftlich bestätigen lassen. @Luis
 
+## 2026-12-07 22:00 · Justin (mit Claude)
+- Seite abgeschlossen geprüft: Gerichtssaal (Fall I–III, Neuladen, Verlassen/Wiederbetreten, 4 Breiten, Zufallstest 300 Aktionen) und Buch (4 Enden, Zurückblättern, Neu beginnen, 4 Breiten) laufen, Konsole leer.
+- Behoben: Saal öffnete nach Neuladen von selbst (nur noch nach Nutzer-Scrollen); Menüsprung `#tribunal` wirkt jetzt immer; Buchseiten bei 1024 px waren unten abgeschnitten.
+- Neu: Abschnitt «Quellen» (Reclam UB 3173, Vorwort, Figuren, Schriften) und KI-Label im Fuss; Tribunal und Quellen im Menü.
+- Nicht geprüft: iPhone-Safari, Touchpad, Frame-Zeit im sichtbaren Fenster. Bitte einmal am Handy öffnen, hart neu laden.
+- Offen: Satz zu den Intro-Bildern (Buchumschlag) in «Quellen» prüfen. «Unser Kommentar» zu W1/W2 schreibt die Gruppe. W3/W4 nicht gebaut. @Luis @Joel
+
 ---
 
 ## 2026-12-07 20:30 · Justin (mit Claude)
