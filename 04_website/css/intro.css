@@ -1,8 +1,8 @@
 /* Intro: die Bibliothek. Eigene Datei, damit die Inhaltsseite unabhängig bleibt. */
 :root {
   --tinte: #14110d;
-  --papier: #ffffff;
-  --gelb: #f2c200;
+  --papier: #f4ead6;
+  --gelb: #f0a04e;
   --serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
 }

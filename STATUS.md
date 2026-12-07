@@ -21,6 +21,6 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Wahl | Wahlaufgabe D (welche?) | | offen |
 | Gespräch | Textstelle gewählt | alle | offen |
 | Gespräch | 4 Fragen vorbereitet | alle | offen |
-| Website | Grundstruktur hochgeladen (`04_website/`, Vorschau lokal: `python3 -m http.server -d 04_website`) | Justin | Entwurf |
+| Website | Grundstruktur hochgeladen (`04_website/`, Vorschau lokal: `python3 -m http.server -d 04_website`) | Justin | Entwurf (Redesign 7.12., siehe LOG) |
 | Website | Quellen + KI-Label auf der Seite | Justin | erledigt (Abschnitt «Quellen», Label im Fuss) |
 | Abgabe | Link in TEAMS (Fr 11.12., 24 Uhr) | | offen |

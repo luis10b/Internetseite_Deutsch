@@ -10,6 +10,10 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 23:30 · Justin (mit Claude)
+- **Webseite im Redesign** (04_website): warmes Papier, Leder und Bernstein statt Weiss/Gelb, Bricolage/Instrument Sans, runde «Seiten»-Sektionen, Lesebändchen rechts, neuer Auftakt mit Kerze, vier fliessende Übergänge (Papier → Buch, Buch → Saal mit Saalbild, Saal → Papier). Inhalte, Buch und Saal unverändert. Plan und Stand: `04_website/REDESIGN-PLAN.md`.
+- Rückweg: Git-Tag `vor-redesign` (Stand vor dem Redesign). Prüfskripte beider Seiten grün.
+
 ## 2026-12-07 22:00 · Luis (mit Claude)
 - Ganzes Buch inkl. Vorwort, Widmung, Personen und Editorischer Notiz gelesen und alle fünf Skripte Behauptung für Behauptung gegen das Buch geprüft. Gefundene Fehler korrigiert, u. a.: Leonhard ist in Akt 1 schon Kassierer; sein Absagebrief kommt noch in Akt 1; Akt 2 und 3 spielen am selben Tag; Reihenfolge Klara/Sekretär in II,5; «Wendepunkt» und «Zeitraffung» durch «erregendes Moment» und «Zeitsprung» ersetzt; Epochen-Satz in Folge 1 korrigiert; Seitenzahl bei «mit Notwendigkeit» (Vorwort S. 26, nicht S. 21).
 - **Alle Seitenzahlen sind jetzt fett markiert** und stehen in `01_pflicht/04_podcast/SEITEN-PRUEFEN.md` (95 Zitate zum Abhaken). Sie stammen aus dem Reclam-E-Book mit der Seitenzählung der gedruckten Ausgabe (UB 3173). @Luis: bitte mit dem Papier-Heft vergleichen.
