@@ -65,6 +65,8 @@
 
 **JUSTIN:** Frage an euch Zuhörer: Wer hat die Juwelen wirklich genommen, und warum ist das so bitter? Die Auflösung kommt in Folge 3. Dort lernen wir die Figuren kennen, und wir streiten darüber, wer hier eigentlich schuld ist. Bis dann!
 
+**JOEL:** «Vater, Vater, es liegt jemand im Brunnen!» (III,11; S. 94) Jetzt wisst ihr, was diesem Satz vorausgeht.
+
 *[SOUND: Outro-Jingle]*
 
 ---

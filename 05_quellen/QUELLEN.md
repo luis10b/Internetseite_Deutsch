@@ -21,6 +21,12 @@ Jede fremde Quelle hier eintragen **und** auf der Website angeben.
 | Wistia: *Podcasting Part 1: How to structure your podcast with Jay Acunzo* | https://wistia.com/blog/podcasting-part-1-how-to-structure-your-podcast-with-jay-acunzo | 2026-12-07 | Kaltstart (Cold Open) |
 | Castos: *Podcast Structure: The 3 Acts of Every Great Podcast Episode* | https://castos.com/podcast-structure/ | 2026-12-07 | Dreiakt-Struktur |
 | G2: *What Makes a Good Podcast? 5 Elements You Should Know* | https://learn.g2.com/what-makes-a-good-podcast | 2026-12-07 | Echtheit als Qualitätsmerkmal |
+| MrWissen2go Geschichte: *Die Geschichte der (neutralen) Schweiz*, YouTube | https://www.youtube.com/watch?v=KDPj-FW9xRU | 2026-12-07 | Stilanalyse (Transkript gelesen), nur Technik |
+| Crash Course Literature #203: *Hamlet, Part 1* (John Green) | https://thecrashcourse.com/courses/ghosts-murder-and-more-murder-hamlet-part-i-crash-course-literature-203/ | 2026-12-07 | Stilanalyse (Aufbau, Humor), nur Technik |
+| 99% Invisible: *Nuts and Bolts* (Transkript) | https://99percentinvisible.org/episode/536-nuts-and-bolts/transcript/ | 2026-12-07 | Stilanalyse Storytelling |
+| t3n: Artikel zu Dramaturgie bei Podcasts (Gemischtes Hack) | https://t3n.de/news/?p=1250523 | 2026-12-07 | Rituale, Rahmen, Zwischenfazit |
+| Digital Society Initiative UZH: Beitrag zu Podcast-Dramaturgie | https://www.dizh.uzh.ch/?p=26543 | 2026-12-07 | Authentizität, parasoziale Bindung |
+| onlinemarketing.de: Spotify-Rankings aller Zeiten (24.04.2026) | https://onlinemarketing.de/cases/spotify-20-jahre-all-time-rankings-podcasts-deutschland | 2026-12-07 | Belegt den Erfolg von Gemischtes Hack |
 | Dargebotene Hand (Tel. 143) | https://www.143.ch | noch zu prüfen | Hinweis in Folge 2 und auf der Website: Link und Nummer vor Veröffentlichung kurz kontrollieren |
 
 ## Bilder (nur CC / OER / gemeinfrei!)

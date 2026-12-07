@@ -13,7 +13,7 @@
 
 **JUSTIN:** Ich bin Justin.
 
-**JOEL:** Und ich bin Joel. Fünf Folgen, ein Stück von 1844: eine junge Frau, die Ehre der Familie und das Gerede der Nachbarn. Das klingt nach gestern, ist aber erstaunlich nah an heute. Und heute klären wir zwei Fragen: Wer war der Mann dahinter, und was für ein Stück ist das überhaupt?
+**JOEL:** Und ich bin Joel. Fünf Folgen, ein Stück von 1844: eine junge Frau, die Ehre der Familie und das Gerede der Nachbarn. Das klingt nach gestern, ist aber erstaunlich nah an heute. Das Gerede der Nachbarn von damals ist so etwas wie der Gruppenchat von heute: Jeder sieht alles, und keiner vergisst. Das ist unser Vergleich, nicht Hebbels. Heute klären wir zwei Fragen: Wer war der Mann dahinter, und was für ein Stück ist das überhaupt? Am Ende könnt ihr drei Merkmale eines bürgerlichen Trauerspiels aufzählen.
 
 **LUIS:** Ich muss ehrlich sagen: Vor dem Lesen wusste ich nicht, wer Hebbel ist. Joel, wer war das?
 
@@ -47,6 +47,10 @@
 
 **LUIS:** Was ist da der Unterschied?
 
+**JUSTIN:** Denkt kurz selbst nach, bevor Joel auflöst.
+
+*[PAUSE 3 Sek.]*
+
 **JOEL:** Traurig ist etwas, das man mit Geld oder Glück hätte lösen können. Hätte er dreissig Taler gehabt, wäre alles gut gewesen. Tragisch ist es nur, wenn es keinen Ausweg gibt. Hebbel sucht das Tragische in den Menschen selbst. Er spricht von der «schroffen Geschlossenheit» (Vorwort, S. 25), mit der sich die Leute gegenüberstehen, und von der «Gebundenheit des Lebens in der Einseitigkeit» (Vorwort, S. 25).
 
 **LUIS:** Das ist ein Satz, den ich dreimal lesen musste.
@@ -72,6 +76,8 @@
 **LUIS:** Und eine Frage an euch Zuhörer: Wie viele Akte hat das Stück, und was heisst «bürgerlich» hier? Die Auflösung gibt es am Anfang der nächsten Folge.
 
 **JOEL:** In Folge 2 erzählen wir, was in den drei Akten passiert: wie eine Anzeige wegen Diebstahls eine Mutter tötet und ein Schwur an ihrem Sarg alles verändert. Bis dann!
+
+**JUSTIN:** «Ich verstehe die Welt nicht mehr!» (III,11; S. 95) Ab nächster Woche wisst ihr, wie ein Mensch an diesen Satz kommt.
 
 **ALLE:** Tschüss!
 

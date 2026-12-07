@@ -10,6 +10,10 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 18:00 · Luis (mit Claude)
+- Podcast: `STILANALYSE.md` Teil 2. Zusätzlich ausgewertet: MrWissen2go (Schweiz-Geschichte), Crash Course Hamlet, 99% Invisible, Artikel zu Gemischtes Hack. Daraus: Rahmen (Schluss kehrt zum Kaltstart-Zitat zurück), Rätselfrage mit Pause, Alltagsbild in Folge 1. Alle 70 Zitate wieder gegen `00_buch/` geprüft.
+- @Justin @Joel: Bitte die Skripte lesen und in `FEEDBACK.md` schreiben, was nicht nach euch klingt.
+
 ## 2026-12-07 17:00 · Luis (mit Claude)
 - Podcast: `STILANALYSE.md` neu. Ausgewertet: Sommers «Maria Magdalena to go» und Studyflix «Textanalyse», dazu Podcast-Ratgeber. Skripte 1–5 danach überarbeitet: **Kaltstart mit Zitat**, Cliffhanger-Ausblick, Folge 3 «Wer ist schuld?», Folge 5 Gerichtsverhandlung, Folge 2 Hinweis auf Hilfsangebot (143). Alle 65 Zitate neu gegen `00_buch/` geprüft.
 - Offene Fragen: @Justin @Joel Folge 5: Verteilung der Rollen (Anklage/Verteidigung) passt das für euch? Die Nummer 143 und den Link der Dargebotenen Hand vor dem Upload kontrollieren.

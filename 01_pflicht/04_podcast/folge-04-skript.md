@@ -69,6 +69,8 @@
 
 **LUIS:** Quizfrage: Wie nennt man es, wenn ein Text früh auf das Ende hindeutet, und welche zwei Beispiele haben wir dafür genannt? Auflösung in Folge 5. Und dort gibt es einen Prozess: Wer ist schuld an Klaras Tod? Bis bald!
 
+**JOEL:** «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; S. 56) Das war keine Dekoration. Das war Vorausdeutung.
+
 *[SOUND: Outro-Jingle]*
 
 ---

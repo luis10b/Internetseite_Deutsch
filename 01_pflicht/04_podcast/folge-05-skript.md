@@ -69,7 +69,7 @@
 
 **LUIS:** Hebbel zeigt in «Maria Magdalena», wie eine enge Moral Menschen zerstört, und Klara zeigt es am deutlichsten: Sie hat als Frau fast keine Wahl, ausser dem Tod.
 
-**JUSTIN:** Und damit sind wir am Ende von fünf Folgen. Danke fürs Zuhören!
+**JUSTIN:** Und damit sind wir am Ende von fünf Folgen. Am Anfang stand der letzte Satz des Stücks: «Ich verstehe die Welt nicht mehr!» (III,11; S. 95) Nach fünf Folgen wisst ihr, warum der Vater ihn sagt, und warum er ihn wohl gar nicht verstehen kann. Danke fürs Zuhören!
 
 **JOEL:** Wenn ihr mehr wissen wollt, schaut auf unsere Website.
 

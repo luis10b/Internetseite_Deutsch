@@ -75,6 +75,8 @@
 
 **LUIS:** Quizfrage: Welches Wort steht für zwei schlechte Möglichkeiten, und wer von den beiden, Leonhard oder der Sekretär, ist Klaras Jugendfreund? Die Auflösung kommt in Folge 4. Dort geht es um einen Brunnen, der mehr ist als ein Brunnen. Bis bald!
 
+**LUIS:** «Er oder der Tod!» (II,5; S. 74) Jetzt kennt ihr alle, die in diesem Satz mitspielen.
+
 *[SOUND: Outro-Jingle]*
 
 ---

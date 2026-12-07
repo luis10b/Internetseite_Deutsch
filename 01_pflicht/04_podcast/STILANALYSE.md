@@ -43,3 +43,43 @@ Die Pointen, Formulierungen und Wortwahl von Sommers. Wir nehmen die **Techniken
 
 ## Quellen
 Siehe `05_quellen/QUELLEN.md` (Abschnitt «Stilanalyse»).
+
+---
+
+# Teil 2: Weitere Vorbilder (vertiefte Analyse)
+
+**Ehrlich vorab:** Ich habe Transkripte bzw. Texte gelesen, nicht angehört. Bei 99% Invisible stand auf zwei Seiten nur der Begleittext, bei einer dritten ein Transkript. Bei Gemischtes Hack habe ich keine Folge ausgewertet, sondern nur Fachartikel über seinen Aufbau. Diese Teile sind also schwächer belegt als die Videos.
+
+## Zusätzlich ausgewertet
+| Vorbild | Art | Aufrufe / Erfolg | Was wir lernen |
+|---|---|---|---|
+| **MrWissen2go Geschichte: «Die Geschichte der (neutralen) Schweiz»** (YouTube, ca. 12:45 Min.) | deutscher Erklärer, Geschichte | ca. 1,3 Mio. Aufrufe | Transkript komplett gelesen |
+| **Crash Course Literature #203: Hamlet, Teil 1** (John Green) | Literatur, Englisch | Standard-Referenz für Schul-Literatur | Beschreibung des Transkripts |
+| **99% Invisible** (Roman Mars) | Storytelling-Podcast, Englisch | von Time unter die «50 besten Podcasts» gezählt | Transkript «Nuts and Bolts» |
+| **Gemischtes Hack** (Lobrecht/Schmitt) | Gesprächspodcast | meistgestreamter Podcast Deutschlands, seit Jahren in den globalen Spotify-Top-20 | Fachartikel zu Aufbau und Ritualen |
+
+## Techniken, die in mehreren Vorbildern vorkommen
+1. **Selbstironischer Einstieg.** MrWissen2go beginnt mit einem missglückten Schweizerdeutsch-Gruss und macht sich selbst zum Witz. Das nimmt Druck raus und weckt Sympathie. **Wir:** Ein Fehlversuch oder Lacher in der Begrüssung ist erlaubt und echter als perfekt.
+2. **Eine Frage als Rahmen**, dann Alltagsbild, dann Fachbegriff. Bei MrWissen2go: «Was ist Neutralität?», dann zwei streitende Freunde, dann erst der Staat. **Wir:** Pro Folge ein Alltagsbild vor dem Begriff (in Folge 1: Gerede der Nachbarn wie ein Gruppenchat, deutlich als unser Vergleich markiert).
+3. **Ehrlich zu Grenzen.** MrWissen2go sagt offen, dass ein Datum erst später festgelegt wurde, und versucht «neutral» zu bleiben. **Wir:** Deutungen sagen wir als Deutung («das ist unsere Deutung»).
+4. **Vergleiche aus der Popkultur.** Crash Course erklärt Hamlet über Scooby-Doo und den König der Löwen, Humor ist wiederkehrend. **Wir:** Vergleiche nur dort, wo sie stimmen, und immer als unser Vergleich.
+5. **Handlung in kurzen Etappen**, chronologisch, mit Zwischenrufen. **Wir:** Folge 2 bleibt in kurzen Etappen.
+6. **Rätselfrage mit Pause.** 99% Invisible stellt eine Frage und löst erst nach einer kurzen Pause auf. **Wir:** `[PAUSE 3 Sek.]` vor der Auflösung (Folge 1 als Beispiel).
+7. **Kurze Zwischenrufe der Mitsprecher** («Wow.», Lachen) halten das Tempo. **Wir:** Beim Aufnehmen nicht rausschneiden, wenn sie echt sind.
+8. **Sinneseindrücke vor Theorie.** Bei 99pi kommen Geruch, Klang und Anfassen vor der Physik. **Wir:** Kaltstart und Zitate leben von Szene und Klang (Werkstatt, Uhr, Brunnen).
+9. **Rahmen: Der Anfang kehrt am Ende zurück.** Bei 99pi kehrt der Spot vom Anfang am Schluss wieder, bei Gemischtes Hack beginnen und enden Folgen oft mit einem Rap-Zitat. **Wir:** Jede Folge endet mit dem Zitat vom Kaltstart. Folge 5 schliesst den Bogen zu Folge 1 (letzter Satz des Stücks).
+10. **Wiederkehrende Rituale** schaffen Wiedererkennung (Gemischtes Hack: gegenseitige Befragungen, Rubriken). **Wir:** Kaltstart, «Satz zum Mitnehmen», Quizfrage mit Auflösung.
+11. **Zwischenfazit.** Der Host fasst kurz zusammen, damit komplexe Inhalte verständlich bleiben (t3n). **Wir:** «Fassen wir zusammen» steht am Ende; wo ein Block lang war, ein kurzes «Also: …» einfügen.
+12. **Authentizität statt Perfektion.** Fachleute der Uni Zürich nennen Echtheit, Expertise und Haltung als Kern erfolgreicher Formate. **Wir:** Ihr redet in eurem Ton. Die Skripte sind ein Gerüst, das ihr umschreibt.
+13. **Zuhörer direkt einbeziehen.** MrWissen2go endet mit einer Frage («Wie seht ihr das?»). **Wir:** Quizfrage am Ende jeder Folge, auf der Website zusätzlich eine Kommentarfrage.
+
+## Was wir bewusst nicht übernehmen
+- Werbeblöcke und Sponsoren (haben wir nicht).
+- Sehr lange Folgen. Unsere Folgen haben ca. 7 Min., das passt zu Crash Course und MrWissen2go (6–13 Min.).
+- Pointen und Wortlaut der Vorbilder.
+
+## Was geändert wurde (Stand 2026-12-07, zweite Runde)
+Folge 1: Alltagsbild und Versprechen am Anfang, Rätselfrage mit Pause, Schluss kehrt zum Kaltstart zurück. Folgen 2 bis 4: Schluss kehrt zum Kaltstart-Zitat zurück. Folge 5: Rahmen zu Folge 1.
+
+## Quellen für Teil 2
+Siehe `05_quellen/QUELLEN.md`, Abschnitt «Stilanalyse».
