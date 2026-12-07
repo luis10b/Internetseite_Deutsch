@@ -15,7 +15,7 @@
 
 **LUIS:** Heute geht es um die Figuren. Justin hat sie alle vorbereitet.
 
-**JUSTIN:** Am Ende könnt ihr alle Figuren in einem Satz beschreiben und sagen, wer zu wem steht. Das nennt man die Figurenkonstellation. Unser Vergleich dazu: Stellt euch eine Klasse vor, wer mit wem befreundet ist, und wer gegen wen. Nur dass hier jeder Streit tödlich ausgehen kann.
+**JUSTIN:** Am Ende könnt ihr alle Figuren in einem Satz beschreiben und sagen, wer zu wem steht. Das nennt man die Figurenkonstellation. Unser Vergleich dazu: Stellt euch einen Freundeskreis vor: wer mit wem befreundet ist, und wer gegen wen. Nur dass hier jeder Streit tödlich ausgehen kann.
 
 **JOEL:** Wo fangen wir an?
 

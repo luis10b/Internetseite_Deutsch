@@ -5,9 +5,9 @@
 **Sprecher:** Luis (Erklärer), Justin (Nachfrager und Richterin), Joel (Textstellen und Anklage) · **Länge:** ca. 8 Min.
 **Aspekte:** Themen, Aussage, Wirkungsabsicht, Interpretationsansätze, Bild der Frau im 19. Jahrhundert, Aktualität
 
-*[KALTSTART vor dem Jingle: Justin allein, ernst]*
+*[KALTSTART vor dem Jingle: Hammerschlag auf Holz, Stimmengemurmel, das verstummt]*
 
-**JUSTIN:** «Mich trifft’s immer!» (III,4; **S. 84**) Das sagt Klara in ihrer letzten Szene mit Leonhard. Wer trägt die Schuld, wenn eine junge Frau keinen Ausweg mehr sieht? Das klären wir heute, sogar vor Gericht.
+**JUSTIN:** Ruhe bitte. Wir verhandeln den Fall Klara. Todesursache: der Brunnen. Gefragt ist nicht, wer sie hineingestossen hat, sondern wer ihr keinen anderen Weg gelassen hat. Klaras letzter Satz an Leonhard lautet: «Mich trifft’s immer!» (III,4; **S. 84**) Die Verhandlung ist eröffnet.
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
@@ -21,9 +21,9 @@
 
 **LUIS:** Am Schluss sagt es der Sekretär dem Vater direkt: «Er hat sie auf den Weg des Todes hinaus gewiesen» (III,11; **S. 94**). Das ist unsere **Schlüsselstelle**. Der Vater hat Klara nicht in den Brunnen gestossen, aber sein Schwur und seine Drohung haben ihr, so sehen wir es, keinen anderen Weg gelassen. Und seine Drohung wiederholt er sogar am Schluss: «Aber ich werde ihr Platz machen, und sie weiß das, ich hab’s ihr gesagt!» (III,11; **S. 94**)
 
-**JOEL:** Und Anton sagt am Ende nur: «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Was meint er damit? Kurz vorher begreift er etwas: «Ha, mir gehen die Augen auf! Hätt ich ihr nicht Unrecht getan?» (III,11; **S. 94**) Aber er will nicht, dass die Tat als Selbstmord gilt: «Die soll sich’s überlegen, eh sie spricht!» (III,11; **S. 94**) Unsere Deutung: Er sieht kurz seine Schuld, flüchtet aber in seine Ehre-Welt. Der letzte Satz ist Ratlosigkeit, kein Lernen. Hier beginnt die Interpretation. Es gibt verschiedene Lesarten.
+**JOEL:** Und Anton sagt am Ende nur: «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Das ist der letzte Satz des Stücks, und er lässt sich verschieden lesen. Kurz davor begreift er etwas: «Ha, mir gehen die Augen auf! Hätt ich ihr nicht Unrecht getan?» (III,11; **S. 94**) Aber er will nicht, dass die Tat als Selbstmord gilt: «Die soll sich’s überlegen, eh sie spricht!» (III,11; **S. 94**) Erste Lesart: Er ist ratlos, weil sein Weltbild nicht mehr aufgeht, zieht aber keine Folgen daraus. Zweite Lesart: Der Satz ist schon die Einsicht, dass seine Regeln ihm das Kind genommen haben. Sicher ist nur: Er versteht nicht, und das Stück lässt offen, ob er später lernt.
 
-**LUIS:** Genau, das sind die **Interpretationsansätze**. Ich nenne drei. Erster Ansatz, **gesellschaftskritisch**: Das Stück kritisiert die enge Moral des Kleinbürgertums. Die Menschen haben mehr Angst vor dem Gerede als vor dem Tod. Anton sagt: «Ich kann’s in einer Welt nicht aushalten, wo die Leute mitleidig sein müssten, wenn sie nicht vor mir ausspucken sollen.» (II,1; **S. 64**) Zweiter Ansatz, **individuell**: Jede Figur trägt eigene Schuld, Anton wegen seiner Härte, Leonhard wegen seiner Berechnung, Karl wegen seines Leichtsinns. Dritter Ansatz, **tragisch im Sinn von Hebbel**: Er sagt im Vorwort, das Tragische muss «als ein von vornherein mit Notwendigkeit Bedingtes» (Vorwort, **S. 26**) auftreten, und fragt nach den «sittlichen Mächten der Familie, der Ehre und der Moral» (Vorwort, **S. 28**). Die Figuren können also gar nicht anders handeln, als sie es tun. Beachtet: Der zweite und der dritte Ansatz widersprechen sich. Wer nicht anders kann, ist kaum schuldig. Und Hebbel wollte im Vorwort gerade kein Stück aus «allerlei Äußerlichkeiten» (Vorwort, **S. 25**). Darum muss man beim ersten Ansatz zeigen, dass die Ehre bei ihm mehr ist als Gerede.
+**LUIS:** Genau, das sind die **Interpretationsansätze**. Ich nenne drei. Erster, **gesellschaftskritisch**: Das Stück kritisiert die enge Moral des Kleinbürgertums. Die Menschen haben mehr Angst vor dem Gerede als vor dem Tod. Anton sagt: «Ich kann’s in einer Welt nicht aushalten, wo die Leute mitleidig sein müssten, wenn sie nicht vor mir ausspucken sollen.» (II,1; **S. 64**) Zweiter, **individuell**: Jede Figur trägt eigene Schuld, Anton wegen seiner Härte, Leonhard wegen seiner Berechnung, Karl wegen seines Leichtsinns. Dritter, **tragisch im Sinn von Hebbel**: Das Tragische muss «als ein von vornherein mit Notwendigkeit Bedingtes» (Vorwort, **S. 26**) auftreten. Die Figuren können also gar nicht anders handeln. Das widerspricht dem zweiten Ansatz: Wer nicht anders kann, ist kaum schuldig.
 
 **JUSTIN:** Welcher stimmt?
 
@@ -37,23 +37,35 @@
 
 **JUSTIN:** Ich bin das Gericht. Mein Urteil, und das ist unsere Deutung, nicht Hebbels Wort: Keiner hat Klara in den Brunnen gestossen. Aber Leonhard hat eine Tür zugemacht, der Vater die zweite, und der Sekretär hat sie mit seiner Pistole auch nicht geöffnet. Alle drei folgen ihren Regeln, nicht ihr. Das nennt Hebbel wohl tragisch.
 
-**JOEL:** Im Gespräch kann man das auch anders sehen. Das ist ja der Sinn von Interpretation.
+**JOEL:** Man kann das auch anders sehen. Das ist ja der Sinn von Interpretation.
 
 *[SOUND: Glocke, Übergang]*
 
-**JOEL:** Jetzt zum Bild der Frau, unser Klassenthema.
+**JOEL:** Jetzt zum Bild der Frau im 19. Jahrhundert.
 
 **JUSTIN:** Fangen wir an mit dem, was von einer Tochter erwartet wird. Die Mutter gibt Klara einen Rat mit auf den Weg, den schon ihre eigene Mutter ihr gab: «liebe ihn, wie er Gott liebt, nicht mehr, nicht weniger» (I,3; **S. 39**). Das ist der Ton: Eine Frau soll lieben, aber mit Mass.
 
-**JOEL:** Der Wert einer Frau hängt an ihrer Ehre, und die hängt am Verhalten. Anton sagt es Klara auf den Kopf zu: «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» (I,7; **S. 60**) Beachtet das «was du sein sollst». Klara muss sein, was andere von ihr verlangen. Was damit gemeint ist, zeigt eine andere Stelle: Anton fürchtet, dass seine Tochter ein Kind bekommt, «dass du in die Wochen gekommen seist» (II,1; **S. 63**). Die Ehre der Tochter heisst hier: keusch bleiben. Das ist unsere Deutung.
+**JOEL:** Der Wert einer Frau hängt an ihrer Ehre, und die hängt am Verhalten. Anton sagt es Klara auf den Kopf zu: «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» (I,7; **S. 60**) Und Anton fürchtet, dass seine Tochter ein Kind bekommt, «dass du in die Wochen gekommen seist» (II,1; **S. 63**). Die Ehre der Tochter heisst hier: keusch bleiben. Das ist unsere Deutung.
 
 **LUIS:** Der zweite Punkt ist das Geld. Im Stück hängt die Zukunft einer Frau an der Aussteuer und am Mann. Das sieht man bei Leonhard. Er sagt über Anton: «Wer die Aussteuer seiner Tochter wegschenkt, der muss sich nicht wundern, dass sie sitzen bleibt.» (III,4; **S. 82**) Die Tochter ist eine Ware, und ihr Preis ist gesunken.
 
-**JUSTIN:** Drittens: Die Gesellschaft gibt die Schuld der Frau. Leonhard hat Klara gedrängt, und zuerst muss er nichts fürchten, im Gegenteil, über die Nichte des Bürgermeisters will er sogar Einfluss gewinnen. Klara dagegen sagt: «Aber was ich jetzt tu, das kommt über mich allein!» (III,4; **S. 84**) Und der Sekretär, der sie wirklich mag, sagt: «Tausende ihres Geschlechts hätten’s klug und listig verschwiegen» (II,5; **S. 76**). Viele Frauen hätten also geschwiegen und getäuscht, um nicht ausgestossen zu werden. Klara war ehrlich, und das wird ihr zum Verhängnis.
+**JUSTIN:** Drittens: Die Gesellschaft gibt die Schuld der Frau. Leonhard hat Klara gedrängt, und zuerst muss er nichts fürchten, im Gegenteil, über die Nichte des Bürgermeisters will er sogar Einfluss gewinnen. Klara dagegen trägt die Folgen allein. Und der Sekretär, der sie wirklich mag, sagt: «Tausende ihres Geschlechts hätten’s klug und listig verschwiegen» (II,5; **S. 76**). Viele Frauen hätten also geschwiegen und getäuscht, um nicht ausgestossen zu werden. Klara war ehrlich, und das wird ihr zum Verhängnis.
 
-**JOEL:** Und viertens: Klara hat kaum Spielraum. Sie sagt zu Leonhard: «Beides lieber, als Vatermörderin!» (III,4; **S. 84**) Das ist ein furchtbarer Satz. Sie wählt den Tod, um den Vater zu schützen. Der Sekretär hätte sie geheiratet, aber sie versteht seinen Satz «Darüber kann kein Mann weg!» (II,5; **S. 76**) als Absage. Die Männer im Stück haben andere Wege: Karl will zur See, Leonhard hat Stelle und Braut, der Sekretär hat studiert. Das Ende von Leonhard und Sekretär ist allerdings auch nicht gut, beide sind nach dem Duell am Ende. Aber sie haben die Wahl, Klara nicht.
+**JOEL:** Und viertens: Klara hat kaum Spielraum. Sie sagt zu Leonhard: «Beides lieber, als Vatermörderin!» (III,4; **S. 84**) Sie wählt den Tod, um den Vater zu schützen. Die Männer haben andere Wege: Karl will zur See, Leonhard hat Stelle und Braut, der Sekretär hat studiert. Sie haben die Wahl, Klara nicht.
 
-**LUIS:** Und Leonhard sagt noch den Satz, der alles zeigt: «Du sprichst, als ob du die Erste und Letzte wärst!» (III,2; **S. 81**) Und: «Tausende haben das vor dir durchgemacht» (III,2; **S. 81**). Das heisst: Das ist normal, damit musst du leben. Das ist Leonhards Ansicht. Ob Hebbel zeigen will, dass es das Schicksal vieler Frauen ist, ist unsere Deutung.
+**LUIS:** Leonhard sagt es ihr ins Gesicht: «Tausende haben das vor dir durchgemacht» (III,2; **S. 81**). Das heisst: Damit musst du leben. Ob Hebbel zeigen will, dass es das Schicksal vieler Frauen ist, ist unsere Deutung.
+
+**JUSTIN:** Heisst das: Die Männer sind die Täter, die Frauen die Opfer?
+
+**LUIS:** Da wäre ich vorsichtig. Erstens stecken die Männer im selben Käfig. Anton ist das Familienoberhaupt, und doch sagt er: «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» (II,1; **S. 65**) Seinen Sohn behandelt er nicht milder: «Kinder sind wie Äcker, man sät sein gutes Korn hinein, und dann geht Unkraut auf.» (I,5; **S. 49**) Zweitens verlangt der Käfig von beiden Verschiedenes. Anton fertigt Klaras Kummer ab: «ein anderer wird dich zum Weibe nehmen, wenn du’s verdienst» (II,1; **S. 62**). Wenn aber der Sohn Schande bringt, dürfe man fluchen und sich die Haare raufen, «denn du bist kein Mann!» (II,1; **S. 62**). Wir lesen das so: Eine Frau darf ihren Schmerz zeigen, ein Mann muss ihn in der Brust zurückhalten. Beide Rollen sind eng, aber Anton entscheidet über Klaras Leben, und Klara nicht über seins.
+
+**JOEL:** Und wie war es historisch?
+
+**LUIS:** Hier muss man differenzieren. Das bürgerliche Ideal war klar: Die Frau gehört ins Haus, der Mann «muss hinaus ins feindliche Leben», so steht es in Schillers «Lied von der Glocke». Rechtlich ging eine Frau meist von der Vormundschaft des Vaters in die des Ehemannes über. Aber es gab Widerspruch: Louise Otto-Peters gab ab 1849 eine Frauen-Zeitung heraus und gründete 1865 den Allgemeinen Deutschen Frauenverein. Klara hat niemanden, der ihr sagt, dass es auch anders geht.
+
+**JUSTIN:** Und war Klaras Entscheidung nun frei oder nicht?
+
+**LUIS:** Beides, glaube ich. Sie übernimmt Verantwortung: «Aber was ich jetzt tu, das kommt über mich allein!» (III,4; **S. 84**) Aber wenn jede andere Tür zu ist, ist es dann noch eine Wahl? Eine Antwort habe ich nicht, und Hebbel will wohl auch keine einfache geben. Und hier schreibt ein Mann über eine Frau: Das Frauenbild im Stück ist Hebbels Blick, nicht die Stimme einer Frau dieser Zeit.
 
 *[SOUND: leises Brunnenplätschern, 3 Sek.]*
 
@@ -61,7 +73,7 @@
 
 **JOEL:** Und heute? Hat das noch etwas mit uns zu tun?
 
-**LUIS:** Ich finde ja. Die Ehre von 1840 ist nicht mehr die gleiche. Aber den Druck, was die anderen sagen, kennen wir: Gerede, Gruppendruck, das Gefühl, perfekt sein zu müssen. Und es gibt auch heute Familien, in denen die Ehre einer Tochter wichtiger ist als die Tochter selbst. Das ist unsere Meinung. Das Stück hilft, solche Mechanismen zu erkennen.
+**LUIS:** Ich finde ja. Die Ehre von damals ist nicht mehr die gleiche. Aber den Druck, was die anderen sagen, kennen wir: Gerede, Gruppendruck, das Gefühl, perfekt sein zu müssen. Das ist unsere Meinung.
 
 **JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ganz erledigt ist das Thema aber nicht. Ein Beispiel aus der Schweiz: Frauen durften hier auf Bundesebene erst seit 1971 wählen.
 
@@ -69,7 +81,7 @@
 
 **LUIS:** Hebbel zeigt in «Maria Magdalena», wie eine enge Moral Menschen zerstört, und Klara zeigt es am deutlichsten: Sie hat als Frau fast keine Wahl, ausser dem Tod.
 
-**JUSTIN:** Damit sind wir am Ende von fünf Folgen. Am Anfang stand der letzte Satz des Stücks: «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Nach fünf Folgen wisst ihr, warum der Vater ihn sagt, und warum er ihn wohl gar nicht verstehen kann. Danke fürs Zuhören!
+**JUSTIN:** Damit sind wir am Ende von fünf Folgen. Am Anfang stand die Frage, was bei Hebbel «traurig» und was «tragisch» ist. Jetzt wisst ihr, warum Menschen an ihren eigenen Regeln zerbrechen können. Danke fürs Zuhören!
 
 **JOEL:** Wenn ihr mehr wissen wollt, schaut auf unsere Website.
 

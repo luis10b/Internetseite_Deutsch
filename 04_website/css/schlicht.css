@@ -1,0 +1,11 @@
+/* Schlichte Typografie: zwei Schriften (Playfair Display, Source Sans 3), keine Grossbuchstaben-Zeilen, keine Mini-Untertitel. */
+:root { --serif: "Playfair Display", Georgia, Georgia, serif; --sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif; }
+*, *::before, *::after { text-transform: none !important; }
+#site .label, #site .nr, #site .fakten dt, #site .konst .rl, #site .bez b, #site .faden span, #site .pj-gruppe, #site .pj-stand,
+.ia-label, .intro-line small, .intro-hint span, .intro-skip, .il-zeile, [class^="tr-"], [class*=" tr-"], [class^="gb-"], [class*=" gb-"], [class^="gs-"], [class*=" gs-"] { letter-spacing: 0 !important; }
+#site .nr::after { display: none; }
+#site .label, #site .nr { font-size: 15px; font-weight: 500; opacity: .75; }
+#site .faden span { font-size: 14px; }
+#site .fakten dt, #site .bez b, #site .pj-gruppe, #site .pj-stand { font-size: 15px; }
+#site .pj-stand { border: 0; padding: 0; opacity: .7; }
+#site .pj-gruppe { font-family: var(--serif); font-size: 30px; font-weight: 500; }

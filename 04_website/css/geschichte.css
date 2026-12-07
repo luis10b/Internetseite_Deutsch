@@ -1,9 +1,9 @@
 /* «Du bist Klara»: Nebelblau, Tinte, ein Licht, das mit der Geschichte schwindet (Tag → Abend → Nacht).
    Eigenständig, nichts aus dem Tribunal. */
 :root {
-  --anzeige: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  --text: "Atkinson Hyperlegible", "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --anzeige: "Playfair Display", Georgia, Georgia, serif;
+  --text: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   --bg: #e9eff1; --papier: #f7fafb; --tinte: #12222c; --leise: #4a5d68; --linie: #c4d1d7; --akzent: #1f6a88; --kerze: #a9560f; --tinte-auf: #f7fafb;
   --bahn: 38rem;
 }

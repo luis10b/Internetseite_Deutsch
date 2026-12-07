@@ -4,9 +4,9 @@
   --g-wand: #1a110c; --g-wand2: #2e1b13; --g-holz: #2a1812;
   --g-papier: #f4ecdd; --g-papier2: #ece1cd; --g-tinte: #1d1410; --g-leise: #5b4a3f; --g-siegel: #c3262b; --g-lampe: 226, 140, 88;
   --g-linie: rgba(29, 20, 16, .16);
-  --g-d: 'Bricolage Grotesque', system-ui, sans-serif;
-  --g-t: 'Instrument Sans', system-ui, sans-serif;
-  --g-m: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --g-d: "Playfair Display", Georgia, Georgia, serif;
+  --g-t: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --g-m: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   --h: min(86vh, 900px); --h: min(86svh, 900px);
   --tbase: clamp(15px, calc(var(--h) * .03), 19px);
   --minpx: 15px;

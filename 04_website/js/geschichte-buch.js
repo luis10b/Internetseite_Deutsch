@@ -14,7 +14,7 @@
   var live = document.getElementById('gb-live'), balken = document.getElementById('gb-balken');
   var mqLeise = window.matchMedia('(prefers-reduced-motion: reduce)'), mqKlein = window.matchMedia('(max-width: 699px)');
   var DAUER = 780;
-  var AKT = { kleid: ['Akt I', 'Der Sonntag in der Stube'], sonne: ['Akt II', 'Der Tag danach'], leonhard2: ['Akt III', 'Die Nacht'] };
+  var AKT = { kleid: ['Akt I', 'Der Sonntag in der Stube'], sonne: ['Akt II', 'Die Woche danach'], leonhard2: ['Akt III', 'Die Nacht'] };
   var timer = null, beenden = null, dialog = null, neuTimer = null, S;
 
   /* ---------- Zustand ---------- */

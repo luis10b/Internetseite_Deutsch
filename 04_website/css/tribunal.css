@@ -4,9 +4,9 @@
   --tr-wand: #1a110c; --tr-wand2: #2e1b13; --tr-holz: #2a1812;
   --tr-papier: #f5efe4; --tr-tinte: #1d1410; --tr-siegel: #c3262b; --tr-leise: #5b4a3f;
   --tr-linie: rgba(29, 20, 16, .22);
-  --tr-d: 'Bricolage Grotesque', system-ui, sans-serif;
-  --tr-t: 'Instrument Sans', system-ui, sans-serif;
-  --tr-m: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --tr-d: "Playfair Display", Georgia, Georgia, serif;
+  --tr-t: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --tr-m: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 #site section.tribunal {
   position: relative; display: block; min-height: 0;

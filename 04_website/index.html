@@ -6,14 +6,12 @@
 <title>Maria Magdalena · Friedrich Hebbel</title>
 <meta name="description" content="Friedrich Hebbels bürgerliches Trauerspiel «Maria Magdalena» (1844): Handlung, Figuren, Themen und Epoche.">
 <meta name="theme-color" content="#050403">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/schriften.css">
 <link rel="stylesheet" href="css/intro.css">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/geschichte-buch.css">
 <link rel="stylesheet" href="css/tribunal.css">
+<link rel="stylesheet" href="css/schlicht.css">
 <link rel="stylesheet" href="css/gerichtssaal.css">
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js" } }
@@ -27,17 +25,16 @@
     <canvas id="intro-canvas" aria-hidden="true"></canvas>
     <div class="intro-black" id="intro-black"></div>
     <div class="intro-auftakt intro-line" data-von="-1" data-bis="0.06" data-blende="0.045">
-      <p class="ia-label">Friedrich Hebbel · 1844</p>
       <p class="ia-titel">Maria Magdalena</p>
-      <p class="ia-text">Irgendwo in diesen Regalen wartet die Geschichte eines Mädchens, dem niemand verzeiht.</p>
+      <p class="ia-text">Ein Stück von Friedrich Hebbel. Irgendwo in diesen Regalen wartet die Geschichte eines Mädchens, dem niemand verzeiht.</p>
     </div>
     <div class="intro-texts" aria-live="polite">
       <p class="intro-line" data-von="0.105" data-bis="0.19">Ein Tischlerhaus. Ein Vater, dem die Ehre mehr gilt als sein Kind.</p>
       <p class="intro-line" data-von="0.21" data-bis="0.315">Klara trägt ein Geheimnis, das sie nicht aussprechen darf.</p>
       <p class="intro-line" data-von="0.425" data-bis="0.5">Der Mann, dem sie sich versprach, sucht eine bessere Partie.</p>
       <p class="intro-line" data-von="0.535" data-bis="0.625">Und eine Stadt, die alles sieht und nichts verzeiht.</p>
-      <p class="intro-line" data-von="0.71" data-bis="0.79">Unter dem Staub: ein Name aus der Bibel.</p>
-      <p class="intro-line" data-von="0.83" data-bis="0.882">«Ich verstehe die Welt nicht mehr!»<small>Meister Anton, letzter Satz des Stücks</small></p>
+      <p class="intro-line" data-von="0.71" data-bis="0.79">Unter dem Staub liegt ein Name aus der Bibel.</p>
+      <p class="intro-line" data-von="0.83" data-bis="0.882">«Ich verstehe die Welt nicht mehr!»</p>
     </div>
     <div class="intro-hint" id="intro-hint"><span>Scrollen</span><i></i></div>
     <a class="intro-skip" id="intro-skip" href="#site">Intro überspringen</a>
@@ -82,18 +79,17 @@
 <!-- ===== 01 AUFTAKT ===== -->
 <header id="auftakt" class="auftakt">
   <div class="wrap">
-    <p class="label rv">Friedrich Hebbel · 1844</p>
     <h1 class="titel">
       <span class="z"><span>Maria</span></span>
       <span class="z"><span>Magdalena</span></span>
     </h1>
     <div class="auftakt-fuss">
       <p class="unterzeile rv" style="--i:3">Ein bürgerliches Trauerspiel in drei Akten</p>
-      <p class="anreisser rv" style="--i:4">Eine junge Frau ist schwanger, der Verlobte hat sie verlassen, der Vater würde lieber sterben als Schande ertragen. Niemand im Stück ist ein Bösewicht, und trotzdem endet es in drei Toten.</p>
+      <p class="anreisser rv" style="--i:4">Klara ist schwanger, ihr Verlobter hat sie verlassen, und ihr Vater würde lieber sterben, als die Schande zu ertragen. Am Ende sind Klaras Mutter, Klara und Leonhard tot, und der Sekretär liegt im Sterben. Das Stück ist von Friedrich Hebbel und erschien 1844.</p>
       <nav class="inhalt rv" style="--i:5" aria-label="Inhalt dieser Seite">
         <ol>
           <li><a href="#projekt"><span>→</span>Unsere Arbeiten</a></li>
-          <li><a href="#geschichte"><span>→</span>Geschichte: Du bist Klara</a></li>
+          <li><a href="#geschichte"><span>→</span>Du bist Klara</a></li>
           <li><a href="#blick"><span>01</span>Auf einen Blick</a></li>
           <li><a href="#handlung"><span>02</span>Handlung</a></li>
           <li><a href="#figuren"><span>03</span>Figuren</a></li>
@@ -112,7 +108,6 @@
 <section id="projekt" class="sek projekt" aria-labelledby="h-projekt">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">Projekt</p>
       <h2 id="h-projekt" class="h2 rv" style="--i:1">Unsere <em>Arbeiten</em></h2>
     </div>
 
@@ -121,15 +116,15 @@
       <li class="pj rv" id="pj-kritik"><span class="pj-nr">P1</span><h4>Kritik</h4><p>Die zwei Hauptkategorien zur Bewertung aus dem Unterricht, mit Begründung und Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
       <li class="pj rv" id="pj-modell"><span class="pj-nr">P2</span><h4>Literarisches Kommunikationsmodell</h4><p>Wer schreibt für wen, warum, wann, wo, welche Art Literatur, wie aufgenommen.</p><span class="pj-stand">in Arbeit</span></li>
       <li class="pj rv" id="pj-interpretation"><span class="pj-nr">P3</span><h4>Interpretation</h4><p>Ein Thema nach Wahl: Thesen, Bezüge zu Zeitgeschichte und Autor, Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-podcast"><span class="pj-nr">P4</span><h4>Podcast · 5 Folgen</h4><p>Überblick über das Werk, selbst eingesprochen, auf YouTube nicht gelistet.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-blog"><span class="pj-nr">P5</span><h4>Blog · 9 Einträge</h4><p>Subjektiv, während der Lektüre, mit Bildern, Links und Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
+      <li class="pj rv" id="pj-podcast"><span class="pj-nr">P4</span><h4>Podcast, 5 Folgen</h4><p>Ein Überblick über das Werk, selbst eingesprochen und auf YouTube nicht gelistet.</p><span class="pj-stand">Skripte fertig</span></li>
+      <li class="pj rv" id="pj-blog"><span class="pj-nr">P5</span><h4>Blog, 9 Einträge</h4><p>Persönliche Eindrücke während der Lektüre, mit Bildern, Links und Textstellen.</p><span class="pj-stand">Entwürfe fertig</span></li>
       <li class="pj rv" id="pj-eigenes"><span class="pj-nr">P6</span><h4>Eigene Inhalte</h4><p>Was das Verständnis vertieft und über den Auftrag hinausgeht.</p><span class="pj-stand">in Arbeit</span></li>
     </ol>
 
     <h3 class="pj-gruppe rv">Wahlaufgaben</h3>
     <ol class="pj-liste">
-      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">W1</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Interaktive Geschichte: An jedem Wendepunkt entscheidest du, dazu die Originalstelle. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">W2</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Gerichtsverhandlung: Anklage und Verteidigung mit Textstellen, am Ende stimmst du ab. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
+      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">W1</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Eine interaktive Geschichte. An jeder Weggabelung entscheidest du, und daneben steht die Stelle aus dem Stück.</p><span class="pj-stand">fertig, wird noch geprüft</span></li>
+      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">W2</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Eine Gerichtsverhandlung mit Anklage, Verteidigung und Textstellen. Am Ende fällst du das Urteil.</p><span class="pj-stand">fertig, wird noch geprüft</span></li>
       <li class="pj rv" id="pj-tagebuch"><span class="pj-nr">W3</span><h4>Klaras Tagebuch</h4><p>Einträge zu den wichtigsten Ereignissen, aus ihrer Sicht. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
       <li class="pj rv" id="pj-ende"><span class="pj-nr">W4</span><h4>Ein anderes Ende</h4><p>Der Schluss neu geschrieben, neben dem Original. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
     </ol>
@@ -140,7 +135,6 @@
 <section id="geschichte" class="sek geschichte" aria-labelledby="h-geschichte">
   <div class="gs-rahmen">
     <div class="gs-kopf">
-      <p class="gs-nr">W1 · Interaktive Geschichte</p>
       <h2 id="h-geschichte">Du bist Klara</h2>
     </div>
     <div class="gs-steuer">
@@ -165,7 +159,6 @@
 <section id="tribunal" class="sek tribunal" aria-labelledby="h-tribunal">
   <div class="tr-teaser" id="tr-teaser">
     <div class="tr-teaser-mitte">
-      <p class="tr-etikett-nr">W2 · Aktendeckel</p>
       <h2 id="h-tribunal">Wer ist schuld?</h2>
       <p class="tr-hinweis-scroll" aria-hidden="true">Weiter scrollen</p>
       <button type="button" id="tr-betreten" class="tr-betreten" aria-label="Gerichtssaal betreten">Gerichtssaal betreten</button>
@@ -174,7 +167,6 @@
   <div id="tr-overlay" class="tr-overlay" role="dialog" aria-modal="true" aria-labelledby="h-tribunal-saal" tabindex="-1">
     <div class="tr-saal">
       <div class="tr-etikett">
-        <p class="tr-etikett-nr">W2 · Aktendeckel</p>
         <h2 id="h-tribunal-saal">Wer ist schuld?</h2>
       </div>
     </div>
@@ -195,18 +187,17 @@
 <section id="blick" class="sek blick" aria-labelledby="h-blick">
   <div class="wrap grid">
     <div class="kopf">
-      <p class="nr rv">01</p>
       <h2 id="h-blick" class="h2 rv" style="--i:1">Auf einen <em>Blick</em></h2>
     </div>
     <dl class="fakten" data-stagger>
       <div class="rv"><dt>Autor</dt><dd>Friedrich Hebbel</dd></div>
       <div class="rv"><dt>Gattung</dt><dd>Bürgerliches Trauerspiel</dd></div>
-      <div class="rv"><dt>Entstehung</dt><dd>1843 in Kopenhagen und Paris</dd></div>
+      <div class="rv"><dt>Entstehung</dt><dd>1843, begonnen in Kopenhagen, vollendet in Paris</dd></div>
       <div class="rv"><dt>Erstdruck</dt><dd>1844</dd></div>
       <div class="rv"><dt>Uraufführung</dt><dd>13. März 1846 in Königsberg</dd></div>
       <div class="rv"><dt>Ort der Handlung</dt><dd>«eine mittlere Stadt»</dd></div>
       <div class="rv"><dt>Umfang</dt><dd>Drei Akte</dd></div>
-      <div class="rv"><dt>Epoche</dt><dd>Zwischen Vormärz/Biedermeier und Frührealismus</dd></div>
+      <div class="rv"><dt>Epoche</dt><dd>Zwischen Vormärz und Realismus</dd></div>
     </dl>
   </div>
 </section>
@@ -215,44 +206,43 @@
 <section id="handlung" class="sek handlung" aria-labelledby="h-handlung">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">02</p>
       <h2 id="h-handlung" class="h2 rv" style="--i:1">Handlung in <em>drei Akten</em></h2>
     </div>
 
     <article class="akt">
       <div class="akt-num rv" aria-hidden="true">I</div>
       <div class="akt-text">
-        <h3 class="h3 rv">Erster Akt: Die Schande kommt ins Haus</h3>
+        <h3 class="h3 rv">Im ersten Akt kommt die Schande ins Haus</h3>
         <div class="fliess rv">
-          <p>Die Mutter ist von schwerer Krankheit genesen und geht im Hochzeitskleid, das einst ihr Totenkleid werden soll, zur Kirche. Klara ist von ihrem Verlobten Leonhard schwanger. Sie hat sich ihm hingegeben, weil er eifersüchtig auf den zurückgekehrten Sekretär war und einen Liebesbeweis verlangte.</p>
-          <p>Leonhard hat sich die Kassiererstelle erschlichen, indem er seinen Mitbewerber betrunken machte. Er hofft auf Klaras Mitgift und erfährt, dass Meister Anton die tausend Taler längst seinem alten Lehrmeister geliehen und die Schuld erlassen hat. Dann wird Karl beschuldigt, beim Kaufmann Wolfram Juwelen gestohlen zu haben; Gerichtsdiener Adam, der mit Anton eine alte Rechnung offen hat, verhaftet ihn genüsslich. Die Mutter stirbt am Schreck.</p>
-          <p>Leonhard nutzt die Schande als Vorwand und löst per Brief die Verlobung. Anton verlangt von Klara einen Schwur, dass sie ihm keine Schande macht.</p>
+          <p>Klaras Mutter ist wieder gesund und zieht ihr Hochzeitskleid an, das sie früher ihr «Leichenkleid» genannt hat. Klara ist von ihrem Verlobten Leonhard schwanger. Er hatte sie in der Laube auf die Probe gestellt, weil er auf den Sekretär eifersüchtig war.</p>
+          <p>Leonhard hat sich inzwischen die Stelle als Kassierer gesichert und wirbt bei Meister Anton um Klara. Er hofft auf die tausend Taler des Vaters, doch Anton hat das Geld längst weggegeben. Dann kommt der Gerichtsdiener Adam und verhaftet Karl, weil beim Kaufmann Wolfram Juwelen gestohlen wurden. Klaras Mutter hört es und fällt tot um.</p>
+          <p>Gleich darauf bringt eine Magd einen Brief von Leonhard, in dem er sich von Klara lossagt. Der Vater verlangt von Klara an der Leiche der Mutter einen Schwur, dass sie ihm nie Schande machen wird.</p>
         </div>
-        <p class="wende rv"><span class="label">Wendepunkt</span>Der Schwur bindet Klara: Sie darf ihr Geheimnis nun niemandem mehr anvertrauen.</p>
+        <p class="wende rv">Mit diesem Schwur kann Klara ihr Geheimnis niemandem mehr anvertrauen.</p>
       </div>
     </article>
 
     <article class="akt">
       <div class="akt-num rv" aria-hidden="true">II</div>
       <div class="akt-text">
-        <h3 class="h3 rv">Zweiter Akt: Die Drohung</h3>
+        <h3 class="h3 rv">Im zweiten Akt droht der Vater</h3>
         <div class="fliess rv">
-          <p>Meister Anton droht, sich die Kehle durchzuschneiden, falls auch Klara ihm Schande macht. Kaufmann Wolfram bringt die Nachricht, dass Karl unschuldig ist: Wolframs geisteskranke Frau hatte die Juwelen an sich genommen.</p>
-          <p>Der Sekretär gesteht Klara seine Liebe, und sie gesteht ihm die Schwangerschaft. Sein Satz: <q class="zit">Darüber kann kein Mann weg!</q> Er will Leonhard zum Duell fordern. Klara geht zu Leonhard.</p>
+          <p>Etwa eine Woche später droht Meister Anton, er werde sich «rasieren», wenn auch auf Klara mit Fingern gezeigt wird. Dabei fährt er sich mit der Hand an den Hals. Kaufmann Wolfram bringt die Nachricht, dass Karl unschuldig ist, denn seine kranke Frau hatte die Juwelen versteckt. Karl kommt frei.</p>
+          <p>Der Sekretär, Klaras Jugendfreund, bietet ihr an, sie zu heiraten. Klara erzählt ihm, dass sie ein Kind erwartet. Er sagt: <q class="zit">Darüber kann kein Mann weg!</q> Klara entscheidet sich trotzdem für Leonhard und geht zu ihm.</p>
         </div>
-        <p class="wende rv"><span class="label">Wendepunkt</span>Auch der Mann, der sie liebt, kommt über die Schande nicht hinweg. Klara steht allein.</p>
+        <p class="wende rv">Auch der Mann, der sie liebt, kommt über die Schande nicht hinweg. Klara steht allein da.</p>
       </div>
     </article>
 
     <article class="akt">
       <div class="akt-num rv" aria-hidden="true">III</div>
       <div class="akt-text">
-        <h3 class="h3 rv">Dritter Akt: Der Brunnen</h3>
+        <h3 class="h3 rv">Im dritten Akt geht Klara zum Brunnen</h3>
         <div class="fliess rv">
-          <p>Klara fleht Leonhard an, sie zu heiraten, um den Vater zu retten. Er lehnt kalt ab; er will inzwischen die Nichte des Bürgermeisters heiraten. Der Sekretär erschiesst Leonhard im Duell, wird aber selbst tödlich verwundet. Karl, wieder frei, will als Matrose zur See.</p>
-          <p>Klara stürzt sich in den Brunnen. Es soll wie ein Unfall aussehen, doch eine Magd hat gesehen, dass sie sprang. Der sterbende Sekretär hält Anton vor, er habe seine Tochter auf den Weg des Todes gewiesen. Antons letzter Satz ist zugleich das Schlusswort des Stücks: <q class="zit">Ich verstehe die Welt nicht mehr!</q></p>
+          <p>Klara bittet Leonhard, sie zu heiraten, damit ihr Vater nicht sterben muss. Leonhard lehnt kalt ab, denn er will die Nichte des Bürgermeisters heiraten. Der Sekretär fordert ihn zum Duell, Leonhard kommt dabei ums Leben, der Sekretär wird tödlich verwundet. Karl will am nächsten Tag als Matrose fortgehen.</p>
+          <p>Klara geht zum Brunnen und springt hinein, eine Magd hat es gesehen. Der sterbende Sekretär hält Anton vor, er habe seine Tochter auf den Weg des Todes gewiesen. Antons letzter Satz ist zugleich der Schluss des Stücks: <q class="zit">Ich verstehe die Welt nicht mehr!</q></p>
         </div>
-        <p class="wende rv"><span class="label">Wendepunkt</span>Leonhard weist Klara ab. Von da an bleibt ihr nur noch der Tod, um den Vater zu schützen.</p>
+        <p class="wende rv">Nachdem Leonhard sie abgewiesen hat, sieht Klara keinen anderen Ausweg mehr.</p>
       </div>
     </article>
   </div>
@@ -262,7 +252,6 @@
 <section id="figuren" class="sek figuren" aria-labelledby="h-figuren">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">03</p>
       <h2 id="h-figuren" class="h2 rv" style="--i:1"><em>Figuren</em> und ihre Beziehungen</h2>
     </div>
 
@@ -318,56 +307,48 @@
       </svg>
       <figcaption>
         <ul class="bez">
-          <li><b>Klara und Meister Anton</b> Vater verlangt Gehorsam und einen Schwur.</li>
-          <li><b>Klara und die Mutter</b> Die Mutter stirbt im ersten Akt am Schreck.</li>
-          <li><b>Klara und Karl</b> Bruder, zu Unrecht des Diebstahls beschuldigt.</li>
-          <li><b>Klara und Leonhard</b> Verlobter und Vater des Kindes; er löst die Verlobung.</li>
-          <li><b>Klara und der Sekretär</b> Jugendliebe; er fordert Leonhard zum Duell.</li>
-          <li><b>Leonhard und der Sekretär</b> Das Duell: Leonhard stirbt, der Sekretär wird tödlich verwundet.</li>
+          <li><b>Klara und Meister Anton</b> Der Vater verlangt Gehorsam und einen Schwur.</li>
+          <li><b>Klara und die Mutter</b> Die Mutter stirbt im ersten Akt, als sie von der Verhaftung hört.</li>
+          <li><b>Klara und Karl</b> Ihr Bruder wird zu Unrecht des Diebstahls verdächtigt.</li>
+          <li><b>Klara und Leonhard</b> Er ist ihr Verlobter und der Vater des Kindes, löst aber die Verlobung.</li>
+          <li><b>Klara und der Sekretär</b> Sie kennen sich seit der Kindheit. Er liebt sie und fordert Leonhard zum Duell.</li>
+          <li><b>Leonhard und der Sekretär</b> Sie sind Rivalen. Im Duell stirbt Leonhard, und der Sekretär wird tödlich verwundet.</li>
         </ul>
       </figcaption>
     </figure>
 
     <div class="portraets" data-stagger>
       <article class="por rv">
-        <p class="label">Tischlermeister</p>
         <h3 class="h4">Meister Anton</h3>
-        <p>Rechtschaffen und hart. Seine Ehre ist ihm wichtiger als das Glück seiner Kinder. Er droht mit dem Tod, falls ihm Schande gemacht wird, und merkt zu spät, was er damit auslöst.</p>
+        <p>Der Tischler ist ehrlich und hart. Seine Ehre ist ihm wichtiger als das Glück seiner Kinder. Er droht mit dem Tod, falls ihm Schande gemacht wird, und merkt zu spät, was er damit auslöst.</p>
       </article>
       <article class="por rv">
-        <p class="label">Tochter</p>
         <h3 class="h4">Klara</h3>
-        <p>Sie hat sich ihrem Verlobten aus Liebe hingegeben und ist schwanger. Sie schweigt wegen ihres Schwurs und opfert sich am Ende, um den Vater zu schützen.</p>
+        <p>Die Tochter ist schwanger von Leonhard und hat dem Vater geschworen, ihm keine Schande zu machen. Darum schweigt sie. Am Ende geht sie in den Tod, um den Vater zu schonen.</p>
       </article>
       <article class="por rv">
-        <p class="label">Die Mutter</p>
-        <h3 class="h4">Meister Antons Frau</h3>
-        <p>Nach schwerer Krankheit gerade genesen, geht sie im Hochzeitskleid zur Kirche. Als Karl verhaftet wird, stirbt sie am Schreck.</p>
+        <h3 class="h4">Die Mutter</h3>
+        <p>Sie ist nach schwerer Krankheit gerade wieder gesund und zieht ihr Hochzeitskleid an. Als sie hört, dass Karl verhaftet werden soll, stirbt sie auf der Stelle.</p>
       </article>
       <article class="por rv">
-        <p class="label">Sohn</p>
         <h3 class="h4">Karl</h3>
-        <p>Er wird beschuldigt, beim Kaufmann Wolfram Juwelen gestohlen zu haben, und verhaftet. Er ist unschuldig und will am Ende als Matrose zur See.</p>
+        <p>Klaras Bruder wird verdächtigt, beim Kaufmann Wolfram Juwelen gestohlen zu haben, und verhaftet. Er ist unschuldig. Er will als Matrose davonziehen.</p>
       </article>
       <article class="por rv">
-        <p class="label">Schreiber, dann Kassierer</p>
         <h3 class="h4">Leonhard</h3>
-        <p>Der berechnende Aufsteiger. Er erschleicht sich die Kassiererstelle, hofft auf die Mitgift und löst die Verlobung, sobald die Schande ihm nützt. Klara weist er kalt ab.</p>
+        <p>Er ist Klaras Verlobter und will aufsteigen. Er sichert sich die Stelle als Kassierer, fragt nach der Mitgift und wendet sich der Nichte des Bürgermeisters zu. Klara weist er kalt ab.</p>
       </article>
       <article class="por rv">
-        <p class="label">Klaras Jugendliebe</p>
         <h3 class="h4">Der Sekretär</h3>
-        <p>Er heisst Friedrich und liebt Klara. Über die Konvention kommt aber auch er nicht hinweg. Er erschiesst Leonhard im Duell und stirbt selbst an seiner Wunde.</p>
+        <p>Er heisst Friedrich und kennt Klara aus der Kindheit. Er liebt sie, kommt aber über ihre Schande auch nicht hinweg. Im Duell tötet er Leonhard und wird selbst tödlich verwundet.</p>
       </article>
       <article class="por rv">
-        <p class="label">Kaufmann</p>
         <h3 class="h4">Wolfram</h3>
-        <p>Bei ihm sollen die Juwelen gestohlen worden sein. Er bringt später die Nachricht, dass Karl unschuldig ist: Seine geisteskranke Frau hatte sie an sich genommen.</p>
+        <p>Der Kaufmann hat die Anzeige gemacht, weil Juwelen fehlten. Später bringt er selbst die Nachricht, dass Karl unschuldig ist, denn seine kranke Frau hatte sie versteckt.</p>
       </article>
       <article class="por rv">
-        <p class="label">Gerichtsdiener</p>
         <h3 class="h4">Adam</h3>
-        <p>Er hat mit Anton eine alte Rechnung offen und verhaftet Karl genüsslich.</p>
+        <p>Der Gerichtsdiener hat mit Anton noch eine Rechnung offen und geniesst es, Karl zu verhaften.</p>
       </article>
     </div>
   </div>
@@ -377,29 +358,28 @@
 <section id="themen" class="sek themen" aria-labelledby="h-themen">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">04</p>
       <h2 id="h-themen" class="h2 rv" style="--i:1">Vier <em>Themen</em></h2>
     </div>
     <ol class="thema-liste">
       <li class="thema">
         <span class="thema-nr rv">a</span>
         <h3 class="h3g rv">Ehre und <span class="mark">Schande</span></h3>
-        <p class="rv" style="--i:1">Für Meister Anton ist Ehre kein Gefühl, sondern ein Besitz, den man vor den Nachbarn verteidigen muss. Klaras Schwangerschaft bedroht diesen Besitz, und deshalb zählt für ihn der Ruf mehr als das Kind.</p>
+        <p class="rv" style="--i:1">Für Meister Anton ist Ehre nichts, was man fühlt. Er sieht sie als Besitz, den er vor den Nachbarn verteidigen muss. Klaras Schwangerschaft bedroht diesen Besitz, und darum zählt für ihn der Ruf mehr als seine Tochter. Man sieht es an seinem Satz «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» (II,1, S. 65).</p>
       </li>
       <li class="thema">
         <span class="thema-nr rv">b</span>
         <h3 class="h3g rv">Die Enge der <span class="mark">Bürgerwelt</span></h3>
-        <p class="rv" style="--i:1">Alle achten darauf, was die Leute sagen. Die Regeln des Standes lassen keinen Spielraum für Fehler. Niemand will Böses, aber jeder handelt, wie es sich gehört, und gerade das zerstört die Familie.</p>
+        <p class="rv" style="--i:1">Alle achten darauf, was die Leute sagen, und für Fehler gibt es keinen Platz. Anton und die Mutter handeln so, wie sie es für richtig halten, und trotzdem zerbricht die Familie daran. Leonhard dagegen nutzt die Regeln für sich aus.</p>
       </li>
       <li class="thema">
         <span class="thema-nr rv">c</span>
         <h3 class="h3g rv">Vater und <span class="mark">Tochter</span></h3>
-        <p class="rv" style="--i:1">Klara schweigt, weil sie dem Vater einen Schwur geleistet hat und ihn schützen will. Der Vater wiederum liebt seine Tochter und droht ihr trotzdem mit seinem Tod. Beide verstehen einander nicht mehr.</p>
+        <p class="rv" style="--i:1">Klara schweigt, weil sie dem Vater an der Leiche der Mutter geschworen hat, ihm nie Schande zu machen (I,7, S. 60). Der Vater droht ihr gleichzeitig mit seinem eigenen Tod. So können die beiden nicht mehr offen miteinander reden.</p>
       </li>
       <li class="thema">
         <span class="thema-nr rv">d</span>
         <h3 class="h3g rv">Die Rolle der <span class="mark">Frau</span></h3>
-        <p class="rv" style="--i:1">Klara wird nicht gefragt, sondern beurteilt. Ihr Wert hängt an ihrer Unberührtheit, und das Urteil der Männer um sie herum fällt in jedem Fall gegen sie aus. Ihr bleibt nur, sich zu fügen oder zu verschwinden.</p>
+        <p class="rv" style="--i:1">Klara wird nicht gefragt, sondern beurteilt. Der Vater, Leonhard und selbst der Sekretär reden darüber, was für die Ehre der Männer richtig ist, und nicht darüber, was Klara will. Sie hat nur die Wahl, sich zu fügen oder zu verschwinden.</p>
       </li>
     </ol>
   </div>
@@ -409,13 +389,12 @@
 <section id="titel" class="sek titel-sek" aria-labelledby="h-titel">
   <div class="wrap grid">
     <div class="kopf">
-      <p class="nr rv">05</p>
       <h2 id="h-titel" class="h2 rv" style="--i:1">Warum <em>«Maria Magdalena»?</em></h2>
     </div>
     <div class="fliess gross rv">
-      <p>Der Titel verweist auf die biblische Maria Magdalena, die in der Tradition als reuige Sünderin gilt. Jesus vergibt ihr.</p>
-      <p>Klara ist die «Sünderin» des Stücks. Aber ihr vergibt niemand. Die bürgerliche Welt kennt keine Gnade, und so wird der Titel zur bitteren Umkehrung der biblischen Geschichte.</p>
-      <p class="rand-notiz">Ein Detail am Rand: Der Erstdruck trug durch einen Druckfehler den Titel «Maria Magdalene».</p>
+      <p>Der Titel erinnert an die biblische Maria Magdalena. Sie gilt in der Überlieferung als Sünderin, der Jesus verzeiht.</p>
+      <p>Klara gilt in ihrer Stadt als gefallenes Mädchen, aber ihr verzeiht niemand. Die Bürger sind darin härter als in der biblischen Geschichte, und genau das macht den Titel so bitter.</p>
+      <p class="rand-notiz">Auf dem Titelblatt des Erstdrucks steht übrigens «Maria Magdalene», wohl ein Druckfehler.</p>
     </div>
   </div>
 </section>
@@ -424,13 +403,12 @@
 <section id="epoche" class="sek epoche" aria-labelledby="h-epoche">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">06</p>
       <h2 id="h-epoche" class="h2 rv" style="--i:1">Epoche und <em>Vorwort</em></h2>
     </div>
     <div class="epoche-text grid">
       <div class="fliess gross rv">
-        <p>Im bürgerlichen Trauerspiel vor Hebbel entsteht der Konflikt aus dem Gegensatz zwischen Adel und Bürgertum. Ein Adliger missbraucht seine Macht, eine bürgerliche Familie leidet darunter.</p>
-        <p>Hebbel dreht das um. Im Vorwort erklärt er, das Tragische müsse aus der bürgerlichen Welt selbst kommen: aus ihrer starren Moral, ihrer Enge und ihrer Angst vor dem Gerede der Leute. Es gibt keinen adligen Bösewicht. Alle handeln nach den Regeln ihres Standes, und gerade daran geht die Familie zugrunde.</p>
+        <p>Vor Hebbel entsteht der Konflikt im bürgerlichen Trauerspiel meistens zwischen Adel und Bürgertum. Ein Adliger missbraucht seine Macht, und eine bürgerliche Familie leidet darunter.</p>
+        <p>Hebbel macht es anders. Im Vorwort schreibt er, das bürgerliche Trauerspiel sei in Misskredit geraten, weil man es aus «Äußerlichkeiten» wie Geldmangel oder dem «Zusammenstoßen des dritten Standes mit dem zweiten und ersten in Liebesaffären» aufgebaut habe (Vorwort, S. 25). Es müsse sich aus der «schroffen Geschlossenheit» ergeben, mit der sich die Menschen in ihrem engen Kreis gegenüberstehen. In seinem Stück gibt es deshalb keinen adligen Bösewicht. Die Familie geht an der eigenen Enge und an der Angst vor dem Gerede zugrunde.</p>
       </div>
     </div>
     <div class="vergleich" data-stagger>
@@ -457,16 +435,15 @@
 <section id="hebbel" class="sek hebbel" aria-labelledby="h-hebbel">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">07</p>
       <h2 id="h-hebbel" class="h2 rv" style="--i:1">Friedrich <em>Hebbel</em></h2>
     </div>
     <ol class="zeit">
       <li class="rv"><time class="jahr" datetime="1813-03-18">1813</time><p>Geboren am 18. März in Wesselburen in Dithmarschen, als Sohn eines Maurers. Er wächst arm auf.</p></li>
-      <li class="rv"><span class="jahr">Hamburg</span><p>Er wird von Elise Lensing unterstützt.</p></li>
-      <li class="rv"><time class="jahr" datetime="1840">1840</time><p>Erstes Drama: «Judith».</p></li>
-      <li class="rv"><time class="jahr" datetime="1843">1843</time><p>Der dänische König Christian VIII. gewährt ihm ein Reisestipendium. Danach reist er nach Paris. «Maria Magdalena» entsteht 1843 in Kopenhagen und Paris.</p></li>
-      <li class="rv"><time class="jahr" datetime="1844">1844</time><p>Erstdruck von «Maria Magdalena». Anregung war sein Aufenthalt in München beim Tischlermeister Anton Schwarz: Dessen Sohn wurde verhaftet, die Familie war erschüttert.</p></li>
-      <li class="rv"><time class="jahr" datetime="1846">1846</time><p>Heirat mit der Burgschauspielerin Christine Enghaus in Wien. Am 13. März wird «Maria Magdalena» in Königsberg uraufgeführt.</p></li>
+      <li class="rv"><span class="jahr">Hamburg</span><p>In Hamburg unterstützt ihn Elise Lensing.</p></li>
+      <li class="rv"><time class="jahr" datetime="1840">1840</time><p>Sein erstes Drama heisst «Judith».</p></li>
+      <li class="rv"><time class="jahr" datetime="1843">1843</time><p>Der dänische König Christian VIII. gibt ihm ein Reisestipendium. Hebbel beginnt «Maria Magdalena» in Kopenhagen und schliesst es in Paris ab.</p></li>
+      <li class="rv"><time class="jahr" datetime="1844">1844</time><p>«Maria Magdalena» wird gedruckt. Die Idee dazu hatte er schon früher in München, wo er bei einem Tischlermeister wohnte.</p></li>
+      <li class="rv"><time class="jahr" datetime="1846">1846</time><p>Am 13. März wird «Maria Magdalena» in Königsberg uraufgeführt. Im selben Jahr heiratet Hebbel in Wien die Schauspielerin Christine Enghaus.</p></li>
       <li class="rv"><span class="jahr">1850 bis 1861</span><p>«Herodes und Mariamne» (1850), «Agnes Bernauer» (1852), «Gyges und sein Ring» (1856), «Die Nibelungen» (1861).</p></li>
       <li class="rv"><time class="jahr" datetime="1863-12-13">1863</time><p>Gestorben am 13. Dezember in Wien.</p></li>
     </ol>
@@ -476,21 +453,21 @@
 <!-- ===== 09 SCHLUSSWORT ===== -->
 <section id="schluss" class="schluss" aria-labelledby="h-schluss">
   <div class="wrap">
-    <p class="nr rv"><span id="h-schluss">08 · Schlusswort</span></p>
+    <p class="nr rv"><span id="h-schluss">Schlusswort</span></p>
     <blockquote class="gross-zitat rv" style="--i:1">
       <p>«Ich verstehe die Welt nicht&nbsp;mehr!»</p>
-      <footer class="label">Meister Anton, letzter Satz des Stücks</footer>
+      <footer>Meister Anton, letzter Satz des Stücks</footer>
     </blockquote>
     <div class="deutung rv" style="--i:2">
-      <p>Anton sagt den Satz am Ende, als die Tochter tot ist. Er hat nach den Regeln gelebt und nach den Regeln gehandelt, und versteht nicht, warum es ihn alles gekostet hat.</p>
-      <p>Das Stück trifft deshalb heute noch. Es zeigt, wie ein Urteil über Ehre und Scham einen Menschen zerstören kann, ohne dass ein Einzelner es böse meint. Wo der Ruf wichtiger wird als der Mensch, wird auch heute noch Schweigen zur Gefahr.</p>
+      <p>Anton sagt den Satz am Ende, als seine Tochter tot ist. Er hat sein Leben lang nach den Regeln gehandelt und versteht nicht, warum er dafür alles verlieren musste.</p>
+      <p>Das Stück zeigt, wie ein Urteil über Ehre und Scham einen Menschen zerstören kann, ohne dass jemand es so wollte. Wo der Ruf wichtiger wird als der Mensch, kann auch heute noch Schweigen gefährlich werden.</p>
     </div>
   </div>
 </section>
 
 <footer class="fuss">
   <div class="wrap fuss-in">
-    <p>Eine Arbeit für den Deutschunterricht · 2026</p>
+    <p>Texte entstanden mit Unterstützung von Claude, von uns geprüft. Quellen stehen in unserer Quellenliste.</p>
     <a href="#intro">Zurück zum Anfang</a>
   </div>
 </footer>

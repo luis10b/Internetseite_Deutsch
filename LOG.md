@@ -3,10 +3,22 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-07 23:45 · Claude (Luis) · Website: Texte und Schrift überarbeitet
+- Alle Texte in `geschichte-daten.js`, `tribunal-daten.js` und `index.html` gegen das Drama geprüft und menschlicher geschrieben (keine Doppelpunkte, keine Gedankenstriche ausser in Zitaten). Fehler korrigiert (z. B. Pistolen-Szene: Friedrich schiesst, er legt sie nicht weg; Herrmann-Stelle im Kassierer-Fall; «Sarg» wird «Leiche»).
+- Schrift vereinfacht: nur Cormorant Garamond und Inter, keine Kicker mehr (`css/schlicht.css`).
+- Zitate geprüft: alle stimmen. @Justin: bitte die Texte lesen und in eigene Worte bringen. Nicht gepusht.
+
 ## JJJJ-MM-TT HH:MM · Name (mit/ohne Claude)
 - Was gemacht / geändert
 - Offene Fragen: @Name …
 ```
+
+---
+
+## 2026-12-07 23:00 · Luis (mit Claude)
+- **Blog:** 9 Entwürfe (`01_pflicht/05_blog/eintrag-01…09-luis.md`), jeder mit geprüften Zitaten, Frage an die Leser und Links (Podcast, Tribunal, «Du bist Klara»). Eintrag 4 mit eigenem Diagramm der Redeanteile. Hinweise für Luis: `HINWEISE-LUIS.md`. Die Meinungen darin sind Vorschläge, Luis muss sie in eigene Worte fassen.
+- **@Justin:** Ich habe «Du bist Klara» (`js/geschichte-daten.js`, `geschichte-buch.js`, `geschichte.js`) gegen das Buch geprüft und kleine Fehler korrigiert (z. B. «am nächsten Tag» → eine Woche später, kein «Lavendel und Truhe», «den Onkel» → die Nichte des Bürgermeisters, Klara sagt das Wort vor dem Vater nie). Zitate stimmen weiterhin. Bitte lest die Änderungen mit `git diff`. Der ganze Prüfbericht steht noch aus und folgt.
+- QUELLEN.md und STATUS.md ergänzt.
 
 ---
 

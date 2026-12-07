@@ -13,7 +13,7 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Pflicht | 4 Podcast Folge 4 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 5 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast: Seitenzahlen mit gedrucktem Reclam-Heft vergleichen (`01_pflicht/04_podcast/SEITEN-PRUEFEN.md`) | Luis | offen |
-| Pflicht | 5 Blog Einträge 1–9 | | offen (0/9) |
+| Pflicht | 5 Blog Einträge 1–9 | Luis (mit Claude) | Entwürfe 9/9, von Luis zu überarbeiten (`01_pflicht/05_blog/HINWEISE-LUIS.md`) |
 | Pflicht | 6 Eigene Inhalte | | offen |
 | Wahl | W1 interaktive Geschichte «Du bist Klara» (Buch, 4 Enden) | Justin | Entwurf (Kommentar fehlt) |
 | Wahl | W2 Gerichtsverhandlung «Wer ist schuld?» (3 Fälle, 3D-Saal) | Justin | Entwurf (Kommentar fehlt) |

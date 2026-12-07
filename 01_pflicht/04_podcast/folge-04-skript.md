@@ -55,11 +55,11 @@
 
 *[SOUND: Hobeln, 3 Sek.]*
 
-**LUIS:** Und der Titel? In Folge 1 hiess es, wir erklären ihn später. Maria Magdalena wird im Stück nie erwähnt. Dafür fällt am Schluss ein anderes Bibelwort: Der Sekretär spricht vom «Kopfschütteln und Achselzucken der Pharisäer um mich her» (III,11; **S. 95**). Pharisäer sind in der Bibel die Selbstgerechten, die über andere urteilen. Unsere Deutung: Wie Maria Magdalena wird Klara von den Selbstgerechten verurteilt. Das müssen wir noch mit einer Quelle belegen.
+**LUIS:** Und der Titel? In Folge 1 hiess es, wir erklären ihn später. Maria Magdalena wird im Stück nie erwähnt. Dafür fällt am Schluss ein anderes Bibelwort: Der Sekretär spricht vom «Kopfschütteln und Achselzucken der Pharisäer um mich her» (III,11; **S. 95**). Pharisäer sind in der Bibel die Selbstgerechten, die über andere urteilen. Der Titel spielt auf die biblische Sünderin an, die traditionell mit Maria Magdalena gleichgesetzt wird. Unsere Deutung: Wie sie wird Klara von den Selbstgerechten verurteilt.
 
 **JOEL:** Und sonst die Bibel? Die kommt natürlich noch dran.
 
-**JOEL:** Der Titel selbst ist ein Bibel-Bezug, das haben wir in Folge 1 gesagt. Dazu kommen Stellen im Text. Die Mutter erzählt gleich zu Beginn von «jene sieben Jungfrauen im Evangelium» (I,1; **S. 36**), eine Geschichte, die Klara ihr am Abend zuvor vorlesen musste. Klara betet, bevor sie zum Brunnen geht, das Vaterunser, bleibt aber bei einer Bitte hängen: «Vergib uns unsere Schuld, wie wir vergeben unsern Schuldigern!» (III,8; **S. 91**) Sie sagt dann: Ja, ich vergebe ihm. Das ist ihr Abschied von Leonhard. Und Anton erwähnt Kain, den ersten Mörder der Bibel: «raufte er sich nicht die Haare über Kain?» (II,1; **S. 65**)
+**JOEL:** Der Titel selbst ist ein Bibel-Bezug, das haben wir in Folge 1 gesagt. Dazu kommen Stellen im Text. Die Mutter erzählt gleich zu Beginn von «jene sieben Jungfrauen im Evangelium» (I,1; **S. 36**), eine Geschichte, die Klara ihr am Abend zuvor vorlesen musste. Im Gleichnis im Matthäus-Evangelium sind es übrigens zehn Jungfrauen. Ob sich Hebbel verschrieben hat oder die Mutter es einfach falsch im Kopf hat, lässt sich aus dem Text nicht sagen. Klara betet, bevor sie zum Brunnen geht, das Vaterunser, bleibt aber bei einer Bitte hängen: «Vergib uns unsere Schuld, wie wir vergeben unsern Schuldigern!» (III,8; **S. 91**) Sie sagt dann: Ja, ich vergebe ihm. Das ist ihr Abschied von Leonhard. Und Anton erwähnt Kain, den ersten Mörder der Bibel: «raufte er sich nicht die Haare über Kain?» (II,1; **S. 65**)
 
 **JUSTIN:** Das ist wieder **Intertextualität**: Der Text bezieht sich auf einen anderen, hier auf die Bibel. Die Figuren leben in einer christlichen Welt, und ihre Regeln kommen daher.
 

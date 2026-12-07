@@ -7,7 +7,7 @@
   var btnZurueck = document.getElementById('zurueck');
   var btnNeu = document.getElementById('neu');
   var Z = window.SZENEN || { hat: function () { return false; } };
-  var AKT = { kleid: ['Akt I', 'Der Sonntag in der Stube'], sonne: ['Akt II', 'Der Tag danach'], leonhard2: ['Akt III', 'Die Nacht'] };
+  var AKT = { kleid: ['Akt I', 'Der Sonntag in der Stube'], sonne: ['Akt II', 'Die Woche danach'], leonhard2: ['Akt III', 'Die Nacht'] };
   var HILFE_KEY = 'geschichte-so-v1';
   var leise = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var timer = null;

@@ -34,9 +34,11 @@ Jede fremde Quelle hier eintragen **und** auf der Website angeben.
 | Reclam Lektüreschlüssel XL, Leseprobe (Keul) | https://lesejury.de/media/samples/960/9783150154960_leseprobe.pdf | 2026-12-07 | Fakten Folge 1: Niederschrift 1843, Erstdruck Sept. 1844, Uraufführung Königsberg 13.3.1846 |
 | Reclam: Hebbel, Maria Magdalena, E-Book (Seitenzählung der Buchausgabe UB 3173) | Reclam, ISBN 978-3-15-003173-5 | 2026-12-07 | Seitenzahlen der Zitate, Abgleich mit `00_buch/` |
 | Piper TTS, Stimme «Thorsten» (nur Werkzeug zur Längenmessung) | https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models | 2026-12-07 | Probe-Sprechzeit, keine Ausgabe im Podcast |
-| Frauenstimmrecht Schweiz 1971 (Bundesebene) | noch zu belegen (z. B. Bundeskanzlei, Historisches Lexikon der Schweiz) | noch zu prüfen | Folge 5 «Und heute?» |
+| Frauenstimmrecht Schweiz 1971 (Bundesebene; Appenzell Innerrhoden 1990) | noch zu belegen (z. B. Bundeskanzlei, Historisches Lexikon der Schweiz) | im Chat geprüft, Quellenlink noch eintragen | Folge 5 «Und heute?» |
 | Maria Magdalena und die Pharisäer (Titel-Deutung) | noch zu belegen | noch zu prüfen | Folge 4 |
 | Dargebotene Hand (Tel. 143) | https://www.143.ch | noch zu prüfen | Hinweis in Folge 2 und auf der Website: Link und Nummer vor Veröffentlichung kurz kontrollieren |
+
+| Eigenes Diagramm «Wer redet wie viel?» | Eigene Wortzählung nach dem Reclam-Text (Luis, mit Claude) | 2026-12-07 | Blog Eintrag 4 (`01_pflicht/05_blog/bilder/redeanteile.png`), keine fremden Bilder |
 
 ## Bilder (nur CC / OER / gemeinfrei!)
 | Bild | Urheber | Lizenz | Link | Wo verwendet |
@@ -45,3 +47,4 @@ Jede fremde Quelle hier eintragen **und** auf der Website angeben.
 ## Geräusche und Musik (nur CC0 / freie Lizenz!)
 | Datei | Urheber | Lizenz | Link | Wo verwendet |
 |---|---|---|---|---|
+| Schriften Playfair Display und Source Sans 3 (04_website/assets/fonts) | Claus Eggers Sørensen (Playfair Display), Paul D. Hunt (Source Sans 3) | SIL Open Font License 1.1 | https://fontsource.org | Titel und Text der Website |

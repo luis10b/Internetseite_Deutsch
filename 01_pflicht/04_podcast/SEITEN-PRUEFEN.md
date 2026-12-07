@@ -6,7 +6,7 @@ Luis prüft jede Seitenzahl in den Skripten mit dem **gedruckten** Heft. Die Zah
 
 **Schon erledigt:** Der Text im Repo (`00_buch/`) ist Wort für Wort mit dem E-Book verglichen. Die 89 Seitenmarker im Repo stimmen mit den E-Book-Seiten überein. Offen ist nur der Vergleich mit dem Papier.
 
-Insgesamt **95** verschiedene Zitate in den fünf Folgen.
+Insgesamt **94** verschiedene Zitate in den fünf Folgen.
 
 ## Wo beginnt welche Szene (zur Orientierung)
 
@@ -20,11 +20,10 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 
 | ✓ | Seite | Stelle | Wer spricht | Zitat |
 |---|---|---|---|---|
-| ☐ | **95** | III,11 | Meister Anton | «Ich verstehe die Welt nicht mehr!» |
+| ☐ | **26** | Vorwort |  | «Trauriges, aber nichts Tragisches» |
 | ☐ | **29** | Widmung |  | «in tiefster Ehrfurcht gewidmet» |
 | ☐ | **25** | Vorwort |  | «Es ist ein bürgerliches Trauerspiel.» |
 | ☐ | **25** | Vorwort |  | «Das bürgerliche Trauerspiel ist in Deutschland in Misskredit geraten» |
-| ☐ | **26** | Vorwort |  | «Trauriges, aber nichts Tragisches» |
 | ☐ | **25** | Vorwort |  | «schroffen Geschlossenheit» |
 | ☐ | **25** | Vorwort |  | «Gebundenheit des Lebens in der Einseitigkeit» |
 | ☐ | **25** | Vorwort |  | «Zusammenstoßen des dritten Standes mit dem zweiten und ersten in Liebesaffären» |
@@ -34,7 +33,6 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 
 | ✓ | Seite | Stelle | Wer spricht | Zitat |
 |---|---|---|---|---|
-| ☐ | **94** | III,11 | Karl | «Vater, Vater, es liegt jemand im Brunnen!» |
 | ☐ | **35** | I,1 | Mutter | «Dies Kleid war schon zehnmal aus der Mode, und kam immer wieder hinein.» |
 | ☐ | **37** | I,2 | Klara | «Eine goldene Kette? Woher hast du die?» |
 | ☐ | **43** | I,4 | Klara | «Mein Tod wär’s, wenn ich nicht bald dein Weib würde» |
@@ -49,6 +47,7 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **82** | III,4 | Leonhard | «Eben weil ich ein Mann von Wort bin» |
 | ☐ | **84** | III,4 | Leonhard | «Du kannst gottlob nicht Selbstmörderin werden, ohne zugleich Kindesmörderin zu werden!» |
 | ☐ | **85** | III,6 | Sekretär | «Einer von uns beiden muss sterben!» |
+| ☐ | **94** | III,11 | Karl | «Vater, Vater, es liegt jemand im Brunnen!» |
 | ☐ | **95** | III,11 | Meister Anton | «Ich verstehe die Welt nicht mehr!» |
 | ☐ | **64** | II,1 | Meister Anton | «wir sind ja Vettern seit acht Tagen» |
 | ☐ | **87** | III,7 | Karl | «Heut ist Donnerstag» |
@@ -119,19 +118,19 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **94** | III,11 | Meister Anton | «Die soll sich’s überlegen, eh sie spricht!» |
 | ☐ | **64** | II,1 | Meister Anton | «Ich kann’s in einer Welt nicht aushalten, wo die Leute mitleidig sein müssten, wenn sie nicht vor mir ausspucken sollen.» |
 | ☐ | **26** | Vorwort |  | «als ein von vornherein mit Notwendigkeit Bedingtes» |
-| ☐ | **28** | Vorwort |  | «sittlichen Mächten der Familie, der Ehre und der Moral» |
-| ☐ | **25** | Vorwort |  | «allerlei Äußerlichkeiten» |
 | ☐ | **82** | III,4 | Leonhard | «dass er allein schuld ist!» |
 | ☐ | **79** | III,2 | Leonhard | «Hand und Hals sind nahe Vettern.» |
 | ☐ | **39** | I,3 | Mutter | «liebe ihn, wie er Gott liebt, nicht mehr, nicht weniger» |
 | ☐ | **60** | I,7 | Meister Anton | «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» |
 | ☐ | **63** | II,1 | Meister Anton | «dass du in die Wochen gekommen seist» |
 | ☐ | **82** | III,4 | Leonhard | «Wer die Aussteuer seiner Tochter wegschenkt, der muss sich nicht wundern, dass sie sitzen bleibt.» |
-| ☐ | **84** | III,4 | Klara | «Aber was ich jetzt tu, das kommt über mich allein!» |
 | ☐ | **76** | II,5 | Sekretär | «Tausende ihres Geschlechts hätten’s klug und listig verschwiegen» |
 | ☐ | **84** | III,4 | Klara | «Beides lieber, als Vatermörderin!» |
-| ☐ | **76** | II,5 | Sekretär | «Darüber kann kein Mann weg!» |
-| ☐ | **81** | III,2 | Leonhard | «Du sprichst, als ob du die Erste und Letzte wärst!» |
 | ☐ | **81** | III,2 | Leonhard | «Tausende haben das vor dir durchgemacht» |
+| ☐ | **65** | II,1 | Meister Anton | «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» |
+| ☐ | **49** | I,5 | Meister Anton | «Kinder sind wie Äcker, man sät sein gutes Korn hinein, und dann geht Unkraut auf.» |
+| ☐ | **62** | II,1 | Meister Anton | «ein anderer wird dich zum Weibe nehmen, wenn du’s verdienst» |
+| ☐ | **62** | II,1 | Meister Anton | «denn du bist kein Mann!» |
+| ☐ | **84** | III,4 | Klara | «Aber was ich jetzt tu, das kommt über mich allein!» |
 | ☐ | **26** | Vorwort |  | «ihre Töchter nachsichtiger behandeln» |
 | ☐ | **26** | Vorwort |  | «Eindruck, der erschüttern soll» |

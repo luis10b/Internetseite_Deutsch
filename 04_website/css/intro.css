@@ -3,8 +3,8 @@
   --tinte: #14110d;
   --papier: #ffffff;
   --gelb: #f2c200;
-  --serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
-  --sans: "Inter", system-ui, -apple-system, sans-serif;
+  --serif: "Playfair Display", Georgia, Georgia, serif;
+  --sans: "Source Sans 3", system-ui, -apple-system, sans-serif;
 }
 * { box-sizing: border-box; }
 html { background: #050403; }
@@ -87,8 +87,8 @@ body { margin: 0; background: var(--papier); color: var(--tinte); }
   border: 1px solid rgba(241,230,207,.25); white-space: pre; max-width: calc(100% - 32px); overflow-x: auto;
 }
 
-/* Anfangsschrift: Cinzel (Inschrift) für den Titel, Cormorant kursiv für den Satz */
-.ia-titel { font-family: 'Cinzel', serif; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; font-size: clamp(34px, 6.4vw, 100px); }
+/* Anfangsschrift: Playfair für Titel und Satz */
+.ia-titel { font-family: var(--serif); font-weight: 500; letter-spacing: 0; font-size: clamp(44px, 8vw, 124px); line-height: 1; }
 
 /* ---------- Ladebildschirm: das gelbe Buch bekommt Farbe, dann wird es zur Flamme, die die Kerze anzündet ---------- */
 .intro-load { position: absolute; inset: 0; z-index: 8; pointer-events: none; --p: 0; }

@@ -7,13 +7,13 @@ window.TRIBUNAL = {
 {
   id: 'schwur', nr: 'I', titel: 'Der Schwur',
   vorwurf: 'Nötigung', angeklagt: 'Meister Anton',
-  frage: 'Gilt ein Schwur, den man am Sarg erzwingt?',
+  frage: 'Gilt ein Schwur, den man an der Leiche erzwingt?',
   schritte: [
     { typ: 'lesen', name: 'Anklage', kopf: 'Die Anklage',
       text: [
-        'Klaras Mutter liegt tot im Zimmer. Der Bruder Karl ist von den Gerichtsdienern verdächtigt worden, Anton nennt ihn «Muttermörder». Gerade ist ein Brief von Leonhard gekommen: Er sagt sich von Klara los.',
-        'Vor der Leiche verlangt Meister Anton von seiner Tochter einen Schwur. Die Anklage sagt: Nötigung. Ein Mädchen im Schock, ein Vater, der mit seinem eigenen Tod droht, und ein Eid auf die Hand der Toten, das ist kein freier Wille.',
-        'Die Verteidigung sagt: Ein Vater in Panik hat nicht gedroht, er hat gebeten. Und Klara hat den Schwur gewollt.'
+        'Klaras Mutter liegt tot im Zimmer. Der Bruder Karl ist als Dieb verhaftet worden, und Anton nennt ihn einen «Muttermörder». Gerade ist ein Brief von Leonhard gekommen, in dem er sich von Klara lossagt.',
+        'Vor der Leiche verlangt Meister Anton von seiner Tochter einen Schwur. Die Anklage wirft ihm Nötigung vor. Ein Mädchen unter Schock, ein Vater, der mit seinem eigenen Tod droht, und ein Eid auf die Hand der Toten, das könne kein freier Wille sein.',
+        'Die Verteidigung sagt, ein Vater in Panik habe nicht gedroht, sondern gebeten. Und Klara habe den Schwur selbst gewollt.'
       ] },
     { typ: 'beweis', name: 'Beweise', kopf: 'Beweisaufnahme', k: 3,
       hinweis: 'Das Gericht hat Zeit für drei von fünf Beweisstücken. Die anderen bleiben ungehört, bis das Urteil gesprochen ist.',
@@ -21,42 +21,42 @@ window.TRIBUNAL = {
         { id: 'a', titel: 'Die Drohung', s: '59 f.',
           z: 'der Karl ist doch nur ein Stümper, er hat die Mutter umgebracht, was will’s heißen? Der Vater blieb am Leben! Komm ihm zu Hilfe, du kannst nicht verlangen, dass er alles allein tun soll, gib du mir den Rest',
           wer: 'Meister Anton zu Klara',
-          zeigt: 'Anton macht sich zum Opfer, das Klara «fällen» könnte. Der Schwur folgt auf diese Rede, nicht auf eine Bitte.' },
+          zeigt: 'Anton stellt sich als Opfer hin, dem Klara den Rest geben könnte. Der Schwur folgt auf diese Rede und nicht auf eine Bitte.' },
         { id: 'b', titel: 'Der Schwur', s: '60',
           z: 'Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst! … Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!',
           wer: 'Anton und Klara · Regieanweisung: Klara «fast wahnsinnig», sie ruft «wie ein Kind»',
-          zeigt: 'Die Regieanweisung beschreibt Klara nicht als Frau, die frei entscheidet, sondern als Kind im Ausnahmezustand. Das Stück selbst legt den Zustand fest.' },
+          zeigt: 'Die Regieanweisung beschreibt Klara als «fast wahnsinnig», und sie ruft «wie ein Kind». Das Stück selbst zeigt also, dass sie in diesem Moment nicht frei entscheidet.' },
         { id: 'c', titel: 'Der Abgang', s: '60',
           z: 'Gut! … Es ist schönes Wetter! Wir wollen Spießruten laufen, straßauf, straßab!',
           wer: 'Meister Anton, gleich nach dem Schwur',
-          zeigt: 'Kein Wort an das Kind, kein Trost. Ihm geht es um den Auftritt vor den Nachbarn.' },
+          zeigt: 'Anton sagt kein Wort zu seiner Tochter und tröstet sie nicht. Ihn beschäftigt, wie sie vor den Nachbarn dastehen.' },
         { id: 'd', titel: 'Die abgebrochene Frage', s: '59',
           z: 'Kannst nicht? Kannst nicht? Was ist das? Bist du –',
           wer: 'Meister Anton, kurz vor dem Schwur',
-          zeigt: 'Anton ahnt etwas und fragt nicht zu Ende. Er hätte Klara reden lassen können, nimmt stattdessen den Eid.' },
+          zeigt: 'Anton ahnt etwas und fragt nicht zu Ende. Er hätte Klara reden lassen können und nimmt stattdessen den Eid.' },
         { id: 'e', titel: 'Klara allein', s: '91',
           z: 'Bist du zu schwach dazu? So frag dich, ob du stark genug bist, deinen Vater mit abgeschnittener Kehle –',
           wer: 'Klara, Selbstgespräch, viel später',
-          zeigt: 'Der Schwur wirkt weiter, als Gedanke an das Messer des Vaters. Er ist längst nicht mehr eine Szene, sondern ein Käfig.' }
+          zeigt: 'Der Schwur wirkt weiter. Klara denkt an ihren Vater «mit abgeschnittener Kehle», und der Schwur hält sie fest wie ein Käfig.' }
       ] },
     { typ: 'wahl', name: 'Massstab', kopf: 'Welchen Massstab legt das Gericht an?',
       frage: 'Ohne Massstab kann man nicht urteilen. Wähle einen.',
       optionen: [
-        { t: 'Wort ist Wort', folge: 'Ein Schwur gilt immer, auch unter Druck. Dann war Klaras Schweigen Pflicht, und Anton hat nichts Unrechtes verlangt. Das Stück zeigt: Genau so denkt Klara selbst.' },
+        { t: 'Wort ist Wort', folge: 'Ein Schwur gilt immer, auch unter Druck. Dann war Klaras Schweigen Pflicht, und Anton hat nichts Unrechtes verlangt. Klara denkt im Stück selbst so.' },
         { t: 'Nur freie Zusagen zählen', folge: 'Unter Schock und Drohung ist ein Schwur nichtig. Dann hätte Klara reden dürfen. Im Stück tut sie es nicht, weil sie dem Schwur glaubt, auch wenn er rechtlich nichts wert wäre.' },
-        { t: 'Ungültig, aber wirksam', folge: 'Der Schwur bindet nicht, aber er wirkt, weil Klara ihm glaubt. Dann zählt nicht, ob er gilt, sondern ob Anton wusste, was er auslöst.' }
+        { t: 'Ungültig, aber wirksam', folge: 'Der Schwur bindet nicht, wirkt aber, weil Klara ihm glaubt. Dann zählt nicht, ob er gilt, sondern ob Anton wusste, was er auslöst.' }
       ] },
-    { typ: 'twist', name: 'Neues Beweisstück', kopf: 'Neues Beweisstück: der Schwur war schon gebrochen',
-      text: 'Ein Zeuge aus dem ersten Akt wird nachgeladen. Klara hat vor ihrer Mutter etwas verschwiegen, lange bevor sie den Eid leistet.',
+    { typ: 'twist', name: 'Neues Beweisstück', kopf: 'Neues Beweisstück: Klara fühlt sich schon vor dem Schwur schuldig',
+      text: 'Zwei Stellen aus dem ersten Akt kommen dazu. Klara hat vor ihrer Mutter schon etwas verschwiegen, bevor sie den Eid leistet.',
       items: [
         { s: '43', z: 'zog sie mich zu sich nieder und küsste meinen entweihten Mund.', wer: 'Klara zu Leonhard, über die kranke Mutter' },
         { s: '43 f.', z: 'Er weiß nicht, warum wir Eile haben, er kann’s nicht wissen, und wir können’s ihm nicht sagen', wer: 'Klara zu Leonhard, über ihren Vater' }
       ],
-      frage: 'Klara schwört, «nie Schande» zu machen, und fühlt sich in ihren eigenen Augen schon entehrt. Was heisst das für dein Urteil?',
+      frage: 'Klara schwört, dem Vater «nie Schande» zu machen, und fühlt sich selbst schon entehrt. Was heisst das für dein Urteil?',
       optionen: [
-        { t: 'Das macht den Schwur schlimmer', folge: 'Sie wird gezwungen, etwas zu schwören, das sie schon nicht mehr einhalten kann. Der Zwang ist doppelt: Sie muss lügen oder bricht ihn gleich.' },
-        { t: 'Das macht Klara mitverantwortlich', folge: 'Sie hätte widersprechen können. Aber wem? Ein Vater, der gerade droht, sich zu töten, ist kein Gegenüber für ein Geständnis.' },
-        { t: 'Das ändert nichts', folge: 'Dann bleibt es bei der Frage, was Anton wusste. Aber er wusste es nicht, er fragte nur halb: «Bist du –».' }
+        { t: 'Das macht den Schwur schlimmer', folge: 'Sie soll etwas schwören, das sie schon nicht mehr einhalten kann. Der Zwang ist doppelt, denn sie muss lügen oder den Eid gleich wieder brechen.' },
+        { t: 'Das macht Klara mitverantwortlich', folge: 'Sie hätte widersprechen können. Aber wem? Ein Vater, der gerade mit seinem Tod droht, ist kein Gegenüber für ein Geständnis.' },
+        { t: 'Das ändert nichts', folge: 'Dann bleibt es bei der Frage, was Anton wusste. Er ahnte es und fragte nur halb: «Bist du –».' }
       ] },
     { typ: 'verteilung', name: 'Verteilung', id: 'v1', kopf: 'Wer trägt wie viel?',
       frage: 'Verteile 100 Punkte. Es muss nicht aufgehen wie bei einem Prozess.',
@@ -68,16 +68,16 @@ window.TRIBUNAL = {
       ] },
     { typ: 'spruch', name: 'Urteil', kopf: 'Das Urteil',
       optionen: [
-        { t: 'Der Schwur ist nichtig. Anton wird verwarnt.', begr: 'Du nimmst die Regieanweisung ernst: Ein Kind im Ausnahmezustand kann nichts freiwillig schwören.' },
+        { t: 'Der Schwur ist nichtig. Anton wird verwarnt.', begr: 'Du nimmst die Regieanweisung ernst. Wer fast wahnsinnig ist, kann nichts freiwillig schwören.' },
         { t: 'Der Schwur gilt in Klara, nicht vor Gericht. Anton hat ihn missbraucht.', begr: 'Du trennst Recht und Wirkung. Das ist näher am Stück, als es klingt.' },
-        { t: 'Kein Schuldspruch: Anton handelt nach den Regeln seiner Welt. Das ist das Problem.', begr: 'Du verurteilst nicht den Mann, sondern den Massstab. Das ist die Lesart, die zur Tragik ohne Bösewicht passt.' }
+        { t: 'Kein Schuldspruch. Anton handelt nach den Regeln seiner Welt, und das ist das Problem.', begr: 'Du verurteilst nicht den Mann, sondern den Massstab. Das passt zu Hebbels Idee, dass das Tragische aus der Enge der Bürgerwelt kommt.' }
       ] }
   ],
   befund: [
-    'Im Stück hat der Schwur keine Wirkung vor irgendeinem Gericht, aber eine enorme in Klara: Er schliesst ihr den Mund (Beweisstück E) und bindet sie, obwohl er schon in dem Augenblick, in dem sie ihn leistet, nicht mehr haltbar ist.',
-    'Anton hätte die Frage «Bist du –» zu Ende führen können. Er tut es nicht, weil die Antwort seine Ehre zerstören würde. Der Schwur ist seine Art, die Antwort zu verhindern.'
+    'Vor einem Gericht hätte der Schwur keine Wirkung, aber in Klara wirkt er stark. Er schliesst ihr den Mund (Beweisstück E) und bindet sie, obwohl sie ihn schon im Augenblick des Schwörens nicht mehr halten kann.',
+    'Anton hätte die Frage «Bist du –» zu Ende stellen können. Er tut es nicht, weil die Antwort seine Ehre treffen würde. Der Schwur verhindert, dass Klara antworten muss.'
   ],
-  these: 'Der Schwur am Sarg ist keine Bitte, sondern ein Mittel, die Wahrheit nicht hören zu müssen.',
+  these: 'Der Schwur an der Leiche ist keine Bitte, sondern ein Mittel, die Wahrheit nicht hören zu müssen.',
   /* Musterlösung: unsere begründete Lesart zum Vergleichen. Zitate stehen nur über die Beweisstücke (tragend), der Rest ist eigene Rede. */
   muster: {
     hinweis: 'Das ist unsere Lesart, wie wir den Fall gedacht haben. Eine begründete Lesart, keine einzige richtige Lösung. Was im Text steht, und was wir daraus deuten, trennen wir unten.',
@@ -115,43 +115,43 @@ window.TRIBUNAL = {
   schritte: [
     { typ: 'lesen', name: 'Anklage', kopf: 'Die Anklage',
       text: [
-        'Leonhard will Kassierer werden, Klara heiraten und beides in dieser Reihenfolge nicht lange aufs Spiel setzen. Er hat sich die Stelle durch eine Intrige gesichert, Klara «auf die Probe gestellt» und sie dann per Brief fallen lassen, als die Rechnung nicht mehr aufging.',
-        'Die Anklage sagt: Täuschung, mit Berechnung. Die Verteidigung sagt: Er hat nur getan, was jeder in seiner Welt tut. Er hat gerechnet.'
+        'Leonhard wollte Kassierer werden und Klara heiraten. Er hat sich die Stelle durch eine Intrige gesichert, Klara in der Laube «auf die Probe gestellt» und sie dann per Brief fallen lassen, als die Rechnung nicht mehr aufging.',
+        'Die Anklage wirft ihm Täuschung aus Berechnung vor. Die Verteidigung sagt, er habe nur getan, was jeder in seiner Welt tut, nämlich gerechnet.'
       ] },
     { typ: 'beweis', name: 'Kreuzverhör', kopf: 'Kreuzverhör', k: 3,
-      hinweis: 'Du darfst Leonhard drei Fragen stellen. Seine Antworten sind Zitate aus dem Stück. Die anderen drei Fragen bleiben ungestellt.',
+      hinweis: 'Du darfst Leonhard drei Fragen stellen. Seine Antworten sind Zitate aus dem Stück. Die anderen drei bleiben ungestellt.',
       items: [
         { id: 'a', titel: 'Warum sind Sie zwei Wochen weggeblieben?', s: '44',
           z: 'Den kleinen Zwist führte ich selbst listig herbei, damit ich wegbleiben könnte, ohne dass es zu sehr auffiele.',
           wer: 'Leonhard zu Klara',
-          zeigt: 'Er hat den Streit künstlich erzeugt. Von hier an wird der Gegner berechnet.' },
+          zeigt: 'Er hat den Streit mit Absicht herbeigeführt. Das zeigt, dass er seine Schritte plant.' },
         { id: 'b', titel: 'Wie kamen Sie an die Stelle?', s: '45',
           z: 'Mit drei Gläsern war’s getan. Ein paar Kameraden von mir mussten ihm auf den Leib rücken.',
           wer: 'Leonhard über seinen Mitbewerber, den jungen Herrmann',
-          zeigt: 'Er hat den Konkurrenten betrunken gemacht. Herrmann steht später «schwermütig» an der Brücke, und niemand kümmert sich darum.' },
+          zeigt: 'Er hat den Mitbewerber betrunken machen lassen. Leonhard erzählt selbst, wie er Herrmann später «schwermütig» an der Brücke stehen sah.' },
         { id: 'c', titel: 'Warum die «Probe»?', s: '42',
           z: 'noch diesen Abend stell ich sie auf die Probe! Will sie mein Weib werden, so weiß sie, dass sie nichts wagt.',
           wer: 'Leonhard über den Abend in der Laube',
-          zeigt: 'Aus Eifersucht erzwingt er Nähe und nennt das Vertrauen. Er weiss: Wenn sie nachgibt, ist sie gebunden.' },
+          zeigt: 'Aus Eifersucht stellt er Klara auf die Probe. Wenn sie ja sagt, ist sie an ihn gebunden.' },
         { id: 'd', titel: 'Was wollen Sie von der Familie?', s: '46',
           z: 'Hat dein Vater die tausend Taler noch immer in der Apotheke stehen?',
           wer: 'Leonhard zu Klara, im selben Atemzug mit der Versöhnung',
-          zeigt: 'Er mischt Liebe und Mitgift mitten im Gespräch. Später verteidigt er das mit den Erzvätern (S. 51).' },
+          zeigt: 'Mitten im Gespräch geht es plötzlich um Geld. Später verteidigt er das mit den Erzvätern (S. 51).' },
         { id: 'e', titel: 'Warum die Trennung?', s: '82',
           z: 'Eben weil ich ein Mann von Wort bin, muss ich dir antworten, wie ich dir geantwortet habe. … ich war frei in meinem Gefühl, wie vor dem Gesetz.',
           wer: 'Leonhard zu Klara, nachdem er ihr abgeschrieben hat',
-          zeigt: 'Der «Mann von Wort» beruft sich auf das Gesetz, nachdem er ihr mit dem Brief das Wort entzogen hat. Das ist die Ironie des Stücks in einem Satz.' },
+          zeigt: 'Er nennt sich einen «Mann von Wort» und beruft sich auf das Gesetz, nachdem er ihr mit dem Brief abgeschrieben hat.' },
         { id: 'f', titel: 'Wer ist schuld?', s: '82',
           z: 'was deinen Vater betrifft, so kannst du ihm keck ins Gesicht sagen, dass er allein schuld ist!',
           wer: 'Leonhard zu Klara',
-          zeigt: 'Er schiebt die Schuld dem Vater zu. Der Grund: «Wer die Aussteuer seiner Tochter wegschenkt …» Er rechnet auch hier.' }
+          zeigt: 'Er schiebt die Schuld dem Vater zu. Seinen Grund sagt er nur für sich: Wer die Aussteuer seiner Tochter wegschenke, dürfe sich nicht wundern. Er rechnet auch hier.' }
       ] },
     { typ: 'wahl', name: 'Massstab', kopf: 'Entschuldigt Üblichkeit?',
       frage: 'Leonhard sagt: «Sogar die heiligen Erzväter verschmähten nicht den Mahlschatz ihrer Weiber» (S. 51). Heirat war damals ein Geschäft. Zählt das als Entschuldigung?',
       optionen: [
-        { t: 'Ja, er handelt wie alle', folge: 'Dann ist Leonhard kein Bösewicht, sondern ein Kind seiner Zeit. Das passt dazu, dass im Stück niemand einfach «der Böse» ist. Aber es entlastet auch die, die am meisten davon profitieren.' },
-        { t: 'Nein, üblich ist nicht anständig', folge: 'Wenn «alle machen es» nicht zählt, ist Leonhard voll verantwortlich. Dann musst du aber auch fragen, warum es in dieser Stadt nie jemand ändert.' },
-        { t: 'Teilweise: die Mitgift ja, die Intrige nein', folge: 'Du trennst Brauch und Betrug. Die Mitgiftrechnung ist üblich, die Täuschung gegen Herrmann und Klara nicht. Das ist die genaueste Linie.' }
+        { t: 'Ja, er handelt wie alle', folge: 'Dann ist Leonhard ein Kind seiner Zeit. Das entlastet aber auch den, der am meisten davon profitiert.' },
+        { t: 'Nein, üblich ist nicht anständig', folge: 'Wenn «alle machen es» nicht zählt, ist Leonhard voll verantwortlich. Dann musst du aber auch fragen, warum es in dieser Stadt niemand ändert.' },
+        { t: 'Teilweise: die Mitgift ja, die Intrige nein', folge: 'Du trennst Brauch und Betrug. Die Mitgiftrechnung ist üblich, die Täuschung gegen Herrmann und Klara nicht.' }
       ] },
     { typ: 'verteilung', name: 'Verteilung', id: 'v1', kopf: 'Wer trägt wie viel?',
       frage: 'Verteile 100 Punkte, bevor das letzte Beweisstück kommt.',
@@ -161,32 +161,32 @@ window.TRIBUNAL = {
         { id: 'klara', name: 'Klara', sub: 'ihr Vertrauen' },
         { id: 'markt', name: 'Der Markt der Ehen', sub: 'wer was bringt' }
       ] },
-    { typ: 'twist', name: 'Neues Beweisstück', kopf: 'Neues Beweisstück: wohin die tausend Taler gingen',
-      text: 'Leonhard wirft Anton vor, er habe Klaras Aussteuer «weggeschenkt». Anton erzählt Leonhard, wohin das Geld gegangen ist.',
+    { typ: 'twist', name: 'Neues Beweisstück', kopf: 'Neues Beweisstück: wohin die tausend Taler gegangen sind',
+      text: 'Leonhard wirft Anton später vor, er habe Klaras Aussteuer «weggeschenkt». Im ersten Akt erzählt Anton ihm, wohin das Geld gegangen ist.',
       items: [
         { s: '54', z: 'Jetzt weiß Er, wo das Geld geblieben ist, heute konnt ich es Ihm sagen, denn mein alter Meister ist begraben, vor einem Monat hätt ich’s noch auf dem Sterbebett bei mir behalten. Die Verschreibung hab ich dem Toten, bevor sie den Sarg zunagelten, unter den Kopf geschoben', wer: 'Meister Anton zu Leonhard' },
         { s: '51 f.', z: 'Also doch weg! Nun, so brauch ich mir von dem alten Werwolf auch nichts gefallen zu lassen, wenn er mein Schwiegervater ist!', wer: 'Leonhard, beiseite' }
       ],
-      frage: 'Anton hat die tausend Taler nicht verprasst, sondern still einem Mann gegeben, der in Not war. Leonhards einzige Reaktion: «Also doch weg!» Ändert das deine Verteilung?',
+      frage: 'Anton hat die tausend Taler nicht verprasst, sondern seinem alten Meister gegeben und ihm die Schuldverschreibung mit in den Sarg gelegt. Leonhard sagt dazu nur beiseite: «Also doch weg!» Ändert das deine Verteilung?',
       optionen: [
-        { t: 'Ja, Leonhard wird schwerer', folge: 'Er sieht den Charakter nicht, nur die Summe. Das macht seine Rechnung kälter als gedacht.' },
-        { t: 'Ja, aber auch Anton verschiebt sich', folge: 'Der Mann, der heimlich eine Schuld bezahlt, ist derselbe, der seine Tochter mit dem Tod bedroht. Ehre ist bei ihm beides: Güte und Zwang.' },
+        { t: 'Ja, Leonhard wird schwerer', folge: 'Leonhard sieht nur die Summe und nicht den Menschen. Das macht seine Rechnung kälter.' },
+        { t: 'Ja, aber auch Anton verschiebt sich', folge: 'Der Mann, der heimlich eine Schuld begleicht, ist derselbe, der seine Tochter mit dem Tod bedroht. Bei Anton gehört beides zur Ehre, die Güte und der Zwang.' },
         { t: 'Nein', folge: 'Dann bleibt es bei der ersten Verteilung. Du hältst Leonhards Berechnung für unabhängig von Antons Geschichte.' }
       ] },
     { typ: 'verteilung', name: 'Überarbeitung', id: 'v2', basis: 'v1', kopf: 'Verteilung nach dem neuen Beweisstück',
       frage: 'Passe deine Punkte an. Was sich ändert, siehst du daneben.' },
     { typ: 'spruch', name: 'Urteil', kopf: 'Das Urteil',
       optionen: [
-        { t: 'Schuldig der Täuschung. Die Mitgift-Rechnung bleibt straflos.', begr: 'Du trennst Brauch und Betrug. Die genaueste Lesart.' },
-        { t: 'Schuldig im Ganzen: Wer Menschen wie Posten rechnet, haftet für das Ergebnis.', begr: 'Du verurteilst die Haltung und nimmst Leonhards «Üblichkeit» nicht als Schutz.' },
-        { t: 'Freispruch: Er hat nur den Preis bezahlt, den die Welt verlangt.', begr: 'Du stellst die Welt vor Gericht, nicht den Mann.' }
+        { t: 'Schuldig der Täuschung. Die Rechnung mit der Mitgift bleibt straflos.', begr: 'Du trennst Brauch und Betrug.' },
+        { t: 'Schuldig im Ganzen. Wer Menschen wie Posten in einer Rechnung behandelt, haftet für das Ergebnis.', begr: 'Du verurteilst die Haltung und nimmst Leonhards «Üblichkeit» nicht als Schutz.' },
+        { t: 'Freispruch. Er hat nur den Preis bezahlt, den die Welt verlangt.', begr: 'Du stellst die Welt vor Gericht, nicht den Mann.' }
       ] }
   ],
   befund: [
-    'Im Stück rechnet jeder: Leonhard mit Stelle und Mitgift, Anton mit Ehre und Ruf, die Leute mit dem, was sich gehört. Auffällig ist, dass Leonhard sich gegenüber Klara «Mann von Wort» nennt, während er sie per Brief entlässt.',
-    'Der Vergleich der beiden Männer ist der eigentliche Fund: Anton gibt Geld still weg (S. 54), Leonhard will es sichtbar haben (S. 46, 51). Beide halten sich für ehrlich.'
+    'Im Stück rechnet jeder. Leonhard denkt an Stelle und Mitgift, Anton an Ehre und Ruf, und die Leute daran, was sich gehört. Auffällig ist, dass Leonhard sich Klara gegenüber einen «Mann von Wort» nennt, obwohl er sie per Brief entlassen hat.',
+    'Interessant ist der Vergleich der beiden Männer. Anton gibt Geld still weg (S. 54), Leonhard will es haben (S. 46, 51). Beide halten sich für ehrlich.'
   ],
-  these: 'Leonhard ist kein Bösewicht, sondern der konsequenteste Rechner der Stadt. Das macht ihn gefährlicher als einen Schurken.',
+  these: 'Leonhard rechnet kälter als alle anderen. Das Übliche schützt ihn nur zum Teil, denn die Intrige gegen Herrmann war kein Brauch.',
   /* Musterlösung: unsere begründete Lesart zum Vergleichen. */
   muster: {
     hinweis: 'Das ist unsere Lesart, wie wir den Fall gedacht haben. Eine begründete Lesart, keine einzige richtige Lösung. Was im Text steht, und was wir daraus deuten, trennen wir unten.',
@@ -224,23 +224,23 @@ window.TRIBUNAL = {
   schritte: [
     { typ: 'lesen', name: 'Anklage', kopf: 'Die Anklage',
       text: [
-        'Klara geht am Abend zum Brunnen. Drei Männer, die ihr nahestehen, hätten das verhindern können, jeder in einem anderen Moment.',
-        'Die Anklage sagt: unterlassene Hilfeleistung. Die Verteidigung sagt: Keiner wusste genug. Du entscheidest in drei Szenen zuerst, was jeder wusste, und danach, was das wiegt.'
+        'Klara geht am Abend zum Brunnen. Drei Männer, die ihr nahestehen, hätten das vielleicht verhindern können, jeder in einem anderen Moment.',
+        'Die Anklage wirft ihnen unterlassene Hilfeleistung vor. Die Verteidigung sagt, keiner habe genug gewusst. Du beurteilst drei Szenen und entscheidest zuerst, was jeder wusste, und danach, wie schwer das wiegt.'
       ] },
     { typ: 'fenster', name: 'Drei Momente', kopf: 'Drei Momente',
       items: [
         { wer: 'Der Sekretär', s: '76', frage: 'Klara sagt ihm, was los ist. Wusste er es?',
           z: 'Darüber kann kein Mann weg! Vor dem Kerl, dem man ins Gesicht spucken möchte, die Augen niederschlagen müssen?',
           richtig: 'ja',
-          befund: 'Er weiss es: Klara bestätigt auf seine Frage «versteh ich dich?» mit «Ja!». Er macht daraus die Frage der Männerehre, nicht der Hilfe.' },
+          befund: 'Er weiss es, denn Klara bestätigt auf seine Frage «versteh ich dich?» mit «Ja!». Er macht daraus aber eine Frage der Männerehre und nicht der Hilfe.' },
         { wer: 'Karl', s: '90', frage: 'Er sieht Klara kurz vor dem Gang. Was wusste er?',
           z: 'Die kommt mir ganz sonderbar vor!',
           richtig: 'ahnte',
-          befund: 'Er ahnt es, nur bleibt es bei der Ahnung. Dann singt er weiter. Gerade er hatte ihr gesagt: «Bleibst du ihm nicht?» (S. 90).' },
+          befund: 'Er ahnt es, doch es bleibt bei der Ahnung, und er singt weiter. Kurz davor hatte er noch zu ihr gesagt: «Bleibst du ihm nicht?» (S. 90).' },
         { wer: 'Meister Anton', s: '93 f.', frage: 'Der sterbende Sekretär bittet um seine Hand. Was wusste Anton?',
           z: 'Geb’ Er mir die Hand darauf, dass Er Seine Tochter nicht verstoßen will … Nein! … Aber ich werde ihr Platz machen, und sie weiß das, ich hab’s ihr gesagt!',
           richtig: 'ja',
-          befund: 'Er weiss es: «Ha, mir gehen die Augen auf!» Er sagt, dass er ihr «Platz machen» werde, und gibt die Hand trotzdem nicht. Die Regieanweisung: Er steckt beide Hände in die Tasche.' }
+          befund: 'Er versteht in diesem Moment: «Ha, mir gehen die Augen auf!» Er sagt, dass er ihr «Platz machen» werde, und gibt die Hand trotzdem nicht. Die Regieanweisung dazu lautet, er steckt beide Hände in die Tasche.' }
       ] },
     { typ: 'verteilung', name: 'Verteilung', id: 'v1', kopf: 'Wer trägt wie viel?',
       frage: 'Verteile 100 Punkte. Beachte, was jeder wusste und was er hätte tun können.',
@@ -251,29 +251,29 @@ window.TRIBUNAL = {
         { id: 'leute', name: 'Die Leute', sub: 'die Zungen, die Anton fürchtet' }
       ] },
     { typ: 'twist', name: 'Neues Beweisstück', kopf: 'Neues Beweisstück: zwei Hände',
-      text: 'Zwei Szenen, die mehr als dreissig Seiten auseinander liegen, haben dasselbe Bild:',
+      text: 'Zwei Szenen, die mehr als dreissig Seiten auseinanderliegen, haben dasselbe Bild.',
       items: [
         { s: '60', z: 'Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!', wer: 'Meister Anton zu Klara, am Sarg der Mutter' },
         { s: '93 f.', z: 'Geb’ Er mir die Hand darauf, dass Er Seine Tochter nicht verstoßen will', wer: 'Der Sekretär zu Meister Anton · Antons Antwort: «Nein!», beide Hände in der Tasche' }
       ],
-      frage: 'Am Anfang erzwingt Anton eine Hand, am Ende verweigert er eine. Zufall oder Absicht?',
+      frage: 'Am Anfang verlangt Anton eine Hand, am Ende verweigert er eine. Ist das Zufall oder Absicht?',
       optionen: [
-        { t: 'Zufall, das Wort liegt nahe', folge: 'Möglich. Aber zweimal an so wichtigen Stellen, jeweils mit Regieanweisung, ist für ein Drama von 1844 auffällig.' },
-        { t: 'Motiv: Hand als Bindung und Verweigerung', folge: 'Das ist unsere Lesart: Antons «Hand» fordert Gehorsam, aber gibt keinen Halt. Die Hand wird zum Zeichen seiner Ehre statt seiner Liebe.' },
-        { t: 'Das müsste man weiter prüfen', folge: 'Vernünftig. Prüfe im Text, wo sonst noch «Hand» vorkommt. Das ist genau die Art Beleg, die ein Gespräch trägt.' }
+        { t: 'Zufall, das Wort liegt nahe', folge: 'Möglich. Es fällt aber auf, dass es zweimal an so wichtigen Stellen vorkommt.' },
+        { t: 'Motiv: Hand als Bindung und Verweigerung', folge: 'Das ist unsere Lesart. Antons «Hand» fordert Gehorsam, gibt aber keinen Halt. Die Hand steht für seine Ehre und nicht für seine Liebe.' },
+        { t: 'Das müsste man weiter prüfen', folge: 'Das ist vernünftig. Prüfe im Text, wo sonst noch «Hand» vorkommt, bevor du das Motiv behauptest.' }
       ] },
     { typ: 'spruch', name: 'Urteil', kopf: 'Das Urteil',
       optionen: [
-        { t: 'Meister Anton ist schuldig der Verweigerung. Die anderen werden freigesprochen.', begr: 'Er wusste, was er sagte, und hatte die Hand zur Hand. Das ist die schärfste Lesart.' },
-        { t: 'Alle drei sind teilschuldig. Keiner trägt es allein.', begr: 'Das passt zum Stück, das keinen Bösewicht hat.' },
-        { t: 'Freispruch für alle. Verurteilt wird die Sitte.', begr: 'Du urteilst über den Massstab. Das Gericht kann das nicht, ein Drama schon.' }
+        { t: 'Meister Anton ist schuldig der Verweigerung. Die anderen werden freigesprochen.', begr: 'Er wusste, was er sagte, und hätte die Hand geben können. Das ist die strengste Lesart.' },
+        { t: 'Alle drei sind teilweise schuldig, keiner trägt es allein.', begr: 'Das passt dazu, dass im Stück die meisten nicht aus Bosheit handeln.' },
+        { t: 'Freispruch für alle. Verurteilt wird die Sitte.', begr: 'Du urteilst über den Massstab. Das kann ein Gericht nicht, ein Drama schon.' }
       ] }
   ],
   befund: [
-    'Der Sekretär verlangt, dass Anton «seine Tochter nicht verstoße». Anton antwortet mit einem Nein und steckt die Hände in die Tasche. Am Ende ruft er trotzdem nach der Leiter: Erst als es zu spät ist, handelt seine Hand.',
-    'Das Motiv der Hand verbindet das Ende des ersten Aktes mit dem Schluss des Stücks. Das lässt sich als These ins Gespräch tragen, wenn die Belege stimmen.'
+    'Der Sekretär bittet Anton, «Seine Tochter nicht» zu verstossen. Anton antwortet mit Nein und steckt die Hände in die Tasche. Danach ruft er doch nach der Leiter, aber da ist es schon zu spät.',
+    'Das Motiv der Hand verbindet das Ende des ersten Aktes mit dem Schluss des Stücks. Das kann man im Gespräch als These vertreten, wenn man die Belege zeigen kann.'
   ],
-  these: 'Anton fordert eine Hand, wo er Gehorsam will, und verweigert sie, wo sie Halt gäbe. Daran sieht man, was seine Ehre ist.',
+  these: 'Anton verlangt eine Hand, wo er Gehorsam will, und verweigert sie, wo sie Halt gäbe. Daran sieht man, was seine Ehre ihm bedeutet.',
   /* Musterlösung: unsere begründete Lesart zum Vergleichen. */
   muster: {
     hinweis: 'Das ist unsere Lesart, wie wir den Fall gedacht haben. Eine begründete Lesart, keine einzige richtige Lösung. Was im Text steht, und was wir daraus deuten, trennen wir unten.',
@@ -308,6 +308,6 @@ window.TRIBUNAL = {
   schluss: {
     kopf: 'Das Urteil des Stücks',
     zitat: { s: '95', z: 'Ich verstehe die Welt nicht mehr!', wer: 'Meister Anton, letzter Satz des Stücks' },
-    text: 'Der Mann, der den ganzen Abend über Ehre und Schande geurteilt hat, bleibt am Ende ohne Urteil zurück. Das ist die Antwort des Stücks auf deine drei Verfahren.'
+    text: 'Anton hat das ganze Stück über Ehre und Schande beurteilt und bleibt am Ende ohne Urteil zurück. Das ist die Antwort des Stücks auf deine drei Verfahren.'
   }
 };

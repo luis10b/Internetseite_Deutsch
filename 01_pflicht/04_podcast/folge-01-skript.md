@@ -5,9 +5,9 @@
 **Sprecher:** Luis, Justin, Joel (alle drei, Joel erklärt am meisten) · **Länge:** ca. 7 Min.
 **Aspekte:** Autor und Biografie, Zeitgeschichte, Epoche, Entstehung, Gattung, Intertextualität, Wirkungsabsicht (Vorwort)
 
-*[KALTSTART vor dem Jingle: Justin allein, ernst und langsam, nur eine leise Wanduhr im Hintergrund]*
+*[KALTSTART vor dem Jingle: Justin allein, ruhig, leise Wanduhr im Hintergrund]*
 
-**JUSTIN:** «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Das ist der letzte Satz des Stücks. Ein Tischler steht in seiner Stube, seine Tochter ist gerade tot aus dem Brunnen geholt worden, und er begreift nicht, warum.
+**JUSTIN:** Eine junge Frau geht in den Brunnen, weil sie keinen Ausweg mehr sieht. Ist das einfach nur traurig? Hebbel sagt: Mehr als das. In seinem Vorwort wirft er anderen Stücken seiner Zeit vor, sie lieferten «Trauriges, aber nichts Tragisches» (Vorwort, **S. 26**). Was er damit meint, klären wir heute.
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre: Hobeln, eine Uhr tickt, 10 Sek. unter der Begrüssung]*
 
@@ -17,29 +17,29 @@
 
 **JOEL:** Und ich bin Joel.
 
-**LUIS:** Fünf Folgen, ein Stück von 1844. Und ein Thema, das erstaunlich nah an heute ist: das Gerede der anderen. Bei Hebbel sind das die Nachbarn. Bei uns wäre es der Gruppenchat. Das ist unser Vergleich, nicht Hebbels.
+**LUIS:** Fünf Folgen, ein Stück aus dem 19. Jahrhundert. Und ein Thema, das erstaunlich nah an heute ist: das Gerede der anderen. Bei Hebbel sind das die Nachbarn. Bei uns wäre es der Gruppenchat. Das ist unser Vergleich, nicht Hebbels.
 
 **JUSTIN:** Heute klären wir zwei Fragen: Wer war der Mann dahinter, und was ist ein «bürgerliches Trauerspiel»? Am Ende könnt ihr drei Merkmale davon aufzählen.
 
 **LUIS:** Ich gebe zu: Vor dem Lesen kannte ich Hebbel nicht. Joel, wer war das?
 
-**JOEL:** Friedrich Hebbel wurde 1813 in Wesselburen geboren, in Holstein, im Norden. Sein Vater war Maurer, die Familie war arm. Er hat kein Gymnasium besucht und sich vieles selbst beigebracht.
+**JOEL:** Friedrich Hebbel wurde 1813 in Wesselburen geboren, in Holstein, im Norden. Sein Vater war Maurer, die Familie war arm. Er ging in Wesselburen zur Schule und hat sich vieles selbst beigebracht.
 
 **JUSTIN:** Und dann schreibt er über eine Handwerkerfamilie.
 
-**JOEL:** Genau. Er kennt diese Welt von innen: wenig Geld, und alle achten darauf, was die Nachbarn sagen. Später lebt er in Hamburg, München und Kopenhagen. In Kopenhagen gibt ihm der dänische König Christian VIII. ein Reisestipendium. Damit geht er nach Paris, und dort schreibt er «Maria Magdalena» fertig. Das Stück ist dem König gewidmet: «in tiefster Ehrfurcht gewidmet» (Widmung, **S. 29**). Gestorben ist er 1863 in Wien.
+**JOEL:** Genau. Er kennt diese Welt von innen: wenig Geld, und alle achten darauf, was die Nachbarn sagen. Später lebt er in Hamburg, München und Kopenhagen. In Kopenhagen gibt ihm der dänische König Christian VIII. ein Reisestipendium. Damit geht er nach Paris, und dort schreibt er «Maria Magdalena» fertig. Das Stück ist dem König gewidmet: «in tiefster Ehrfurcht gewidmet» (Widmung, **S. 29**).
 
-**LUIS:** Zahlen zum Mitschreiben?
+**LUIS:** Und was hat seine Armut mit dem Stück zu tun?
 
-**JOEL:** Geschrieben 1843, gedruckt 1844, zum ersten Mal aufgeführt 1846 in Königsberg. Das Vorwort hat er in Paris verfasst, es ist auf den 4. März 1844 datiert.
+**JOEL:** Unsere Deutung: Wer wenig hat, hat oft nur noch seinen guten Ruf. Genau das ist Meister Antons Welt. Das Stück schreibt Hebbel 1843, ein Jahr später kommt es gedruckt heraus, mit einem langen Vorwort, das er in Paris verfasst hat.
 
 *[SOUND: kurzer, leiser Glockenschlag, Übergang]*
 
 **LUIS:** Okay. Und in welche Zeit gehört das? «Epoche» ist ja so ein Wort in Deutsch.
 
-**JOEL:** Hebbel schreibt in den 1840er-Jahren. Das ist der **Vormärz**: die Jahre vor der Revolution von 1848, als viele mit den alten Verhältnissen unzufrieden waren. Oft wird Hebbel auch schon zum **Realismus** gezählt, weil er einfache Leute und ihre Not zeigt und keine Könige und Helden. Wie ihr ihn einordnet, gleichen wir noch mit der Epochen-Theorie aus dem Unterricht ab. Wichtig ist: Hebbel schaut hin.
+**JOEL:** Hebbel schreibt kurz vor der Revolution von 1848. Das ist der **Vormärz**: die Jahre, in denen viele mit den alten Verhältnissen unzufrieden waren. Oft wird Hebbel auch schon zum **Realismus** gezählt, weil er einfache Leute und ihre Not zeigt und keine Könige und Helden. Sicher ist: Hebbel steht zwischen den Zeiten. Er kommt aus dem Idealismus, der nach grossen Ideen fragte, und hat schon den nüchternen Blick des Realismus. Darum ordnen ihn Literaturgeschichten unterschiedlich ein.
 
-**JUSTIN:** Das passt zu unserem Klassenthema, «das Bild der Frau im 19. Jahrhundert». Bei Hebbel sieht man ziemlich hart, was von einer Frau erwartet wurde. Dazu kommen wir in Folge 5.
+**JUSTIN:** Das passt zu einem Thema, das uns durch alle Folgen begleitet: das Bild der Frau im 19. Jahrhundert. Bei Hebbel sieht man ziemlich hart, was von einer Frau erwartet wurde. Dazu kommen wir in Folge 5.
 
 **LUIS:** Jetzt die Gattung. Auf dem Reclam-Heft steht: «Ein bürgerliches Trauerspiel in drei Akten». Was heisst das?
 
@@ -69,9 +69,9 @@
 
 **LUIS:** Gab es das bürgerliche Trauerspiel schon vor Hebbel?
 
-**JOEL:** Ja. Das erste war «Miss Sara Sampson» von Gotthold Ephraim Lessing, 1755. Dann kam Friedrich Schiller mit «Kabale und Liebe», 1784: Ein Adliger und ein Mädchen aus dem Bürgertum lieben sich, und der Standesunterschied zerstört alles. Hebbel macht es anders: Bei ihm kommt der Adel gar nicht vor. Das Stück spielt nur unter Bürgern. Im Vorwort kritisiert er genau diese Standes-Geschichten, das «Zusammenstoßen des dritten Standes mit dem zweiten und ersten in Liebesaffären» (Vorwort, **S. 25**).
+**JOEL:** Ja. Als erstes gilt «Miss Sara Sampson» von Gotthold Ephraim Lessing. Viel später kam Friedrich Schiller mit «Kabale und Liebe»: Ein Adliger und ein Mädchen aus dem Bürgertum lieben sich, und der Standesunterschied zerstört alles. Hebbel macht es anders: Bei ihm kommt der Adel gar nicht vor. Das Stück spielt nur unter Bürgern. Im Vorwort kritisiert er genau diese Standes-Geschichten, das «Zusammenstoßen des dritten Standes mit dem zweiten und ersten in Liebesaffären» (Vorwort, **S. 25**).
 
-**JUSTIN:** Dafür gibt es einen Fachbegriff: **Intertextualität**. Ein Text bezieht sich auf einen anderen, hier auf Lessing und Schiller. Auch im Vorwort nennt Hebbel andere Werke. Goethes «Wahlverwandtschaften» nennt er zwar nicht durchweg gut, aber die Figur Ottilie sei «ein vielleicht für alle Zeiten unerreichbares Meisterstück» (Vorwort, **S. 28**). Und es gibt Lessings «Emilia Galotti»: ein Vater, eine Tochter, die Ehre, und die Tochter stirbt. Das ist der nächste Vergleich zu Anton und Klara. Und dann gibt es noch einen dritten Text, die Bibel. Das kommt in Folge 4.
+**JUSTIN:** Dafür gibt es einen Fachbegriff: **Intertextualität**. Ein Text bezieht sich auf einen anderen, hier auf Lessing und Schiller. Auch im Vorwort nennt Hebbel andere Werke. Goethes «Wahlverwandtschaften» nennt er zwar nicht durchweg gut, aber die Figur Ottilie sei «ein vielleicht für alle Zeiten unerreichbares Meisterstück» (Vorwort, **S. 28**). Und dann ist da Lessings «Emilia Galotti»: ein Vater, eine Tochter, die Ehre, und die Tochter stirbt. Das ist der nächste Vergleich zu Anton und Klara. Und dann gibt es noch einen dritten Text, die Bibel. Das kommt in Folge 4.
 
 **LUIS:** Moment, der Titel. Wer ist Maria Magdalena?
 
@@ -85,7 +85,7 @@
 
 **JOEL:** In Folge 2 erzählen wir, was in den drei Akten passiert: wie eine Anzeige wegen Diebstahls eine Mutter tötet und ein Schwur an ihrem Sarg alles verändert. Bis dann!
 
-**JUSTIN:** «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Ab nächster Woche wisst ihr, wie ein Mensch an diesen Satz kommt.
+**JUSTIN:** Und noch einmal der Satz vom Anfang: «Trauriges, aber nichts Tragisches» (Vorwort, **S. 26**). In der nächsten Folge seht ihr, wie die Handlung dorthin führt.
 
 **ALLE:** Tschüss!
 
@@ -98,11 +98,11 @@
 - Unterschied «traurig» und «tragisch» bei Hebbel, mit dem Vorwort-Zitat.
 - Wer sind Lessing und Schiller, und was haben sie mit Hebbel zu tun?
 - Wo steht Hebbel in der Epoche (Vormärz/Realismus)?
-- Wichtige Daten: 1813, 1843, 1844, 1846, 1863.
+- Wichtige Daten (lernen, aber nicht im Podcast aufsagen): geboren 1813, gestorben 1863, geschrieben 1843, gedruckt 1844, Uraufführung 1846 in Königsberg; Lessing 1755, «Emilia Galotti» 1772, Schiller 1784.
 - «Emilia Galotti» (Lessing, 1772): Was ist bei Vater und Tochter ähnlich wie bei Anton und Klara?
 
 ## Schlüsselstelle dieser Folge
 Hebbels Vorwort: «Trauriges, aber nichts Tragisches» (Vorwort, **S. 26**). Warum wichtig? Sie erklärt, was Hebbel mit der Gattung vorhat.
 
 ## Fakten-Check (Stand 2026-12-07)
-Geprüft mit Quellen aus `QUELLEN.md`: Geburt und Tod (Datum, Ort), Vater Maurer, Stipendium Christian VIII., Paris, Niederschrift 1843, Druck 1844, Uraufführung Königsberg 13.3.1846, Vorwort Paris 4.3.1844 (steht im Vorwort-Text selbst). **Noch zu prüfen:** «Emilia Galotti» (1772, Inhalt kurz nachlesen), Jahre von «Miss Sara Sampson» (1755) und «Kabale und Liebe» (1784), dass Hebbel in Hamburg gelebt hat, und die Einordnung «zwischen Vormärz und Realismus» (mit eurer Epochen-Theorie aus dem Unterricht abgleichen).
+Geprüft mit Quellen aus `QUELLEN.md`: Geburt und Tod (Datum, Ort), Vater Maurer, Stipendium Christian VIII., Paris, Niederschrift 1843, Druck 1844, Uraufführung Königsberg 13.3.1846, Vorwort Paris 4.3.1844 (steht im Vorwort-Text selbst). Geprüft am 2026-12-07 (Quellen in `QUELLEN.md`): Lessing 1755 (erstes bürgerliches Trauerspiel), «Emilia Galotti» 1772, Schiller 1784, Hebbel studiert in Hamburg und München. **Noch zu prüfen:** «Emilia Galotti»-Inhalt kurz nachlesen und die Einordnung «Vormärz/Realismus» mit der Epochen-Theorie aus dem Unterricht abgleichen (Quellen sagen: zwischen Idealismus und Realismus bzw. Realismus mit Vormärz-Themen).

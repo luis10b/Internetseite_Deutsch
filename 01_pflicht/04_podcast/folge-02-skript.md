@@ -5,9 +5,11 @@
 **Sprecher:** Luis erzählt Akt 1, Justin Akt 2, Joel Akt 3 (die anderen fragen und lesen Textstellen) · **Länge:** ca. 8 Min.
 **Aspekte:** Inhalt in drei Akten, Aufbau, Einschnitt, Raum, Zeitgestaltung, Botenbericht
 
-*[KALTSTART vor dem Jingle: Joel allein, ruhig, dann kurze Pause]*
+*[KALTSTART vor dem Jingle: leises Hobeln, eine Uhr tickt, Joel erzählt ruhig]*
 
-**JOEL:** «Vater, Vater, es liegt jemand im Brunnen!» (III,11; **S. 94**) So beginnt das Ende des Stücks. Angefangen hat alles viel harmloser: mit einem Hochzeitskleid und einer goldenen Kette.
+**JOEL:** Stellt euch einen Sonntagmorgen vor. Eine Frau hat gerade eine schwere Krankheit überstanden. Sie zieht ihr Hochzeitskleid an, das sie sonst nie trägt, weil sie zum Abendmahl geht. Ihre Tochter staunt, wie gut es ihr steht. Und dann kommt der Sohn nach Hause, mit einer goldenen Kette um den Hals.
+
+**JUSTIN:** Man weiss ja, wie das ausgeht. Genau das macht den Anfang so schwer auszuhalten.
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
