@@ -3,6 +3,11 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 01:30 · Claude (Luis) · Podcast-Skripte alle fünf Folgen gesprochener gemacht
+- Alle fünf Skripte neu formuliert: ganze Sätze statt Doppelpunkt-Listen, keine Gedankenstriche, lesbar zum Sprechen. Länge je ca. 7 bis 10 Minuten.
+- Alle Zitate und Seitenzahlen nochmals gegen `00_buch/` geprüft (Build ohne Fehler). Korrigiert: «Mich trifft's immer» steht beim Abgang (S. 84), nicht als letzter Satz; «dass er allein schuld ist» sagt Leonhard zu Klara; die Pharisäer-Stelle sagt der Sekretär über Anton (S. 95); Klara «betet» vor dem Brunnen (S. 91); «Sekretär hat studiert» und «Leonhard hat Klara gedrängt» entfernt, weil nicht belegt.
+- Offen für Joel/Justin: `SEITEN-PRUEFEN.md` mit der gedruckten Reclam-Ausgabe abgleichen.
+
 ## 2026-12-08 00:30 · Claude (Luis) · Gerichtssaal und Buch nochmals geprüft
 - Gerichtssaal: Beweisblätter liegen jetzt nebeneinander (vorher überlappten sie und lagen teils unter der Leiste), Tisch grösser, Akte bleibt sichtbar (`css/tribunal-fix.css`). Im Browser Fall I bis III durchgeklickt.
 - Buch und Tribunal gegen das Drama nachgeprüft. Korrigiert: Szene Sekretär/Klara (S. 76: Friedrich sagt «Darüber kann kein Mann weg!», Klara wiederholt es allein), Reihenfolge am Schluss (Sekretär vor Karl), «Welch ein Gemüt!» (S. 43), Seitenangabe Pistolen (S. 85 f.).

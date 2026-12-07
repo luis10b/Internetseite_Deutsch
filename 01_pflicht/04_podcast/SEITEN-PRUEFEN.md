@@ -6,7 +6,7 @@ Luis prüft jede Seitenzahl in den Skripten mit dem **gedruckten** Heft. Die Zah
 
 **Schon erledigt:** Der Text im Repo (`00_buch/`) ist Wort für Wort mit dem E-Book verglichen. Die 89 Seitenmarker im Repo stimmen mit den E-Book-Seiten überein. Offen ist nur der Vergleich mit dem Papier.
 
-Insgesamt **94** verschiedene Zitate in den fünf Folgen.
+Insgesamt **93** verschiedene Zitate in den fünf Folgen.
 
 ## Wo beginnt welche Szene (zur Orientierung)
 
@@ -23,7 +23,7 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **26** | Vorwort |  | «Trauriges, aber nichts Tragisches» |
 | ☐ | **29** | Widmung |  | «in tiefster Ehrfurcht gewidmet» |
 | ☐ | **25** | Vorwort |  | «Es ist ein bürgerliches Trauerspiel.» |
-| ☐ | **25** | Vorwort |  | «Das bürgerliche Trauerspiel ist in Deutschland in Misskredit geraten» |
+| ☐ | **25** | Vorwort |  | «in Deutschland in Misskredit geraten» |
 | ☐ | **25** | Vorwort |  | «schroffen Geschlossenheit» |
 | ☐ | **25** | Vorwort |  | «Gebundenheit des Lebens in der Einseitigkeit» |
 | ☐ | **25** | Vorwort |  | «Zusammenstoßen des dritten Standes mit dem zweiten und ersten in Liebesaffären» |
@@ -63,7 +63,6 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **47** | I,5 | Meister Anton | «Aber über Menschen denke ich nichts, gar nichts» |
 | ☐ | **65** | II,1 | Meister Anton | «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» |
 | ☐ | **50** | I,5 | Meister Anton | «Ich trage einen Mühlstein wohl zuweilen als Halskrause, statt damit ins Wasser zu gehen» |
-| ☐ | **46** | I,4 | Leonhard | «Hat dein Vater die tausend Taler noch immer in der Apotheke stehen?» |
 | ☐ | **79** | III,2 | Leonhard | «Hand und Hals sind nahe Vettern.» |
 | ☐ | **82** | III,4 | Leonhard | «Eben weil ich ein Mann von Wort bin» |
 | ☐ | **45** | I,4 | Leonhard | «Mit drei Gläsern war’s getan.» |
@@ -93,9 +92,9 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **65** | II,1 | Meister Anton | «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» |
 | ☐ | **60** | I,7 | Meister Anton | «Wir wollen Spießruten laufen, straßauf, straßab!» |
 | ☐ | **47** | I,5 | Meister Anton | «Ich hoble mir die Bretter wohl zurecht mit meinem Eisen, aber nie die Menschen mit meinen Gedanken.» |
-| ☐ | **27** | Vorwort |  | «der Handwerker sie sich in seiner Werkstatt» |
-| ☐ | **27** | Vorwort |  | «zusammenliest» |
-| ☐ | **95** | III,11 | Sekretär | «Kopfschütteln und Achselzucken der Pharisäer um mich her» |
+| ☐ | **27** | Vorwort |  | «in seiner Werkstatt» |
+| ☐ | **9** | Vorwort |  | «zusammen» *(kommt auch auf S. 15, 19, 20, 25, 27, 31 vor)* |
+| ☐ | **95** | III,11 | Sekretär | «das Kopfschütteln und Achselzucken der Pharisäer» |
 | ☐ | **36** | I,1 | Mutter | «jene sieben Jungfrauen im Evangelium» |
 | ☐ | **91** | III,8 | Klara | «Vergib uns unsere Schuld, wie wir vergeben unsern Schuldigern!» |
 | ☐ | **65** | II,1 | Meister Anton | «raufte er sich nicht die Haare über Kain?» |
