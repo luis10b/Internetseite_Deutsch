@@ -27,6 +27,11 @@ Jede fremde Quelle hier eintragen **und** auf der Website angeben.
 | t3n: Artikel zu Dramaturgie bei Podcasts (Gemischtes Hack) | https://t3n.de/news/?p=1250523 | 2026-12-07 | Rituale, Rahmen, Zwischenfazit |
 | Digital Society Initiative UZH: Beitrag zu Podcast-Dramaturgie | https://www.dizh.uzh.ch/?p=26543 | 2026-12-07 | Authentizität, parasoziale Bindung |
 | onlinemarketing.de: Spotify-Rankings aller Zeiten (24.04.2026) | https://onlinemarketing.de/cases/spotify-20-jahre-all-time-rankings-podcasts-deutschland | 2026-12-07 | Belegt den Erfolg von Gemischtes Hack |
+| Baywatch Berlin Podcast: *Karrierekiller … TV SPECIAL, Folge 19*, YouTube | https://www.youtube.com/watch?v=pZ1O85lrDh4 | 2026-12-07 | Stilanalyse Drei-Sprecher-Format (Transkript, nur Technik) |
+| GIGA: Spotify-Charts, deutsche Podcasts | https://www.giga.de/entertainment/spotify-charts-deutsche-podcasts-feiern-weltweiten-erfolg--01KPZZGWXSRE51JEV9CR139P6R | 2026-12-07 | Belegt Baywatch Berlin in den globalen Top-20 |
+| Britannica: Friedrich Hebbel | https://www.britannica.com/biography/Friedrich-Hebbel | 2026-12-07 | Fakten Folge 1: Geburt, Tod, Paris, Druck 1844, Aufführung 1846 |
+| Wikipedia: Friedrich Hebbel | https://en.wikipedia.org/wiki/Friedrich_Hebbel | 2026-12-07 | Fakten Folge 1: Vater Maurer, Stipendium Christian VIII., Paris |
+| Reclam Lektüreschlüssel XL, Leseprobe (Keul) | https://lesejury.de/media/samples/960/9783150154960_leseprobe.pdf | 2026-12-07 | Fakten Folge 1: Niederschrift 1843, Erstdruck Sept. 1844, Uraufführung Königsberg 13.3.1846 |
 | Dargebotene Hand (Tel. 143) | https://www.143.ch | noch zu prüfen | Hinweis in Folge 2 und auf der Website: Link und Nummer vor Veröffentlichung kurz kontrollieren |
 
 ## Bilder (nur CC / OER / gemeinfrei!)

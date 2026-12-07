@@ -1,7 +1,7 @@
 # Folge 1 – Wer war Hebbel – und was ist ein bürgerliches Trauerspiel?
 
-**Sprecher:** Joel (Erklärer), Luis (Nachfrager), Justin (Textstellen) · **Länge:** ca. 7 Min.
-**Aspekte:** Autor, Epoche, Entstehung, Gattung, Intertextualität
+**Sprecher:** Luis, Justin, Joel (alle drei, Joel erklärt am meisten) · **Länge:** ca. 7 Min.
+**Aspekte:** Autor und Biografie, Zeitgeschichte, Epoche, Entstehung, Gattung, Intertextualität, Wirkungsabsicht (Vorwort)
 
 *[KALTSTART vor dem Jingle: Justin allein, ernst und langsam, nur eine leise Wanduhr im Hintergrund]*
 
@@ -13,67 +13,73 @@
 
 **JUSTIN:** Ich bin Justin.
 
-**JOEL:** Und ich bin Joel. Fünf Folgen, ein Stück von 1844: eine junge Frau, die Ehre der Familie und das Gerede der Nachbarn. Das klingt nach gestern, ist aber erstaunlich nah an heute. Das Gerede der Nachbarn von damals ist so etwas wie der Gruppenchat von heute: Jeder sieht alles, und keiner vergisst. Das ist unser Vergleich, nicht Hebbels. Heute klären wir zwei Fragen: Wer war der Mann dahinter, und was für ein Stück ist das überhaupt? Am Ende könnt ihr drei Merkmale eines bürgerlichen Trauerspiels aufzählen.
+**JOEL:** Und ich bin Joel.
 
-**LUIS:** Ich muss ehrlich sagen: Vor dem Lesen wusste ich nicht, wer Hebbel ist. Joel, wer war das?
+**LUIS:** Fünf Folgen, ein Stück von 1844. Und ein Thema, das erstaunlich nah an heute ist: das Gerede der anderen. Bei Hebbel sind das die Nachbarn. Bei uns wäre es der Gruppenchat. Das ist unser Vergleich, nicht Hebbels.
 
-**JOEL:** Friedrich Hebbel wurde 1813 in Wesselburen geboren, das liegt im Norden, in Holstein. Seine Familie war arm. Sein Vater war Maurer. Hebbel ging nicht aufs Gymnasium, sondern arbeitete als junger Mann als Schreiber bei einem Dorfbeamten. Er hat sich also alles selbst erkämpft.
+**JUSTIN:** Heute klären wir zwei Fragen: Wer war der Mann dahinter, und was ist ein «bürgerliches Trauerspiel»? Am Ende könnt ihr drei Merkmale davon aufzählen.
 
-**JUSTIN:** Und das merkt man dem Stück an, oder?
+**LUIS:** Ich gebe zu: Vor dem Lesen kannte ich Hebbel nicht. Joel, wer war das?
 
-**JOEL:** Total. Er schreibt über Leute, die wenig Geld haben und sehr genau darauf achten, was die Nachbarn denken. Das kannte er aus eigener Erfahrung. Später hat er in Hamburg, München und Kopenhagen gelebt, ein dänischer König hat ihm ein Stipendium gegeben, und damit ist er nach Paris gereist. Gestorben ist er 1863 in Wien.
+**JOEL:** Friedrich Hebbel wurde 1813 in Wesselburen geboren, in Holstein, im Norden. Sein Vater war Maurer, die Familie war arm. Er hat kein Gymnasium besucht und sich vieles selbst beigebracht.
 
-**LUIS:** Und wann hat er «Maria Magdalena» geschrieben?
+**JUSTIN:** Und dann schreibt er über eine Handwerkerfamilie.
 
-**JOEL:** 1843. Das Vorwort dazu hat er in Paris geschrieben, es ist mit dem 4. März 1844 datiert. Aufgeführt wurde das Stück zum ersten Mal 1846 in Königsberg.
+**JOEL:** Genau. Er kennt diese Welt von innen: wenig Geld, und alle achten darauf, was die Nachbarn sagen. Später lebt er in Hamburg, München und Kopenhagen. In Kopenhagen gibt ihm der dänische König Christian VIII. ein Reisestipendium. Damit geht er nach Paris, und dort schreibt er «Maria Magdalena» fertig. Gestorben ist er 1863 in Wien.
+
+**LUIS:** Zahlen zum Mitschreiben?
+
+**JOEL:** Geschrieben 1843, gedruckt 1844, zum ersten Mal aufgeführt 1846 in Königsberg. Das Vorwort hat er in Paris verfasst, es ist auf den 4. März 1844 datiert.
 
 *[SOUND: kurzer, leiser Glockenschlag, Übergang]*
 
-**LUIS:** Okay. Und in welche Zeit gehört das? Epoche, das ist ja immer so ein Wort in Deutsch.
+**LUIS:** Okay. Und in welche Zeit gehört das? «Epoche» ist ja so ein Wort in Deutsch.
 
-**JOEL:** Hebbel schreibt in den 1840er-Jahren. Das ist die Zeit zwischen dem Vormärz und dem Realismus. Vormärz heisst: die Jahre vor der Revolution von 1848, als viele Leute mit den alten Verhältnissen unzufrieden waren. Realismus heisst: Autoren wollen die Wirklichkeit zeigen, wie sie ist, ohne Schönfärberei. Hebbel ist also kein Romantiker, der von Mondschein träumt. Er schaut hin.
+**JOEL:** Hebbel schreibt in den 1840er-Jahren. Das ist die Zeit zwischen dem **Vormärz** und dem **Realismus**. Vormärz heisst: die Jahre vor der Revolution von 1848, als viele mit den alten Verhältnissen unzufrieden waren. Realismus heisst: Autoren zeigen die Wirklichkeit, wie sie ist, ohne Schönfärberei. Hebbel träumt also nicht vom Mondschein wie die Romantiker. Er schaut hin.
 
-**JUSTIN:** Passt zum Titel unserer Klassenarbeit, «das Bild der Frau im 19. Jahrhundert». Bei Hebbel sieht man ziemlich hart, was von einer Frau erwartet wurde. Dazu kommen wir in Folge 5.
+**JUSTIN:** Das passt zu unserem Klassenthema, «das Bild der Frau im 19. Jahrhundert». Bei Hebbel sieht man ziemlich hart, was von einer Frau erwartet wurde. Dazu kommen wir in Folge 5.
 
-**LUIS:** Jetzt zur Gattung. Auf dem Reclam-Heft steht «Ein bürgerliches Trauerspiel in drei Akten». Was heisst das?
+**LUIS:** Jetzt die Gattung. Auf dem Reclam-Heft steht: «Ein bürgerliches Trauerspiel in drei Akten». Was heisst das?
 
-**JOEL:** Drei Dinge. Erstens: Trauerspiel ist das deutsche Wort für Tragödie, also ein Stück, das schlimm endet. Zweitens: «bürgerlich» heisst, dass die Hauptfiguren keine Könige und Prinzen sind, sondern normale Bürger. Hier ist es eine Tischlerfamilie. Drittens: Es hat nur drei Akte, früher waren es meistens fünf. Das Stück ist dadurch sehr dicht.
+**JOEL:** Drei Dinge. Erstens: Trauerspiel ist das deutsche Wort für Tragödie, also ein Stück, das schlimm endet. Zweitens: «bürgerlich» heisst, die Hauptfiguren sind keine Könige, sondern normale Bürger. Hier ist es eine Tischlerfamilie. Drittens: Es hat nur drei Akte, früher waren es meist fünf. Das macht das Stück sehr dicht.
 
-**JUSTIN:** Hebbel sagt das übrigens selbst. In seinem Vorwort schreibt er ganz direkt: «Es ist ein bürgerliches Trauerspiel.» (Vorwort, S. 25)
+**JUSTIN:** Hebbel nennt es im Vorwort selbst so: «Es ist ein bürgerliches Trauerspiel.» (Vorwort, S. 25)
 
-**LUIS:** Und was findet er an dieser Gattung wichtig?
-
-**JUSTIN:** Er sagt, in Deutschland haben viele Leute das bürgerliche Trauerspiel schlecht gemacht, weil sie nur auf äussere Probleme gesetzt haben, zum Beispiel auf fehlendes Geld. Das findet er zu billig. Sein Wort dafür: Dabei kommt viel Trauriges heraus, aber nichts Tragisches, wörtlich: «Trauriges, aber nichts Tragisches» (Vorwort, S. 26).
-
-**LUIS:** Was ist da der Unterschied?
-
-**JUSTIN:** Denkt kurz selbst nach, bevor Joel auflöst.
-
-*[PAUSE 3 Sek.]*
-
-**JOEL:** Traurig ist etwas, das man mit Geld oder Glück hätte lösen können. Hätte er dreissig Taler gehabt, wäre alles gut gewesen. Tragisch ist es nur, wenn es keinen Ausweg gibt. Hebbel sucht das Tragische in den Menschen selbst. Er spricht von der «schroffen Geschlossenheit» (Vorwort, S. 25), mit der sich die Leute gegenüberstehen, und von der «Gebundenheit des Lebens in der Einseitigkeit» (Vorwort, S. 25).
-
-**LUIS:** Das ist ein Satz, den ich dreimal lesen musste.
-
-**JOEL:** Ging mir auch so. In meinen Worten: Die Figuren sind in ihrer Welt eingesperrt, mit ihren Regeln und ihrer Ehre, und keiner kann einen Schritt zur Seite machen. Genau das wird im Stück passieren. Meister Anton kann nicht anders, als so hart zu sein.
+**LUIS:** Und was ist ihm an dieser Gattung wichtig?
 
 *[SOUND: leises Hobeln, Übergang]*
 
+**JUSTIN:** Jetzt kommt unsere erste **Schlüsselstelle**, aus dem Vorwort. Hebbel ärgert sich über viele bürgerliche Trauerspiele. Sie hätten nur äussere Probleme gezeigt, zum Beispiel Geldnot. Er schreibt, dabei komme «Trauriges, aber nichts Tragisches» (Vorwort, S. 26) heraus.
+
+**LUIS:** Und was ist da der Unterschied? Denkt kurz selbst nach, bevor Joel auflöst.
+
+*[PAUSE 3 Sek.]*
+
+**JOEL:** Traurig ist etwas, das sich mit Geld oder Glück hätte lösen lassen. Unser Beispiel: Hätte der Vater dreissig Taler mehr gehabt, wäre alles gut. Tragisch ist es erst, wenn es keinen Ausweg gibt, weil die Menschen selbst so sind, wie sie sind. Hebbel spricht von der «schroffen Geschlossenheit» (Vorwort, S. 25), mit der sie sich gegenüberstehen, und von der «Gebundenheit des Lebens in der Einseitigkeit» (Vorwort, S. 25).
+
+**LUIS:** Den Satz musste ich dreimal lesen.
+
+**JOEL:** Mir ging es genauso. In meinen Worten: Die Figuren sind in ihrer Welt eingesperrt, mit ihren Regeln und ihrer Ehre, und keiner kann einen Schritt zur Seite machen. Meister Anton kann gar nicht anders, als so hart zu sein. Genau das passiert im Stück.
+
+**JUSTIN:** Also kurz: Hebbel will nicht, dass man weint, weil jemand arm ist. Er will zeigen, dass Menschen an ihren eigenen Regeln zerbrechen.
+
+*[SOUND: leiser Glockenschlag, Übergang]*
+
 **LUIS:** Gab es das bürgerliche Trauerspiel schon vor Hebbel?
 
-**JOEL:** Ja. Das erste war «Miss Sara Sampson» von Gotthold Ephraim Lessing, 1755. Dann kam Friedrich Schiller mit «Kabale und Liebe», 1784. Dort verlieben sich ein Adliger und ein Mädchen aus dem Bürgertum, und der Standesunterschied zerstört alles. Hebbel kennt das und macht es anders: Bei ihm kommt der Adel gar nicht vor. Das Drama spielt nur unter Bürgern.
+**JOEL:** Ja. Das erste war «Miss Sara Sampson» von Gotthold Ephraim Lessing, 1755. Dann kam Friedrich Schiller mit «Kabale und Liebe», 1784: Ein Adliger und ein Mädchen aus dem Bürgertum lieben sich, und der Standesunterschied zerstört alles. Hebbel macht es anders: Bei ihm kommt der Adel gar nicht vor. Das Stück spielt nur unter Bürgern.
 
-**JUSTIN:** Das ist auch ein Fachbegriff: **Intertextualität**. Das heisst, ein Text bezieht sich auf einen anderen. Hier auf Lessing und Schiller. Und noch auf einen dritten Text, die Bibel, aber das kommt in Folge 4.
+**JUSTIN:** Dafür gibt es einen Fachbegriff: **Intertextualität**. Ein Text bezieht sich auf einen anderen, hier auf Lessing und Schiller. Und auf einen dritten Text, die Bibel. Das kommt in Folge 4.
 
 **LUIS:** Moment, der Titel. Wer ist Maria Magdalena?
 
-**JOEL:** Eine Frau aus dem Neuen Testament. In der Tradition gilt sie als Sünderin, der Jesus vergibt. Hebbel macht daraus den Titel für eine junge Frau, die ein Fehler zum Verhängnis wird. Wir sagen später mehr dazu.
+**JOEL:** Eine Frau aus dem Neuen Testament. In der Tradition gilt sie als Sünderin, der Jesus vergibt. Hebbel macht sie zum Titel für eine junge Frau, der ein Fehler zum Verhängnis wird. Mehr dazu später.
 
 **LUIS:** Fassen wir zusammen. Was ist der Satz zum Mitnehmen?
 
-**JUSTIN:** «Maria Magdalena» ist ein bürgerliches Trauerspiel in drei Akten, geschrieben um 1843 von Friedrich Hebbel. Es zeigt Menschen aus dem Bürgertum, die in ihren Regeln so gefangen sind, dass es tragisch endet.
+**JUSTIN:** «Maria Magdalena» ist ein bürgerliches Trauerspiel in drei Akten, geschrieben 1843 von Friedrich Hebbel. Es zeigt Bürger, die in ihren Regeln so gefangen sind, dass es tragisch endet.
 
-**LUIS:** Und eine Frage an euch Zuhörer: Wie viele Akte hat das Stück, und was heisst «bürgerlich» hier? Die Auflösung gibt es am Anfang der nächsten Folge.
+**LUIS:** Und eine Frage an euch: Wie viele Akte hat das Stück, und was heisst «bürgerlich» hier? Die Auflösung gibt es am Anfang der nächsten Folge.
 
 **JOEL:** In Folge 2 erzählen wir, was in den drei Akten passiert: wie eine Anzeige wegen Diebstahls eine Mutter tötet und ein Schwur an ihrem Sarg alles verändert. Bis dann!
 
@@ -87,9 +93,13 @@
 
 ## Das musst du erklären können (Gespräch am 10.12.)
 - Was heisst «bürgerliches Trauerspiel»? Drei Merkmale nennen.
-- Was ist der Unterschied zwischen «traurig» und «tragisch» bei Hebbel? Mit Vorwort-Zitat.
+- Unterschied «traurig» und «tragisch» bei Hebbel, mit dem Vorwort-Zitat.
 - Wer sind Lessing und Schiller, und was haben sie mit Hebbel zu tun?
 - Wo steht Hebbel in der Epoche (Vormärz/Realismus)?
+- Wichtige Daten: 1813, 1843, 1844, 1846, 1863.
 
-## Fakten, die wir noch gegenprüfen müssen (Quelle in `QUELLEN.md` eintragen)
-Geburtsjahr/-ort, Beruf des Vaters, Stipendium/Paris, Todesjahr/-ort, Jahr der Uraufführung/Ort, Jahr von «Miss Sara Sampson» und «Kabale und Liebe».
+## Schlüsselstelle dieser Folge
+Hebbels Vorwort: «Trauriges, aber nichts Tragisches» (Vorwort, S. 26). Warum wichtig? Sie erklärt, was Hebbel mit der Gattung vorhat.
+
+## Fakten-Check (Stand 2026-12-07)
+Geprüft mit Quellen aus `QUELLEN.md`: Geburt und Tod (Datum, Ort), Vater Maurer, Stipendium Christian VIII., Paris, Niederschrift 1843, Druck 1844, Uraufführung Königsberg 13.3.1846, Vorwort Paris 4.3.1844 (steht im Vorwort-Text selbst). **Noch zu prüfen:** Jahre von «Miss Sara Sampson» (1755) und «Kabale und Liebe» (1784), dass Hebbel in Hamburg gelebt hat, und die Einordnung «zwischen Vormärz und Realismus» (mit eurer Epochen-Theorie aus dem Unterricht abgleichen).

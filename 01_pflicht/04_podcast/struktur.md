@@ -2,8 +2,8 @@
 
 **Sprecher (alle Folgen zu dritt):** Luis, Justin, Joel
 **Länge:** je 6–8 Minuten (ca. 900–1100 gesprochene Wörter)
-**Aufbau jeder Folge (nach der Stilanalyse, siehe `STILANALYSE.md`):** Kaltstart mit Zitat → Jingle → Begrüssung → 3 Blöcke (je ca. 2 Min.) → Satz zum Mitnehmen → Quiz-Frage → Cliffhanger-Ausblick → Outro
-**Neu pro Folge:** Folge 2 Hinweis auf Hilfsangebot, Folge 3 Abstimmung «Wer ist schuld?», Folge 5 Gerichtsverhandlung
+**Aufbau jeder Folge (nach der Stilanalyse, siehe `STILANALYSE.md`):** Kaltstart mit Zitat → Jingle → Begrüssung mit Versprechen («Am Ende könnt ihr …») → 3 Blöcke mit Alltagsbild, **Schlüsselstelle** und Zwischenfazit → Satz zum Mitnehmen → Quiz-Frage → Ausblick → Rahmen (Zitat vom Anfang) → Outro
+**Besonderheiten:** Folge 1 alle drei im Wechsel; Folge 2 erzählt jeder einen Akt (Luis Akt 1, Justin Akt 2, Joel Akt 3); Folge 2 enthält Hinweis auf Hilfsangebot; Folge 3 Abstimmung «Wer ist schuld?»; Folge 5 Gerichtsverhandlung, Rahmen zu Folge 1
 
 ## Warum drei Sprecher?
 Die Bewertung verlangt, dass die Folgen *ein Gespräch* sind und nicht drei vorgelesene Referate. Darum hat in jeder Folge einer die Rolle des **Erklärers** (hat das Thema vorbereitet), einer die Rolle des **Nachfragers** (fragt, was Zuhörer fragen würden) und einer bringt die **Textstelle** (liest das Zitat vor und ordnet es ein). Die Rollen wechseln pro Folge, damit jeder alles einmal macht.
@@ -19,7 +19,8 @@ Die Bewertung verlangt, dass die Folgen *ein Gespräch* sind und nicht drei vorg
 ## Was in jeder Folge vorkommen muss (Checkliste Bewertung)
 - [ ] mindestens 3 **Textstellen** mit Akt, Szene, Seite (die Seitenzahl wird nicht mitgesprochen, nur «im ersten Akt, zweite Szene»)
 - [ ] ein **Fachbegriff**, der in einem Satz erklärt wird
-- [ ] ein **Merksatz** am Schluss
+- [ ] eine **Schlüsselstelle** mit Akt, Szene und Erklärung, warum sie wichtig ist (Raster: «Schlüsselstellen benannt und erklärt», 0–4)
+- [ ] ein **Satz zum Mitnehmen** am Schluss
 - [ ] eine **Quiz-Frage** an die Zuhörer (Auflösung am Anfang der nächsten Folge)
 - [ ] ein Bezug zum Klassenthema **«Das Bild der Frau im 19. Jahrhundert»**
 - [ ] **Fakten** (Daten, Namen) sind in `05_quellen/QUELLEN.md` belegt

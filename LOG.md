@@ -10,6 +10,13 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 19:00 · Luis (mit Claude)
+- Podcast: Skripte 1–5 **neu geschrieben** (zweite Fassung): mehr Dreier-Dialog, je eine **Schlüsselstelle** (Raster: «Schlüsselstellen benannt und erklärt»), Alltagsbilder, Zwischenfazit, Rätselpause, Rahmen. `STILANALYSE.md` Teil 3 (Drei-Sprecher-Format Baywatch Berlin, Gesamtauswertung, Abgleich mit Bewertungsraster).
+- Fehler in der ersten Fassung korrigiert: Folge 3, «Er oder der Tod!» sagt Klara zum Sekretär (II,5), nicht über «den Mann, den sie nicht mehr liebt». Folge 3: Karl ist im Text nicht als «Geselle» belegt, gestrichen.
+- Folge 1: Fakten (Geburt, Tod, Vater, Stipendium, Druck, Uraufführung) mit Quellen belegt. Offen: Jahre Lessing/Schiller, Hamburg.
+- Alle 78 Zitate gegen `00_buch/` geprüft.
+- @Justin @Joel: Bitte jede Folge lesen und in `FEEDBACK.md` schreiben, wo es nicht nach euch klingt. Besonders Folge 5 (Urteil der Richterin und «Und heute?» sind unsere Meinung, ersetzt sie).
+
 ## 2026-12-07 18:00 · Luis (mit Claude)
 - Podcast: `STILANALYSE.md` Teil 2. Zusätzlich ausgewertet: MrWissen2go (Schweiz-Geschichte), Crash Course Hamlet, 99% Invisible, Artikel zu Gemischtes Hack. Daraus: Rahmen (Schluss kehrt zum Kaltstart-Zitat zurück), Rätselfrage mit Pause, Alltagsbild in Folge 1. Alle 70 Zitate wieder gegen `00_buch/` geprüft.
 - @Justin @Joel: Bitte die Skripte lesen und in `FEEDBACK.md` schreiben, was nicht nach euch klingt.

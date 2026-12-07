@@ -83,3 +83,49 @@ Folge 1: Alltagsbild und Versprechen am Anfang, Rätselfrage mit Pause, Schluss 
 
 ## Quellen für Teil 2
 Siehe `05_quellen/QUELLEN.md`, Abschnitt «Stilanalyse».
+
+---
+
+# Teil 3: Ein Format mit drei Sprechern und Gesamtauswertung
+
+## Ausgewertet: Baywatch Berlin, Folge 19 (Klaas Heufer-Umlauf, Thomas Schmitt, Jakob Lundt)
+Gewählt, weil es drei Hosts hat, in den globalen Spotify-Top-20 steht und die Folge etwa 152'000 Aufrufe auf YouTube hat. **Ehrlich zu den Grenzen:** Ich hatte nur das automatische, unbeschriftete Transkript (ca. 1 Std.). Wer gerade spricht, sieht man darin nicht. Das ist eine Comedy-Folge ohne Skript, also kein Lehrformat. Übertragbar sind nur **Gesprächstechniken**, nicht der Inhalt.
+
+### Was bei drei Sprechern funktioniert
+1. **Einer greift den Gedanken des anderen auf** und führt ihn weiter, statt ein eigenes Thema zu bringen («Ja, und …»). Dadurch entsteht Tempo.
+2. **Ein Thema wächst über mehrere Stimmen.** Eine Idee wird von jedem um eine Pointe oder ein Beispiel erweitert, bevor das Thema wechselt.
+3. **Kurze Bestätigungen und Einwürfe** («ja», «genau», Lachen) zwischen längeren Beiträgen.
+4. **Persönliche Anekdoten** statt Fakten allein: Jeder bringt etwas aus seinem Leben ein.
+5. **Der Podcast spricht über sich selbst**, etwa über Aufbau oder Technik, und baut so Nähe zu den Hörern auf.
+6. **Ein fester Schluss:** Hinweis auf das nächste Mal, immer gleiche Verabschiedung.
+7. **Eine Stimme bremst oder ordnet**, wenn es ausufert.
+
+### Was wir daraus gemacht haben
+- **Rollen mit klarer Aufgabe**: Erklärer, Nachfrager, Textstelle (siehe `struktur.md`). In Folge 2 erzählt jeder einen Akt. So kommen alle drei gleich oft dran.
+- **Dialog in kurzen Wechseln** statt langer Monologe. Ein Satz mit Begriff wird vom Nächsten mit Beispiel weitergeführt.
+- **Echte Reaktionen** (Staunen, Lachen) sind erlaubt und gewollt. Nicht rausschneiden.
+- **Festes Schluss-Ritual**: Satz zum Mitnehmen, Quiz, Ausblick, Zitat vom Anfang, «Tschüss».
+- **Nicht übernommen**: Länge von einer Stunde, Abschweifen, Comedy-Humor über ernste Stellen (Klaras Tod).
+
+## Gesamtauswertung: die zehn Regeln für unsere Folgen
+1. **Kaltstart**: erst die Szene oder das Zitat, dann das Jingle.
+2. **Versprechen**: Nach einem Satz wissen die Hörer, was sie am Ende können.
+3. **Alltagsbild vor Fachbegriff** (immer als unser Vergleich markiert).
+4. **Schlüsselstelle** pro Folge, mit Akt und Szene.
+5. **Kurze Wechsel** zwischen allen drei Stimmen.
+6. **Rätselfrage mit Pause**.
+7. **Zwischenfazit** nach jedem langen Block.
+8. **Ehrlich** sagen, was Deutung ist.
+9. **Rahmen**: Das Zitat vom Anfang kehrt am Ende zurück.
+10. **Ritual**: Satz zum Mitnehmen, Quiz mit Auflösung, Ausblick.
+
+## Abgleich mit dem Bewertungsraster (aus `AUFTRAG.md`)
+| Kriterium Podcast | Wo erfüllt |
+|---|---|
+| Verlangte Aspekte kompetent abgehandelt (0–5) | Inhalt und Raum/Zeit F2, Figuren F3, Motive und Sprache F4, Themen und Frauenbild F5, Autor/Epoche/Gattung/Intertextualität F1, Wirkungsabsicht F5 |
+| Fachliche Tiefe, Fachbegriffe (0–4) | Vormärz, Realismus, Trauerspiel, Intertextualität, Wendepunkt, Botenbericht, Zeitraffung, Dilemma, direkte/indirekte Charakterisierung, Figurenkonstellation, Motiv, Symbol, Vorausdeutung, Vergleich, Wirkungsabsicht |
+| Kreativität (0–3) | Kaltstart, Rahmen, Quiz-Reihe, Gerichtsverhandlung, Klang |
+| Aufnahme, Sprache (0–3) | Geräuschplan, Schnitt (siehe `schnitt/`), freies Sprechen (selbst umschreiben!) |
+| Textstellen (Pflicht, Abzug sonst) | 78 wörtlich geprüfte Zitate, jedes mit Akt, Szene, Seite im Skript |
+
+**Lücken, die wir noch füllen können:** zeitgeschichtlicher Hintergrund ist nur kurz in Folge 1 (Vormärz, 1848); wer Zeit hat, ergänzt ein bis zwei Sätze zur Lage der Handwerker. Fachbegriffe wie «geschlossene Form» und «pyramidaler Aufbau» stehen nur in der Prüfliste, weil wir sie mit der Theorie aus dem Unterricht abgleichen müssen. **Die OneNote-Theorie selbst konnte ich nicht einsehen.** Ich habe `AUFTRAG.md` als Grundlage genommen. Bitte vergleicht die Fachbegriffe mit euren Unterlagen.

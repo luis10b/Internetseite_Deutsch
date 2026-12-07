@@ -1,6 +1,6 @@
 # Pflicht 4: Podcast – 5 Folgen
 
-**Verantwortlich:** Luis (alle Folgen werden zu dritt aufgenommen: Luis, Justin, Joel) · **Status:** Skripte als Entwurf fertig (Stand: `STATUS.md`)
+**Verantwortlich:** Luis (alle Folgen werden zu dritt aufgenommen: Luis, Justin, Joel) · **Status:** Skripte in zweiter Fassung fertig (nach Stilanalyse, siehe `STILANALYSE.md`) (Stand: `STATUS.md`)
 
 ## Auftrag
 Podcast-Serie mit **5 Folgen**, auf **YouTube veröffentlichen (nicht gelistet)** und in die Seite einbinden. Inhalt: ein **Überblick** über das Werk, wiederverwendbar für die Matura.
@@ -19,8 +19,8 @@ Struktur und Rollen: `struktur.md`. Aufnahme: `AUFNAHME.md`. Geräusche: `TONPLA
 
 | Folge | Thema | Sprecher (Erklärer / Nachfrager / Textstellen) | Skript | YouTube-Link |
 |---|---|---|---|---|
-| 1 | Autor, Epoche, Gattung | Joel / Luis / Justin | `folge-01-skript.md` | |
-| 2 | Handlung (3 Akte), Raum und Zeit | Luis / Justin / Joel | `folge-02-skript.md` | |
+| 1 | Autor, Epoche, Gattung | alle drei im Wechsel (Joel erklärt am meisten) | `folge-01-skript.md` | |
+| 2 | Handlung (3 Akte), Raum und Zeit | jeder erzählt einen Akt (Luis 1, Justin 2, Joel 3) | `folge-02-skript.md` | |
 | 3 | Figuren und Figurenkonstellation | Justin / Joel / Luis | `folge-03-skript.md` | |
 | 4 | Motive, Symbole, Sprache | Joel / Luis / Justin | `folge-04-skript.md` | |
 | 5 | Themen, Frauenbild, Aktualität | Luis / Justin / Joel | `folge-05-skript.md` | |
