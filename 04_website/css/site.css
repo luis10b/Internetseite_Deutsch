@@ -95,8 +95,8 @@
    Die Seite gleitet über die stehende Papier-Bühne des Intros (margin-top: -100vh, siehe js/intro), gleiche Farbe, keine Kante.
    Titel, Inhaltsverzeichnis und Licht entstehen beim Hochgleiten aus dem Papier. */
 #site .auftakt {
-  position: relative; margin-top: -100vh; min-height: 100vh; min-height: 100svh; display: flex; align-items: stretch; overflow: hidden;
-  background: var(--papier);
+  position: relative; margin-top: -200vh; min-height: 100vh; min-height: 100svh; display: flex; align-items: stretch; overflow: hidden;
+  background: linear-gradient(180deg, rgba(244,234,214,0) 0, rgba(244,234,214,.72) 14vh, var(--papier) 34vh);   /* Oberkante weich: das Blatt schiebt sich schon ins weiss werdende Intro, keine leere Zwischenfläche */
 }
 /* Kerzenlicht: warmes Gold links oben, wächst auf, sobald das Blatt im Bild ist */
 #site .auftakt::before {
@@ -106,8 +106,7 @@
 }
 .js #site .auftakt::before { opacity: 0; transform: scale(.5); transform-origin: 16% 24%; transition: opacity 2s var(--ease) .2s, transform 2.6s var(--ease) .2s; }
 .js #site .auftakt.in::before { opacity: 1; transform: none; }
-#site .auftakt .wrap { position: relative; z-index: 1; display: grid; grid-template-rows: auto 1fr auto auto; align-content: stretch; padding-block: clamp(36px, 7vh, 80px) clamp(40px, 7vh, 84px); gap: clamp(20px, 4vh, 48px); }
-#site .auftakt .wrap > .label { padding-left: 46px; padding-top: 6px; }
+#site .auftakt .wrap { position: relative; z-index: 1; display: grid; grid-template-rows: 1fr auto; align-content: stretch; width: 100%; padding-block: clamp(120px, 24vh, 260px) clamp(34px, 7vh, 72px); gap: clamp(24px, 5vh, 56px); }
 #site .kerze { position: absolute; left: var(--rand); top: clamp(30px, 6.4vh, 74px); width: 30px; height: 75px; overflow: visible; }
 .js #site .auftakt .kerze { opacity: 0; transform: translateY(10px); transition: opacity 1s var(--ease) .15s, transform 1.2s var(--ease) .15s; }
 .js #site .auftakt.in .kerze { opacity: 1; transform: none; }
@@ -131,29 +130,24 @@
 @keyframes glimmen { 0%, 100% { opacity: .22; } 50% { opacity: .38; } }
 @media (prefers-reduced-motion: reduce) { .js #site .auftakt::before, .js #site .auftakt .kerze { opacity: 1 !important; transform: none !important; transition: none !important; } }
 
-/* Titel: zwei Zeilen, riesig, links angeschlagen; unter «Magdalena» zieht sich eine Goldlinie (Goldschnitt) */
+/* Titel: eine Zeile, Cormorant, gross und ruhig; darunter Goldlinie (Goldschnitt), Autor, Projekt, Untertitel */
+#site .auftakt-mitte { align-self: center; display: grid; gap: clamp(8px, 1.6vh, 18px); justify-items: start; }
 #site .titel {
-  align-self: end; font-family: var(--t-titel); font-weight: 700; font-size: clamp(54px, 17vw, 300px);
-  line-height: .86; letter-spacing: -.05em; margin: 0;
+  font-family: var(--t-zit); font-weight: 600; font-size: clamp(40px, 11.6vw, 232px);
+  line-height: .92; letter-spacing: -.025em; margin: 0; white-space: nowrap;
 }
-#site .titel .z:nth-child(2) { padding-left: clamp(0px, 9vw, 180px); color: var(--leder); }
-#site .titel-linie { display: block; height: 3px; width: min(46vw, 620px); margin: calc(-1 * clamp(0px, 1vh, 12px)) 0 clamp(20px, 5vh, 56px) clamp(0px, 9vw, 180px); background: linear-gradient(90deg, #e3a63f, rgba(227,166,63,0)); transform-origin: 0 50%; }
+#site .titel em { font-style: italic; font-weight: 500; color: var(--leder); }
+#site .titel-linie { display: block; height: 2px; width: min(38vw, 520px); margin: clamp(6px, 1.4vh, 16px) 0 clamp(10px, 2.2vh, 26px); background: linear-gradient(90deg, #e3a63f, rgba(227,166,63,0)); transform-origin: 0 50%; }
 .js #site .titel-linie { transform: scaleX(0); transition: transform 1.6s var(--ease) 1.1s; }
 .js #site .auftakt.in .titel-linie { transform: none; }
 @media (prefers-reduced-motion: reduce) { .js #site .titel-linie { transform: none; transition: none; } }
-#site .auftakt-fuss { display: grid; gap: 22px; }
-#site .unterzeile { font-family: var(--t-titel); font-weight: 600; font-size: clamp(22px, 2.3vw, 34px); line-height: 1.2; letter-spacing: -.02em; }
-#site .anreisser { max-width: 46ch; color: var(--ink); }
-/* Inhaltsverzeichnis: wie im Buch, Nummer links, Titel, Punkte laufen aus */
-#site .inhalt ol { display: grid; gap: 0; }
-#site .inhalt a { display: flex; align-items: baseline; gap: 12px; padding: 5px 0; text-decoration: none; font-size: 15px; line-height: 1.4; transition: transform .24s var(--ease), color .24s var(--ease); }
-#site .inhalt a::after { content: ""; flex: 1; align-self: end; height: 1px; margin-bottom: 6px; background: radial-gradient(circle, var(--grau) 0 .6px, transparent .8px) 0 0 / 5px 1px repeat-x; opacity: .5; order: 1; }
-#site .inhalt a span { font-family: var(--t-mono); font-size: 11px; min-width: 2ch; color: var(--leder); }
-#site .inhalt a:hover, #site .inhalt a:focus-visible { transform: translateX(4px); color: var(--leder); }
-@media (min-width: 1000px) {
-  #site .auftakt-fuss { grid-template-columns: 1.05fr 1fr 1.35fr; gap: 48px; align-items: start; }
-  #site .inhalt ol { grid-template-columns: 1fr 1fr; column-gap: 28px; }
-}
+#site .autor { font-family: var(--t-titel); font-weight: 600; font-size: clamp(24px, 3.1vw, 46px); line-height: 1.1; letter-spacing: -.02em; }
+#site .projekt-von { font-family: var(--t-mono); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--leder); }
+#site .unterzeile { font-family: var(--t-zit); font-style: italic; font-weight: 500; font-size: clamp(21px, 2.3vw, 34px); line-height: 1.25; margin-top: clamp(6px, 1.4vh, 16px); color: var(--ink); }
+#site .weiter { justify-self: start; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; color: var(--leder); padding: 10px 0; border-bottom: 1px solid var(--linie); transition: color .24s var(--ease), border-color .24s var(--ease); }
+#site .weiter:hover, #site .weiter:focus-visible { color: var(--ink); border-color: var(--bernstein); }
+#site .weiter span { display: inline-block; transition: transform .3s var(--ease); }
+#site .weiter:hover span { transform: translateY(3px); }
 
 /* ---------- 02 Auf einen Blick ---------- */
 #site .grid { display: grid; gap: 0; }
@@ -359,7 +353,61 @@
 /* Auftakt schmal: kein Kerzen-Symbol neben dem Etikett (die Kerze rechts übernimmt), Titel mit Luft */
 @media (max-width: 699px) {
   #site .auftakt .kerze { display: none; }
-  #site .auftakt .wrap > .label { padding-left: 0; }
-  #site .titel { font-size: clamp(48px, 15.2vw, 120px); }
-  #site .auftakt .wrap { padding-block: 40px 40px; }
+  #site .auftakt .wrap { padding-block: 120px 36px; }
+  #site .titel { font-size: 13.4vw; }
 }
+
+/* ---------- Lesezeichen-Band: trägt das Menü ----------
+   Hängt als Ledergurt mit Goldnaht und Schwalbenschwanz oben rechts ins Bild; geöffnet fällt das Menü wie eine Buchseite darunter. */
+#site .lz { position: fixed; top: 0; right: clamp(14px, 3vw, 44px); z-index: 30; width: 0; opacity: 0; pointer-events: none; transition: opacity .5s var(--ease); }
+#site .lz.da { opacity: 1; pointer-events: auto; }
+#site .lz.aus { opacity: 0; pointer-events: none; }
+#site .lz-band {
+  position: absolute; top: 0; right: 0; width: 52px; height: 84px; padding: 14px 0 22px; border: 0; cursor: pointer; display: grid; place-items: start center;
+  background: linear-gradient(90deg, #6b4126, #8a5a2b 48%, #6b4126); color: #f4ead6;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 16px), 0 100%);
+  filter: drop-shadow(0 8px 10px rgba(42,24,18,.3));
+  transition: height .45s var(--ease), background .3s var(--ease);
+}
+#site .lz-band::before { content: ""; position: absolute; top: 0; bottom: 18px; left: 6px; width: 1px; background: repeating-linear-gradient(180deg, rgba(227,166,63,.85) 0 4px, transparent 4px 8px); }
+#site .lz-band::after { content: ""; position: absolute; top: 0; bottom: 18px; right: 6px; width: 1px; background: repeating-linear-gradient(180deg, rgba(227,166,63,.85) 0 4px, transparent 4px 8px); }
+#site .lz-band:hover { background: linear-gradient(90deg, #7a4a2e, #9a6a35 48%, #7a4a2e); }
+#site .lz-band:focus-visible { outline: 2px solid var(--bernstein); outline-offset: 3px; }
+#site .lz-text { writing-mode: vertical-rl; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .26em; text-transform: uppercase; color: #f1d9a4; }
+#site .lz-x { display: none; }
+#site .lz.offen .lz-band { height: 96px; }
+#site .lz-menue {
+  position: absolute; top: 0; right: 60px; width: min(340px, calc(100vw - 96px)); max-height: 100vh; max-height: 100dvh; overflow-y: auto; overscroll-behavior: contain;
+  padding: 26px 26px 28px; background: var(--holz-dunkel); color: #f4ead6; border-radius: 0 0 4px 4px; box-shadow: 0 24px 50px -16px rgba(0,0,0,.55);
+  border-bottom: 2px solid var(--bernstein);
+  transform: translateY(-12px); opacity: 0; transition: transform .4s var(--ease), opacity .3s var(--ease);
+}
+#site .lz.offen .lz-menue { transform: none; opacity: 1; }
+#site .lz-kopf { font-family: var(--t-zit); font-style: italic; font-size: 24px; line-height: 1.1; color: #f1d9a4; padding-bottom: 14px; margin-bottom: 8px; border-bottom: 1px solid rgba(244,234,214,.16); }
+#site .lz-menue ol { list-style: none; margin: 0; padding: 0; }
+#site .lz-menue a { display: flex; align-items: baseline; gap: 14px; min-height: 44px; padding: 9px 4px; text-decoration: none; color: #f4ead6; font-family: var(--t-zit); font-size: 22px; line-height: 1.2; border-bottom: 1px solid rgba(244,234,214,.08); transition: color .24s var(--ease), padding-left .3s var(--ease); }
+#site .lz-menue a b { font-family: var(--t-mono); font-weight: 400; font-size: 11px; letter-spacing: .12em; color: rgba(227,166,63,.8); min-width: 2ch; }
+#site .lz-menue a:hover, #site .lz-menue a:focus-visible { color: var(--bernstein); padding-left: 10px; outline: none; }
+#site .lz-menue li.jetzt a { color: var(--bernstein); }
+#site .lz-menue li.jetzt a b { color: #f4ead6; }
+@media (max-width: 760px) {
+  #site .lz-band { width: 48px; height: 78px; }
+  #site .lz-menue { right: 0; width: min(360px, calc(100vw - 20px)); top: 0; padding-top: 96px; margin-right: -0px; }
+  #site .lz.offen .lz-band { z-index: 2; }
+}
+@media (prefers-reduced-motion: reduce) { #site .lz-band, #site .lz-menue { transition: none; } }
+
+/* Podcast und Blog: Platz mit klarem Platzhalter «folgt», später einfach durch Folgen- und Eintragslisten ersetzen */
+#site .pj-gruppe small { font: inherit; letter-spacing: .12em; color: var(--grau); margin-left: 10px; text-transform: none; }
+#site .pj-medien { display: grid; gap: 18px; }
+#site .pj-medium { display: grid; grid-template-columns: auto 1fr; column-gap: 18px; row-gap: 10px; align-content: start; padding: clamp(22px, 2.6vw, 34px); background: var(--karte); border: 1px solid var(--linie); border-radius: 4px; box-shadow: 0 10px 26px -18px var(--schatten); }
+#site .pj-medium .pj-nr { grid-row: span 2; font-family: var(--t-mono); font-size: 15px; font-weight: 500; color: var(--leder); line-height: 1.5; }
+#site .pj-medium h4 { font-family: var(--t-titel); font-weight: 600; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.1; letter-spacing: -.02em; }
+#site .pj-medium p { color: var(--grau); max-width: 48ch; }
+#site .pj-medium .pj-platz, #site .pj-medium .pj-stand { grid-column: 1 / -1; }
+#site .pj-platz { display: grid; gap: 8px; margin-top: 8px; }
+#site .pj-platz i { display: block; height: 38px; border: 1px dashed rgba(107,65,38,.38); border-radius: 2px; background: repeating-linear-gradient(90deg, rgba(107,65,38,.05) 0 10px, transparent 10px 20px); }
+#site .pj-platz-blog { grid-template-columns: repeat(3, 1fr); }
+#site .pj-platz-blog i { height: 84px; }
+#site .pj-folgt { background: transparent; border: 1px solid var(--bernstein); color: var(--holz); }
+@media (min-width: 900px) { #site .pj-medien { grid-template-columns: 1fr 1fr; gap: 18px; } }

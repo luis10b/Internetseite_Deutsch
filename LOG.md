@@ -10,6 +10,12 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-08 01:10 · Justin (mit Claude)
+- Auftakt: schiebt sich schon ins weiss werdende Intro (keine leere Zwischenfläche), Titel «Maria Magdalena» in einer Zeile, darunter Friedrich Hebbel, «Projekt von Justin, Luis und Joel», Untertitel; Inhaltsverzeichnis entfernt. «Intro überspringen» landet direkt auf dem Titelblatt.
+- Neues Menü als Lesezeichen-Band oben rechts (Braun/Gold, springt zu allen Abschnitten, Esc/Aussenklick schliesst, im Saal ausgeblendet). Kommentar unter dem Saal im Farbton des Saals.
+- Unsere Arbeiten: Pflichtteil, Podcast und Blog (Platzhalter «folgt», Ids `pj-podcast`/`pj-blog`), Wahlaufgaben W1–W4.
+- Offen: echtes iPhone/Safari prüfen.
+
 ## 2026-12-08 00:20 · Justin (mit Claude)
 - Redesign Runde 3, Prüfung und Feinschliff: Eckenrundung in Buch und Saal-Overlay per computed border-radius geprüft (nichts über 8 px, `.gb-rund` von Kreis auf 4 px), alle Übergänge Intro bis Fuss angesehen, Dateiversion ?v=20261207k. Prüfskripte grün.
 - Offen: echtes iPhone/Safari prüfen.

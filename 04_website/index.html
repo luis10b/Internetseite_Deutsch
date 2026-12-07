@@ -11,12 +11,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="css/intro.css?v=20261207k">
-<link rel="stylesheet" href="css/site.css?v=20261207k">
-<link rel="stylesheet" href="css/geschichte-buch.css?v=20261207k">
-<link rel="stylesheet" href="css/tribunal.css?v=20261207k">
-<link rel="stylesheet" href="css/gerichtssaal.css?v=20261207k">
-<link rel="stylesheet" href="css/uebergaenge.css?v=20261207k">
+<link rel="stylesheet" href="css/intro.css?v=20261208f">
+<link rel="stylesheet" href="css/site.css?v=20261208f">
+<link rel="stylesheet" href="css/geschichte-buch.css?v=20261208f">
+<link rel="stylesheet" href="css/tribunal.css?v=20261208f">
+<link rel="stylesheet" href="css/gerichtssaal.css?v=20261208f">
+<link rel="stylesheet" href="css/uebergaenge.css?v=20261208f">
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js" } }
 </script>
@@ -83,6 +83,27 @@
     <li><a href="#quellen"><span>Quellen</span></a></li>
   </ol>
 </nav>
+<div class="lz" id="lz">
+  <button type="button" class="lz-band" id="lz-knopf" aria-expanded="false" aria-controls="lz-menue"><span class="lz-text">Menü</span><span class="lz-x" aria-hidden="true"></span></button>
+  <nav class="lz-menue" id="lz-menue" aria-label="Zu einem Abschnitt springen" hidden>
+    <p class="lz-kopf">Maria Magdalena</p>
+    <ol>
+      <li><a href="#auftakt"><b>01</b>Auftakt</a></li>
+      <li><a href="#projekt"><b>02</b>Unsere Arbeiten</a></li>
+      <li><a href="#geschichte"><b>03</b>Du bist Klara</a></li>
+      <li><a href="#blick"><b>04</b>Auf einen Blick</a></li>
+      <li><a href="#tribunal"><b>05</b>Wer ist schuld?</a></li>
+      <li><a href="#handlung"><b>06</b>Handlung</a></li>
+      <li><a href="#figuren"><b>07</b>Figuren</a></li>
+      <li><a href="#themen"><b>08</b>Themen</a></li>
+      <li><a href="#titel"><b>09</b>Der Titel</a></li>
+      <li><a href="#epoche"><b>10</b>Epoche und Vorwort</a></li>
+      <li><a href="#hebbel"><b>11</b>Friedrich Hebbel</a></li>
+      <li><a href="#schluss"><b>12</b>Schlusswort</a></li>
+      <li><a href="#quellen"><b>13</b>Quellen</a></li>
+    </ol>
+  </nav>
+</div>
 <!-- ===== 01 AUFTAKT ===== -->
 <header id="auftakt" class="auftakt">
   <div class="wrap">
@@ -94,32 +115,14 @@
       <path class="k-wachs" d="M14 58 H46 V140 Q46 146 40 146 H20 Q14 146 14 140 Z"/>
       <path class="k-tropfen" d="M14 58 H46 V68 Q43 78 38 68 Q34 62 28 70 Q22 78 18 68 Q15 64 14 62 Z"/>
     </svg>
-<p class="label rv">Friedrich Hebbel · 1844</p>
-    <h1 class="titel">
-      <span class="z"><span>Maria</span></span>
-      <span class="z"><span>Magdalena</span></span>
-    </h1>
+<div class="auftakt-mitte">
+    <h1 class="titel"><span class="z"><span>Maria <em>Magdalena</em></span></span></h1>
     <span class="titel-linie" aria-hidden="true"></span>
-    <div class="auftakt-fuss">
-      <p class="unterzeile rv" style="--i:3">Ein bürgerliches Trauerspiel in drei Akten</p>
-      <p class="anreisser rv" style="--i:4">Eine junge Frau ist schwanger, der Verlobte hat sie verlassen, der Vater würde lieber sterben als Schande ertragen. Niemand im Stück ist ein Bösewicht, und trotzdem endet es in drei Toten.</p>
-      <nav class="inhalt rv" style="--i:5" aria-label="Inhalt dieser Seite">
-        <ol>
-          <li><a href="#projekt"><span>→</span>Unsere Arbeiten</a></li>
-          <li><a href="#geschichte"><span>→</span>Geschichte: Du bist Klara</a></li>
-          <li><a href="#blick"><span>01</span>Auf einen Blick</a></li>
-          <li><a href="#tribunal"><span>→</span>Tribunal: Wer ist schuld?</a></li>
-          <li><a href="#handlung"><span>02</span>Handlung</a></li>
-          <li><a href="#figuren"><span>03</span>Figuren</a></li>
-          <li><a href="#themen"><span>04</span>Themen</a></li>
-          <li><a href="#titel"><span>05</span>Der Titel</a></li>
-          <li><a href="#epoche"><span>06</span>Epoche und Vorwort</a></li>
-          <li><a href="#hebbel"><span>07</span>Friedrich Hebbel</a></li>
-          <li><a href="#schluss"><span>08</span>Schlusswort</a></li>
-          <li><a href="#quellen"><span>→</span>Quellen</a></li>
-        </ol>
-      </nav>
+    <p class="autor rv" style="--i:2">Friedrich Hebbel</p>
+    <p class="projekt-von rv" style="--i:3">Projekt von Justin, Luis und Joel</p>
+    <p class="unterzeile rv" style="--i:4">Ein bürgerliches Trauerspiel in drei Akten</p>
     </div>
+    <a class="weiter rv" style="--i:6" href="#projekt">Zu unseren Arbeiten <span aria-hidden="true">↓</span></a>
   </div>
 </header>
 
@@ -138,10 +141,26 @@
       <li class="pj rv" id="pj-kritik"><span class="pj-nr">P1</span><h4>Kritik</h4><p>Die zwei Hauptkategorien zur Bewertung aus dem Unterricht, mit Begründung und Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
       <li class="pj rv" id="pj-modell"><span class="pj-nr">P2</span><h4>Literarisches Kommunikationsmodell</h4><p>Wer schreibt für wen, warum, wann, wo, welche Art Literatur, wie aufgenommen.</p><span class="pj-stand">in Arbeit</span></li>
       <li class="pj rv" id="pj-interpretation"><span class="pj-nr">P3</span><h4>Interpretation</h4><p>Ein Thema nach Wahl: Thesen, Bezüge zu Zeitgeschichte und Autor, Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-podcast"><span class="pj-nr">P4</span><h4>Podcast · 5 Folgen</h4><p>Überblick über das Werk, selbst eingesprochen, auf YouTube nicht gelistet.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-blog"><span class="pj-nr">P5</span><h4>Blog · 9 Einträge</h4><p>Subjektiv, während der Lektüre, mit Bildern, Links und Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
       <li class="pj rv" id="pj-eigenes"><span class="pj-nr">P6</span><h4>Eigene Inhalte</h4><p>Was das Verständnis vertieft und über den Auftrag hinausgeht.</p><span class="pj-stand">in Arbeit</span></li>
     </ol>
+
+    <h3 class="pj-gruppe rv">Podcast und Blog <small>Pflichtteil</small></h3>
+    <div class="pj-medien">
+      <article class="pj-medium rv" id="pj-podcast" aria-labelledby="h-podcast">
+        <span class="pj-nr">P4</span>
+        <h4 id="h-podcast">Podcast</h4>
+        <p>5 Folgen: ein Überblick über das Werk, selbst eingesprochen.</p>
+        <div class="pj-platz" role="img" aria-label="Platz für die Podcast-Folgen"><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="pj-stand pj-folgt">folgt</span>
+      </article>
+      <article class="pj-medium rv" id="pj-blog" aria-labelledby="h-blog" style="--i:1">
+        <span class="pj-nr">P5</span>
+        <h4 id="h-blog">Blog</h4>
+        <p>9 Einträge: subjektiv, während der Lektüre, mit Bildern, Links und Textstellen.</p>
+        <div class="pj-platz pj-platz-blog" role="img" aria-label="Platz für die Blog-Einträge"><i></i><i></i><i></i></div>
+        <span class="pj-stand pj-folgt">folgt</span>
+      </article>
+    </div>
 
     <h3 class="pj-gruppe rv">Wahlaufgaben</h3>
     <ol class="pj-liste">
@@ -547,15 +566,15 @@
 </footer>
 </main>
 
-<script src="js/intro/laden.js?v=20261207k"></script>
-<script type="module" src="js/intro/main.js?v=20261207k"></script>
-<script src="js/geschichte-daten.js?v=20261207k"></script>
-<script src="js/geschichte-szenen.js?v=20261207k"></script>
-<script src="js/geschichte-buch.js?v=20261207k"></script>
-<script src="js/tribunal-daten.js?v=20261207k"></script>
-<script src="js/tribunal.js?v=20261207k"></script>
-<script type="module" src="js/gerichtssaal.js?v=20261207k"></script>
-<script src="js/site.js?v=20261207k" defer></script>
-<script src="js/uebergaenge.js?v=20261207k" defer></script>
+<script src="js/intro/laden.js?v=20261208f"></script>
+<script type="module" src="js/intro/main.js?v=20261208f"></script>
+<script src="js/geschichte-daten.js?v=20261208f"></script>
+<script src="js/geschichte-szenen.js?v=20261208f"></script>
+<script src="js/geschichte-buch.js?v=20261208f"></script>
+<script src="js/tribunal-daten.js?v=20261208f"></script>
+<script src="js/tribunal.js?v=20261208f"></script>
+<script type="module" src="js/gerichtssaal.js?v=20261208f"></script>
+<script src="js/site.js?v=20261208f" defer></script>
+<script src="js/uebergaenge.js?v=20261208f" defer></script>
 </body>
 </html>

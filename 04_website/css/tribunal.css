@@ -517,3 +517,9 @@
 #site .tribunal .tr-overlay.gang:not(.sichtbar) { display: block; opacity: var(--gv, 0); transition: none; pointer-events: none; }
 #site .tribunal .tr-overlay.gang:not(.sichtbar) .gs-knoepfe, #site .tribunal .tr-overlay.gang:not(.sichtbar) .tr-tisch { display: none; }
 @media (prefers-reduced-motion: reduce) { #site .tribunal.gs-an .tr-teaser-kopf { transform: none; } }
+
+/* Kommentar unten am Saal: gleiche Farbe wie die Umgebung (kein eigener Block); die Gruppe schreibt direkt auf den Saal-Grund */
+#site .tribunal .tr-kommentar { background: transparent; }
+#site .tribunal .tr-kommentar-blatt { background: transparent; color: var(--tr-papier); box-shadow: none; border-radius: 0; padding: 30px 0 8px; border-top: 1px solid rgba(227,166,63,.55); }
+#site .tribunal .tr-kommentar h3 { color: var(--tr-papier); }
+#site .tribunal .tr-kommentar p { color: rgba(245,239,228,.78); }

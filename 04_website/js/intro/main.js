@@ -384,7 +384,7 @@ async function start() {
   let pGlatt = festP ?? 0, zuletzt = performance.now(), bereit = false;
   const rohP = () => {
     if (festP !== null) return festP;
-    const lang = intro.offsetHeight - 2 * innerHeight;   // letzte 100vh: Nachlauf, in dem die Seite über die stehende Bühne hochgleitet
+    const lang = intro.offsetHeight - 2 * innerHeight;   // letzte 200vh: der Auftakt schiebt sich schon ins weiss werdende Bild und deckt die Bühne bei p = 1 ganz
     return lang > 0 ? sat(scrollY / lang) : 1;
   };
 
@@ -643,7 +643,8 @@ async function start() {
 
   elSkip.addEventListener('click', (e) => {
     e.preventDefault();
-    scrollTo(0, intro.offsetTop + intro.offsetHeight - innerHeight);
+    const auf = document.getElementById('auftakt');   // direkt auf das Titelblatt, nicht ans Ende der Bühne
+    scrollTo(0, auf ? Math.round(auf.getBoundingClientRect().top + scrollY) : intro.offsetTop + intro.offsetHeight - innerHeight);
   });
   // Prüfstand: rendert n Bilder am Stück und wartet auf die Grafikkarte. Ergebnis = Millisekunden je Bild,
   // unabhängig davon, ob das Fenster sichtbar ist (requestAnimationFrame wird in versteckten Fenstern gedrosselt).
