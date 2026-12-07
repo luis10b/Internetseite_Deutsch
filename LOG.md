@@ -10,6 +10,10 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-08 00:20 · Justin (mit Claude)
+- Redesign Runde 3, Prüfung und Feinschliff: Eckenrundung in Buch und Saal-Overlay per computed border-radius geprüft (nichts über 8 px, `.gb-rund` von Kreis auf 4 px), alle Übergänge Intro bis Fuss angesehen, Dateiversion ?v=20261207k. Prüfskripte grün.
+- Offen: echtes iPhone/Safari prüfen.
+
 ## 2026-12-07 23:59 · Justin (mit Claude)
 - Redesign Runde 3: Saal als scrollgesteuerter Gang (Tür, Mittelgang, Bogen über die Bank, Richterstuhl), rastet am Ende ein, «Saal verlassen» scrollt sauber weiter; Auftakt als Titelblatt, das Intro blendet in Papier (kein Weiss), Seite gleitet über die Bühne; Farben in Braun und Gold (kein Rot), kleine Radien, flache Abschnitte mit langen Verläufen als Übergänge.
 - Offen: echtes iPhone/Safari prüfen.

@@ -116,7 +116,7 @@
 #geschichte .gb-fuss { flex: none; display: flex; align-items: center; justify-content: center; position: relative; min-height: 48px; margin-top: 4px; }
 #geschichte .gb-folio { font: 500 12px/1 var(--g-m); letter-spacing: .12em; color: var(--g-leise); opacity: .8; }
 #geschichte .gb-rund {
-  position: absolute; left: 0; top: 50%; translate: 0 -50%; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+  position: absolute; left: 0; top: 50%; translate: 0 -50%; width: 44px; height: 44px; border-radius: 4px; display: grid; place-items: center; cursor: pointer;
   font: 400 26px/1 var(--g-t); padding: 0 0 3px; color: var(--g-tinte); background: rgba(29, 20, 16, .06); border: 1.5px solid rgba(29, 20, 16, .22); transition: background-color .3s ease, opacity .3s ease;
 }
 #geschichte .gb-rund:hover:not(:disabled) { background: rgba(29, 20, 16, .14); }
