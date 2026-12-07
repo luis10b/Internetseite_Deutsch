@@ -11,12 +11,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="css/intro.css">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/geschichte-buch.css">
-<link rel="stylesheet" href="css/tribunal.css">
-<link rel="stylesheet" href="css/gerichtssaal.css">
-<link rel="stylesheet" href="css/uebergaenge.css">
+<link rel="stylesheet" href="css/intro.css?v=20261207c">
+<link rel="stylesheet" href="css/site.css?v=20261207c">
+<link rel="stylesheet" href="css/geschichte-buch.css?v=20261207c">
+<link rel="stylesheet" href="css/tribunal.css?v=20261207c">
+<link rel="stylesheet" href="css/gerichtssaal.css?v=20261207c">
+<link rel="stylesheet" href="css/uebergaenge.css?v=20261207c">
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js" } }
 </script>
@@ -66,12 +66,13 @@
 <!-- ============ DIE EIGENTLICHE SEITE ============ -->
 <main id="site">
 <nav class="faden" id="faden" aria-label="Abschnitte">
+  <i class="flamme" aria-hidden="true"></i>
   <ol>
     <li><a href="#auftakt"><span>Auftakt</span></a></li>
     <li><a href="#projekt"><span>Projekt</span></a></li>
     <li><a href="#geschichte"><span>Geschichte</span></a></li>
-    <li><a href="#tribunal"><span>Tribunal</span></a></li>
     <li><a href="#blick"><span>Auf einen Blick</span></a></li>
+    <li><a href="#tribunal"><span>Tribunal</span></a></li>
     <li><a href="#handlung"><span>Handlung</span></a></li>
     <li><a href="#figuren"><span>Figuren</span></a></li>
     <li><a href="#themen"><span>Themen</span></a></li>
@@ -105,8 +106,8 @@
         <ol>
           <li><a href="#projekt"><span>→</span>Unsere Arbeiten</a></li>
           <li><a href="#geschichte"><span>→</span>Geschichte: Du bist Klara</a></li>
-          <li><a href="#tribunal"><span>→</span>Tribunal: Wer ist schuld?</a></li>
           <li><a href="#blick"><span>01</span>Auf einen Blick</a></li>
+          <li><a href="#tribunal"><span>→</span>Tribunal: Wer ist schuld?</a></li>
           <li><a href="#handlung"><span>02</span>Handlung</a></li>
           <li><a href="#figuren"><span>03</span>Figuren</a></li>
           <li><a href="#themen"><span>04</span>Themen</a></li>
@@ -178,6 +179,28 @@
   </div>
 </section>
 
+<div class="ue ue-aus-buch" aria-hidden="true"></div>
+
+<!-- ===== 02 AUF EINEN BLICK ===== -->
+<section id="blick" class="sek blick" aria-labelledby="h-blick">
+  <div class="wrap grid">
+    <div class="kopf">
+      <p class="nr rv">01</p>
+      <h2 id="h-blick" class="h2 rv" style="--i:1">Auf einen <em>Blick</em></h2>
+    </div>
+    <dl class="fakten" data-stagger>
+      <div class="rv"><dt>Autor</dt><dd>Friedrich Hebbel</dd></div>
+      <div class="rv"><dt>Gattung</dt><dd>Bürgerliches Trauerspiel</dd></div>
+      <div class="rv"><dt>Entstehung</dt><dd>1843 in Kopenhagen und Paris</dd></div>
+      <div class="rv"><dt>Erstdruck</dt><dd>1844</dd></div>
+      <div class="rv"><dt>Uraufführung</dt><dd>13. März 1846 in Königsberg</dd></div>
+      <div class="rv"><dt>Ort der Handlung</dt><dd>«eine mittlere Stadt»</dd></div>
+      <div class="rv"><dt>Umfang</dt><dd>Drei Akte</dd></div>
+      <div class="rv"><dt>Epoche</dt><dd>Zwischen Vormärz/Biedermeier und Frührealismus</dd></div>
+    </dl>
+  </div>
+</section>
+
 <div class="ue ue-saal" aria-hidden="true"></div>
 
 <!-- ===== W2 TRIBUNAL: drei Verhandlungen zum Mitentscheiden ===== -->
@@ -211,26 +234,6 @@
 </section>
 
 <div class="ue ue-blick" aria-hidden="true"></div>
-
-<!-- ===== 02 AUF EINEN BLICK ===== -->
-<section id="blick" class="sek blick" aria-labelledby="h-blick">
-  <div class="wrap grid">
-    <div class="kopf">
-      <p class="nr rv">01</p>
-      <h2 id="h-blick" class="h2 rv" style="--i:1">Auf einen <em>Blick</em></h2>
-    </div>
-    <dl class="fakten" data-stagger>
-      <div class="rv"><dt>Autor</dt><dd>Friedrich Hebbel</dd></div>
-      <div class="rv"><dt>Gattung</dt><dd>Bürgerliches Trauerspiel</dd></div>
-      <div class="rv"><dt>Entstehung</dt><dd>1843 in Kopenhagen und Paris</dd></div>
-      <div class="rv"><dt>Erstdruck</dt><dd>1844</dd></div>
-      <div class="rv"><dt>Uraufführung</dt><dd>13. März 1846 in Königsberg</dd></div>
-      <div class="rv"><dt>Ort der Handlung</dt><dd>«eine mittlere Stadt»</dd></div>
-      <div class="rv"><dt>Umfang</dt><dd>Drei Akte</dd></div>
-      <div class="rv"><dt>Epoche</dt><dd>Zwischen Vormärz/Biedermeier und Frührealismus</dd></div>
-    </dl>
-  </div>
-</section>
 
 <!-- ===== 03 HANDLUNG ===== -->
 <section id="handlung" class="sek handlung" aria-labelledby="h-handlung">
@@ -494,6 +497,8 @@
   </div>
 </section>
 
+<div class="ue ue-schluss-vor" aria-hidden="true"></div>
+
 <!-- ===== 09 SCHLUSSWORT ===== -->
 <section id="schluss" class="schluss" aria-labelledby="h-schluss">
   <div class="wrap">
@@ -508,6 +513,8 @@
     </div>
   </div>
 </section>
+
+<div class="ue ue-schluss-nach" aria-hidden="true"></div>
 
 <!-- ===== QUELLEN ===== -->
 <section id="quellen" class="sek quellen" aria-labelledby="h-quellen">
@@ -535,15 +542,15 @@
 </footer>
 </main>
 
-<script src="js/intro/laden.js"></script>
-<script type="module" src="js/intro/main.js"></script>
-<script src="js/geschichte-daten.js"></script>
-<script src="js/geschichte-szenen.js"></script>
-<script src="js/geschichte-buch.js"></script>
-<script src="js/tribunal-daten.js"></script>
-<script src="js/tribunal.js"></script>
-<script type="module" src="js/gerichtssaal.js"></script>
-<script src="js/site.js" defer></script>
-<script src="js/uebergaenge.js" defer></script>
+<script src="js/intro/laden.js?v=20261207c"></script>
+<script type="module" src="js/intro/main.js?v=20261207c"></script>
+<script src="js/geschichte-daten.js?v=20261207c"></script>
+<script src="js/geschichte-szenen.js?v=20261207c"></script>
+<script src="js/geschichte-buch.js?v=20261207c"></script>
+<script src="js/tribunal-daten.js?v=20261207c"></script>
+<script src="js/tribunal.js?v=20261207c"></script>
+<script type="module" src="js/gerichtssaal.js?v=20261207c"></script>
+<script src="js/site.js?v=20261207c" defer></script>
+<script src="js/uebergaenge.js?v=20261207c" defer></script>
 </body>
 </html>

@@ -24,8 +24,8 @@ function start() {
   const modus = q.get('saal');                 // ?saal=an / aus: Prüfschalter wie ?p= im Intro
   const festP = q.has('saalp') ? parseFloat(q.get('saalp')) : null;
   const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Kein Canvas auf Handys im Hochformat und auf schwachen Geräten: dort bleibt der ruhige Verlaufsstreifen.
-  const schwach = innerWidth < 700 || (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
+  // Kein Canvas nur auf schwachen Geräten (wenig Speicher/Kerne): dort bleibt der ruhige Verlaufsstreifen. Handys im Hochformat bekommen den 3D-Saal ebenfalls.
+  const schwach = (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
   if (modus === 'aus' || (schwach && modus !== 'an') || ruhig || !webglDa()) return;
   const saalBox = sek.querySelector('.tr-saal');
   if (!saalBox) return;

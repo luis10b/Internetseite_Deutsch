@@ -425,7 +425,7 @@ async function start() {
     if (Math.abs(weiss - weissA) > 0.002 || (weiss !== weissA && (weiss === 0 || weiss === 1))) {
       weissA = weiss; elWeiss.style.opacity = weiss.toFixed(3);
       // Ganz weiss: auch der Untergrund wird Papier, sonst blitzt am Übergang eine dunkle Haarlinie durch.
-      const papier = weiss >= 0.999 ? '#ffffff' : '';
+      const papier = weiss >= 0.999 ? '#f4ead6' : '';
       if (intro.style.background !== papier) { intro.style.background = papier; buehne.style.background = papier; }
     }
 

@@ -22,7 +22,10 @@ body { margin: 0; background: var(--papier); color: var(--tinte); }
   position: absolute; inset: 0; pointer-events: none; opacity: 0;
 }
 .intro-black { background: #050403; }
-.intro-white { background: var(--papier); z-index: 6; }
+/* Ende des Intros: kein Weiss, sondern warmes Licht auf Papier; der Lichtschein sitzt links unten, wo die Seite oben links weiterglimmt (Auftakt) */
+.intro-white { z-index: 6; background:
+  radial-gradient(ellipse 62% 52% at 8% 100%, rgba(240,160,78,.30), rgba(240,160,78,0) 72%),
+  radial-gradient(ellipse 80% 70% at 50% 46%, #fbf3e2 0%, var(--papier) 64%, var(--papier) 100%); }
 
 .intro-texts {
   position: absolute; left: 0; right: 0; bottom: 13vh; z-index: 3;

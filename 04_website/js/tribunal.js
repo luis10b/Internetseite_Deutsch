@@ -542,13 +542,13 @@
   var lastY = scrollY, sprung = 0, nutzerT = 0;
   // Nur ein vom Nutzer ausgelöstes Scrollen zählt (Rad, Touch, Taste, Scrollbalken); die Scroll-Wiederherstellung nach dem Neuladen nicht.
   ['wheel', 'touchstart', 'touchmove', 'touchend', 'keydown', 'pointerdown'].forEach(function (n) { addEventListener(n, function () { nutzerT = Date.now(); }, { passive: true, capture: true }); });
-  function schwelle(ratio, runter) { return ratio >= 0.55 && runter && scharf && Z === 'zu' && !document.hidden; }
+  function schwelle(ratio, runter) { return ratio >= 0.4 && runter && scharf && Z === 'zu' && !document.hidden; }
   if (teaser && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (es) {
       var e = es[es.length - 1], y = scrollY, jetzt = Date.now(), runter = (y > lastY && jetzt - nutzerT < 3000) || jetzt < sprung; lastY = y;
       if (e.intersectionRatio === 0 && !e.isIntersecting) { if (!scharf && Z === 'zu') { scharf = true; zeigeKnopf(); } return; }
       if (schwelle(e.intersectionRatio, runter)) oeffnen();
-    }, { threshold: [0, 0.55, 0.6, 1] }).observe(teaser);
+    }, { threshold: [0, 0.2, 0.4, 0.55, 1] }).observe(teaser);
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href="#tribunal"]'); if (!a) return;
@@ -557,7 +557,7 @@
     setTimeout(function () {   // liegt der Block schon im Bild, kommt kein Beobachter-Ereignis: einmal nachsehen
       if (Z !== 'zu' || !scharf || !teaser) return;
       var r = teaser.getBoundingClientRect(), sicht = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
-      if (sicht / r.height >= 0.55) oeffnen();
+      if (sicht / r.height >= 0.4) oeffnen();
     }, 900);
   }, true);
 

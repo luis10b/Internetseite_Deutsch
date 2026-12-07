@@ -1,62 +1,58 @@
-/* Übergänge zwischen den Abschnitten (Agent B, Redesign 7.12.2026): Regal, Staub im Lichtschacht, das Schmelzen in den Saal, Kerzenschein.
-   Nur transform/opacity/stroke-dashoffset, Easing eines, kein filter, kein dauerhaftes will-change. Inhalt baut js/uebergaenge.js.
-   Randfarben sind an die Nachbarn gebunden: #geschichte beginnt bei #1d120d (+ Lampenglanz oben Mitte), #tribunal bei #2e1b13, #tribunal endet bei #1a110c. */
+/* Übergänge zwischen den Abschnitten (Runde 2, 7.12.2026): nie Farbe → Farbe.
+   Jedes Band ist ein langer, weich gestufter Verlauf (Start = Farbe des Vorgängers, Ende = Farbe des Nachfolgers)
+   und endet in einer runden Kuppel (::after) in der Farbe des Nachfolgers. Reines CSS, keine Animation, kein Scroll-Handler.
+   Das frühere CSS-Saalbild (Brücke) ist entfernt: der Saal ist nur noch der 3D-Saal (js/gerichtssaal.js). */
 #site {
-  --ue-papier: #f4ead6; --ue-papier-hell: #f7efdf; --ue-papier-dunkel: #e4d4b4; --ue-tinte: #1d1410;
-  --ue-leder: #7a2f22; --ue-holz: #6b4126; --ue-holz-dunkel: #2a1812; --ue-bernstein: #f0a04e; --ue-messing: #a8803c;
-  --ue-buch-ende: #1d120d;      /* = Anfang von #geschichte */
-  --ue-saal-anfang: #2e1b13;    /* = Anfang von #tribunal / #tr-teaser */
-  --ue-saal-ende: #1a110c;      /* = Ende von #tribunal */
-  --ue-blick-ende: #f4ead6;     /* = Hintergrund von #blick (papier-hell) */
-  --ue-ease: cubic-bezier(.22, .61, .36, 1);
+  --ue-papier: #f4ead6; --ue-papier-hell: #f7efdf;
+  --ue-buch: #1d120d;        /* Ende von #geschichte */
+  --ue-saal: #2e1b13;        /* Anfang von #tribunal */
+  --ue-saal-ende: #1a110c;   /* Ende von #tribunal */
+  --ue-holz: #2a1812;        /* Anfang von #schluss */
+  --ue-holz-ende: #3a1c15;   /* Ende von #schluss */
 }
-#site .ue { display: block; position: relative; margin: 0; padding: 0; border: 0; pointer-events: none; }
+#site .ue { display: block; position: relative; margin: 0; padding: 0; border: 0; pointer-events: none; overflow: hidden; --nach: var(--ue-papier); }
+/* Kuppel: rundet die Kante zum Nachfolger, weich überlappend */
+#site .ue::after {
+  content: ""; position: absolute; left: -8%; right: -8%; bottom: -1px; height: clamp(40px, 7vw, 96px);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: var(--nach);
+}
 
-/* ───────── 1. Auftakt: ruhiger Papier-Verlauf ───────── */
-#site .ue-auftakt { height: clamp(120px, 14vw, 180px); background: linear-gradient(180deg, var(--ue-papier) 0%, var(--ue-papier-dunkel) 100%) }
+/* Auftakt → Projekt: Papier hellt sich auf */
+#site .ue-auftakt { --nach: var(--ue-papier-hell); height: clamp(110px, 14vw, 170px);
+  background: linear-gradient(180deg, var(--ue-papier) 0%, #f5ecd9 45%, var(--ue-papier-hell) 100%); }
 
-/* ───────── 2. Buch: Papier → dunkles Leder, ohne Kante zu #geschichte ───────── */
-#site .ue-buch {
-  height: 260px;
+/* Projekt → Buch: Papier verläuft in warmes Leder und Dunkel, Lampenglanz wie am Kopf der Geschichte */
+#site .ue-buch { --nach: var(--ue-buch); height: clamp(260px, 30vw, 360px);
   background:
-    radial-gradient(ellipse 46% 220px at 50% 100%, rgba(226, 140, 88, .30), rgba(226, 140, 88, 0) 72%), /* derselbe Lampenglanz wie am Kopf von #geschichte */
-    linear-gradient(180deg, #f7efdf 0%, #c9ab86 24%, #7a4a35 52%, #3b2118 78%, var(--ue-buch-ende) 100%);
-}
+    radial-gradient(ellipse 46% 70% at 50% 100%, rgba(226, 140, 88, .30), rgba(226, 140, 88, 0) 72%),
+    linear-gradient(180deg, #f7efdf 0%, #e9d9bd 14%, #c9ab86 30%, #a47958 44%, #7a4a35 58%, #4d2c1f 76%, #2d1912 90%, var(--ue-buch) 100%); }
 
-/* ───────── 3. Saal: das Schmelzen (hohe Brücke, sticky Bühne, festes Saalbild) ───────── */
-#site .ue-saal {
-  --ende: 58%;
-  min-height: 110vh; min-height: 110svh;
-  background: linear-gradient(180deg, #2e1b13 0%, var(--ue-saal-anfang) 100%);
-  view-timeline: --ue-saal block;
-}
-#site .ue-saal .buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
-#site .ue-saal .saal-bild, #site .ue-saal .saal-licht { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-#site .ue-saal .saal-bild { opacity: 0; transform-origin: 50% 100%; transition: opacity 900ms var(--ue-ease), transform 900ms var(--ue-ease); }
-#site .ue-saal .saal-licht { opacity: 0; transform: scale(.78); transform-origin: 50% 52%; transition: opacity 900ms var(--ue-ease) 150ms, transform 1100ms var(--ue-ease) 150ms; }
-#site .ue-saal.in .saal-bild { opacity: 1; transform: scale(1.08); }
-#site .ue-saal.in .saal-licht { opacity: 1; transform: scale(1.04); }
-@media (max-width: 699px) { #site .ue-saal { min-height: 100vh; min-height: 100svh; --ende: 50%; } }
+/* Buch → Auf einen Blick: aus dem Dunkel ans Licht, Kerzenschein in der Mitte */
+#site .ue-aus-buch { --nach: var(--ue-papier); height: clamp(240px, 28vw, 340px);
+  background:
+    radial-gradient(ellipse 42% 60% at 50% 70%, rgba(240, 160, 78, .30), rgba(240, 160, 78, 0) 72%),
+    linear-gradient(180deg, var(--ue-buch) 0%, #3b2118 22%, #7a4a35 42%, #b79a77 62%, #e3d2b3 82%, var(--ue-papier) 100%); }
 
-@supports (animation-timeline: view()) {
-  #site .ue-saal .saal-bild, #site .ue-saal .saal-licht { transition: none; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --ue-saal; }
-  #site .ue-saal .saal-bild { animation-name: ue-saal-bild; animation-range: cover 8% cover var(--ende); }
-  #site .ue-saal .saal-licht { animation-name: ue-saal-licht; animation-range: cover 14% cover calc(var(--ende) + 4%); }
-  #site .ue-saal.in .saal-bild, #site .ue-saal.in .saal-licht { transition: none; }
-}
-@keyframes ue-saal-bild { from { opacity: 0; transform: scale(1); } to { opacity: 1; transform: scale(1.08); } }
-@keyframes ue-saal-licht { from { opacity: 0; transform: scale(.78); } to { opacity: 1; transform: scale(1.04); } }
+/* Auf einen Blick → Saal: Papier dämmert in Holz und Kerzenlicht */
+#site .ue-saal { --nach: var(--ue-saal); height: clamp(280px, 34vw, 400px);
+  background: linear-gradient(180deg, var(--ue-papier) 0%, #e3d2b3 14%, #c4a47e 30%, #96694a 46%, #6b4126 60%, #4a2d1e 76%, #36211a 90%, var(--ue-saal) 100%); }
 
-/* ───────── 4. Blick: Saal-Holz → Papier, Kerzenschein ───────── */
-#site .ue-blick {
-  height: 200px; overflow: hidden;
+/* Saal → Handlung: Holz verläuft in Papier, Kerzenschein */
+#site .ue-blick { --nach: var(--ue-papier); height: clamp(220px, 26vw, 320px);
   background:
     radial-gradient(ellipse 40% 58% at 50% 58%, rgba(240, 160, 78, .34), rgba(240, 160, 78, 0) 70%),
-    linear-gradient(180deg, var(--ue-saal-ende) 0%, #4a2d1e 38%, #b79a77 72%, var(--ue-blick-ende) 100%);
-}
+    linear-gradient(180deg, var(--ue-saal-ende) 0%, #3a2418 22%, #6b4a33 42%, #b79a77 66%, #e3d2b3 84%, var(--ue-papier) 100%); }
 
-/* ───────── Bewegung reduzieren: Endzustand sofort ───────── */
-@media (prefers-reduced-motion: reduce) {
-  #site .ue-saal .saal-bild, #site .ue-saal.in .saal-bild { opacity: 1; transform: scale(1.04); transition: none; animation: none; }
-  #site .ue-saal .saal-licht, #site .ue-saal.in .saal-licht { opacity: 1; transform: none; transition: none; animation: none; }
+/* Hebbel → Schlusswort: Papier wird Holz */
+#site .ue-schluss-vor { --nach: var(--ue-holz); height: clamp(220px, 26vw, 300px);
+  background: linear-gradient(180deg, var(--ue-papier-hell) 0%, #e3d2b3 16%, #b79a77 34%, #7a4a35 54%, #4d2c1f 74%, #35201a 90%, var(--ue-holz) 100%); }
+
+/* Schlusswort → Quellen: Holz wird Papier */
+#site .ue-schluss-nach { --nach: var(--ue-papier-hell); height: clamp(200px, 24vw, 280px);
+  background: linear-gradient(180deg, var(--ue-holz-ende) 0%, #55352a 20%, #8c6a52 42%, #c4a984 62%, #e9dcc3 82%, var(--ue-papier-hell) 100%); }
+
+/* Abschnitte nach einem Band überlappen nicht (das Band übernimmt die Rundung) */
+#site .sek:not(.geschichte):not(.tribunal).blick, #site .sek:not(.geschichte):not(.tribunal).handlung, #site .sek:not(.geschichte):not(.tribunal).quellen, #site .schluss {
+  margin-top: 0; box-shadow: none; border-radius: 0; padding-top: var(--luft);
 }
+#site .schluss { padding-top: clamp(96px, 14vw, 200px); }

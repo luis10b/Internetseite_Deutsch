@@ -11,6 +11,11 @@ Neueste Einträge **oben**. Format:
 ---
 
 ## 2026-12-07 23:30 · Justin (mit Claude)
+- Redesign Runde 2: Gerichtssaal öffnet jetzt auch im schmalen Fenster/Handy als 3D-Saal (vorher nur ab 700 px, sonst altes Hintergrundbild); CSS-Saalbild-Brücke entfernt, Auslöser schon ab 40 % des Teasers; Dateien in index.html mit Versionsnummer (?v=), damit Browser nie alte Stile laden.
+- Auftakt nach dem Intro: warmes Licht statt Weiss, Titel entsteht aus dem Kerzenlicht. Lesebändchen ersetzt durch Kerze (brennt beim Scrollen ab, Haltepunkte = Abschnitte). Alle Übergänge als lange, runde Verläufe. «Auf einen Blick» steht jetzt zwischen Geschichte und Saal.
+- Offen: echtes iPhone/Safari prüfen.
+
+## 2026-12-07 23:30 · Justin (mit Claude)
 - **Webseite im Redesign** (04_website): warmes Papier, Leder und Bernstein statt Weiss/Gelb, Bricolage/Instrument Sans, runde «Seiten»-Sektionen, Lesebändchen rechts, neuer Auftakt mit Kerze, vier fliessende Übergänge (Papier → Buch, Buch → Saal mit Saalbild, Saal → Papier). Inhalte, Buch und Saal unverändert. Plan und Stand: `04_website/REDESIGN-PLAN.md`.
 - Rückweg: Git-Tag `vor-redesign` (Stand vor dem Redesign). Prüfskripte beider Seiten grün.
 
