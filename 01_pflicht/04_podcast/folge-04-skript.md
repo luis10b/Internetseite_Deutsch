@@ -3,6 +3,10 @@
 **Sprecher:** Joel (Erklärer), Luis (Nachfrager), Justin (Textstellen) · **Länge:** ca. 8 Min.
 **Aspekte:** Motive, Symbole, Vorausdeutung, Intertextualität (Bibel), sprachliche Mittel
 
+*[KALTSTART vor dem Jingle: Joel allein, ruhig]*
+
+**JOEL:** Die Mutter kommt am Sonntag vom Friedhof, wo sie Blumen in ein frisch gegrabenes Grab geworfen hat. Sie erzählt es so: «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; S. 56) Kurz danach ist sie selbst tot. Zufall? In diesem Stück gibt es keine Zufälle, und darum geht es heute.
+
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
 **LUIS:** Willkommen zu Folge 4. Die Auflösung der Quizfrage von letzter Woche: Zwei schlechte Möglichkeiten nennt man ein Dilemma. Und Klaras Jugendfreund ist der Sekretär, nicht Leonhard. Leonhard ist der, der sie später fallen lässt.
@@ -59,11 +63,11 @@
 
 **JOEL:** Ja. Karl singt Seemannslieder, zum Beispiel: «Dort bläht ein Schiff die Segel, Frisch saust hinein der Wind!» (III,8; S. 89) Das ist ein Kontrast zur Enge im Haus. Das Lied steht für das, was er will: Freiheit.
 
-**JUSTIN:** Merksatz?
+**JUSTIN:** Der Satz zum Mitnehmen?
 
 **JOEL:** Der Brunnen ist das Symbol für Klaras Tod, das Kleid für Hochzeit und Tod zugleich. Dazu kommt die Ehre als Motiv, das alle Figuren steuert. Hebbel schreibt in Prosa, und jede Figur spricht anders.
 
-**LUIS:** Quizfrage: Wie nennt man es, wenn ein Text früh auf das Ende hindeutet, und welche zwei Beispiele haben wir dafür genannt? Auflösung in Folge 5. Bis bald!
+**LUIS:** Quizfrage: Wie nennt man es, wenn ein Text früh auf das Ende hindeutet, und welche zwei Beispiele haben wir dafür genannt? Auflösung in Folge 5. Und dort gibt es einen Prozess: Wer ist schuld an Klaras Tod? Bis bald!
 
 *[SOUND: Outro-Jingle]*
 

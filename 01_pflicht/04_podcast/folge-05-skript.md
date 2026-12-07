@@ -3,6 +3,10 @@
 **Sprecher:** Luis (Erklärer), Justin (Nachfrager), Joel (Textstellen) · **Länge:** ca. 8 Min.
 **Aspekte:** Themen, Aussage, Wirkungsabsicht, Interpretationsansätze, Bild der Frau im 19. Jahrhundert, Aktualität
 
+*[KALTSTART vor dem Jingle: Justin allein, ernst]*
+
+**JUSTIN:** «Mich trifft’s immer!» (III,4; S. 84) Das sagt Klara am Abend ihres Todes zu Leonhard. Wer trägt die Schuld, wenn eine junge Frau keinen Ausweg mehr sieht? Das klären wir heute, sogar vor Gericht.
+
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
 **JOEL:** Willkommen zur letzten Folge! Die Auflösung der Quizfrage: Wenn ein Text früh auf das Ende hindeutet, nennt man das Vorausdeutung. Beispiele waren der Traum vom Sarg und die Blumen im Grab.
@@ -24,6 +28,16 @@
 **JUSTIN:** Welcher stimmt?
 
 **LUIS:** Alle drei haben Argumente. Beim Gespräch sollte man sagen können, wofür man sich entscheidet und warum. Ich finde den ersten Ansatz am stärksten, weil das Stück zeigt, wie sehr alle auf andere schauen: Anton sieht die Nachbarn, Leonhard den Bürgermeister, Klara den Vater.
+
+*[SOUND: Holzhammer, ein Schlag, wie beim Gericht]*
+
+**JOEL:** Und jetzt, wie versprochen: der Prozess. Wer ist schuld an Klaras Tod? Ich übernehme die Anklage gegen Leonhard. Er hat Klara bedrängt und fallen gelassen. Und als sie vor ihm bettelte, sagte er: «Hand und Hals sind nahe Vettern.» (III,2; S. 79) Mehr Kälte geht kaum.
+
+**LUIS:** Ich klage den Vater an. Er hat ihr den Schwur abgenommen. Und am Ende zählt für ihn, was die Leute gesehen haben: «Sie hat mir nichts erspart – man hat’s gesehen!» (III,11; S. 95)
+
+**JUSTIN:** Ich bin die Richterin. Mein Urteil, und das ist meine Deutung: Keiner hat Klara in den Brunnen gestossen. Aber Leonhard hat eine Tür zugemacht, der Vater die zweite, und der Sekretär hat sie mit seiner Pistole auch nicht geöffnet. Alle drei folgen ihren Regeln, nicht ihr. Das nennt Hebbel wohl tragisch.
+
+**JOEL:** Das ist eure Deutung. Bei uns steht am Ende jeder für sich, und im Gespräch kann man das auch anders sehen.
 
 *[SOUND: Glocke, Übergang]*
 
@@ -51,7 +65,7 @@
 
 **JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ganz erledigt ist das Thema aber nicht. Im Gespräch würde ich das vorsichtig sagen und mit einem Beispiel belegen.
 
-**JOEL:** Merksatz?
+**JOEL:** Der Satz zum Mitnehmen?
 
 **LUIS:** Hebbel zeigt in «Maria Magdalena», wie eine enge Moral Menschen zerstört, und Klara zeigt es am deutlichsten: Sie hat als Frau fast keine Wahl, ausser dem Tod.
 

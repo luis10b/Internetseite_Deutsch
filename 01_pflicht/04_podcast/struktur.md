@@ -2,7 +2,8 @@
 
 **Sprecher (alle Folgen zu dritt):** Luis, Justin, Joel
 **Länge:** je 6–8 Minuten (ca. 900–1100 gesprochene Wörter)
-**Aufbau jeder Folge:** Jingle → Begrüssung + «Heute geht es um …» → 3 Blöcke (je ca. 2 Min.) → Merksatz → Quiz-Frage → Ausblick → Outro
+**Aufbau jeder Folge (nach der Stilanalyse, siehe `STILANALYSE.md`):** Kaltstart mit Zitat → Jingle → Begrüssung → 3 Blöcke (je ca. 2 Min.) → Satz zum Mitnehmen → Quiz-Frage → Cliffhanger-Ausblick → Outro
+**Neu pro Folge:** Folge 2 Hinweis auf Hilfsangebot, Folge 3 Abstimmung «Wer ist schuld?», Folge 5 Gerichtsverhandlung
 
 ## Warum drei Sprecher?
 Die Bewertung verlangt, dass die Folgen *ein Gespräch* sind und nicht drei vorgelesene Referate. Darum hat in jeder Folge einer die Rolle des **Erklärers** (hat das Thema vorbereitet), einer die Rolle des **Nachfragers** (fragt, was Zuhörer fragen würden) und einer bringt die **Textstelle** (liest das Zitat vor und ordnet es ein). Die Rollen wechseln pro Folge, damit jeder alles einmal macht.

@@ -10,6 +10,7 @@
 | Glockenschlag / ferne Glocke | Übergänge, Folge 1, 2, 3, 4, 5 | Kirche, Sonntag, Tod | echt oder Platzhalter |
 | Brunnenplätschern | Folge 2 (vor Raum/Zeit), Folge 4 (Brunnen), Folge 5 | der Brunnen als Symbol | echt oder Platzhalter |
 | Stoff / Schranktür | Folge 4 (Kleid) | das Hochzeits-/Leichenkleid | nur echt (Platzhalter klingt schlecht) |
+| Holzhammer, ein Schlag (Gericht) | Folge 5 | die Verhandlung | echt oder einfach «wooden gavel» suchen |
 | Hobeln, Holz | Folgen 1, 3, 4 | Anton, Tischler | echt |
 
 ## Ehrlich zum Klang

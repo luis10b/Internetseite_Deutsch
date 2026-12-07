@@ -3,11 +3,15 @@
 **Sprecher:** Luis (Erklärer), Justin (Nachfrager), Joel (Textstellen) · **Länge:** ca. 8 Min.
 **Aspekte:** Inhalt in drei Akten, Aufbau, Zeitgestaltung, Raum, Wendepunkt
 
+*[KALTSTART vor dem Jingle: Joel allein, ruhig, dann kurze Pause]*
+
+**JOEL:** «Vater, Vater, es liegt jemand im Brunnen!» (III,11; S. 94) So endet das Stück. Angefangen hat alles viel harmloser: mit einem Hochzeitskleid und einer goldenen Kette.
+
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
 **JUSTIN:** Willkommen zurück bei «Maria Magdalena». Zuerst die Auflösung von letzter Woche: Das Stück hat drei Akte, und «bürgerlich» heisst, dass die Figuren normale Bürger sind und keine Adligen.
 
-**JOEL:** Heute erzählen wir die Geschichte. Luis hat das vorbereitet.
+**JOEL:** Heute erzählen wir die Geschichte. Luis hat das vorbereitet. Eine kurze Vorwarnung: Das Stück handelt vom Suizid einer jungen Frau. Wir sprechen sachlich darüber. Wenn dich das Thema selbst beschäftigt: In der Schweiz ist die Dargebotene Hand unter der Nummer 143 rund um die Uhr erreichbar.
 
 **LUIS:** Ich versuche, es so zu erzählen, dass man es sich merken kann. Vorweg die Familie: Meister Anton ist Tischler, seine Frau, die Mutter, ist gerade von einer schweren Krankheit genesen. Dann gibt es die Tochter Klara und den Sohn Karl. Und Leonhard, Klaras Freund, der Kassierer werden will.
 
@@ -55,11 +59,11 @@
 
 **LUIS:** Ja. Karl sagt in Akt 3 spöttisch: «Um halb zehn Uhr muss man müde sein!» (III,7; S. 87) So streng ist alles geregelt.
 
-**JOEL:** Merksatz?
+**JOEL:** Und der Satz zum Mitnehmen?
 
 **LUIS:** Der Tod der Mutter ist der Wendepunkt. Ab da geht alles bergab, bis Klara sich im Brunnen das Leben nimmt. Das Stück spielt fast nur im Haus, in einer Woche, und das macht es so eng.
 
-**JUSTIN:** Frage an euch Zuhörer: Wer hat die Juwelen wirklich genommen, und warum ist das so bitter? Die Auflösung kommt in Folge 3. Bis dann!
+**JUSTIN:** Frage an euch Zuhörer: Wer hat die Juwelen wirklich genommen, und warum ist das so bitter? Die Auflösung kommt in Folge 3. Dort lernen wir die Figuren kennen, und wir streiten darüber, wer hier eigentlich schuld ist. Bis dann!
 
 *[SOUND: Outro-Jingle]*
 

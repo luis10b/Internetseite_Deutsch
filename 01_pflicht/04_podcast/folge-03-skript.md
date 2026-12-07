@@ -3,11 +3,15 @@
 **Sprecher:** Justin (Erklärer), Joel (Nachfrager), Luis (Textstellen) · **Länge:** ca. 8 Min.
 **Aspekte:** Figuren, Figurenkonstellation, Charakterisierung
 
+*[KALTSTART vor dem Jingle: Luis allein]*
+
+**LUIS:** «Er oder der Tod!» (II,5; S. 74) Das sagt Klara über den Mann, den sie heiraten soll. Eine Wahl zwischen einem Menschen, den sie nicht mehr liebt, und dem Tod. Wie kommt man an so einen Punkt? Das fragen wir heute bei den Menschen um sie herum.
+
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
 **JOEL:** Hallo zusammen, das ist Folge 3 von «Maria Magdalena». Die Auflösung der Quizfrage: Die Juwelen hat die Frau des Kaufmanns Wolfram versteckt, weil sie psychisch krank ist. Karl war unschuldig, und die Mutter ist umsonst gestorben.
 
-**LUIS:** Heute geht es um die Menschen im Stück. Justin hat das vorbereitet.
+**LUIS:** Justin hat dazu alle Figuren vorbereitet.
 
 **JUSTIN:** Ich fange mit der Hauptfigur an. Das ist nicht der Vater, sondern die Tochter.
 
@@ -59,11 +63,17 @@
 
 **LUIS:** Das stimmt, in der ersten Szene von Akt 3.
 
-**JOEL:** Merksatz?
+**LUIS:** Eine Frage noch, bevor wir schliessen: Wer hat Klara auf dem Gewissen? Ich sage: der Vater.
+
+**JOEL:** Ich sage: Leonhard. Er hat sie bedrängt, fallen lassen und danach noch eine gute Partie gemacht.
+
+**JUSTIN:** Und ich sage: So einfach ist es nicht. Genau darum streiten wir das in Folge 5 vor Gericht aus.
+
+**JOEL:** Der Satz zum Mitnehmen?
 
 **JUSTIN:** Klara steht in der Mitte und zerbricht zwischen dem Vater, der Ehre verlangt, und Leonhard, der sie fallen lässt. Fast alle Figuren sind nicht einfach gut oder böse, sondern in ihren Regeln gefangen.
 
-**LUIS:** Quizfrage: Welches Wort steht für zwei schlechte Möglichkeiten, und wer von den beiden, Leonhard oder der Sekretär, ist Klaras Jugendfreund? Die Auflösung kommt in Folge 4. Bis bald!
+**LUIS:** Quizfrage: Welches Wort steht für zwei schlechte Möglichkeiten, und wer von den beiden, Leonhard oder der Sekretär, ist Klaras Jugendfreund? Die Auflösung kommt in Folge 4. Dort geht es um einen Brunnen, der mehr ist als ein Brunnen. Bis bald!
 
 *[SOUND: Outro-Jingle]*
 

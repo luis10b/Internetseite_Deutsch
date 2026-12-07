@@ -10,6 +10,10 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 17:00 · Luis (mit Claude)
+- Podcast: `STILANALYSE.md` neu. Ausgewertet: Sommers «Maria Magdalena to go» und Studyflix «Textanalyse», dazu Podcast-Ratgeber. Skripte 1–5 danach überarbeitet: **Kaltstart mit Zitat**, Cliffhanger-Ausblick, Folge 3 «Wer ist schuld?», Folge 5 Gerichtsverhandlung, Folge 2 Hinweis auf Hilfsangebot (143). Alle 65 Zitate neu gegen `00_buch/` geprüft.
+- Offene Fragen: @Justin @Joel Folge 5: Verteilung der Rollen (Anklage/Verteidigung) passt das für euch? Die Nummer 143 und den Link der Dargebotenen Hand vor dem Upload kontrollieren.
+
 ## 2026-12-07 · Luis (mit Claude)
 - Podcast: Struktur (`01_pflicht/04_podcast/struktur.md`) und **alle 5 Skripte als Entwurf** (`folge-01-skript.md` bis `folge-05-skript.md`) für Luis, Justin und Joel. Alle 58 Zitate sind automatisch **wörtlich** gegen `00_buch/` geprüft und mit Akt, Szene, Seite versehen.
 - Dazu: `AUFNAHME.md` (Anleitung), `TONPLAN.md` (Geräusche und Quellen), `schnitt/` (Werkzeuge für den Schnitt, getestet mit Testspuren).

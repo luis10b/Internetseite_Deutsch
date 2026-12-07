@@ -3,15 +3,19 @@
 **Sprecher:** Joel (Erklärer), Luis (Nachfrager), Justin (Textstellen) · **Länge:** ca. 7 Min.
 **Aspekte:** Autor, Epoche, Entstehung, Gattung, Intertextualität
 
+*[KALTSTART vor dem Jingle: Justin allein, ernst und langsam, nur eine leise Wanduhr im Hintergrund]*
+
+**JUSTIN:** «Ich verstehe die Welt nicht mehr!» (III,11; S. 95) Das ist der letzte Satz des Stücks. Ein Tischler steht in seiner Stube, seine Tochter ist gerade tot aus dem Brunnen geholt worden, und er begreift nicht, warum.
+
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre: Hobeln, eine Uhr tickt, 10 Sek. unter der Begrüssung]*
 
-**LUIS:** Hallo und willkommen bei unserem Podcast zu «Maria Magdalena». Ich bin Luis.
+**LUIS:** Willkommen bei «Maria Magdalena», dem Podcast zu Hebbels Drama. Ich bin Luis.
 
 **JUSTIN:** Ich bin Justin.
 
-**JOEL:** Und ich bin Joel. In fünf Folgen schauen wir uns das Drama von Friedrich Hebbel an. Heute geht es um den Mann dahinter und um die Frage: Was für eine Art Stück ist das überhaupt?
+**JOEL:** Und ich bin Joel. Fünf Folgen, ein Stück von 1844: eine junge Frau, die Ehre der Familie und das Gerede der Nachbarn. Das klingt nach gestern, ist aber erstaunlich nah an heute. Und heute klären wir zwei Fragen: Wer war der Mann dahinter, und was für ein Stück ist das überhaupt?
 
-**LUIS:** Genau. Ich muss ehrlich sagen: Vor dem Lesen wusste ich nicht, wer Hebbel ist. Joel, wer war das?
+**LUIS:** Ich muss ehrlich sagen: Vor dem Lesen wusste ich nicht, wer Hebbel ist. Joel, wer war das?
 
 **JOEL:** Friedrich Hebbel wurde 1813 in Wesselburen geboren, das liegt im Norden, in Holstein. Seine Familie war arm. Sein Vater war Maurer. Hebbel ging nicht aufs Gymnasium, sondern arbeitete als junger Mann als Schreiber bei einem Dorfbeamten. Er hat sich also alles selbst erkämpft.
 
@@ -61,13 +65,13 @@
 
 **JOEL:** Eine Frau aus dem Neuen Testament. In der Tradition gilt sie als Sünderin, der Jesus vergibt. Hebbel macht daraus den Titel für eine junge Frau, die ein Fehler zum Verhängnis wird. Wir sagen später mehr dazu.
 
-**LUIS:** Fassen wir zusammen. Merksatz?
+**LUIS:** Fassen wir zusammen. Was ist der Satz zum Mitnehmen?
 
 **JUSTIN:** «Maria Magdalena» ist ein bürgerliches Trauerspiel in drei Akten, geschrieben um 1843 von Friedrich Hebbel. Es zeigt Menschen aus dem Bürgertum, die in ihren Regeln so gefangen sind, dass es tragisch endet.
 
 **LUIS:** Und eine Frage an euch Zuhörer: Wie viele Akte hat das Stück, und was heisst «bürgerlich» hier? Die Auflösung gibt es am Anfang der nächsten Folge.
 
-**JOEL:** In Folge 2 erzählen wir, was in den drei Akten passiert. Bis dann!
+**JOEL:** In Folge 2 erzählen wir, was in den drei Akten passiert: wie eine Anzeige wegen Diebstahls eine Mutter tötet und ein Schwur an ihrem Sarg alles verändert. Bis dann!
 
 **ALLE:** Tschüss!
 
