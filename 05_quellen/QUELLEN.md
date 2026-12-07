@@ -32,6 +32,10 @@ Jede fremde Quelle hier eintragen **und** auf der Website angeben.
 | Britannica: Friedrich Hebbel | https://www.britannica.com/biography/Friedrich-Hebbel | 2026-12-07 | Fakten Folge 1: Geburt, Tod, Paris, Druck 1844, Aufführung 1846 |
 | Wikipedia: Friedrich Hebbel | https://en.wikipedia.org/wiki/Friedrich_Hebbel | 2026-12-07 | Fakten Folge 1: Vater Maurer, Stipendium Christian VIII., Paris |
 | Reclam Lektüreschlüssel XL, Leseprobe (Keul) | https://lesejury.de/media/samples/960/9783150154960_leseprobe.pdf | 2026-12-07 | Fakten Folge 1: Niederschrift 1843, Erstdruck Sept. 1844, Uraufführung Königsberg 13.3.1846 |
+| Reclam: Hebbel, Maria Magdalena, E-Book (Seitenzählung der Buchausgabe UB 3173) | Reclam, ISBN 978-3-15-003173-5 | 2026-12-07 | Seitenzahlen der Zitate, Abgleich mit `00_buch/` |
+| Piper TTS, Stimme «Thorsten» (nur Werkzeug zur Längenmessung) | https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models | 2026-12-07 | Probe-Sprechzeit, keine Ausgabe im Podcast |
+| Frauenstimmrecht Schweiz 1971 (Bundesebene) | noch zu belegen (z. B. Bundeskanzlei, Historisches Lexikon der Schweiz) | noch zu prüfen | Folge 5 «Und heute?» |
+| Maria Magdalena und die Pharisäer (Titel-Deutung) | noch zu belegen | noch zu prüfen | Folge 4 |
 | Dargebotene Hand (Tel. 143) | https://www.143.ch | noch zu prüfen | Hinweis in Folge 2 und auf der Website: Link und Nummer vor Veröffentlichung kurz kontrollieren |
 
 ## Bilder (nur CC / OER / gemeinfrei!)

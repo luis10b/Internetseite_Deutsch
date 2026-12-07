@@ -12,6 +12,7 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Pflicht | 4 Podcast Folge 3 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 4 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 5 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
+| Pflicht | 4 Podcast: Seitenzahlen mit gedrucktem Reclam-Heft vergleichen (`01_pflicht/04_podcast/SEITEN-PRUEFEN.md`) | Luis | offen |
 | Pflicht | 5 Blog Einträge 1–9 | | offen (0/9) |
 | Pflicht | 6 Eigene Inhalte | | offen |
 | Wahl | W1 interaktive Geschichte «Du bist Klara» (Buch, 4 Enden) | Justin | Entwurf (Kommentar fehlt) |

@@ -10,6 +10,16 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-07 22:00 · Luis (mit Claude)
+- Ganzes Buch inkl. Vorwort, Widmung, Personen und Editorischer Notiz gelesen und alle fünf Skripte Behauptung für Behauptung gegen das Buch geprüft. Gefundene Fehler korrigiert, u. a.: Leonhard ist in Akt 1 schon Kassierer; sein Absagebrief kommt noch in Akt 1; Akt 2 und 3 spielen am selben Tag; Reihenfolge Klara/Sekretär in II,5; «Wendepunkt» und «Zeitraffung» durch «erregendes Moment» und «Zeitsprung» ersetzt; Epochen-Satz in Folge 1 korrigiert; Seitenzahl bei «mit Notwendigkeit» (Vorwort S. 26, nicht S. 21).
+- **Alle Seitenzahlen sind jetzt fett markiert** und stehen in `01_pflicht/04_podcast/SEITEN-PRUEFEN.md` (95 Zitate zum Abhaken). Sie stammen aus dem Reclam-E-Book mit der Seitenzählung der gedruckten Ausgabe (UB 3173). @Luis: bitte mit dem Papier-Heft vergleichen.
+- Skripte mit kostenloser Computerstimme (Piper, «Thorsten») gesprochen, nur zur Längenmessung: 6.2 bis 7.0 Min reine Sprechzeit je Folge. Keine Audiodateien im Repo.
+- Zwei KI-Lehrer haben die Skripte nach dem Raster bewertet (Schätzung Podcast-Teil 10.5 und 11.5 von 15): `feedback-ki-lehrer-a.md` und `-b.md`. Neu eingebaut: Deutung des letzten Satzes, Titel «Maria Magdalena» (Pharisäer, noch zu belegen), «Emilia Galotti», Verteidigung im Prozess, Beispiel Frauenstimmrecht 1971.
+- Noch offen aus dem Feedback: Referat-Blöcke kürzen, Nachfrager lebendiger machen, Aktualität mit eigenem Beispiel, Sprache (Fachbegriffe), Mauerschau und Dramenform. @Joel @Justin: lest die Feedback-Dateien.
+- OneNote-Seiten 1 und 2 nennen noch die 20-%-KI-Grenze. Die Lockerung ist laut CLAUDE.md abgesprochen, bitte schriftlich bestätigen lassen. @Luis
+
+---
+
 ## 2026-12-07 20:30 · Justin (mit Claude)
 - Website nach `04_website/` hochgeladen (Intro, Übersicht «Unsere Arbeiten», Geschichte als Buch, Tribunal im 3D-Saal). Ansehen: im Ordner `04_website` `python3 -m http.server 8761`, dann `http://localhost:8761/`.
 - **W1 «Du bist Klara»:** interaktive Geschichte als Buch, 4 Enden, Zitate geprüft (`tools/geschichte-pruefen.mjs`).
