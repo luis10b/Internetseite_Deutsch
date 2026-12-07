@@ -102,7 +102,7 @@
 #site .auftakt::before {
   content: ""; position: absolute; left: -12%; top: -24%; width: 92%; height: 96%; border-radius: 50%; pointer-events: none;
   background: radial-gradient(closest-side, rgba(227,166,63,.34), rgba(227,166,63,.11) 55%, rgba(227,166,63,0));
-  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 38%); mask-image: linear-gradient(180deg, transparent 0, #000 38%);   /* oben ausgeblendet: keine Kante zur Intro-Bühne */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 25%, rgba(0,0,0,.12) 38%, rgba(0,0,0,.5) 55%, #000 80%); mask-image: linear-gradient(180deg, transparent 0, transparent 25%, rgba(0,0,0,.12) 38%, rgba(0,0,0,.5) 55%, #000 80%);   /* bis zur Oberkante des Titelblatts (25 % der Box liegen darüber) ganz ausgeblendet: sonst steht dort eine Kante */
 }
 .js #site .auftakt::before { opacity: 0; transform: scale(.5); transform-origin: 16% 24%; transition: opacity 2s var(--ease) .2s, transform 2.6s var(--ease) .2s; }
 .js #site .auftakt.in::before { opacity: 1; transform: none; }
@@ -382,8 +382,9 @@
 #site .lz.offen .lz-auf { opacity: 0; } #site .lz.offen .lz-zu { opacity: 1; }
 #site .lz-menue {
   position: absolute; top: -2px; right: 52px; width: min(350px, calc(100vw - 100px)); max-height: calc(100vh - 12px); max-height: calc(100dvh - 12px); overflow-y: auto; overscroll-behavior: contain;
-  padding: 30px 26px 24px; background: var(--papier-hell); color: var(--ink); border-radius: 0 0 2px 2px; border-bottom: 1px solid rgba(107,65,38,.3);
-  box-shadow: 0 26px 46px -22px rgba(42,24,18,.5);
+  padding: 30px 26px 24px; background: var(--papier-hell); color: var(--ink); border-radius: 0 0 2px 2px; border: 1.5px solid #4a2d1e; border-top: 0;
+  outline: 1px dashed rgba(74,45,30,.55); outline-offset: -8px;   /* Steppkante wie am Buchdeckel */
+  box-shadow: 0 22px 38px -16px rgba(42,24,18,.6), 0 3px 8px rgba(42,24,18,.22);
   clip-path: inset(0 0 100% 0); opacity: 0; transition: clip-path .4s var(--ease), opacity .25s var(--ease);
 }
 #site .lz.offen .lz-menue { clip-path: inset(0 0 0 0); opacity: 1; transition: clip-path .6s var(--ease) .38s, opacity .2s var(--ease) .38s; }

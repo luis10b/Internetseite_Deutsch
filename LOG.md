@@ -10,6 +10,11 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-08 03:00 · Justin (mit Claude)
+- Naht Intro → Auftakt: die Linie war die Oberkante des Kerzenlicht-Glühens im Titelblatt (Maske stand an der Blattkante noch bei 66 %); Maske blendet jetzt bis zur Blattkante ganz aus, Kante weg.
+- Lesezeichen-Menü: dunkelbrauner Rand, gestrichelte Steppkante innen, kräftigerer Schatten; auf hellem und dunklem Grund geprüft, kein Gelb.
+- Offen: echtes iPhone/Safari prüfen.
+
 ## 2026-12-08 02:00 · Justin (mit Claude)
 - Übergang Intro → Auftakt wieder wie vorher (Überlappung 100vh, Papier-Fläche, Überspringen ans Bühnenende). Titel «Maria» / «Magdalena» auf zwei Zeilen, deutlich grösser.
 - Menü neu: Lesezeichen aus Stoffband mit Nähten in Braun, fährt beim Öffnen von oben herunter (leichtes Nachschwingen), danach klappt ein Papierblatt mit den Abschnitten auf; ohne Gelb. Esc, Fokus, Tab-Verlassen, reduced-motion.
