@@ -19,6 +19,8 @@
 <link rel="stylesheet" href="css/uebergaenge.css?v=20261208j">
 <link rel="stylesheet" href="css/figuren-netz.css?v=20261208u">
 <link rel="stylesheet" href="css/figuren-portraet.css?v=20261208u">
+<link rel="stylesheet" href="css/kommentar.css?v=20261208k">
+<link rel="stylesheet" href="css/tagebuch.css?v=20261208t">
 <link rel="stylesheet" href="css/profile.css?v=20261208uf3">
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js" } }
@@ -159,12 +161,14 @@
       </article>
     </div>
 
-    <h3 class="pj-gruppe rv">Wahlaufgaben</h3>
+    <h3 class="pj-gruppe rv">Wahlaufgaben <small>Nummern wie im Auftrag, jede mit Kommentar</small></h3>
     <ol class="pj-liste">
-      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">W1</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Interaktive Geschichte: An jedem Wendepunkt entscheidest du, dazu die Originalstelle. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">W2</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Gerichtsverhandlung: Anklage und Verteidigung mit Textstellen, am Ende stimmst du ab. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-tagebuch"><span class="pj-nr">W3</span><h4>Klaras Tagebuch</h4><p>Einträge zu den wichtigsten Ereignissen, aus ihrer Sicht. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-ende"><span class="pj-nr">W4</span><h4>Ein anderes Ende</h4><p>Der Schluss neu geschrieben, neben dem Original. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
+      <li class="pj rv" id="pj-portraet"><span class="pj-nr">Nr. 2</span><h4><a href="#figuren">Porträt aus mehreren Sichten</a></h4><p>Acht Figuren im Beziehungsnetz, jede mit Porträt, Sicht der anderen und Textstellen. <a href="#km-portraet">Zum Kommentar</a></p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-profile"><span class="pj-nr">Nr. 3</span><h4><a href="#profile">Tinder-Profile</a></h4><p>Sieben Figuren als Profile auf dem Handy: wischen, urteilen, nachlesen. <a href="#km-profile">Zum Kommentar</a></p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-tagebuch"><span class="pj-nr">Nr. 4</span><h4><a href="#tagebuch">Klaras Tagebuch</a></h4><p>Sieben Einträge zu den wichtigsten Ereignissen, aus ihrer Sicht, mit Belegstellen. <a href="#km-tagebuch">Zum Kommentar</a></p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">Nr. 9</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Interaktive Geschichte mit acht Entscheidungen und vier Enden, dazu die Originalstelle. <a href="#km-geschichte">Zum Kommentar</a></p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-ende"><span class="pj-nr">Nr. 9</span><h4>Ein anderes Ende</h4><p>Der Schluss neu geschrieben, neben dem Original.</p><span class="pj-stand pj-folgt">folgt</span></li>
+      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">Nr. 10</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Gerichtsverhandlung mit drei Fällen: Anklage und Verteidigung mit Textstellen, am Ende urteilst du. <a href="#km-tribunal">Zum Kommentar</a></p><span class="pj-stand">fertig</span></li>
     </ol>
   </div>
 </section>
@@ -195,6 +199,30 @@
     <p id="gb-live" class="gb-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></p>
   </div>
 </section>
+
+<section class="km-sek" id="km-geschichte-sek">
+<aside class="km" id="km-geschichte" aria-labelledby="km-geschichte-h">
+  <p class="km-kopf">Kommentar · Wahlaufgabe Nr. 9 (Werk umschreiben, weitererzählen)</p>
+  <h3 id="km-geschichte-h">Du bist Klara</h3>
+  <p class="km-meta">Eine interaktive Geschichte mit acht Entscheidungen und vier Enden.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Zu den produktiven Arbeiten zählt, wichtige Stellen umzuschreiben oder das Werk anders weiterzuführen. Wir haben dafür ein Buch gebaut, in dem man Klaras Tag entscheidet. Auf der linken Seite steht die Originalstelle aus dem Stück, rechts der Erzähltext und die Wahl. Die Form passt, weil man bei einem Drama über Zwang erst merkt, wie eng die Wege sind, wenn man sie selbst versuchen darf.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Die Geschichte folgt den drei Akten und hat acht Entscheidungen, etwa beim Brief, beim Schwur, beim Sekretär, bei Leonhard und beim Gang zum Brunnen. Vier Enden sind möglich. «Der Brunnen» ist das Original, die drei anderen («Der Name», «Platz machen» und «Karls Faust») weichen davon ab und sind als eigener Text kenntlich.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>An den Wendepunkten stehen wörtliche Stellen. Klaras Antwort an den Sekretär, der sie fragt, ob sie ihn liebe: <q data-s="74">Lieben? Er oder der Tod!</q> Der Vorschlag an Leonhard, der kaum zu überbieten ist: <q data-s="80">Heirate mich – ich lebe nicht lange.</q> Das Original endet mit dem Satz des Vaters: <q data-s="95">Ich verstehe die Welt nicht mehr!</q> Gerade dieser Schluss ist die Katastrophe im Sinn des Dramas: Der Mensch, der die Ordnung verteidigt, begreift nicht, was sie angerichtet hat.</p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Hebbel zeigt ein bürgerliches Trauerspiel ohne Bösewicht. Die abweichenden Enden prüfen das, und in jedem bleibt ein Rest. Die Ehe in «Der Name» rettet den Namen, nicht die Frau. In «Platz machen» schweigt der Vater und öffnet die Tür nach draussen. In «Karls Faust» trifft die Gewalt dieselbe Familie, deren Ehre sie verteidigen soll. Das ist unsere Deutung: Solange alle nach den Regeln ihres Standes handeln, gibt es bei Hebbel keinen Ausweg, der Klara hilft.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Eine Geschichte mit Wahl kann das Stück nicht ersetzen und macht es leichter, als es ist. Die Ersatzenden spielen Möglichkeiten durch, die Hebbel nicht ausführt. Die Texte hat Claude entworfen, wir haben sie gelesen, an den Szenen des Stücks geprüft und die Zitate maschinell gegen unsere Textdatei der Reclam-Ausgabe abgeglichen.</p>
+</aside>
+</section>
+
 
 <div class="ue ue-aus-buch" aria-hidden="true"></div>
 
@@ -244,12 +272,28 @@
     </div>
     <div class="gs-knoepfe"><button type="button" class="gs-verlassen">Saal verlassen</button></div>
   </div>
-  <aside class="tr-kommentar" aria-label="Kommentar der Gruppe">
-    <div class="tr-kommentar-blatt">
-      <h3>Unser Kommentar</h3>
-      <p>[Platzhalter: von der Gruppe selbst zu schreiben. Warum diese drei Fälle? Welche Textstelle war am schwersten zu bewerten? Was hat sich beim Bauen an unserer Deutung verändert?]</p>
-    </div>
-  </aside>
+  <div class="tr-kommentar km-sek">
+<aside class="km" id="km-tribunal" aria-labelledby="km-tribunal-h">
+  <p class="km-kopf">Kommentar · Wahlaufgabe Nr. 10 (eigener Vorschlag)</p>
+  <h3 id="km-tribunal-h">Wer ist schuld?</h3>
+  <p class="km-meta">Ein Gerichtssaal, drei Fälle, ein Urteil für dich.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Unser eigener Vorschlag fragt nach dem, was beim Lesen sofort auffällt: Klara stirbt, und niemand hat es gewollt. Ein Prozess ist die Form, in der man Schuld prüft, mit Anklage, Verteidigung und Beweisen. Die Beweise sind Textstellen, und so ist der Saal zugleich eine Übung im Belegen.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Drei Fälle: Der Schwur (Nötigung, angeklagt ist Meister Anton), Der Kassierer (Täuschung, angeklagt ist Leonhard) und Die Hand (unterlassene Hilfe, angeklagt sind der Sekretär, Karl und Anton). Anklage und Verteidigung führen ihre Beweise, im Fall Leonhard gibt es ein Kreuzverhör. Am Ende urteilst du, danach siehst du ein Musterurteil, zum Beispiel «Ungültig, aber wirksam» für den Schwur und «Alle drei sind teilschuldig» für die Hand.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Den Schwur fordert Anton am Sarg der Mutter, und Klara spricht ihn Wort für Wort nach: <q data-s="60">Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!</q> Leonhard verteidigt sich mit einer Treue zum Wort: <q data-s="82">Eben weil ich ein Mann von Wort bin, muss ich dir antworten, wie ich dir geantwortet habe.</q> Karl bemerkt Klaras Zustand und tut nichts: <q data-s="90">Die kommt mir ganz sonderbar vor!</q> Das Schlussbild gehört dem Vater: <q data-s="95">Ich verstehe die Welt nicht mehr!</q></p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Juristische und tragische Schuld unterscheiden sich. Im Gerichtssaal lässt sich eine Handlung prüfen, im Stück aber geht die Schuld in einer Ordnung auf, die alle teilen. Hebbels Vorwort verlangt, dass das Drama den <q data-v="3">Menschenzustand in seinem Verhältnis zur Idee</q> zeige. Die Aufteilung der Schuld auf drei Fälle ist unsere Interpretation: Keine Figur ist allein verantwortlich, und gerade das macht das bürgerliche Trauerspiel bei Hebbel aus.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Das Recht von 1844 und das von heute stimmen nicht überein, und wir haben keine Gesetze zitiert. Die Tatbestände (Nötigung, Täuschung, unterlassene Hilfe) sind Begriffe, die wir zur Ordnung brauchen, keine rechtliche Prüfung. Die Muster-Urteile sind unsere Meinung. Die Entwürfe der Verhandlung hat Claude geschrieben, wir haben sie am Stück geprüft, und die Zitate wurden maschinell wörtlich gegen unsere Textdatei der Reclam-Ausgabe abgeglichen.</p>
+</aside>
+  </div>
 </section>
 
 <div class="ue ue-blick" aria-hidden="true"></div>
@@ -417,6 +461,30 @@
   </div>
 </section>
 
+<section class="km-sek" id="km-portraet-sek">
+<aside class="km" id="km-portraet" aria-labelledby="km-portraet-h">
+  <p class="km-kopf">Kommentar · Wahlaufgabe Nr. 2</p>
+  <h3 id="km-portraet-h">Porträt aus mehreren Sichten</h3>
+  <p class="km-meta">Acht Figuren, je ein Porträt, verbunden zu einem Netz.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Verlangt ist ein Porträt, in dem verschiedene Personen über die Hauptfigur sprechen. Wir haben das auf alle acht Figuren ausgedehnt und als Beziehungsnetz gebaut: Wer ein Gesicht anklickt, liest dessen Porträt und kann von dort zu den anderen springen. So zeigt sich, was Klara über sich selbst sagt und wie die anderen sie sehen. Diese Form passt, weil das Stück selbst aus Blicken besteht. Kaum jemand im Haus spricht aus, was er denkt, und jeder urteilt über die anderen.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Jedes Porträt hat sieben Reiter: Steckbrief, Akte, Beziehungen, Innenleben, Schuld, Themen und Stellen. Unter «Beziehungen» steht, was eine Figur von den anderen hält, und «So sehen andere …» sammelt deren Urteile. Das Netz in der Mitte ist eine Figurenkonstellation: Klara steht im Zentrum, Linien führen zu Vater, Mutter, Bruder, Leonhard und Sekretär. Die Radierungen sind bewusst ohne Farbe gehalten, damit die Seite zum Buch passt.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Jedes Porträt stützt sich auf Textstellen. Für Klara ist es der Schwur am Sarg der Mutter: <q data-s="60">Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!</q> Für Anton ist es der Satz, der seine Haltung zusammenfasst: <q data-s="65">alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!</q> Leonhards Kälte zeigt sich in der Selbstbeschreibung als Mann der Regel: <q data-s="82">Eben weil ich ein Mann von Wort bin, muss ich dir antworten, wie ich dir geantwortet habe.</q></p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Direkt charakterisiert eine Figur sich oder andere durch Aussagen, indirekt durch ihr Handeln. Beides steht nebeneinander, und die beiden gehen oft auseinander: Anton sagt, er liebe seine Tochter, und droht ihr trotzdem mit dem Tod. Das ist unsere Interpretation, die wir an den Stellen oben festmachen. Sie passt zu Hebbels Anspruch im Vorwort, das Drama solle <q data-v="3">den jedesmaligen Welt- und Menschenzustand in seinem Verhältnis zur Idee</q> zeigen. Die Figuren tragen eine Ordnung, die sie alle gefangen hält.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Ein Porträt kürzt. Wolfram und Adam treten nur kurz auf, ihre Porträts stützen sich auf wenige Stellen. Ein Netz mit gleich grossen Gesichtern macht ausserdem alle gleich wichtig, obwohl Klara und ihr Vater das Stück tragen. Die Entwürfe der Porträttexte hat Claude geschrieben. Wir haben sie gelesen, mit dem Stück abgeglichen, und alle Zitate wurden maschinell wörtlich gegen unsere Textdatei der Reclam-Ausgabe (UB 3173) geprüft, die auch die Seitenzahlen liefert.</p>
+</aside>
+</section>
+
+
 <div class="ue ue-fig-nach" aria-hidden="true"></div>
 <!-- ===== 05 THEMEN ===== -->
 <section id="themen" class="sek themen" aria-labelledby="h-themen">
@@ -484,6 +552,178 @@
     </div>
   </div>
 </section>
+
+<section class="km-sek" id="km-profile-sek">
+<aside class="km" id="km-profile" aria-labelledby="km-profile-h">
+  <p class="km-kopf">Kommentar · Wahlaufgabe Nr. 3</p>
+  <h3 id="km-profile-h">Tinder-Profile</h3>
+  <p class="km-meta">Sieben Figuren, sieben Profile, ein Urteil in drei Sekunden.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Gefordert ist ein ausführliches fiktives Profil der Hauptfigur. Wir haben Klara in die Reihe von sieben Figuren gestellt, weil ein einzelnes Profil nicht zeigt, worum es im Stück geht: dass man nach einem Bild und ein paar Zeilen über andere urteilt. Beim Wischen erlebt man das selbst, bevor man das Profil liest. Dazu passt die Handy-Form, in der man links wegwischt und rechts zusagt.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Jedes Profil hat Bio, rote Flaggen, ein Zitat aus dem Stück und eine ausgeklappte «Deutung». Match gibt es bei Leonhard, beim Sekretär und bei Klara, kein Match bei Karl, Wolfram, Adam und Anton. Das ist unsere Setzung und deshalb Interpretation. Ein Match ist dabei kein Glück: Leonhards Antwort kommt sofort und handelt von Fristen, und bei Klara steht dabei, dass sie nicht zuerst schreibt. Sie hat geschworen zu schweigen, und ihr Profil enthält genau das nicht, was am wichtigsten wäre.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Jedes Profil trägt eine Stelle aus dem Drama. Bei Karl steht, was ihn aus der Werkstatt treibt: <q data-s="89">Ja, wahrhaftig, jetzt hält mich nichts mehr an der Hobelbank fest!</q> In Klaras Profil steht als Angebot in der Not: <q data-s="80">Heirate mich – ich lebe nicht lange.</q> Die Zitate sind wörtlich, alles Übrige auf den Karten ist erfunden und zugespitzt.</p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Hier arbeiten wir mit Aktualisierung und Zuspitzung. Die Form der Dating-App verkürzt Menschen auf Bio und Bild. Das erinnert an die Ehre bei Hebbel, die ebenfalls am Urteil der anderen hängt: Anton fürchtet vor allem, was die Nachbarn sagen. Die Figurenkonstellation wird zum Match-Muster: Wer passt zu wem, wer wird abgewiesen. Die Übertragung hat eine Grenze, die wir nicht überspielen wollen. Wer heute wischt, wählt frei, Klara dagegen hat keine Wahl. Das Spiel zeigt also das Urteilen, die Zwangslage zeigt es nicht.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Die Profile sind Satire und keine Charakteranalyse. Die Texte stammen im Entwurf von Claude. Wir haben sie am Stück geprüft und die Zitate maschinell gegen unsere Textdatei der Reclam-Ausgabe abgeglichen. Was in den Bios Satire ist und was im Text steht, trennt die Seite: Das Zitat steht im Stück, die Deutung ist unsere.</p>
+</aside>
+</section>
+
+<!-- ===== Nr. 4 TAGEBUCH ===== -->
+<section id="tagebuch" class="sek tagebuch" aria-labelledby="h-tagebuch">
+  <div class="tb-wrap">
+    <header class="tb-kopf">
+      <p class="tb-kicker">Wahlaufgabe Nr. 4 · Tagebuch</p>
+      <h2 id="h-tagebuch" class="tb-titel">Klaras Tagebuch</h2>
+      <p class="tb-hinweis">Erfunden: Klara führt im Drama kein Tagebuch. Die Einträge sind sieben Seiten, die sie hätte schreiben können, und halten sich an das, was Hebbel auf der Bühne zeigt. Am Rand steht jeweils eine Stelle aus dem Text.</p>
+    </header>
+
+    <ol class="tb-blatt">
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e1">
+          <header class="tb-eh">
+            <h3 id="tb-e1" class="tb-nr">Eintrag I</h3>
+            <p class="tb-ort">Erster Akt, 1. bis 4. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Die Mutter hat heute ihr Hochzeitskleid angezogen, weil sie zum Abendmahl geht. Ich habe es nie gern gesehen. Wenn es weiss an der Wand hing, dachte ich an den Tag, an dem man es ihr überziehen würde. Dreimal träumte ich, sie läge im Sarg. Nun steht sie gesund vor mir, und ich weiss nicht, wohin mit meiner Angst. Sie fragte nach Leonhard. Ich sagte, er möge wegbleiben. Vierzehn Tage war er fort, und das Haus atmete leichter. Jetzt steht er vor der Tür und fragt, ob ich angezogen sei.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="35">mein Brautkleid ist’s nicht mehr, es ist nun mein Leichenkleid, und damit soll man nicht spielen</q></p>
+          </aside>
+        </article>
+      </li>
+
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e2">
+          <header class="tb-eh">
+            <h3 id="tb-e2" class="tb-nr">Eintrag II</h3>
+            <p class="tb-ort">Erster Akt, 7. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Die Mutter liegt tot in der Stube. Der Gerichtsdiener war im Haus, und sie fiel um, kaum dass er den Mund aufgetan hatte. Der Vater sprach vom Karl und vom Muttermörder, dann nahm er mich bei der Hand. Ich lag schon auf den Knien und rief nach ihr wie ein Kind. Er hiess mich ihre Hand fassen und schwören. Ich habe den Satz gesagt, jedes Wort für sich, weil ich nicht anders konnte. Nie Schande machen. Er weiss nicht, was ich verschweige.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="60">Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!</q></p>
+          </aside>
+        </article>
+      </li>
+
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e3">
+          <header class="tb-eh">
+            <h3 id="tb-e3" class="tb-nr">Eintrag III</h3>
+            <p class="tb-ort">Erster Akt, 4. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Leonhard sagte, in meinem Gesicht stehe noch immer die alte Wolke. Er hat meine Blicke zum Sekretär gezählt und gefragt, warum ich rot wurde. Ich habe vom Wärzchen auf meiner linken Backe geredet. Dann musste ich an den Abend in der Laube denken. Ich bin aufgesprungen, der Rosenbusch hielt mein Kleid fest, und ich dachte erst, er sei es. Er hat mein Herz gelästert, und seitdem traue ich ihm selbst nicht mehr.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="43">du standst vor mir, wie einer, der eine Schuld einfordert</q></p>
+          </aside>
+        </article>
+      </li>
+
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e4">
+          <header class="tb-eh">
+            <h3 id="tb-e4" class="tb-nr">Eintrag IV</h3>
+            <p class="tb-ort">Zweiter Akt, 5. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Friedrich ist zurück. Er brachte die Nachricht, dass Karl heute Abend frei ist, und sprach mit mir wie früher. Ich hörte kaum zu. Ich sagte ihm, mir bleibe Leonhard oder der Tod, und rief dann, dass ich ihn liebe, Friedrich, ihn und keinen andern. Friedrich bat mich, sein Weib zu werden. Als er von meinem Wort sprach, habe ich ihm Leonhards Brief hingeworfen, und er las ihn laut. Ich sank gegen ihn, nur um nicht zu fallen, einen Kuss wollte ich nicht. Er hat verstanden, was ich nicht aussprach. Dann ging er, und ich muss zu Leonhard.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="74">Lieben? Er oder der Tod! Wundert’s wen, dass ich ihn wähle?</q></p>
+          </aside>
+        </article>
+      </li>
+
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e5">
+          <header class="tb-eh">
+            <h3 id="tb-e5" class="tb-nr">Eintrag V</h3>
+            <p class="tb-ort">Dritter Akt, 2. und 4. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Ich war bei Leonhard. Er las seinen Brief vor mir noch einmal, mit grossem Ernst. Ich habe ihn gebeten, mich zu heiraten, und als er fragte, ob ich ihn liebe, konnte ich es nicht schwören. Ich bot an, für ihn zu arbeiten und zu hungern. Er sagte, Tausende hätten das vor mir durchgemacht. Später erzählte er von einem neuen Verhältnis, das er angeknüpft habe. Ich habe ihm gedankt wie einer Schlange, die mich loslässt, und bin gegangen.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="80">Heirate mich – ich lebe nicht lange.</q></p>
+          </aside>
+        </article>
+      </li>
+
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e6">
+          <header class="tb-eh">
+            <h3 id="tb-e6" class="tb-nr">Eintrag VI</h3>
+            <p class="tb-ort">Dritter Akt, 8. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Karl hat mir den Brief aus der Hand genommen und gelesen. Ich hatte ihn festgehalten, obwohl der Wind Ziegel von den Dächern warf. Einer fiel dicht vor mir nieder, und ich wünschte mir einen zweiten. Karl trinkt. Er sagt, er gehe zur See, und redet vom Gerichtsdiener, als könne man ihn morgen erschlagen finden. Ob ich dem Vater bleibe, fragt er. Wäre ich es gewesen, sagt er, der Vater hätte sich umgebracht. Darum habe ich keinen Ausweg.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="89">Wenn du morgen früh hörst, dass der Kerl erschlagen gefunden worden ist, so fluche nicht auf den Mörder!</q></p>
+          </aside>
+        </article>
+      </li>
+
+      <li class="tb-eintrag">
+        <article aria-labelledby="tb-e7">
+          <header class="tb-eh">
+            <h3 id="tb-e7" class="tb-nr">Eintrag VII</h3>
+            <p class="tb-ort">Dritter Akt, 8. Szene</p>
+          </header>
+          <div class="tb-text">
+            <p>Des Vaters Abendtrank steht am Feuer. Als ich die Küchentür zuzog, wusste ich, dass ich nie wieder hineingehe. Karl singt von Schiffen und ahnt nur, dass ich sonderbar bin. Etwas in mir hebt bittend die Hände, und ich weiss nicht, was ich ihm antworten soll. Ich habe das Vaterunser angefangen und bin bei der Schuld hängen geblieben. Karl will ein Glas Wasser, und ich hole es. Die Leute werden sagen, ich hätte ein Unglück gehabt. Es ist Mondschein.</p>
+          </div>
+          <aside class="tb-beleg" aria-label="Beleg">
+            <p class="tb-beleg-k">Beleg</p>
+            <p><q data-s="91">Ich will es dir vom Brunnen holen!</q></p>
+          </aside>
+        </article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="km-sek" id="km-tagebuch-sek">
+<aside class="km" id="km-tagebuch" aria-labelledby="km-tagebuch-h">
+  <p class="km-kopf">Kommentar · Wahlaufgabe Nr. 4</p>
+  <h3 id="km-tagebuch-h">Klaras Tagebuch</h3>
+  <p class="km-meta">Sieben Einträge einer Figur, die im Stück nichts aufschreibt.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Verlangt ist ein Tagebucheintrag der Hauptfigur zu den wichtigsten Ereignissen. Wir haben sieben Einträge geschrieben, je einen pro Wendepunkt von Klaras Weg. Die Form ist hier ungewöhnlich eng: Klara führt im Drama kein Tagebuch und redet kaum über sich. Der Eintrag gibt ihr eine Stimme, die das Stück ihr nicht lässt, und das ist zugleich unsere Deutung ihres Schweigens.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Die Einträge folgen den drei Akten, vom Hochzeitskleid der Mutter bis zu Klaras Gang aus der Küche. Jeder trägt Akt und Szene im Kopf und am Rand einen Beleg aus dem Text. Der Ton ist knapp und ohne Erklärungen, weil Klara in den Szenen selbst eher verschweigt. Alle Ereignisse stehen so im Stück. Erfunden sind die Innensicht, die Auswahl und die Worte.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Klaras Satz über das Kleid ihrer Mutter eröffnet das Stück und das Thema des Todes: <q data-s="35">mein Brautkleid ist’s nicht mehr, es ist nun mein Leichenkleid, und damit soll man nicht spielen</q> Der Schwur steht im Mittelpunkt: <q data-s="60">Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!</q> Auf die Frage des Sekretärs, ob sie Leonhard liebe, folgt: <q data-s="74">Lieben? Er oder der Tod!</q> Und im letzten Auftritt: <q data-s="91">Ich will es dir vom Brunnen holen!</q></p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Wir lesen Klaras Schwur als Ursache ihrer Lage. Das Verschweigen folgt aus dem Schwur und ist kein Charakterfehler, und genau diese Verengung zeigt, was Hebbel im Vorwort verlangt: Der Mensch steht in einer Ordnung, die ihm keinen Raum lässt. Das Tagebuch ist ein innerer Monolog in Prosa, also eine ganz andere Gattung als das Drama, das Gedanken nur durch Dialog und Nebentext zeigt. Dort liegt die Grenze: Was Klara fühlt, wissen wir nicht, wir deuten es.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Ein Tagebuch erklärt, wo das Stück schweigt, und nimmt der Figur damit etwas von ihrer Härte. Claude hat die Einträge im Entwurf geschrieben. Wir haben sie Satz für Satz gegen den Reclam-Text geprüft, Fehler korrigiert und die Zitate maschinell wörtlich abgeglichen.</p>
+</aside>
+</section>
+
 
 <!-- ===== 06 DER TITEL ===== -->
 <section id="titel" class="sek titel-sek" aria-labelledby="h-titel">

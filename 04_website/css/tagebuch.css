@@ -1,0 +1,69 @@
+/* Klaras Tagebuch: Wahlaufgabe Nr. 4. Alles unter #site .tagebuch. */
+#site section#tagebuch.sek { background: var(--holz-dunkel); color: var(--papier); padding: clamp(56px, 9vw, 130px) var(--rand, 20px); position: relative; overflow-x: clip; }
+#site .tagebuch .tb-wrap { max-width: 1040px; margin: 0 auto; }
+
+/* Kopf */
+#site .tagebuch .tb-kopf { margin: 0 0 clamp(36px, 6vw, 72px); display: grid; gap: 16px; }
+#site .tagebuch .tb-kicker { font: 500 11.5px/1.5 var(--t-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--bernstein); margin: 0; }
+#site .tagebuch .tb-titel { font: 700 clamp(38px, 6vw, 84px)/1 var(--t-titel); letter-spacing: -.03em; color: var(--papier-hell); margin: 0; text-wrap: balance; }
+#site .tagebuch .tb-hinweis { font: italic 400 clamp(18px, 1.6vw, 21px)/1.5 var(--t-zit); color: #d9c9ae; max-width: 60ch; margin: 0; }
+
+/* Liste der Seiten */
+#site .tagebuch .tb-blatt { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(28px, 4vw, 52px); }
+#site .tagebuch .tb-eintrag { margin: 0; padding: 0; }
+
+/* Eine Heftseite: Papier, Linien im Takt der Zeilenhöhe, dünner Rand links */
+#site .tagebuch .tb-eintrag > article {
+  --zeile: 34px;
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 clamp(20px, 3vw, 40px);
+  padding: clamp(22px, 3.4vw, 40px) clamp(18px, 4vw, 48px) clamp(24px, 3.4vw, 40px) clamp(40px, 6vw, 84px);
+  color: var(--ink); border-radius: var(--r1); border-top: 3px solid var(--messing);
+  background-color: var(--papier-hell);
+  background-image: linear-gradient(90deg, transparent calc(clamp(40px, 6vw, 84px) - 14px), rgba(122,74,46,.28) calc(clamp(40px, 6vw, 84px) - 14px), rgba(122,74,46,.28) calc(clamp(40px, 6vw, 84px) - 13px), transparent calc(clamp(40px, 6vw, 84px) - 13px));
+  box-shadow: 0 2px 4px rgba(0,0,0,.28), 0 18px 40px rgba(0,0,0,.38);
+  transform: rotate(-.35deg); transform-origin: 50% 0;
+}
+#site .tagebuch .tb-eintrag:nth-child(even) > article { transform: rotate(.3deg); }
+
+#site .tagebuch .tb-eh { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; margin: 0 0 14px; }
+#site .tagebuch .tb-nr { font: 700 clamp(22px, 2.6vw, 30px)/1.15 var(--t-titel); letter-spacing: -.015em; color: var(--ink); margin: 0; }
+#site .tagebuch .tb-ort { font: 500 11.5px/1.5 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--grau); margin: 0; }
+
+/* Handschrift-Anmutung: Cormorant kursiv auf Linien */
+#site .tagebuch .tb-text {
+  background-image: repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--zeile) - 1px), var(--linie) calc(var(--zeile) - 1px), var(--linie) var(--zeile));
+  background-position: 0 4px;
+}
+#site .tagebuch .tb-text p { font: italic 500 clamp(20px, 1.9vw, 23px)/var(--zeile) var(--t-zit); letter-spacing: .005em; color: #2b1c14; margin: 0; max-width: 58ch; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty; }
+
+/* Randfeld mit Beleg */
+#site .tagebuch .tb-beleg { margin: 20px 0 0; padding: 10px 0 0 14px; border-left: 2px solid var(--messing); align-self: start; }
+#site .tagebuch .tb-beleg-k { font: 600 11px/1.4 var(--t-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--leder); margin: 0 0 4px; }
+#site .tagebuch .tb-beleg p:not(.tb-beleg-k) { font: 400 16px/1.5 var(--t-zit); color: var(--holz); margin: 0; }
+#site .tagebuch .tb-beleg q { quotes: "«" "»"; font: italic 500 1.12em/1.4 var(--t-zit); color: var(--holz); overflow-wrap: anywhere; }
+#site .tagebuch .tb-beleg q[data-s]::after { content: " (S. " attr(data-s) ")"; font: 400 .72em var(--t-mono); font-style: normal; color: var(--grau); letter-spacing: .02em; white-space: nowrap; }
+
+/* Breit: Beleg rechts neben dem Text */
+@media (min-width: 900px) {
+  #site .tagebuch .tb-eintrag > article { grid-template-columns: minmax(0, 1fr) 230px; }
+  #site .tagebuch .tb-beleg { margin-top: 4px; padding-top: 2px; }
+}
+
+/* Schmal: keine Schräglage, damit nichts über den Rand ragt */
+@media (max-width: 599px) {
+  #site .tagebuch .tb-eintrag > article, #site .tagebuch .tb-eintrag:nth-child(even) > article { transform: none; --zeile: 32px; }
+  #site .tagebuch .tb-text p { font-size: 19px; }
+}
+
+/* Fokus */
+#site .tagebuch :focus-visible { outline: 2px solid var(--bernstein); outline-offset: 4px; }
+#site .tagebuch .tb-eintrag > article:focus-within { box-shadow: 0 0 0 2px var(--bernstein), 0 18px 40px rgba(0,0,0,.38); }
+
+/* Sparsames Einblenden beim Scrollen, nur wo unterstützt */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    #site .tagebuch .tb-eintrag > article { animation: tb-ein linear both; animation-timeline: view(); animation-range: entry 0% entry 40%; }
+    @keyframes tb-ein { from { opacity: 0; translate: 0 22px; } to { opacity: 1; translate: 0 0; } }
+  }
+}
+@media print { #site .tagebuch { background: none; } #site .tagebuch .tb-eintrag > article { transform: none; box-shadow: none; break-inside: avoid; } }

@@ -15,10 +15,12 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Pflicht | 4 Podcast: Seitenzahlen mit gedrucktem Reclam-Heft vergleichen (`01_pflicht/04_podcast/SEITEN-PRUEFEN.md`) | Luis | offen |
 | Pflicht | 5 Blog Einträge 1–9 | | offen (0/9) |
 | Pflicht | 6 Eigene Inhalte | | offen |
-| Wahl | W1 interaktive Geschichte «Du bist Klara» (Buch, 4 Enden) | Justin | Entwurf (Kommentar fehlt) |
-| Wahl | W2 Gerichtsverhandlung «Wer ist schuld?» (3 Fälle, 3D-Saal) | Justin | Entwurf (Kommentar fehlt) |
-| Wahl | Wahlaufgabe C (welche?) | | offen |
-| Wahl | Wahlaufgabe D (welche?) | | offen |
+| Wahl | Nr. 9 interaktive Geschichte «Du bist Klara» (Buch, 4 Enden), Kommentar `#km-geschichte` | Justin | auf Website (Kommentar 8.12.) |
+| Wahl | Nr. 10 Gerichtsverhandlung «Wer ist schuld?» (3 Fälle, 3D-Saal), Kommentar im Saal-Abschnitt | Justin | auf Website (Kommentar 8.12.) |
+| Wahl | Nr. 2 Porträt aus mehreren Sichten (`#figuren`), Kommentar `#km-portraet` | Justin | auf Website (Kommentar 8.12.) |
+| Wahl | Nr. 3 Tinder-Profile (`#profile`), Kommentar `#km-profile` | Justin | auf Website (Kommentar 8.12.) |
+| Wahl | Nr. 4 Klaras Tagebuch (`#tagebuch`, 7 Einträge, Kommentar `#km-tagebuch`) | Justin | auf Website (8.12.) |
+| Wahl | Nr. 9 «Ein anderes Ende» (Schluss neu schreiben, W4) | | offen (Karte «folgt») |
 | Gespräch | Textstelle gewählt | alle | offen |
 | Gespräch | 4 Fragen vorbereitet | alle | offen |
 | Website | Grundstruktur hochgeladen (`04_website/`, Vorschau lokal: `python3 -m http.server -d 04_website`) | Justin | Entwurf (Redesign Runde 3, 8.12.: Titelblatt, Lesezeichen-Menü, Arbeiten mit Podcast/Blog-Platz, siehe LOG) |

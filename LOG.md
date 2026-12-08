@@ -104,6 +104,12 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-08 · Justin (mit Claude)
+- Wahlaufgaben komplett: fünf stehen mit Kommentar auf der Seite (Nr. 2 Porträt, 3 Tinder, 4 Tagebuch, 9 «Du bist Klara», 10 «Wer ist schuld?»). Kommentare einheitlich (Aufgabe und Form, Idee und Aufbau, am Stück belegt, Deutung und Fachbegriffe, Grenzen und KI), `04_website/css/kommentar.css`.
+- Neu: Klaras Tagebuch (7 Einträge, Sätze gegen den Buchtext geprüft und korrigiert). Übersicht «Unsere Arbeiten»: Wahlbereich nach Auftrag-Nummern, Status fertig.
+- Prüfung: `node 04_website/tools/kommentare-pruefen.mjs` (25 Zitate wörtlich, Seiten stimmen).
+- Offen: Nr. 9 «Ein anderes Ende» (Karte «folgt»). Seitenzahlen sind aus der Textdatei, Abgleich mit dem gedruckten Heft steht noch aus.
+
 ## 2026-12-07 19:00 · Luis (mit Claude)
 - Podcast: Skripte 1–5 **neu geschrieben** (zweite Fassung): mehr Dreier-Dialog, je eine **Schlüsselstelle** (Raster: «Schlüsselstellen benannt und erklärt»), Alltagsbilder, Zwischenfazit, Rätselpause, Rahmen. `STILANALYSE.md` Teil 3 (Drei-Sprecher-Format Baywatch Berlin, Gesamtauswertung, Abgleich mit Bewertungsraster).
 - Fehler in der ersten Fassung korrigiert: Folge 3, «Er oder der Tod!» sagt Klara zum Sekretär (II,5), nicht über «den Mann, den sie nicht mehr liebt». Folge 3: Karl ist im Text nicht als «Geselle» belegt, gestrichen.
