@@ -7,7 +7,7 @@
 
 *[KALTSTART vor dem Jingle: Justin allein, ruhig, leise Wanduhr im Hintergrund]*
 
-**JUSTIN:** Eine junge Frau geht in den Brunnen, weil sie keinen Ausweg mehr sieht. Ist das einfach nur traurig? Hebbel meint, das reicht nicht. In seinem Vorwort wirft er anderen Stücken seiner Zeit vor, sie lieferten «Trauriges, aber nichts Tragisches» (Vorwort, **S. 26**). Was er damit meint, klären wir heute.
+**JUSTIN:** Eine junge Frau springt in einen Brunnen und nimmt sich das Leben, weil sie keinen Ausweg mehr sieht. Ist das einfach nur traurig? Hebbel meint, das reicht nicht. In seinem Vorwort wirft er anderen Stücken seiner Zeit vor, sie lieferten «Trauriges, aber nichts Tragisches» (Vorwort, **S. 26**). Was er damit meint, klären wir heute.
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre: Hobeln, eine Uhr tickt, 10 Sek. unter der Begrüssung]*
 
