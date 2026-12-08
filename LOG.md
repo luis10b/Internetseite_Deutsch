@@ -3,6 +3,9 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 (später) · Justin (mit Claude)
+- Figuren-Abschnitt randlos: dunkles Leder in voller Breite, oben und unten mit je einem eigenen Übergangsband (`ue-fig-vor`, `ue-fig-nach`) wie die anderen Abschnitte; Netz ohne Kasten. Prüfung bei 1440 und 1280, keine Lücken, kein Seitenüberlauf.
+
 ## 2026-12-08 · Justin (mit Claude)
 - Website: Abschnitt «Figuren» neu als Netz (Obsidian-Stil, dreht sich mit der Maus) mit 8 gezeichneten Porträts (Klara, Anton, Mutter, Karl, Leonhard, Sekretär Friedrich, Wolfram, Adam). Klick fliegt in die Figur und öffnet ein Blatt mit fünf Sichten (Selbstbild, Sicht der anderen, Stand, Konflikt, Entwicklung). 40 Zitate automatisch wörtlich gegen `00_buch/` geprüft (`04_website/tools/figuren-pruefen.mjs`). Handy: einfache Liste. Gerichtssaal, Menü, Buch, Intro unverändert.
 - Nicht geprüft: Safari, Touchpad, echtes Handy.

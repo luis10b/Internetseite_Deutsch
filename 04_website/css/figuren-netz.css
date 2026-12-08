@@ -1,5 +1,15 @@
 /* Figuren-Netz: dunkle Lederfläche, Medaillons mit Radierungen, Blatt «Porträt aus mehreren Sichten».
    Nur Computer (breit, Maus). Schmal oder Touch: einfache Liste. Radien höchstens 4 px, kein Grün, kein Rot. */
+/* Abschnitt: volle Breite dunkles Leder, oben und unten genau die Farbe der Übergangsbänder (--fig) */
+#site { --fig: #2a1812; }
+#site .sek.figuren:not(.geschichte):not(.tribunal) { background: radial-gradient(ellipse 70% 38% at 50% 52%, #3a2418 0%, rgba(58,36,24,0) 100%), var(--fig); color: #efe1c0; }
+#site .figuren .h2 { color: #efe1c0; }
+#site .figuren .h2 em { color: #e3a63f; }
+#site .figuren .nr { color: #bfa77f; }
+#site .ue-fig-vor { --nach: var(--fig); height: clamp(200px, 22vw, 300px); margin-bottom: -1px;
+  background: linear-gradient(180deg, var(--ue-papier) 0%, #e3d2b3 16%, #b79a77 34%, #7a4a35 54%, #4d2c1f 74%, #35201a 90%, var(--fig) 100%); }
+#site .ue-fig-nach { --nach: var(--ue-papier); height: clamp(200px, 22vw, 300px); margin-top: -1px;
+  background: linear-gradient(180deg, var(--fig) 0%, #35201a 10%, #4d2c1f 26%, #7a4a35 46%, #b79a77 66%, #e3d2b3 84%, var(--ue-papier) 100%); }
 #site .fn { display: none; }
 #site.fn-an .konst, #site.fn-an .portraets { display: none; }
 #site.fn-an .fn { display: block; }
@@ -25,9 +35,8 @@
 @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
   #site .fn-liste { display: none; }
   #site .fn-buehne {
-    display: block; position: relative; height: clamp(560px, 80vh, 780px); overflow: hidden; border-radius: var(--r3); user-select: none; -webkit-user-select: none;
-    background: radial-gradient(ellipse 70% 80% at 50% 46%, #3a2418 0%, #2a1812 58%, #1d1410 100%);
-    box-shadow: 0 26px 60px -22px rgba(42,24,18,.55), inset 0 0 0 1px rgba(168,128,60,.22);
+    display: block; position: relative; height: clamp(560px, 78vh, 760px); user-select: none; -webkit-user-select: none;
+    width: 100vw; margin-inline: calc(50% - 50vw); background: none;
   }
   #site .fn-linien { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
   #site .fn-linien line { stroke: rgba(239,225,192,.5); stroke-width: 1.2; stroke-linecap: round; transition: stroke .3s var(--ease); }
@@ -41,11 +50,11 @@
   #site .fn-name { position: absolute; left: 0; top: 0; width: 220px; margin-left: -110px; text-align: center; pointer-events: none; }
   #site .fn-name b { display: block; font-family: var(--t-titel); font-weight: 600; font-size: 19px; letter-spacing: -.01em; line-height: 1.1; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
   #site .fn-name small { display: block; margin-top: 3px; font-family: var(--t-mono); font-size: 10.5px; letter-spacing: .15em; text-transform: uppercase; color: #bfa77f; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
-  #site .fn-hinweis { display: block; margin-top: 16px; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--grau); }
+  #site .fn-hinweis { display: block; margin-top: 16px; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: #bfa77f; }
 
   /* ---------- Blatt ---------- */
   #site .fn-blatt {
-    position: absolute; z-index: 200; top: 18px; bottom: 18px; right: 18px; left: 51%; display: flex; flex-direction: column; padding: clamp(20px, 2.4vw, 34px) clamp(22px, 2.8vw, 40px); overflow: hidden;
+    position: absolute; z-index: 200; top: 0; bottom: 0; right: var(--rand); left: 51%; display: flex; flex-direction: column; padding: clamp(20px, 2.4vw, 34px) clamp(22px, 2.8vw, 40px); overflow: hidden;
     background: var(--karte); color: var(--ink); border-radius: var(--r3); box-shadow: 0 20px 50px rgba(0,0,0,.5);
     opacity: 0; visibility: hidden; translate: 36px 0; transition: opacity .5s var(--ease), translate .7s var(--ease), visibility 0s linear .7s;
   }

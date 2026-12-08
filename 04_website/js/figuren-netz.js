@@ -160,7 +160,7 @@
       yaw += vy * dt; pit += vp * dt;
     }
     var cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pit), sp = Math.sin(pit);
-    var RX = W * .34, RY = H * .31, sk = Math.min(1.12, Math.max(.82, H / 700));
+    var RX = Math.min(W * .34, 620), RY = H * .31, sk = Math.min(1.12, Math.max(.82, H / 700));
     D.figuren.forEach(function (f) {
       var p = f.pos, x1 = p[0] * cy + p[2] * sy, z1 = -p[0] * sy + p[2] * cy, y1 = p[1] * cp - z1 * sp, z2 = p[1] * sp + z1 * cp;
       var s = 3.4 / (3.4 - z2);
