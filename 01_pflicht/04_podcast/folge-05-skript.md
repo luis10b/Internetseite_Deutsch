@@ -75,7 +75,7 @@
 
 **LUIS:** Ich finde ja. Die Ehre von damals ist nicht mehr dieselbe. Aber den Druck, was die anderen sagen, kennen wir immer noch, zum Beispiel als Gerede, als Gruppendruck oder als das Gefühl, perfekt sein zu müssen. Das ist unsere Meinung.
 
-**JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ganz erledigt ist das Thema aber nicht. Ein Beispiel aus der Schweiz: Frauen durften hier auf Bundesebene erst seit 1971 wählen.
+**JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ganz erledigt ist das Thema aber nicht. Ein Beispiel ist die Schweiz, denn hier durften Frauen auf Bundesebene erst seit 1971 wählen.
 
 **JOEL:** Was nehmen wir mit?
 
