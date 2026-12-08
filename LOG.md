@@ -3,6 +3,9 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 (spät) · Justin (mit Claude)
+- Auftakt: die kleine Kerze oben links ist entfernt (SVG und ihr CSS). Sonst unverändert, die Naht zum Intro bleibt ohne Linie. Die Lesekerze rechts bleibt.
+
 ## 2026-12-08 (abends) · Justin (mit Claude)
 - Figuren: Klick öffnet jetzt ein Vollbild-Porträt. Der Kreis wächst aus dem Medaillon, das Gesicht fährt gross nach links, rechts liegt die Akte mit sechs Reitern (Zitat, Selbstbild, Sicht der anderen, Stand und Rolle, Konflikt und Schuld, Entwicklung). Pfeiltasten wechseln die Reiter, Esc schliesst, Beziehungs-Chips wechseln zur anderen Person. Neu: `js/figuren-portraet.js`, `css/figuren-portraet.css`. Zitate weiter von `tools/figuren-pruefen.mjs` geprüft.
 
