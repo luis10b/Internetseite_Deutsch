@@ -3,6 +3,12 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 (nachts) · Justin (mit Claude)
+- Neuer Abschnitt ganz unten «Dating-Profile» (`#profile`, Menü «13 Dating-Profile», vor den Quellen): scroll-gesteuerter Walkthrough nach dem Muster des Saals. Ein Handy fährt in die Mitte, Sperrbild, App «Gefunden?» (eigenes Zeichen, kein Markenzeichen), dann sieben Karten (Leonhard, Friedrich, Karl, Wolfram, Adam, Anton, Klara). Wischen per Maus, Pfeiltasten oder Knöpfe Nein/Ja, Hinweis-Geste einmal; Karte antippen oder hochziehen öffnet das ausführliche Profil (Bio, Sucht, Prompts, Rote Flaggen, Interessen, Zitat, Deutung). Match-Moment nur bei Leonhard, Friedrich und Klara, ironisch kommentiert. Knöpfe «Überspringen» (erst zum bereiten Handy, dann aus dem Abschnitt) und «Zurück zum Anfang».
+- Neu: `css/profile.css`, `js/profile.js`, `js/profile-daten.js`, `tools/profile-pruefen.mjs` (30 Zitate wörtlich gegen das Drama geprüft, Seiten stimmen). Hintergrund Papierbeige, oben und unten weich in die Seite verlaufen. Handy und reduzierte Bewegung: kein Scrub, das Handy steht fertig da.
+- Profile sind frei erfunden und zugespitzt; Zitate stehen wörtlich mit Seite, alles andere ist als Deutung gekennzeichnet.
+- Offen: Safari, Touchpad und echtes Gerät nicht geprüft.
+
 ## 2026-12-08 (spät) · Justin (mit Claude)
 - Auftakt: die kleine Kerze oben links ist entfernt (SVG und ihr CSS). Sonst unverändert, die Naht zum Intro bleibt ohne Linie. Die Lesekerze rechts bleibt.
 

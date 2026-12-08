@@ -1,0 +1,299 @@
+/* Tinder-Profile («Gefunden?»): scroll-gesteuerter Walkthrough in einer sticky Bühne, Handy in der Mitte.
+   Hintergrund: Papierbeige, weich ein- und ausgeblendet (keine Kanten). Radien nur am Handygehäuse gross.
+   Zustände (setze() in js/profile.js): data-ph = kopf | rein | lock | splash | bereit; Bedienung im Handy: deck | profil | meldung | ende. */
+#site .profile {
+  --pf-beige: #ead9b6; --pf-beige-tief: #e2cea6;
+  --pf-ink: #1d1410; --pf-papier: #f7efdf; --pf-karte: #fbf5e8; --pf-leder: #7a4a2e; --pf-gold: #e3a63f; --pf-messing: #a8803c;
+  --pf-ease: cubic-bezier(.22,.61,.36,1);
+  --pf-scrub: 2.6; --pf-hold: 1.1;
+  position: relative; padding: 0; color: var(--pf-ink);
+  background: linear-gradient(180deg, var(--papier) 0, var(--pf-beige) 520px, var(--pf-beige) calc(100% - 520px), var(--papier) 100%);
+}
+#site .profile .pf-bruecke { position: relative; height: calc((1 + var(--pf-scrub) + var(--pf-hold)) * 100vh); }
+#site .profile .pf-buehne {
+  position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden;
+  display: grid; place-items: center;
+}
+/* weiches Licht hinter dem Handy: Kerzenschein auf Papier */
+#site .profile .pf-licht {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 34% 56% at 50% 52%, rgba(255, 244, 214, .62), rgba(255, 244, 214, 0) 72%);
+}
+
+/* ───── Titelbild (Anfang der Bühne) ───── */
+#site .profile .pf-kopf { position: absolute; z-index: 2; left: 50%; top: 11vh; width: min(1040px, calc(100% - 2 * var(--rand))); translate: -50% 0; text-align: center; will-change: transform, opacity; }
+#site .profile .pf-kopf .nr { justify-content: center; }
+#site .profile .pf-kopf .pf-titel { margin-top: 22px; font-family: var(--t-titel); font-weight: 700; font-size: clamp(48px, 7.4vw, 118px); line-height: .98; letter-spacing: -.04em; text-wrap: balance; }
+#site .profile .pf-kopf .pf-titel em { font-style: normal; color: var(--leder); }
+#site .profile .pf-kopf .pf-lead { margin: 24px auto 0; max-width: 46ch; font-size: clamp(16px, 1.3vw, 19px); color: var(--grau); }
+#site .profile .pf-weiter { margin-top: 26px; display: inline-flex; flex-direction: column; align-items: center; gap: 8px; font: 500 11.5px/1 var(--t-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--leder); }
+#site .profile .pf-weiter::after { content: ""; width: 1px; height: 34px; background: linear-gradient(var(--leder), transparent); animation: pf-tropf 1.9s var(--pf-ease) infinite; transform-origin: top; }
+@keyframes pf-tropf { 0% { transform: scaleY(0); opacity: 1 } 60% { transform: scaleY(1); opacity: 1 } 100% { transform: scaleY(1); opacity: 0 } }
+
+/* ───── Texte neben dem Handy ───── */
+#site .profile .pf-seite { position: absolute; z-index: 2; top: 0; bottom: 0; width: min(300px, 22vw); display: grid; align-content: center; pointer-events: none; }
+#site .profile .pf-links { right: calc(50% + 250px); text-align: right; }
+#site .profile .pf-rechts { left: calc(50% + 250px); }
+#site .profile .pf-seite .label { display: block; margin-bottom: 12px; }
+#site .profile .pf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#site .profile .pf-satz { grid-area: 1 / 1; align-self: center; translate: 0 14px; opacity: 0; transition: opacity .5s var(--pf-ease), translate .6s var(--pf-ease); }
+#site .profile .pf-satz.an { opacity: 1; translate: none; }
+#site .profile .pf-satz p { font-family: var(--t-titel); font-weight: 600; font-size: clamp(20px, 1.8vw, 28px); line-height: 1.14; letter-spacing: -.02em; text-wrap: balance; }
+#site .profile .pf-satz p + p { margin-top: 12px; font: 400 15px/1.55 var(--t-text); letter-spacing: 0; color: var(--grau); }
+#site .profile .pf-tasten { grid-area: 1 / 1; list-style: none; display: grid; gap: 12px; opacity: 0; translate: 0 10px; transition: opacity .6s var(--pf-ease) .2s, translate .7s var(--pf-ease) .2s; }
+#site .profile[data-ph="bereit"] .pf-tasten { opacity: 1; translate: none; }
+#site .profile .pf-tasten li { display: flex; align-items: center; gap: 12px; font-size: 14.5px; line-height: 1.3; color: var(--grau); }
+#site .profile kbd { flex: none; display: inline-grid; place-items: center; min-width: 34px; height: 34px; padding: 0 8px; font: 500 14px/1 var(--t-mono); color: var(--pf-ink); background: var(--pf-karte); border-radius: 2px; box-shadow: 0 0 0 1px rgba(107, 65, 38, .35), 0 2px 0 rgba(107, 65, 38, .35); }
+#site .profile .pf-fuss { position: absolute; z-index: 2; left: 50%; bottom: max(14px, 1.8vh); translate: -50% 0; width: min(560px, calc(100% - 40px)); text-align: center; font: 400 10.5px/1.5 var(--t-mono); letter-spacing: .08em; color: rgba(106, 86, 70, .85); transition: opacity .5s var(--pf-ease); opacity: 0; pointer-events: none; }
+#site .profile[data-ph="bereit"] .pf-fuss { opacity: 1; }
+
+/* ───── Knöpfe oben rechts (wie im Saal) ───── */
+#site .profile .pf-knoepfe { position: absolute; z-index: 5; right: calc(clamp(16px, 3vw, 48px) + 72px); top: clamp(16px, 3vh, 30px); display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end; transition: opacity .45s var(--pf-ease), visibility 0s .45s; opacity: 0; visibility: hidden; }
+#site .profile.pf-aktiv .pf-knoepfe { opacity: 1; visibility: visible; transition-delay: 0s; }
+#site .profile .pf-knoepfe button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; cursor: pointer;
+  font: 500 13px/1 var(--t-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--pf-ink); background: var(--pf-karte); border: 0; border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(107, 65, 38, .28), 0 8px 24px -10px rgba(42, 24, 18, .45); transition: transform .3s var(--pf-ease), background-color .3s var(--pf-ease), opacity .3s;
+}
+#site .profile .pf-knoepfe button:hover { transform: translateY(-1px); background: #fff; }
+#site .profile .pf-skip::after { content: "→"; margin-left: 10px; font-size: 16px; }
+#site .profile .pf-nochmal::before { content: "↺"; margin-right: 10px; font-size: 16px; }
+#site .profile .pf-nochmal[hidden] { display: none; }
+
+/* ───── Das Handy ───── */
+#site .profile .pf-handy-box { position: absolute; left: 50%; top: 50%; width: 372px; height: 764px; margin: -382px 0 0 -186px; z-index: 3; transform-origin: 50% 50%; }
+#site .profile .pf-handy { position: relative; width: 100%; height: 100%; outline: none; }
+#site .profile .pf-koerper {
+  position: absolute; inset: 0; border-radius: 58px;
+  background: linear-gradient(145deg, #5a4030 0%, #2a1a12 22%, #160d09 60%, #3a2619 100%);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(255, 226, 180, .22), inset 0 0 0 3px rgba(0, 0, 0, .55), inset 0 2px 5px rgba(255, 226, 180, .18),
+    0 2px 0 rgba(255, 255, 255, .25) , 0 40px 70px -20px rgba(42, 24, 18, .62), 0 18px 28px -14px rgba(42, 24, 18, .5);
+}
+#site .profile .pf-koerper::before, #site .profile .pf-koerper::after { content: ""; position: absolute; width: 4px; border-radius: 2px; background: linear-gradient(90deg, #3a2619, #6a4c36 60%, #2a1a12); }
+#site .profile .pf-koerper::before { left: -3px; top: 150px; height: 64px; box-shadow: 0 86px 0 #4a3424, 0 -42px 0 -1px #4a3424; }
+#site .profile .pf-koerper::after { right: -3px; top: 210px; height: 96px; }
+#site .profile .pf-bildschirm { position: absolute; inset: 10px; border-radius: 48px; overflow: hidden; background: #140c08; isolation: isolate; contain: layout paint; }
+#site .profile .pf-glanz { position: absolute; inset: 0; z-index: 30; pointer-events: none; border-radius: 48px; background: linear-gradient(115deg, rgba(255, 255, 255, .13) 0%, rgba(255, 255, 255, .03) 28%, rgba(255, 255, 255, 0) 40%); }
+#site .profile .pf-insel { position: absolute; z-index: 31; left: 50%; top: 12px; width: 98px; height: 28px; margin-left: -49px; border-radius: 16px; background: #050302; }
+#site .profile .pf-insel::after { content: ""; position: absolute; right: 12px; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #3a3550, #0b0a12 70%); }
+#site .profile .pf-status { position: absolute; z-index: 29; left: 0; right: 0; top: 0; height: 48px; padding: 14px 30px 0 34px; display: flex; justify-content: space-between; align-items: flex-start; font: 600 14px/1.2 var(--t-text); color: #f7efdf; transition: color .5s var(--pf-ease); pointer-events: none; }
+#site .profile .pf-status svg { height: 12px; width: auto; margin-top: 2px; }
+#site .profile .pf-handy[data-szene="deck"] .pf-status, #site .profile .pf-handy[data-szene="splash"] .pf-status { color: var(--pf-ink); }
+#site .profile .pf-handy.meldung .pf-status { color: #f7efdf; }
+#site .profile .pf-handy.meldung .pf-balken { background: #f7efdf; }
+#site .profile .pf-balken { position: absolute; z-index: 29; left: 50%; bottom: 7px; width: 118px; height: 4px; margin-left: -59px; border-radius: 3px; background: #f7efdf; transition: background-color .5s; pointer-events: none; }
+#site .profile .pf-handy[data-szene="deck"] .pf-balken, #site .profile .pf-handy[data-szene="splash"] .pf-balken { background: var(--pf-ink); }
+
+/* Sperrbildschirm */
+#site .profile .pf-lock { position: absolute; inset: 0; z-index: 1; color: #f7efdf; text-align: center;
+  background:
+    radial-gradient(ellipse 80% 38% at 50% 78%, rgba(227, 166, 63, .30), rgba(227, 166, 63, 0) 70%),
+    repeating-linear-gradient(90deg, rgba(255, 226, 180, .035) 0 2px, rgba(0, 0, 0, 0) 2px 26px),
+    linear-gradient(180deg, #4a2e20 0%, #2a1812 48%, #160d09 100%); }
+#site .profile .pf-lock .pf-datum { margin-top: 74px; font: 500 15px/1.2 var(--t-text); opacity: .86; }
+#site .profile .pf-lock .pf-zeit { margin-top: 2px; font: 600 88px/1 var(--t-titel); letter-spacing: -.04em; }
+#site .profile .pf-lock .pf-benachrichtigung { position: absolute; left: 14px; right: 14px; top: 244px; padding: 13px 14px; text-align: left; display: grid; grid-template-columns: 42px 1fr; gap: 12px; align-items: center;
+  background: rgba(247, 239, 223, .94); color: var(--pf-ink); border-radius: 18px; box-shadow: 0 18px 30px -12px rgba(0, 0, 0, .6);
+  opacity: 0; transform: translateY(-26px) scale(.96); transition: opacity .55s var(--pf-ease), transform .7s var(--pf-ease); }
+#site .profile .pf-handy[data-szene="lock"].nachricht .pf-benachrichtigung, #site .profile .pf-handy[data-szene="splash"] .pf-benachrichtigung { opacity: 1; transform: none; }
+#site .profile .pf-lock .pf-benachrichtigung b { display: block; font: 500 10.5px/1.3 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--pf-leder); }
+#site .profile .pf-lock .pf-benachrichtigung span { display: block; margin-top: 3px; font: 500 14px/1.35 var(--t-text); }
+#site .profile .pf-lock .pf-fuss-satz { position: absolute; left: 0; right: 0; bottom: 36px; font: 500 12px/1 var(--t-text); opacity: .6; letter-spacing: .02em; }
+
+/* App-Symbol (eigenes Zeichen, kein Markenzeichen): Lesezeichen mit Fragezeichen */
+#site .profile .pf-sym { width: 42px; height: 42px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(160deg, #8a5636, #4a2a1a); box-shadow: inset 0 0 0 1px rgba(255, 226, 180, .25); }
+#site .profile .pf-sym svg { width: 24px; height: 24px; }
+
+/* Start (Splash) */
+#site .profile .pf-splash { position: absolute; inset: 0; z-index: 3; display: grid; place-content: center; justify-items: center; gap: 14px; background: var(--pf-papier);
+  clip-path: circle(0% at 50% 36%); transition: clip-path .75s var(--pf-ease); }
+#site .profile .pf-handy[data-szene="splash"] .pf-splash, #site .profile .pf-handy[data-szene="deck"] .pf-splash { clip-path: circle(150% at 50% 36%); }
+#site .profile .pf-splash .pf-sym { width: 86px; height: 86px; border-radius: 22px; transform: scale(.7); opacity: 0; transition: transform .8s var(--pf-ease) .25s, opacity .6s .25s; }
+#site .profile .pf-splash .pf-sym svg { width: 48px; height: 48px; }
+#site .profile .pf-handy[data-szene="splash"] .pf-splash .pf-sym { transform: none; opacity: 1; }
+#site .profile .pf-splash .pf-wort { font: 700 38px/1 var(--t-titel); letter-spacing: -.035em; display: flex; }
+#site .profile .pf-splash .pf-wort span { display: inline-block; transform: translateY(70%); opacity: 0; transition: transform .6s var(--pf-ease), opacity .5s; transition-delay: calc(.35s + var(--k) * 45ms); }
+#site .profile .pf-handy[data-szene="splash"] .pf-wort span { transform: none; opacity: 1; }
+#site .profile .pf-splash .pf-claim { font: 500 11px/1 var(--t-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--pf-leder); opacity: 0; transition: opacity .6s .9s; }
+#site .profile .pf-handy[data-szene="splash"] .pf-claim { opacity: 1; }
+#site .profile .pf-handy.sofort *, #site .profile .pf-handy.sofort *::before, #site .profile .pf-handy.sofort *::after { transition-duration: 0s !important; transition-delay: 0s !important; }
+
+/* App */
+#site .profile .pf-app { position: absolute; inset: 0; z-index: 4; display: block; background: var(--pf-papier); visibility: hidden; opacity: 0; transition: opacity .45s var(--pf-ease), visibility 0s .45s; }
+#site .profile .pf-handy[data-szene="deck"] .pf-app { visibility: visible; opacity: 1; transition-delay: 0s; }
+#site .profile .pf-leiste { position: absolute; left: 0; right: 0; top: 48px; height: 52px; padding: 0 18px; display: flex; align-items: center; justify-content: space-between; transform: translateY(-14px); opacity: 0; transition: transform .6s var(--pf-ease) .1s, opacity .5s .1s; }
+#site .profile .pf-handy[data-szene="deck"] .pf-leiste { transform: none; opacity: 1; }
+#site .profile .pf-marke { display: flex; align-items: center; gap: 9px; font: 700 21px/1 var(--t-titel); letter-spacing: -.03em; }
+#site .profile .pf-marke .pf-sym { width: 28px; height: 28px; border-radius: 8px; }
+#site .profile .pf-marke .pf-sym svg { width: 16px; height: 16px; }
+#site .profile .pf-leiste-ik { display: flex; gap: 14px; color: var(--pf-leder); }
+#site .profile .pf-leiste-ik svg { width: 22px; height: 22px; }
+#site .profile .pf-deck { position: absolute; left: 12px; right: 12px; top: 104px; bottom: 112px; }
+#site .profile .pf-karte { position: absolute; inset: 0; border-radius: 6px; overflow: hidden; background: #d9c299; box-shadow: 0 1px 0 rgba(255, 255, 255, .5) inset, 0 0 0 1px rgba(107, 65, 38, .3), 0 16px 26px -14px rgba(42, 24, 18, .6);
+  touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; will-change: transform;
+  transition: transform .5s var(--pf-ease), opacity .5s var(--pf-ease); transform: translateY(var(--ty, 0)) scale(var(--sc, 1)); opacity: var(--op, 1); }
+#site .profile .pf-karte.zieht { transition: none; cursor: grabbing; }
+#site .profile .pf-karte.weg { transition: transform .42s cubic-bezier(.3, .6, .3, 1), opacity .42s ease-in; pointer-events: none; }
+#site .profile .pf-karte[data-pos="1"] { --ty: 11px; --sc: .955; }
+#site .profile .pf-karte[data-pos="2"] { --ty: 22px; --sc: .91; }
+#site .profile .pf-karte[data-pos="1"], #site .profile .pf-karte[data-pos="2"] { pointer-events: none; }
+#site .profile .pf-karte[data-pos="1"] .pf-bildtext, #site .profile .pf-karte[data-pos="2"] .pf-bildtext { opacity: .0; }
+#site .profile .pf-karte.rein { --op: 0; --ty: 150px; --sc: .9; }
+#site .profile .pf-foto { position: absolute; inset: 0; background:
+    radial-gradient(ellipse 80% 55% at 50% 38%, rgba(255, 244, 214, .75), rgba(255, 244, 214, 0) 70%),
+    repeating-linear-gradient(90deg, rgba(107, 65, 38, .06) 0 3px, rgba(107, 65, 38, 0) 3px 17px),
+    linear-gradient(180deg, #e9d8b2, #d6bd8f); }
+#site .profile .pf-foto svg { position: absolute; left: 50%; top: 7%; width: 94%; height: auto; translate: -50% 0; filter: drop-shadow(0 12px 14px rgba(42, 24, 18, .28)); }
+#site .profile .pf-karte::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(29, 18, 13, 0) 50%, rgba(29, 18, 13, .62) 74%, rgba(29, 18, 13, .94) 100%); }
+#site .profile .pf-bildtext { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 18px 16px; color: #f7efdf; transition: opacity .4s; }
+#site .profile .pf-bildtext h3 { font: 700 31px/1.05 var(--t-titel); letter-spacing: -.03em; }
+#site .profile .pf-bildtext h3 small { font: 500 17px/1 var(--t-text); letter-spacing: 0; opacity: .8; margin-left: 6px; }
+#site .profile .pf-bildtext .pf-beruf { margin-top: 6px; font: 500 11.5px/1.3 var(--t-mono); letter-spacing: .1em; text-transform: uppercase; color: #ecd8b0; }
+#site .profile .pf-bildtext .pf-zeile { margin-top: 10px; font: 400 14.5px/1.4 var(--t-text); color: #f3e8d2; }
+#site .profile .pf-chips { margin-top: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+#site .profile .pf-chip { padding: 5px 10px; font: 500 11px/1.2 var(--t-mono); letter-spacing: .06em; border-radius: 2px; color: #f7efdf; box-shadow: inset 0 0 0 1px rgba(247, 239, 223, .5); }
+#site .profile .pf-hoch { margin-top: 13px; display: flex; align-items: center; justify-content: center; gap: 8px; font: 500 10.5px/1 var(--t-mono); letter-spacing: .18em; text-transform: uppercase; color: #ecd8b0; opacity: .9; }
+#site .profile .pf-hoch svg { width: 14px; height: 14px; animation: pf-hoch 1.8s ease-in-out infinite; }
+@keyframes pf-hoch { 0%, 100% { transform: translateY(2px); opacity: .5 } 50% { transform: translateY(-3px); opacity: 1 } }
+#site .profile .pf-stempel { position: absolute; z-index: 3; top: 26px; padding: 6px 14px; font: 700 26px/1 var(--t-titel); letter-spacing: .1em; text-transform: uppercase; border: 3px solid; border-radius: 3px; opacity: 0; pointer-events: none; }
+#site .profile .pf-stempel.ja { left: 20px; color: var(--pf-gold); transform: rotate(-12deg); background: rgba(29, 18, 13, .35); }
+#site .profile .pf-stempel.nein { right: 20px; color: #f7efdf; transform: rotate(12deg); background: rgba(29, 18, 13, .35); }
+
+/* Aktionsleiste */
+#site .profile .pf-aktionen { position: absolute; left: 0; right: 0; bottom: 18px; height: 88px; display: flex; justify-content: center; align-items: flex-start; gap: 22px; transform: translateY(24px); opacity: 0; transition: transform .6s var(--pf-ease) .45s, opacity .5s .45s; }
+#site .profile .pf-handy[data-szene="deck"] .pf-aktionen { transform: none; opacity: 1; }
+#site .profile .pf-aktion { display: grid; justify-items: center; gap: 7px; border: 0; background: none; padding: 0; cursor: pointer; font: 500 10.5px/1 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--grau); }
+#site .profile .pf-rund { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: var(--pf-karte); color: var(--pf-ink); box-shadow: 0 0 0 1.5px rgba(107, 65, 38, .45), 0 10px 16px -8px rgba(42, 24, 18, .45); transition: transform .25s var(--pf-ease), background-color .25s, color .25s; }
+#site .profile .pf-aktion.klein .pf-rund { width: 46px; height: 46px; margin-top: 8px; }
+#site .profile .pf-aktion.ja .pf-rund { background: var(--pf-gold); box-shadow: 0 0 0 1.5px #b9852a, 0 10px 16px -8px rgba(42, 24, 18, .55); }
+#site .profile .pf-aktion:hover .pf-rund { transform: translateY(-2px) scale(1.05); }
+#site .profile .pf-aktion:active .pf-rund { transform: scale(.94); }
+#site .profile .pf-aktion svg { width: 26px; height: 26px; }
+#site .profile .pf-aktion.klein svg { width: 20px; height: 20px; }
+#site .profile .pf-aktion:focus-visible .pf-rund { outline: 2px solid var(--pf-leder); outline-offset: 3px; }
+
+/* Hinweis-Geste (einmal) */
+#site .profile .pf-karte.hinweis { animation: pf-geste 2.6s var(--pf-ease) .3s 1 both; }
+@keyframes pf-geste { 0%, 100% { transform: translateX(0) rotate(0) } 22% { transform: translateX(62px) rotate(5deg) } 46% { transform: translateX(0) rotate(0) } 68% { transform: translateX(-62px) rotate(-5deg) } 90% { transform: translateX(0) rotate(0) } }
+#site .profile .pf-finger { position: absolute; z-index: 6; left: 50%; top: 52%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; pointer-events: none; opacity: 0; background: rgba(247, 239, 223, .55); box-shadow: 0 0 0 2px rgba(247, 239, 223, .9), 0 6px 14px rgba(0, 0, 0, .3); }
+#site .profile .pf-karte.hinweis .pf-finger { animation: pf-finger 2.6s var(--pf-ease) .3s 1 both; }
+@keyframes pf-finger { 0% { opacity: 0; transform: scale(1.3) } 8% { opacity: 1; transform: scale(1) } 90% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(1.3) } }
+#site .profile .pf-hinweis { position: absolute; z-index: 7; left: 50%; top: 116px; translate: -50% 0; padding: 7px 12px; font: 500 11px/1 var(--t-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--pf-papier); background: rgba(29, 20, 16, .88); border-radius: 2px; opacity: 0; pointer-events: none; transition: opacity .5s; white-space: nowrap; }
+#site .profile .pf-hinweis.an { opacity: 1; }
+
+/* Hinweis unten (Toast) */
+#site .profile .pf-toast { position: absolute; z-index: 12; left: 14px; right: 14px; top: 112px; padding: 11px 14px 12px; color: #f7efdf; background: rgba(29, 20, 16, .94); border-radius: 4px; box-shadow: 0 16px 28px -14px rgba(0, 0, 0, .7);
+  opacity: 0; transform: translateY(-12px); pointer-events: none; transition: opacity .35s var(--pf-ease), transform .45s var(--pf-ease); }
+#site .profile .pf-toast.an { opacity: 1; transform: none; }
+#site .profile .pf-toast b { display: block; font: 500 10.5px/1.2 var(--t-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--pf-gold); }
+#site .profile .pf-toast p { margin-top: 5px; font: 400 13.5px/1.4 var(--t-text); }
+
+/* Match-Moment */
+#site .profile .pf-match { position: absolute; z-index: 20; inset: 0; display: grid; align-content: center; justify-items: center; padding: 36px 28px 0; text-align: center; color: #f7efdf;
+  background: radial-gradient(ellipse 90% 50% at 50% 38%, rgba(227, 166, 63, .30), rgba(227, 166, 63, 0) 70%), linear-gradient(180deg, #3a2218, #1d120d);
+  visibility: hidden; opacity: 0; transition: opacity .45s var(--pf-ease), visibility 0s .45s; }
+#site .profile .pf-match.an { visibility: visible; opacity: 1; transition-delay: 0s; }
+#site .profile .pf-paar { position: relative; width: 250px; height: 138px; }
+#site .profile .pf-paar .pf-m { position: absolute; top: 0; width: 138px; height: 138px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 3px #f7efdf, 0 14px 24px -8px rgba(0, 0, 0, .6); transition: transform .8s var(--pf-ease) .15s; }
+#site .profile .pf-paar .pf-m svg { width: 100%; height: 100%; }
+#site .profile .pf-paar .pf-m.a { left: 0; transform: translateX(-90px) rotate(-14deg); }
+#site .profile .pf-paar .pf-m.b { right: 0; transform: translateX(90px) rotate(14deg); }
+#site .profile .pf-match.an .pf-m.a { transform: rotate(-5deg); }
+#site .profile .pf-match.an .pf-m.b { transform: rotate(5deg); }
+#site .profile .pf-match h4 { margin-top: 30px; font: 700 54px/1 var(--t-titel); letter-spacing: -.04em; color: var(--pf-gold); }
+#site .profile .pf-match .pf-mtext { margin-top: 14px; font: 400 15px/1.5 var(--t-text); color: #efe3cb; }
+#site .profile .pf-match .pf-mz { margin-top: 16px; font: italic 400 17px/1.3 var(--t-zit); color: #f7efdf; }
+#site .profile .pf-match .pf-mz small { display: block; margin-top: 6px; font: 500 10.5px/1.3 var(--t-mono); letter-spacing: .1em; text-transform: uppercase; font-style: normal; color: var(--pf-gold); }
+#site .profile .pf-match .pf-mdeut { margin-top: 12px; font: 500 10px/1 var(--t-mono); letter-spacing: .16em; text-transform: uppercase; color: rgba(239, 227, 203, .6); }
+#site .profile .pf-btn { margin-top: 24px; min-height: 46px; padding: 0 22px; cursor: pointer; font: 500 12.5px/1 var(--t-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--pf-ink); background: var(--pf-gold); border: 0; border-radius: 3px; transition: transform .25s var(--pf-ease), background-color .25s; }
+#site .profile .pf-btn:hover { transform: translateY(-1px); background: #f0b958; }
+#site .profile .pf-btn.leise { margin-top: 10px; color: #f7efdf; background: none; box-shadow: inset 0 0 0 1px rgba(247, 239, 223, .45); }
+#site .profile .pf-btn.leise:hover { background: rgba(247, 239, 223, .1); }
+#site .profile .pf-app .pf-btn.dunkel { color: #f7efdf; background: var(--pf-ink); }
+
+/* Ende */
+#site .profile .pf-ende { position: absolute; left: 0; right: 0; top: 104px; bottom: 0; padding: 0 26px 40px; display: grid; align-content: center; justify-items: center; text-align: center; opacity: 0; visibility: hidden; transition: opacity .5s var(--pf-ease), visibility 0s .5s; }
+#site .profile .pf-ende.an { opacity: 1; visibility: visible; transition-delay: 0s; }
+#site .profile .pf-ende h4 { font: 700 27px/1.05 var(--t-titel); letter-spacing: -.03em; }
+#site .profile .pf-ende p { margin-top: 12px; font: 400 14.5px/1.5 var(--t-text); color: #4a382c; }
+#site .profile .pf-ende .pf-deut { margin-top: 12px; font: 500 10px/1 var(--t-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--pf-leder); }
+#site .profile .pf-reihe { margin-top: 20px; display: flex; gap: 5px; justify-content: center; flex-wrap: nowrap; }
+#site .profile .pf-reihe li { position: relative; flex: none; width: 36px; height: 36px; border-radius: 50%; overflow: visible; }
+#site .profile .pf-reihe li svg { width: 100%; height: 100%; border-radius: 50%; box-shadow: 0 0 0 1.5px rgba(107, 65, 38, .5); }
+#site .profile .pf-reihe li.j svg { box-shadow: 0 0 0 2.5px var(--pf-gold); }
+#site .profile .pf-reihe li.n svg { opacity: .45; }
+#site .profile .pf-stand { margin-top: 14px; font: 500 11px/1.4 var(--t-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--grau); }
+#site .profile .pf-ende .pf-btn { margin-top: 20px; }
+
+/* Profil (ausführlich) */
+#site .profile .pf-profil { position: absolute; z-index: 15; left: 0; right: 0; bottom: 0; top: 48px; background: var(--pf-papier); border-radius: 6px 6px 0 0; box-shadow: 0 -20px 40px -10px rgba(0, 0, 0, .4);
+  transform: translateY(104%); visibility: hidden; transition: transform .6s var(--pf-ease), visibility 0s .6s; overflow: hidden; }
+#site .profile .pf-profil.an { transform: none; visibility: visible; transition-delay: 0s; }
+#site .profile .pf-rolle { position: absolute; inset: 0; bottom: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: none; padding-bottom: 110px; overscroll-behavior: auto; }
+#site .profile .pf-rolle::-webkit-scrollbar { display: none; }
+#site .profile .pf-pkopf { position: relative; height: 330px; overflow: hidden; background: linear-gradient(180deg, #e9d8b2, #d6bd8f); }
+#site .profile .pf-pkopf svg { position: absolute; left: 50%; top: 14px; width: 300px; translate: -50% 0; transform-origin: 50% 0; will-change: transform; }
+#site .profile .pf-pkopf::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(247, 239, 223, 0) 70%, var(--pf-papier) 100%); }
+#site .profile .pf-zu { position: absolute; z-index: 17; left: 12px; top: 12px; width: 38px; height: 38px; display: grid; place-items: center; border: 0; cursor: pointer; border-radius: 50%; color: var(--pf-ink); background: rgba(247, 239, 223, .92); box-shadow: 0 6px 14px -6px rgba(42, 24, 18, .5); }
+#site .profile .pf-zu svg { width: 20px; height: 20px; }
+#site .profile .pf-pinhalt { padding: 0 20px; position: relative; margin-top: -16px; }
+#site .profile .pf-pinhalt h3 { font: 700 34px/1.05 var(--t-titel); letter-spacing: -.035em; }
+#site .profile .pf-pinhalt h3 small { font: 500 18px/1 var(--t-text); letter-spacing: 0; margin-left: 8px; color: var(--grau); }
+#site .profile .pf-prow { margin-top: 8px; display: flex; flex-direction: column; gap: 5px; font: 400 13.5px/1.4 var(--t-text); color: #4a382c; }
+#site .profile .pf-prow span { display: flex; gap: 8px; align-items: center; }
+#site .profile .pf-prow svg { flex: none; width: 15px; height: 15px; color: var(--pf-leder); }
+#site .profile .pf-block { margin-top: 22px; padding-top: 16px; box-shadow: 0 -1px 0 rgba(107, 65, 38, .2); }
+#site .profile .pf-block > .pf-l { display: flex; align-items: center; gap: 8px; font: 500 10.5px/1.2 var(--t-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--pf-leder); }
+#site .profile .pf-block > .pf-l em { font-style: normal; padding: 3px 7px; letter-spacing: .1em; color: var(--pf-papier); background: var(--pf-leder); border-radius: 2px; }
+#site .profile .pf-block > p { margin-top: 9px; font: 400 14.5px/1.55 var(--t-text); color: #2e211a; }
+#site .profile .pf-pr { margin-top: 12px; padding: 14px 15px 15px; background: var(--pf-karte); border-radius: 3px; box-shadow: 0 0 0 1px rgba(107, 65, 38, .22); }
+#site .profile .pf-pr .pf-f { font: 500 10px/1.3 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--pf-leder); }
+#site .profile .pf-pr .pf-a { margin-top: 6px; font: 600 17px/1.25 var(--t-titel); letter-spacing: -.015em; }
+#site .profile .pf-z { margin-top: 10px; padding-left: 12px; border-left: 2px solid var(--pf-gold); }
+#site .profile .pf-z q { quotes: none; display: block; font: italic 400 18px/1.28 var(--t-zit); color: var(--pf-ink); }
+#site .profile .pf-z q::before { content: "«"; } #site .profile .pf-z q::after { content: "»"; }
+#site .profile .pf-z cite { display: block; margin-top: 6px; font: 500 10px/1.4 var(--t-mono); letter-spacing: .08em; text-transform: uppercase; font-style: normal; color: var(--grau); }
+#site .profile .pf-flaggen { margin-top: 10px; display: grid; gap: 9px; }
+#site .profile .pf-flaggen li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; font: 400 14px/1.4 var(--t-text); color: #2e211a; }
+#site .profile .pf-flaggen svg { width: 18px; height: 18px; margin-top: 1px; color: var(--pf-leder); }
+#site .profile .pf-inter { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 7px; }
+#site .profile .pf-inter li { padding: 6px 11px; font: 500 12px/1.2 var(--t-text); color: var(--pf-ink); border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(107, 65, 38, .45); }
+#site .profile .pf-aus { margin-top: 12px; padding: 18px 16px; color: #f7efdf; background: linear-gradient(160deg, #3a2218, #1d120d); border-radius: 3px; }
+#site .profile .pf-aus .pf-z { margin-top: 0; border-left-color: var(--pf-gold); }
+#site .profile .pf-aus .pf-z q { color: #f7efdf; font-size: 21px; }
+#site .profile .pf-aus .pf-z cite { color: #d9c9aa; }
+#site .profile .pf-quelle { margin: 20px 0 6px; font: 400 10.5px/1.5 var(--t-mono); letter-spacing: .04em; color: var(--grau); }
+#site .profile .pf-pleiste { position: absolute; z-index: 16; left: 0; right: 0; bottom: 0; padding: 26px 0 22px; display: flex; justify-content: center; gap: 26px; background: linear-gradient(180deg, rgba(247, 239, 223, 0), var(--pf-papier) 34%); pointer-events: none; }
+#site .profile .pf-pleiste .pf-aktion { pointer-events: auto; }
+#site .profile .pf-pleiste .pf-rund { width: 54px; height: 54px; }
+/* gestaffeltes Einblenden beim Öffnen des Profils */
+#site .profile .pf-pinhalt > * { opacity: 0; transform: translateY(16px); transition: opacity .6s var(--pf-ease), transform .7s var(--pf-ease); transition-delay: calc(.25s + var(--s, 0) * 70ms); }
+#site .profile .pf-profil.an .pf-pinhalt > * { opacity: 1; transform: none; }
+#site .profile .pf-profil:not(.an) .pf-pinhalt > * { transition-delay: 0s; }
+
+/* ───── Zustände der Bühne: wird in setze() gesetzt, hier nur Darstellung ───── */
+#site .profile .pf-handy-box { transition: none; }
+#site .profile:not(.pf-ruhig) .pf-handy-box { pointer-events: none; }
+#site .profile[data-ph="bereit"] .pf-handy-box, #site .profile.pf-ruhig .pf-handy-box { pointer-events: auto; }
+
+/* Ohne Scrub (Handy, reduzierte Bewegung, Mobil): Handy steht fertig in der Mitte, kein Überspringen nötig */
+#site .profile.pf-ruhig { --pf-scrub: 0; --pf-hold: 0; }
+#site .profile.pf-ruhig .pf-bruecke { height: auto; }
+#site .profile.pf-ruhig .pf-buehne { position: relative; height: auto; min-height: 0; display: flex; flex-direction: column; align-items: center; overflow: visible; padding: clamp(72px, 10vw, 140px) var(--rand) clamp(88px, 12vw, 160px); }
+#site .profile.pf-ruhig .pf-licht { display: none; }
+#site .profile.pf-ruhig .pf-kopf { position: relative; left: auto; top: auto; translate: none; margin: 0 auto; }
+#site .profile.pf-ruhig .pf-weiter, #site .profile.pf-ruhig .pf-knoepfe, #site .profile.pf-ruhig .pf-links { display: none; }
+#site .profile.pf-ruhig .pf-handy-box { position: relative; left: 0; top: 0; margin: 44px 0 0 0; transform: none; }
+#site .profile.pf-ruhig .pf-seite.pf-rechts { position: relative; left: auto; top: auto; translate: none; width: auto; max-width: 520px; margin: 28px auto 0; pointer-events: auto; }
+#site .profile.pf-ruhig .pf-fuss { position: relative; left: auto; bottom: auto; translate: none; margin: 30px auto 0; opacity: 1; }
+
+@media (max-width: 899px) {
+  #site .profile .pf-handy-box { width: 372px; height: 764px; }
+  #site .profile.pf-ruhig .pf-handy-box { transform-origin: 50% 0; }
+  #site .profile.pf-ruhig .pf-tasten { display: none; }
+}
+@media (hover: none) { #site .profile .pf-tasten { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  #site .profile *, #site .profile *::before, #site .profile *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+}
