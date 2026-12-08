@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="css/uebergaenge.css?v=20261208j">
 <link rel="stylesheet" href="css/figuren-netz.css?v=20261208p">
 <link rel="stylesheet" href="css/figuren-portraet.css?v=20261208p">
-<link rel="stylesheet" href="css/profile.css?v=20261208pf2">
+<link rel="stylesheet" href="css/profile.css?v=20261208pf3">
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js" } }
 </script>
@@ -79,11 +79,11 @@
     <li><a href="#handlung"><span>Handlung</span></a></li>
     <li><a href="#figuren"><span>Figuren</span></a></li>
     <li><a href="#themen"><span>Themen</span></a></li>
+    <li><a href="#profile"><span>Tinder</span></a></li>
     <li><a href="#titel"><span>Der Titel</span></a></li>
     <li><a href="#epoche"><span>Epoche</span></a></li>
     <li><a href="#hebbel"><span>Hebbel</span></a></li>
     <li><a href="#schluss"><span>Schlusswort</span></a></li>
-    <li><a href="#profile"><span>Dating-Profile</span></a></li>
     <li><a href="#quellen"><span>Quellen</span></a></li>
   </ol>
 </nav>
@@ -100,11 +100,11 @@
       <li><a href="#handlung"><b>06</b>Handlung</a></li>
       <li><a href="#figuren"><b>07</b>Figuren</a></li>
       <li><a href="#themen"><b>08</b>Themen</a></li>
-      <li><a href="#titel"><b>09</b>Der Titel</a></li>
-      <li><a href="#epoche"><b>10</b>Epoche und Vorwort</a></li>
-      <li><a href="#hebbel"><b>11</b>Friedrich Hebbel</a></li>
-      <li><a href="#schluss"><b>12</b>Schlusswort</a></li>
-      <li><a href="#profile"><b>13</b>Dating-Profile</a></li>
+      <li><a href="#profile"><b>09</b>Tinder-Profile</a></li>
+      <li><a href="#titel"><b>10</b>Der Titel</a></li>
+      <li><a href="#epoche"><b>11</b>Epoche und Vorwort</a></li>
+      <li><a href="#hebbel"><b>12</b>Friedrich Hebbel</a></li>
+      <li><a href="#schluss"><b>13</b>Schlusswort</a></li>
       <li><a href="#quellen"><b>14</b>Quellen</a></li>
     </ol>
   </nav>
@@ -450,6 +450,41 @@
   </div>
 </section>
 
+<!-- ===== ZUGABE: TINDER-PROFILE, scroll-gesteuerter Walkthrough (js/profile.js) ===== -->
+<section id="profile" class="profile" aria-labelledby="h-profile">
+  <div class="pf-bruecke" id="pf-bruecke">
+    <div class="pf-buehne" id="pf-buehne">
+      <div class="pf-licht" aria-hidden="true"></div>
+      <div class="pf-knoepfe">
+        <button type="button" class="pf-nochmal" hidden>Zurück zum Anfang</button>
+        <button type="button" class="pf-skip">Überspringen</button>
+      </div>
+      <div class="pf-kopf">
+        <p class="nr"><span>Zugabe · Tinder-Profile</span></p>
+        <h2 id="h-profile" class="pf-titel">Und wenn sie <em>heute</em> swipen würden?</h2>
+        <p class="pf-lead">Sieben Figuren, sieben Profile. Du wischst, urteilst nach einem Bild und ein paar Zeilen, und merkst, wie schnell das geht.</p>
+        <span class="pf-weiter" aria-hidden="true">Weiter scrollen</span>
+      </div>
+      <div class="pf-seite pf-links" aria-hidden="true">
+        <div class="pf-satz"><span class="label">Tinder</span><p>Eine App, ein Wisch, ein Urteil.</p></div>
+        <div class="pf-satz"><span class="label">Neue Nachricht</span><p>Sieben Profile in deiner Nähe.</p><p>Du öffnest die App.</p></div>
+        <div class="pf-satz"><span class="label">Dein Zug</span><p>Wische, urteile, lies nach.</p><p>Tippe auf eine Karte, um das ganze Profil zu lesen: mit Bio, roten Flaggen und Zitaten aus dem Stück.</p></div>
+      </div>
+      <div class="pf-seite pf-rechts">
+        <ul class="pf-tasten" aria-label="Bedienung">
+          <li><kbd>←</kbd> Nein</li>
+          <li><kbd>→</kbd> Ja</li>
+          <li><kbd>S</kbd> Super-Like</li>
+          <li><kbd>↑</kbd> Profil lesen</li>
+          <li><kbd>↓</kbd> Profil schliessen</li>
+        </ul>
+      </div>
+      <div class="pf-handy-box"><noscript><p>Für diesen Abschnitt wird JavaScript gebraucht.</p></noscript></div>
+      <p class="pf-fuss">Profile frei erfunden und zugespitzt. Zitate wörtlich aus Hebbel, Reclam UB 3173. «Deutung» = unsere Interpretation.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ===== 06 DER TITEL ===== -->
 <section id="titel" class="sek titel-sek" aria-labelledby="h-titel">
   <div class="wrap grid">
@@ -537,40 +572,6 @@
 
 <div class="ue ue-schluss-nach" aria-hidden="true"></div>
 
-<!-- ===== ZUGABE: DATING-PROFILE («Gefunden?»), scroll-gesteuerter Walkthrough (js/profile.js) ===== -->
-<section id="profile" class="profile" aria-labelledby="h-profile">
-  <div class="pf-bruecke" id="pf-bruecke">
-    <div class="pf-buehne" id="pf-buehne">
-      <div class="pf-licht" aria-hidden="true"></div>
-      <div class="pf-knoepfe">
-        <button type="button" class="pf-nochmal" hidden>Zurück zum Anfang</button>
-        <button type="button" class="pf-skip">Überspringen</button>
-      </div>
-      <div class="pf-kopf">
-        <p class="nr"><span>Zugabe · Dating-Profile</span></p>
-        <h2 id="h-profile" class="pf-titel">Und wenn sie <em>heute</em> swipen würden?</h2>
-        <p class="pf-lead">Sieben Figuren, sieben Profile. Du wischst, urteilst nach einem Bild und ein paar Zeilen, und merkst, wie schnell das geht.</p>
-        <span class="pf-weiter" aria-hidden="true">Weiter scrollen</span>
-      </div>
-      <div class="pf-seite pf-links" aria-hidden="true">
-        <div class="pf-satz"><span class="label">Gefunden?</span><p>Eine App für alle mit gutem Ruf.</p></div>
-        <div class="pf-satz"><span class="label">Neue Nachricht</span><p>Sieben Profile in deiner Nähe.</p><p>Du öffnest die App.</p></div>
-        <div class="pf-satz"><span class="label">Dein Zug</span><p>Wische, urteile, lies nach.</p><p>Tippe auf eine Karte, um das ganze Profil zu lesen: mit Bio, roten Flaggen und Zitaten aus dem Stück.</p></div>
-      </div>
-      <div class="pf-seite pf-rechts">
-        <ul class="pf-tasten" aria-label="Bedienung">
-          <li><kbd>←</kbd> Nein</li>
-          <li><kbd>→</kbd> Ja</li>
-          <li><kbd>↑</kbd> Profil lesen</li>
-          <li><kbd>↓</kbd> Profil schliessen</li>
-        </ul>
-      </div>
-      <div class="pf-handy-box"><noscript><p>Für diesen Abschnitt wird JavaScript gebraucht.</p></noscript></div>
-      <p class="pf-fuss">Profile frei erfunden und zugespitzt. Zitate wörtlich aus Hebbel, Reclam UB 3173. «Deutung» = unsere Interpretation.</p>
-    </div>
-  </div>
-</section>
-
 <!-- ===== QUELLEN ===== -->
 <section id="quellen" class="sek quellen" aria-labelledby="h-quellen">
   <div class="wrap">
@@ -611,8 +612,8 @@
 <script src="js/figuren-gesichter.js?v=20261208p"></script>
 <script src="js/figuren-netz.js?v=20261208p" defer></script>
 <script src="js/figuren-portraet.js?v=20261208p" defer></script>
-<script src="js/profile-daten.js?v=20261208pf2" defer></script>
-<script src="js/profile.js?v=20261208pf2" defer></script>
+<script src="js/profile-daten.js?v=20261208pf3" defer></script>
+<script src="js/profile.js?v=20261208pf3" defer></script>
 <script src="js/site.js?v=20261208j" defer></script>
 <script src="js/uebergaenge.js?v=20261208j" defer></script>
 </body>

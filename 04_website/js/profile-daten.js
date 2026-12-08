@@ -1,9 +1,9 @@
-/* Tinder-Profile: Daten. Die Figuren hätten heute Dating-Profile; die App heisst «Gefunden?» und ist frei erfunden.
+/* Tinder-Profile: Daten. Die Figuren hätten heute Dating-Profile; die App heisst «Tinder» und ist frei erfunden.
    Zitate (Felder z / s / wer) stehen wörtlich im Drama (00_buch/maria-magdalena-drama.md), Seiten nach Reclam UB 3173.
    Alles andere (Bio, «Sucht», Flaggen, Interessen, Kommentare) ist zugespitzte Interpretation und wird so gekennzeichnet.
    Prüfung: node tools/profile-pruefen.mjs */
 window.PROFILE = {
-  app: { name: 'Gefunden?', claim: 'Nur mit gutem Ruf' },
+  app: { name: 'Tinder', claim: 'Wisch dich durchs Stück' },
   personen: [
     {
       id: 'leonhard', name: 'Leonhard', alter: 'jung', beruf: 'Schreiber, will Kassierer werden', ort: '0,4 km entfernt (und er bleibt weg)',

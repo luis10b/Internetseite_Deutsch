@@ -32,7 +32,7 @@
 
   /* Eigene Ikonen (Strich, currentColor) */
   var IK = {
-    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     schluessel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3.8"/><path d="M11.3 12H21M17.5 12v3.6M14.4 12v2.4"/></svg>',
     auf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg>',
     ab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
@@ -44,8 +44,12 @@
     chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8.5a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5z"/></svg>',
     funk: '<svg viewBox="0 0 22 12" fill="currentColor" aria-hidden="true"><rect x="0" y="8" width="3.4" height="4" rx=".8"/><rect x="5" y="5.4" width="3.4" height="6.6" rx=".8"/><rect x="10" y="2.8" width="3.4" height="9.2" rx=".8"/><rect x="15" y="0" width="3.4" height="12" rx=".8"/></svg>',
     akku: '<svg viewBox="0 0 30 13" fill="none" aria-hidden="true"><rect x=".6" y=".6" width="25" height="11.8" rx="3.4" stroke="currentColor" opacity=".5" stroke-width="1.2"/><rect x="2.4" y="2.4" width="19" height="8.2" rx="2" fill="currentColor"/><path d="M27.4 4.4v4.2" stroke="currentColor" opacity=".5" stroke-width="1.6" stroke-linecap="round"/></svg>',
-    // eigenes Zeichen: Lesezeichen mit Fragezeichen
-    zeichen: '<svg viewBox="0 0 24 24" fill="none" stroke="#f7efdf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3h11v18l-5.5-4.4L6.5 21z"/><path d="M10.2 8.9a1.9 1.9 0 1 1 2.7 1.7c-.6.3-.9.7-.9 1.4M12 14.2v.1"/></svg>'
+    flammeW: '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="pf-fw" d="M12.2 1.4c.5 3.1-.9 5.1-2.5 7C8 10.5 5.8 12.6 5.8 16c0 3.6 2.7 6.6 6.2 6.6s6.2-3 6.2-6.9c0-2.5-1-4.4-2.5-6-.2 1.8-.9 3-2.1 3.6.6-3.8-.2-8.2-1.4-11.9z"/></svg>',
+    flammeG: '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="pf-fl" d="M12.2 1.4c.5 3.1-.9 5.1-2.5 7C8 10.5 5.8 12.6 5.8 16c0 3.6 2.7 6.6 6.2 6.6s6.2-3 6.2-6.9c0-2.5-1-4.4-2.5-6-.2 1.8-.9 3-2.1 3.6.6-3.8-.2-8.2-1.4-11.9z"/></svg>',
+    stern: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>',
+    herz: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.2C5.4 16.3 2.6 12.9 2.6 9a5 5 0 0 1 9.4-2.4A5 5 0 0 1 21.4 9c0 3.900-2.800 7.300-9.400 12.200z"/></svg>',
+    person: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-5.5 7.500-5.500s6.500 1.500 7.500 5.500"/></svg>',
+    raster: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.500" height="6.500" rx="2"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="2"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="2"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="2"/></svg>'
   };
 
   /* ───────── Porträts: die Radierungen der Figuren, mit eigenen IDs (nie in versteckten Knoten doppelt benutzen) ───────── */
@@ -54,6 +58,7 @@
     if (defsDa) return; defsDa = true;
     var d = window.FIGUREN_GESICHT_DEFS;
     if (d) buehne.insertAdjacentHTML('afterbegin', d.replace(/fn-/g, 'pfd-'));
+    buehne.insertAdjacentHTML('afterbegin', '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="pfd-fl" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fd267a"/><stop offset=".55" stop-color="#ff4b5c"/><stop offset="1" stop-color="#ff6036"/></linearGradient></defs></svg>');
   }
   function portraet(id) {
     var s = window.FIGUREN_GESICHT && window.FIGUREN_GESICHT(id);
@@ -74,7 +79,7 @@
     var datum = zeit.toLocaleDateString('de-CH', { weekday: 'long', day: 'numeric', month: 'long' });
 
     handy = el('div', 'pf-handy sofort'); handy.tabIndex = 0; handy.setAttribute('role', 'group');
-    handy.setAttribute('aria-label', 'Handy mit der App «Gefunden?». Pfeil links: Nein. Pfeil rechts: Ja. Pfeil hoch: Profil lesen.');
+    handy.setAttribute('aria-label', 'Handy mit der App Tinder. Pfeil links: Nein. Pfeil rechts: Ja. S: Super-Like. Pfeil hoch: Profil lesen.');
     handy.dataset.szene = 'lock';
     var koerper = el('div', 'pf-koerper');
     schirm = el('div', 'pf-bildschirm');
@@ -84,36 +89,40 @@
     lock.appendChild(el('div', 'pf-datum', datum));
     lock.appendChild(el('div', 'pf-zeit', hhmm));
     var ben = el('div', 'pf-benachrichtigung');
-    ben.appendChild(html('pf-sym', IK.zeichen));
-    ben.appendChild(el('div', null, null, [el('b', null, D.app.name + ' · ' + D.app.claim), el('span', null, N + ' neue Profile in deiner Nähe. Alle mit gutem Ruf.')]));
+    ben.appendChild(html('pf-sym', IK.flammeW));
+    var bk = el('b', null, D.app.name); bk.appendChild(el('i', null, 'jetzt'));
+    ben.appendChild(el('div', null, null, [bk, el('span', null, N + ' neue Profile in deiner Nähe. Alle wollen dich kennenlernen.')]));
     lock.appendChild(ben);
     lock.appendChild(el('div', 'pf-fuss-satz', 'Zum Öffnen tippen'));
 
     // Start
     splash = el('div', 'pf-splash');
-    splash.appendChild(html('pf-sym', IK.zeichen));
+    splash.appendChild(html('pf-gross', IK.flammeW));
     var wort = el('div', 'pf-wort'); wort.setAttribute('aria-hidden', 'true');
-    D.app.name.split('').forEach(function (c, i) { var s = el('span', null, c); s.style.setProperty('--k', i); wort.appendChild(s); });
+    D.app.name.toLowerCase().split('').forEach(function (c, i) { var s = el('span', null, c); s.style.setProperty('--k', i); wort.appendChild(s); });
     splash.appendChild(wort); splash.appendChild(el('div', 'pf-claim', D.app.claim));
 
     // App
     app = el('div', 'pf-app');
     var leiste = el('div', 'pf-leiste');
-    var marke = el('div', 'pf-marke'); marke.appendChild(html('pf-sym', IK.zeichen)); marke.appendChild(el('span', null, D.app.name));
-    var ik = el('div', 'pf-leiste-ik'); ik.setAttribute('aria-hidden', 'true'); ik.innerHTML = IK.filter + IK.chat;
+    var marke = el('div', 'pf-marke'); marke.appendChild(html(null, IK.flammeG, 'span')); marke.appendChild(el('span', null, D.app.name.toLowerCase()));
+    var ik = el('div', 'pf-leiste-ik'); ik.setAttribute('aria-hidden', 'true'); ik.innerHTML = '<span>' + IK.filter + '</span>';
     leiste.appendChild(marke); leiste.appendChild(ik);
     deck = el('div', 'pf-deck');
     aktionen = el('div', 'pf-aktionen');
     aktionen.appendChild(aktion('nein', 'Nein', IK.x, function () { wisch(-1); }));
-    aktionen.appendChild(aktion('klein', 'Profil', IK.auf, function () { var t = obersteKarte(); if (t) oeffneProfil(P[t.i]); }));
-    aktionen.appendChild(aktion('ja', 'Ja', IK.schluessel, function () { wisch(1); }));
+    aktionen.appendChild(aktion('super', 'Super-Like', IK.stern, function () { wisch(1, false, true); }));
+    aktionen.appendChild(aktion('ja', 'Ja', IK.herz, function () { wisch(1); }));
+    var tabs = el('div', 'pf-tabs'); tabs.setAttribute('aria-hidden', 'true');
+    [['an', IK.flammeG.replace('pf-fl', 'pf-fl')], ['', IK.raster], ['punkt', IK.stern], ['', IK.chat], ['', IK.person]].forEach(function (t) { tabs.appendChild(html(t[0], t[1], 'span')); });
+    tabs.firstChild.firstChild.firstChild.setAttribute('class', 'pf-fl');
     ende = el('div', 'pf-ende');
     toast = el('div', 'pf-toast'); toast.setAttribute('aria-hidden', 'true');
     hinweis = el('div', 'pf-hinweis', 'Wische oder nutze ← →');
     matchBox = el('div', 'pf-match');
     profil = el('div', 'pf-profil'); profil.setAttribute('aria-hidden', 'true');
     rolle = el('div', 'pf-rolle'); profil.appendChild(rolle);
-    app.appendChild(leiste); app.appendChild(deck); app.appendChild(aktionen); app.appendChild(ende); app.appendChild(hinweis); app.appendChild(toast);
+    app.appendChild(leiste); app.appendChild(deck); app.appendChild(aktionen); app.appendChild(tabs); app.appendChild(ende); app.appendChild(hinweis); app.appendChild(toast);
 
     var status = el('div', 'pf-status'); status.setAttribute('aria-hidden', 'true');
     status.appendChild(el('span', null, hhmm));
@@ -128,7 +137,7 @@
     fuelleDeck(); deckStehtBereit();
   }
   function aktion(cls, txt, ikon, fn) {
-    var b = el('button', 'pf-aktion ' + cls); b.type = 'button'; b.setAttribute('aria-label', txt === 'Profil' ? 'Ganzes Profil lesen' : txt);
+    var b = el('button', 'pf-aktion ' + cls); b.type = 'button'; b.setAttribute('aria-label', txt);
     b.appendChild(html('pf-rund', ikon, 'span')); b.appendChild(el('span', null, txt)); b.addEventListener('click', fn); return b;
   }
 
@@ -138,11 +147,10 @@
     var foto = el('div', 'pf-foto'); foto.innerHTML = portraet(p.id); k.appendChild(foto);
     var bt = el('div', 'pf-bildtext');
     var h = el('h3', null, p.name); h.appendChild(el('small', null, p.alter)); bt.appendChild(h);
-    bt.appendChild(el('div', 'pf-beruf', p.beruf)); bt.appendChild(el('p', 'pf-zeile', p.kurz));
+    bt.appendChild(html('pf-beruf', IK.beruf + '<span></span>')); bt.lastChild.lastChild.textContent = p.beruf; bt.appendChild(el('p', 'pf-zeile', p.kurz));
     var ch = el('div', 'pf-chips'); p.chips.forEach(function (c) { ch.appendChild(el('span', 'pf-chip', c)); }); bt.appendChild(ch);
-    bt.appendChild(html('pf-hoch', IK.auf + '<span>Profil lesen</span>'));
-    k.appendChild(bt);
-    k.appendChild(el('div', 'pf-stempel ja', 'Ja')); k.appendChild(el('div', 'pf-stempel nein', 'Nein'));
+    k.appendChild(bt); k.appendChild(html('pf-info', IK.auf));
+    k.appendChild(el('div', 'pf-stempel ja', 'Ja')); k.appendChild(el('div', 'pf-stempel nein', 'Nein')); k.appendChild(el('div', 'pf-stempel super', 'Super'));
     k.appendChild(el('div', 'pf-finger'));
     k.setAttribute('aria-hidden', 'true');
     return k;
@@ -168,26 +176,26 @@
   }
 
   /* Wischen */
-  function wisch(dir, vonProfil) {
+  function wisch(dir, vonProfil, superLike) {
     if (S.sperre || !S.bereit) return;
     if (S.modus === 'meldung') { meldungZu(); return; }
-    if (S.modus === 'profil' && !vonProfil) { schliesseProfil(); setTimeout(function () { wisch(dir, true); }, 260); return; }
+    if (S.modus === 'profil' && !vonProfil) { schliesseProfil(); setTimeout(function () { wisch(dir, true, superLike); }, 260); return; }
     var t = obersteKarte(); if (!t) return;
     S.sperre = true; hinweisAus();
     var k = t.el, st = k.style;
     k.classList.remove('zieht'); k.classList.add('weg');
-    var an = k.querySelector(dir > 0 ? '.pf-stempel.ja' : '.pf-stempel.nein'); if (an) an.style.opacity = 1;
-    st.transform = 'translate(' + (dir * 560) + 'px,' + (-30) + 'px) rotate(' + (dir * 26) + 'deg)'; st.opacity = 0;
+    var an = k.querySelector(superLike ? '.pf-stempel.super' : dir > 0 ? '.pf-stempel.ja' : '.pf-stempel.nein'); if (an) an.style.opacity = 1;
+    st.transform = superLike ? 'translate(0,-640px) scale(.9)' : 'translate(' + (dir * 560) + 'px,' + (-30) + 'px) rotate(' + (dir * 26) + 'deg)'; st.opacity = 0;
     var p = P[t.i];
     setTimeout(function () {
       if (k.parentNode) k.parentNode.removeChild(k);
       kartenListe.shift(); S.idx++; fuelleDeck(); deckStehtBereit(); S.sperre = false;
-      reagiere(p, dir);
+      reagiere(p, dir, superLike);
     }, ruhig && reduziert ? 30 : 380);
   }
-  function reagiere(p, dir) {
+  function reagiere(p, dir, superLike) {
     letztePerson = p;
-    if (dir > 0) { S.ja.push(p.id); if (p.ja.match) { S.matches.push(p.id); zeigeMatch(p); return; } toastZeigen(p.ja.titel, p.ja.text.replace(/^(Kein Match)\.\s*/, '')); }
+    if (dir > 0) { S.ja.push(p.id); if (p.ja.match) { S.matches.push(p.id); zeigeMatch(p); return; } toastZeigen(superLike ? 'Super-Like · kein Match' : p.ja.titel, p.ja.text.replace(/^(Kein Match)\.\s*/, '')); }
     else { S.nein.push(p.id); toastZeigen('Weggewischt', p.nein.replace(/^Weggewischt\.\s*/, '')); }
     pruefeEnde();
   }
@@ -219,12 +227,11 @@
   function zeigeMatch(p) {
     S.modus = 'meldung'; matchBox.textContent = '';
     var paar = el('div', 'pf-paar');
-    var a = el('div', 'pf-m a'); a.innerHTML = '<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#4a2a1a"/><g transform="translate(52 52) scale(4.2)">' + IK.zeichen.replace('<svg viewBox="0 0 24 24"', '<svg viewBox="0 0 24 24" width="24" height="24"') + '</g></svg>';
-    a.innerHTML = '<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#4a2a1a"/><path d="M62 38h76v124l-38-30-38 30z" fill="none" stroke="#f7efdf" stroke-width="6" stroke-linejoin="round"/><path d="M88 82a13 13 0 1 1 19 11c-5 3-7 6-7 11M100 123v1" fill="none" stroke="#f7efdf" stroke-width="6" stroke-linecap="round"/></svg>';
+    var a = el('div', 'pf-m a'); a.innerHTML = '<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#fff4ea"/><g transform="translate(52 40) scale(4.2)"><path class="pf-fl" d="M12.2 1.4c.5 3.1-.9 5.1-2.5 7C8 10.5 5.8 12.6 5.8 16c0 3.6 2.7 6.6 6.2 6.6s6.2-3 6.2-6.9c0-2.5-1-4.4-2.5-6-.2 1.8-.9 3-2.1 3.6.6-3.8-.2-8.2-1.4-11.9z"/></g></svg>';
     var b = el('div', 'pf-m b'); b.innerHTML = portraet(p.id);
     paar.appendChild(a); paar.appendChild(b);
     matchBox.appendChild(paar);
-    matchBox.appendChild(el('h4', null, p.ja.titel + '.'));
+    matchBox.appendChild(el('h4', null, p.ja.titel + '!'));
     matchBox.appendChild(el('p', 'pf-mtext', p.name + ' und du. ' + p.ja.text));
     if (p.ja.z) { var q = el('div', 'pf-mz'); q.appendChild(document.createTextNode('«' + p.ja.z.z + '»')); q.appendChild(el('small', null, p.ja.z.wer + ' · S. ' + p.ja.z.s)); matchBox.appendChild(q); }
     matchBox.appendChild(el('div', 'pf-mdeut', 'Zugespitzt, nicht Hebbel'));
@@ -247,28 +254,29 @@
     var kopf = el('div', 'pf-pkopf'); kopf.innerHTML = portraet(p.id); w.appendChild(kopf);
     var in_ = el('div', 'pf-pinhalt'); function st(n) { n.style.setProperty('--s', s++); return n; }
     var h = el('h3', null, p.name); h.appendChild(el('small', null, p.alter)); in_.appendChild(st(h));
-    var zeilen = el('div', 'pf-prow');
-    [['beruf', p.beruf], ['ort', p.ort]].forEach(function (z) { zeilen.appendChild(html(null, IK[z[0]] + '', 'span')); zeilen.lastChild.appendChild(document.createTextNode(z[1])); });
-    zeilen.appendChild(html(null, IK.jahre, 'span')); zeilen.lastChild.appendChild(document.createTextNode('Alter: ' + p.alter + ' (das Stück nennt keine Zahl)'));
-    in_.appendChild(st(zeilen));
+    var eck = el('div', 'pf-eck');
+    [['beruf', p.beruf], ['ort', p.ort], ['jahre', 'Alter: ' + p.alter + ' (keine Zahl im Stück)']].forEach(function (z) { var c = html(null, IK[z[0]] + '<b></b>', 'span'); c.lastChild.textContent = z[1]; c.lastChild.style.fontWeight = 500; eck.appendChild(c); });
+    in_.appendChild(st(eck));
     function block(label, kids, tag) {
-      var b = el('section', 'pf-block'); var l = el('div', 'pf-l', label); if (tag) l.appendChild(el('em', null, tag)); b.appendChild(l);
+      var b = el('section', 'pf-block'); var l = el('h4', null, label); if (tag) l.appendChild(el('em', null, tag)); b.appendChild(l);
       kids.forEach(function (k) { b.appendChild(k); }); return st(b);
     }
     function zit(o) { var d = el('div', 'pf-z'); d.appendChild(el('q', null, o.z)); d.appendChild(el('cite', null, o.wer + ' · S. ' + o.s)); return d; }
-    in_.appendChild(block('Über mich', [el('p', null, p.bio)]));
-    in_.appendChild(block('Sucht', [el('p', null, p.sucht)]));
+    function saetze(t) { return t.match(/[^.!?]+[.!?]+(\s|$)/g) || [t]; }   // kurze Absätze: ein Satz je Zeile
+    in_.appendChild(block('Über mich', saetze(p.bio).map(function (x) { return el('p', null, x.trim()); })));
+    in_.appendChild(block('Sucht', [el('div', 'pf-sucht', p.sucht)]));
+    var pb = el('section', 'pf-block'); pb.appendChild(el('h4', null, 'Prompts'));
     p.prompts.forEach(function (pr) {
-      var c = el('div', 'pf-pr'); c.appendChild(el('div', 'pf-f', pr.f)); c.appendChild(el('div', 'pf-a', pr.a)); if (pr.z) c.appendChild(zit(pr.z));
-      var b = el('section'); b.appendChild(c); in_.appendChild(st(b));
+      var c = el('div', 'pf-pr'); c.appendChild(el('div', 'pf-f', pr.f)); c.appendChild(el('div', 'pf-a', pr.a)); if (pr.z) c.appendChild(zit(pr.z)); pb.appendChild(c);
     });
+    in_.appendChild(st(pb));
     var ul = el('ul', 'pf-flaggen'); p.flaggen.forEach(function (f) { ul.appendChild(html(null, IK.flagge + '<span></span>', 'li')); ul.lastChild.lastChild.textContent = f; });
     in_.appendChild(block('Rote Flaggen', [ul], 'Deutung'));
     var iu = el('ul', 'pf-inter'); p.interessen.forEach(function (x) { iu.appendChild(el('li', null, x)); });
     in_.appendChild(block('Interessen', [iu]));
     var aus = el('div', 'pf-aus'); aus.appendChild(zit(p.aus));
     in_.appendChild(block(p.aus.u || 'Aus dem Stück', [aus], 'Zitat'));
-    in_.appendChild(block('Was dahintersteckt', [el('p', null, p.deutung)], 'Deutung'));
+    in_.appendChild(block('Was dahintersteckt', [el('div', 'pf-deutbox', p.deutung)], 'Deutung'));
     in_.appendChild(st(el('p', 'pf-quelle', 'Das Profil ist frei erfunden und zugespitzt. Zitate stehen wörtlich im Drama (Reclam UB 3173), alles mit «Deutung» ist unsere Interpretation.')));
     w.appendChild(in_);
     profilCache[p.id] = w; return w;
@@ -279,7 +287,7 @@
     rolle.textContent = ''; rolle.appendChild(profilBauen(p)); rolle.scrollTop = 0; kopfFolgt();
     if (!profil.querySelector('.pf-zu')) {
       var z = knopf('pf-zu', '', schliesseProfil); z.setAttribute('aria-label', 'Profil schliessen'); z.innerHTML = IK.ab; profil.appendChild(z);
-      var pl = el('div', 'pf-pleiste'); pl.appendChild(aktion('nein', 'Nein', IK.x, function () { wisch(-1, false); })); pl.appendChild(aktion('ja', 'Ja', IK.schluessel, function () { wisch(1, false); })); profil.appendChild(pl);
+      var pl = el('div', 'pf-pleiste'); pl.appendChild(aktion('nein', 'Nein', IK.x, function () { wisch(-1, false); })); pl.appendChild(aktion('super', 'Super-Like', IK.stern, function () { wisch(1, false, true); })); pl.appendChild(aktion('ja', 'Ja', IK.herz, function () { wisch(1, false); })); profil.appendChild(pl);
     }
     var pl2 = profil.querySelector('.pf-pleiste'); pl2.style.visibility = (obersteKarte() && obersteKarte().i === P.indexOf(p)) ? '' : 'hidden';
     profil.setAttribute('aria-hidden', 'false'); profil.dataset.vorher = vorher;
@@ -359,6 +367,8 @@
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
         if (S.modus === 'ende') return;
         e.preventDefault(); wisch(e.key === 'ArrowRight' ? 1 : -1);
+      } else if ((e.key === 's' || e.key === 'S') && S.modus !== 'ende' && S.modus !== 'meldung') {
+        e.preventDefault(); wisch(1, false, true);
       } else if (e.key === 'ArrowUp' && imHandy && S.modus === 'deck') {
         e.preventDefault(); var o = obersteKarte(); if (o) oeffneProfil(P[o.i]);
       } else if (e.key === 'ArrowDown' && imHandy && S.modus === 'profil' && rolle.scrollTop <= 0) {

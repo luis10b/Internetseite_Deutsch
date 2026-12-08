@@ -3,6 +3,12 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 (nachts, Runde 2) · Justin (mit Claude)
+- «Tinder-Profile» steht jetzt direkt nach «Themen» und vor «Warum Maria Magdalena» (Menü 09, danach 10–14). Der beige Verlauf fliesst oben und unten weich in die Papierabschnitte, keine Bänder nötig.
+- Die App heisst «Tinder»: Startbild mit eigener Flammen-Zeichnung, Swipe-Oberfläche mit Tabs unten, Knöpfe Nein / Super-Like (Taste S) / Ja, Match-Bildschirm im Flammen-Verlauf. App-Fläche mit runden Karten, Chips und Knöpfen in serifenloser App-Schrift; die Seite drumherum bleibt bei minimalen Radien.
+- Profile übersichtlicher: Bio in kurzen Absätzen, Abschnitte «Über mich», «Sucht», «Prompts», «Rote Flaggen», «Interessen», Zitat, Deutung, jeweils mit Überschrift, Chips und Luft.
+- Zitate geprüft (30, alle stimmen). Offen: Safari, Touchpad, echtes Gerät.
+
 ## 2026-12-08 (nachts) · Justin (mit Claude)
 - Neuer Abschnitt ganz unten «Dating-Profile» (`#profile`, Menü «13 Dating-Profile», vor den Quellen): scroll-gesteuerter Walkthrough nach dem Muster des Saals. Ein Handy fährt in die Mitte, Sperrbild, App «Gefunden?» (eigenes Zeichen, kein Markenzeichen), dann sieben Karten (Leonhard, Friedrich, Karl, Wolfram, Adam, Anton, Klara). Wischen per Maus, Pfeiltasten oder Knöpfe Nein/Ja, Hinweis-Geste einmal; Karte antippen oder hochziehen öffnet das ausführliche Profil (Bio, Sucht, Prompts, Rote Flaggen, Interessen, Zitat, Deutung). Match-Moment nur bei Leonhard, Friedrich und Klara, ironisch kommentiert. Knöpfe «Überspringen» (erst zum bereiten Handy, dann aus dem Abschnitt) und «Zurück zum Anfang».
 - Neu: `css/profile.css`, `js/profile.js`, `js/profile-daten.js`, `tools/profile-pruefen.mjs` (30 Zitate wörtlich gegen das Drama geprüft, Seiten stimmen). Hintergrund Papierbeige, oben und unten weich in die Seite verlaufen. Handy und reduzierte Bewegung: kein Scrub, das Handy steht fertig da.
