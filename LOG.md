@@ -3,6 +3,10 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 (Nacht) · Justin (mit Claude)
+- Figuren: Porträts stark ausgebaut. Pro Figur (alle 8, auch Adam und Wolfram) sieben Reiter: Steckbrief (8 Punkte), Akte (Vorgeschichte, Rolle in Akt I bis III, Wandel, Schicksal), Beziehungen (zu jeder anderen Figur + Sicht der anderen), Innenleben (Motive, Ehrbegriff, Wünsche, Ängste), Schuld, Themen (Deutung, Ehre, Moral, Schuld, Enge), Stellen (6 bis 8 Zitate mit Seite). Texte je rund 2400 Wörter in `js/figuren-text-<id>.js`, geschrieben aus dem Buchtext; was nicht im Text steht, ist als «im Text nicht angegeben» oder «Deutung:» gekennzeichnet. `tools/figuren-pruefen.mjs` prüft jetzt 226 Zitate und den Aufbau jeder Datei.
+- Offen: Fliesstext-Kurzzitate (z. B. in Steckbriefen) werden nicht automatisch geprüft, nur die Zitat-Felder; Justin/Luis bitte stichprobenartig lesen.
+
 ## 2026-12-08 (nachts, Runde 2) · Justin (mit Claude)
 - «Tinder-Profile» steht jetzt direkt nach «Themen» und vor «Warum Maria Magdalena» (Menü 09, danach 10–14). Der beige Verlauf fliesst oben und unten weich in die Papierabschnitte, keine Bänder nötig.
 - Die App heisst «Tinder»: Startbild mit eigener Flammen-Zeichnung, Swipe-Oberfläche mit Tabs unten, Knöpfe Nein / Super-Like (Taste S) / Ja, Match-Bildschirm im Flammen-Verlauf. App-Fläche mit runden Karten, Chips und Knöpfen in serifenloser App-Schrift; die Seite drumherum bleibt bei minimalen Radien.

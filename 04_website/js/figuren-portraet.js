@@ -6,7 +6,7 @@
   if (!D || !GESICHT || !site) return;
   var ruhig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var EASE = 'cubic-bezier(.22,.61,.36,1)';
-  var REIT = [['zitat', 'Zitat'], ['selbst', 'Selbstbild'], ['andere', 'Sicht der anderen'], ['stand', 'Stand und Rolle'], ['konflikt', 'Konflikt und Schuld'], ['akte', 'Entwicklung']];
+  var REIT = [['steckbrief', 'Steckbrief'], ['akte', 'Akte'], ['beziehungen', 'Beziehungen'], ['innen', 'Innenleben'], ['schuld', 'Schuld'], ['themen', 'Themen'], ['stellen', 'Stellen']];
   var byId = {}; D.figuren.forEach(function (f) { byId[f.id] = f; });
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -23,30 +23,65 @@
     return block('<p>«' + woerter(q.z) + '»</p><footer>' + esc(q.wer) + ', S. ' + esc(q.s) + '</footer>', 'blockquote', 'fo-q' + (gross ? ' gross' : ''));
   }
   function chipSmall(id) { return '<span class="fo-av">' + GESICHT(id) + '</span>'; }
+  function kopfz(t) { return block('<span class="label">' + esc(t) + '</span>', 'div', 'fo-kopf'); }
+  function punkte(arr, cls) { return '<ul class="' + (cls || 'fo-liste') + '">' + arr.map(function (t) { return '<li>' + woerter(t) + '</li>'; }).join('') + '</ul>'; }
+  function T(f) { return (window.FIGUREN_TEXT || {})[f.id] || {}; }
+  function personChip(id, extra) { return '<button type="button" class="fo-von" data-id="' + id + '">' + chipSmall(id) + '<span>' + esc(byId[id].name) + '</span>' + (extra ? '<em>' + esc(extra) + '</em>' : '') + '<i aria-hidden="true">→</i></button>'; }
+  function qBlock(q, cls) { return q ? '<blockquote class="fo-q ' + (cls || '') + '"><p>«' + woerter(q.z) + '»</p><footer>' + esc(q.wer) + ', S. ' + esc(q.s) + '</footer></blockquote>' : ''; }
 
   var inh = {
-    zitat: function (f) {
-      var weitere = f.selbst.q.concat(f.andere.filter(function (a) { return a.q; }).map(function (a) { return a.q; }));
-      return zit(f.zitat, true) + (weitere.length ? block('<span class="label">Weitere Stellen</span>', 'div', 'fo-kopf') + weitere.map(function (q) { return zit(q); }).join('') : '');
+    steckbrief: function (f) {
+      var t = T(f);
+      return zit(f.zitat, true) + kopfz('Steckbrief') +
+        block('<dl class="fo-steck">' + (t.steckbrief || []).map(function (x) { return '<div><dt>' + esc(x.k) + '</dt><dd>' + woerter(x.v) + '</dd></div>'; }).join('') + '</dl>');
     },
-    selbst: function (f) { return prosa(f.selbst.t) + f.selbst.q.map(function (q) { return zit(q); }).join(''); },
-    andere: function (f) {
-      return f.andere.map(function (a) {
-        return block('<button type="button" class="fo-von" data-id="' + a.von + '">' + chipSmall(a.von) + '<span>' + esc(byId[a.von].name) + '</span><i aria-hidden="true">→</i></button>' +
-          (a.q ? '<p class="fo-text">' + woerter(a.t) + '</p>' + '<blockquote class="fo-q"><p>«' + woerter(a.q.z) + '»</p><footer>' + esc(a.q.wer) + ', S. ' + esc(a.q.s) + '</footer></blockquote>'
-               : '<div class="fo-deutung"><span class="label">Deutung</span><p>' + woerter(a.t) + '</p></div>'), 'div', 'fo-andere');
-      }).join('');
-    },
-    stand: function (f) {
-      var bz = D.kanten.filter(function (k) { return k.a === f.id || k.b === f.id; }).map(function (k) {
-        var o = byId[k.a === f.id ? k.b : k.a];
-        return '<li><b>' + esc(k.w) + '</b><button type="button" class="fo-link" data-id="' + o.id + '">' + esc(o.name) + '</button> ' + esc(k.t) + '</li>';
-      }).join('');
-      return prosa(f.stand) + block('<span class="label">Verbindungen</span><ul class="fo-bez">' + bz + '</ul>');
-    },
-    konflikt: function (f) { return prosa(f.konflikt); },
     akte: function (f) {
-      return block('<ol class="fo-akte">' + f.akte.map(function (t, i) { return '<li><span class="fo-rom">' + ['I', 'II', 'III'][i] + '</span><p>' + woerter(t) + '</p></li>'; }).join('') + '</ol>', 'div', 'fo-zeit');
+      var t = T(f), s = '';
+      s += kopfz('Vorgeschichte') + block(punkte((t.vorgeschichte || []).map(function (x) { return x.t; })), 'div', 'fo-vor');
+      (t.vorgeschichte || []).forEach(function (x) { if (x.q) s += qBlock(x.q).replace('class="fo-q', 'class="fo-b fo-q'); });
+      s += kopfz('Rolle in den drei Akten');
+      s += block('<ol class="fo-akte">' + (t.akte || []).map(function (a, i) {
+        return '<li><span class="fo-rom">' + ['I', 'II', 'III'][i] + '</span><div><p class="fo-szenen">' + esc(a.szenen) + '</p><p class="fo-rolle2">' + woerter(a.rolle) + '</p>' + punkte(a.punkte) + qBlock(a.q) + '</div></li>';
+      }).join('') + '</ol>', 'div', 'fo-zeit');
+      s += kopfz('Wandel und Ende');
+      s += block('<span class="label">Wandel</span><p>' + woerter(t.wandel || '') + '</p>', 'div', 'fo-kasten') + block('<span class="label">Schicksal</span><p>' + woerter(t.schicksal || '') + '</p>', 'div', 'fo-kasten');
+      return s;
+    },
+    beziehungen: function (f) {
+      var t = T(f), s = kopfz('Beziehung zu jeder anderen Figur');
+      s += block('<div class="fo-karten">' + (t.beziehungen || []).map(function (b) {
+        return '<div class="fo-karte">' + personChip(b.mit, b.art) + '<p>' + woerter(b.t) + '</p>' + qBlock(b.q) + '</div>';
+      }).join('') + '</div>');
+      s += kopfz('So sehen andere ' + f.name);
+      s += (t.sichtDerAnderen || []).map(function (a) {
+        return block(personChip(a.von) + '<p class="fo-text">' + woerter(a.t) + '</p>' + qBlock(a.q), 'div', 'fo-andere');
+      }).join('');
+      return s;
+    },
+    innen: function (f) {
+      var I = T(f).innenleben || {};
+      return kopfz('Selbstbild') + prosa(I.selbstbild || '') +
+        kopfz('Motive') + block('<ul class="fo-tags">' + (I.motive || []).map(function (m) { return '<li>' + woerter(m) + '</li>'; }).join('') + '</ul>') +
+        kopfz('Werte und Ehrbegriff') + prosa(I.werte || '') +
+        block('<div class="fo-zwei"><div><span class="label">Wünsche</span>' + punkte(I.wuensche || []) + '</div><div><span class="label">Ängste</span>' + punkte(I.aengste || []) + '</div></div>');
+    },
+    schuld: function (f) {
+      var S = T(f).schuld || {};
+      return kopfz('Die Schuldfrage') + prosa(S.frage || '') +
+        block('<div class="fo-zwei"><div><span class="label">Was gegen sie oder ihn spricht</span>' + punkte(S.fuer || []) + '</div><div><span class="label">Was entlastet</span>' + punkte(S.gegen || []) + '</div></div>') +
+        prosa(S.urteil || '');
+    },
+    themen: function (f) {
+      var t = T(f), th = t.themen || {};
+      return prosa(t.deutung || '') + kopfz('Bezug zu den Themen des Stücks') +
+        block('<div class="fo-karten">' + [['ehre', 'Ehre'], ['moral', 'Moral'], ['schuld', 'Schuld'], ['enge', 'Enge der Gesellschaft']].map(function (k) {
+          return '<div class="fo-karte"><span class="label">' + k[1] + '</span><p>' + woerter(th[k[0]] || '') + '</p></div>';
+        }).join('') + '</div>');
+    },
+    stellen: function (f) {
+      return kopfz('Schlüsselstellen mit Seitenzahl') + (T(f).stellen || []).map(function (st) {
+        return block('<span class="fo-akt">Akt ' + esc(st.akt) + '</span><blockquote class="fo-q"><p>«' + woerter(st.z) + '»</p><footer>' + esc(st.wer) + ', S. ' + esc(st.s) + '</footer></blockquote><p class="fo-einordnung">' + woerter(st.t) + '</p>', 'div', 'fo-stelle');
+      }).join('');
     }
   };
 
@@ -64,7 +99,7 @@
   var bildEl = ov.querySelector('.fo-bild'), h2 = ov.querySelector('h2'), rolle = ov.querySelector('.fo-rolle'), chips = ov.querySelector('.fo-chips'), feld = ov.querySelector('.fo-feld'), strich = ov.querySelector('.fo-strich'), reiterEl = ov.querySelector('.fo-reiter');
   var tabs = [].slice.call(reiterEl.querySelectorAll('[role=tab]'));
 
-  var aktuell = null, rtab = 'zitat', offen = false, quelle = null, laufend = false;
+  var aktuell = null, rtab = 'steckbrief', offen = false, quelle = null, laufend = false;
 
   function stricheSetzen() {
     var a = tabs.filter(function (b) { return b.getAttribute('aria-selected') === 'true'; })[0]; if (!a) return;
@@ -98,10 +133,10 @@
 
   function oeffne(id, quellEl) {
     if (offen) return;
-    offen = true; aktuell = id; quelle = quellEl; rtab = 'zitat';
+    offen = true; aktuell = id; quelle = quellEl; rtab = 'steckbrief';
     kopf(byId[id]); tabs.forEach(function (b) { b.setAttribute('aria-selected', 'false'); });
     ov.hidden = false; document.documentElement.classList.add('fo-offen'); ov.classList.remove('zu'); ov.classList.add('auf', 'oeffnet');
-    inhaltSetzen(byId[id], 'zitat', 0);
+    inhaltSetzen(byId[id], 'steckbrief', 0);
     var m = mitte(quellEl.querySelector('.fn-bild') || quellEl), z = bildEl.getBoundingClientRect();
     var rad = Math.hypot(Math.max(m.x, innerWidth - m.x), Math.max(m.y, innerHeight - m.y)) + 20;
     stoppeAlles();

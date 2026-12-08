@@ -165,6 +165,7 @@
           '<path d="M66,92 C56,56 78,42 102,42 C128,42 144,60 134,92 C132,78 126,68 118,64 C112,74 98,76 88,68 C80,66 74,74 72,84Z" fill="url(#fn-h2)" opacity=".4"/>' +
           '<path d="M88,68 C94,76 104,80 112,72 M98,74 L96,84 M106,72 L106,80" stroke="' + INK + '" stroke-width="2.6" stroke-linecap="round" fill="none"/>' +
           '<path d="M72,58 Q86,48 104,48 M80,54 Q96,52 112,54" stroke="' + PAP + '" stroke-width=".8" fill="none" opacity=".4"/>' +
+          '<path d="M87,122.5 Q93,119 100,121 Q107,119 113,122.5 Q107,125.5 100,124 Q93,125.5 87,122.5Z" fill="' + INK + '"/>' +
           '<circle cx="86.5" cy="94" r="10.6" fill="none" stroke="' + INK + '" stroke-width="1.4"/><circle cx="113.5" cy="94" r="10.6" fill="none" stroke="' + INK + '" stroke-width="1.4"/>' +
           '<path d="M97,92 Q100,89 103,92 M76,92 L68,88 M124,92 L132,88" stroke="' + INK + '" stroke-width="1.3" fill="none"/>' +
           '<path d="M80,89 Q84,86 88,88" stroke="' + PAP + '" stroke-width=".9" fill="none" opacity=".7"/>' +

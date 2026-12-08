@@ -31,12 +31,12 @@ html.fo-offen { overflow: hidden; }
 #site .fo-zurueck:hover { background: var(--papier-hell); border-color: var(--leder); }
 #site .fo-zurueck:focus-visible, #site .fo-reiter button:focus-visible, #site .fo-von:focus-visible, #site .fo-link:focus-visible, #site .fo-feld:focus-visible { outline: 2px solid var(--leder); outline-offset: 3px; }
 #site .fo-zurueck kbd { margin-left: 10px; font: inherit; color: var(--grau); }
-#site .fo-reiter { position: relative; display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: clamp(18px, 3vh, 34px); border-bottom: 1px solid var(--linie); }
-#site .fo-reiter button { appearance: none; background: none; border: 0; padding: 12px 0 13px; cursor: pointer; font-family: var(--t-titel); font-size: clamp(14px, 1.08vw, 16px); white-space: nowrap; font-weight: 600; letter-spacing: -.005em; color: var(--grau); transition: color .3s ease; }
+#site .fo-reiter { position: relative; display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: clamp(16px, 2.4vh, 28px); border-bottom: 1px solid var(--linie); }
+#site .fo-reiter button { appearance: none; background: none; border: 0; padding: 12px 0 13px; cursor: pointer; font-family: var(--t-titel); font-size: clamp(13px, 1vw, 15px); white-space: nowrap; font-weight: 600; letter-spacing: -.005em; color: var(--grau); transition: color .3s ease; }
 #site .fo-reiter button:hover { color: var(--ink); }
 #site .fo-reiter button[aria-selected="true"] { color: var(--ink); }
 #site .fo-strich { position: absolute; left: 0; bottom: -1px; height: 3px; width: 0; background: linear-gradient(90deg, var(--leder), var(--bernstein)); border-radius: 3px; transition: transform .55s var(--ease), width .55s var(--ease); }
-#site .fo-feld { flex: 1; min-height: 0; overflow-y: auto; padding: clamp(18px, 3vh, 32px) 8px 8px 0; font-size: clamp(16px, 1.25vw, 19px); line-height: 1.6; scrollbar-width: thin; scrollbar-color: var(--linie) transparent; }
+#site .fo-feld { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: clamp(18px, 3vh, 32px) 8px 8px 0; font-size: clamp(16px, 1.25vw, 19px); line-height: 1.6; scrollbar-width: thin; scrollbar-color: var(--linie) transparent; }
 #site .fo-feld > * + * { margin-top: clamp(14px, 2.2vh, 22px); }
 #site .fo-text { max-width: 58ch; }
 #site .fo-q { padding-left: 18px; border-left: 3px solid var(--bernstein); max-width: 62ch; }
@@ -59,8 +59,46 @@ html.fo-offen { overflow: hidden; }
 #site .fo-link { appearance: none; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--leder); }
 #site .fo-zeit { position: relative; }
 #site .fo-zeit::before { content: ""; position: absolute; left: 21px; top: 8px; bottom: 8px; width: 1px; background: var(--linie); transform-origin: top; }
-#site .fo-akte li { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 22px; padding: 14px 0; }
+#site .fo-akte > li { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 22px; padding: 14px 0; }
 #site .fo-rom { display: grid; place-items: center; width: 44px; height: 44px; background: var(--papier); border: 1px solid var(--leder); border-radius: 50%; font-family: var(--t-titel); font-weight: 700; font-size: 17px; color: var(--leder); position: relative; z-index: 1; }
+
+/* ---------- Inhalte der Reiter ---------- */
+#site .fo-feld { font-size: clamp(15.5px, 1.15vw, 18px); }
+#site .fo-kopf { padding-top: clamp(6px, 1.2vh, 14px); display: flex; align-items: center; gap: 12px; }
+#site .fo-kopf::after { content: ""; flex: 1; height: 1px; background: var(--linie); }
+#site .fo-steck { display: grid; grid-template-columns: 1fr; gap: 0; }
+#site .fo-steck > div { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px 20px; padding: 11px 0; border-top: 1px solid var(--linie); }
+#site .fo-steck dt { font-family: var(--t-mono); font-weight: 500; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--leder); padding-top: 5px; }
+#site .fo-steck dd { margin: 0; font-size: .96em; line-height: 1.5; }
+#site .fo-liste { display: grid; gap: 6px; }
+#site .fo-liste li { position: relative; padding-left: 20px; line-height: 1.5; }
+#site .fo-liste li::before { content: ""; position: absolute; left: 3px; top: .72em; width: 7px; height: 1px; background: var(--leder); }
+#site .fo-vor { max-width: 66ch; }
+#site .fo-akte { display: grid; gap: 4px; }
+#site .fo-akte > li { grid-template-columns: 44px 1fr; align-items: start; }
+#site .fo-akte > li > div { display: grid; gap: 8px; min-width: 0; }
+#site .fo-akte .fo-q { margin-top: 4px; }
+#site .fo-akte .fo-q p { font-size: 19px; }
+#site .fo-szenen { font-family: var(--t-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--grau); }
+#site .fo-rolle2 { font-family: var(--t-titel); font-weight: 600; font-size: 1.12em; line-height: 1.25; letter-spacing: -.01em; }
+#site .fo-kasten { padding: 14px 18px; background: var(--papier-hell); border-left: 2px solid var(--leder); border-radius: var(--r1); max-width: 66ch; }
+#site .fo-kasten .label { display: block; margin-bottom: 4px; font-size: 10.5px; }
+#site .fo-karten { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 1500px) { #site .fo-karten { grid-template-columns: 1fr 1fr; } }
+#site .fo-karte { padding: 14px 16px; background: var(--karte); border: 1px solid var(--linie); border-radius: var(--r2); display: grid; gap: 8px; align-content: start; }
+#site .fo-karte .label { font-size: 10.5px; }
+#site .fo-karte p { font-size: .96em; line-height: 1.5; }
+#site .fo-karte .fo-q { padding-left: 12px; border-left-width: 2px; }
+#site .fo-karte .fo-q p { font-size: 17px; }
+#site .fo-von em { font-style: normal; font-family: var(--t-mono); font-weight: 500; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; color: var(--grau); padding-left: 10px; border-left: 1px solid var(--linie); }
+#site .fo-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+#site .fo-tags li { padding: 6px 12px; background: var(--karte); border: 1px solid var(--linie); border-radius: var(--r2); font-size: .94em; line-height: 1.35; }
+#site .fo-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 36px); }
+#site .fo-zwei .label { display: block; margin-bottom: 8px; }
+#site .fo-stelle { display: grid; gap: 8px; padding: 14px 0; border-top: 1px solid var(--linie); }
+#site .fo-akt { justify-self: start; font-family: var(--t-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--leder); padding: 3px 9px; border: 1px solid var(--leder); border-radius: var(--r1); }
+#site .fo-einordnung { font-size: .94em; line-height: 1.5; color: var(--grau); max-width: 62ch; }
+@media (max-width: 1180px) { #site .fo-steck > div { grid-template-columns: 7.5em 1fr; } #site .fo-zwei { grid-template-columns: 1fr; } }
 
 /* ---------- Bewegung (nicht bei reduzierter Bewegung) ---------- */
 @media (prefers-reduced-motion: no-preference) {
