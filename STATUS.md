@@ -22,5 +22,6 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Gespräch | Textstelle gewählt | alle | offen |
 | Gespräch | 4 Fragen vorbereitet | alle | offen |
 | Website | Grundstruktur hochgeladen (`04_website/`, Vorschau lokal: `python3 -m http.server -d 04_website`) | Justin | Entwurf (Redesign Runde 3, 8.12.: Titelblatt, Lesezeichen-Menü, Arbeiten mit Podcast/Blog-Platz, siehe LOG) |
+| Website | Abschnitt «Figuren»: Netz mit 8 Radierungs-Porträts, Klick öffnet «Porträt aus mehreren Sichten» (Plan `04_website/PORTRAET-PLAN.md`, Prüfung `node 04_website/tools/figuren-pruefen.mjs`) | Justin | Entwurf (8.12.) |
 | Website | Quellen + KI-Label auf der Seite | Justin | erledigt (Abschnitt «Quellen», Label im Fuss) |
 | Abgabe | Link in TEAMS (Fr 11.12., 24 Uhr) | | offen |
