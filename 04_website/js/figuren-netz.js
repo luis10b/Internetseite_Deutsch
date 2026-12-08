@@ -38,13 +38,12 @@
     var bild = el('span', 'fn-bild', GESICHT(f.id)); var nm = el('span', 'fn-name', '<b>' + esc(f.name) + '</b><small>' + esc(f.rolle) + '</small>');
     b.appendChild(bild); b.appendChild(nm); buehne.appendChild(b);
     f.b = b; f.bild = bild; f.nm = nm; f.foc = 0; f.vis = 1; f.x = f.y = 0; f.dd = 100;
-    b.addEventListener('click', function () { oeffne(f.id, true); });
+    b.addEventListener('click', function () { oeffne(f.id); });
     b.addEventListener('pointerenter', function () { hov = f; }); b.addEventListener('pointerleave', function () { if (hov === f) hov = null; });
     b.addEventListener('focus', function () { hov = f; }); b.addEventListener('blur', function () { if (hov === f) hov = null; });
   });
 
-  var blatt = el('aside', 'fn-blatt'); blatt.setAttribute('aria-label', 'Porträt'); blatt.setAttribute('aria-hidden', 'true'); blatt.inert = true;
-  buehne.appendChild(blatt); wurzel.appendChild(buehne);
+  wurzel.appendChild(buehne);
   wurzel.appendChild(el('p', 'fn-hinweis', 'Maus bewegen dreht das Netz · Klick auf eine Figur öffnet ihr Porträt · Esc führt zurück'));
 
   /* Liste für Handy und Touch */
@@ -61,71 +60,10 @@
   kopf.insertAdjacentElement('afterend', wurzel);
   site.classList.add('fn-an');
 
-  /* ───────── Blatt ───────── */
-  function prosa(t) {
-    var teile = t.split(/\s*Deutung:\s*/), s = '<p>' + esc(teile[0]) + '</p>';
-    if (teile[1]) s += '<p class="fn-deutung"><span class="label">Deutung</span>' + esc(teile[1]) + '</p>';
-    return s;
-  }
-  function zit(q) { return '<blockquote class="fn-q"><p>«' + esc(q.z) + '»</p><footer>' + esc(q.wer) + ', S. ' + esc(q.s) + '</footer></blockquote>'; }
-  function inhalt(f, art) {
-    if (art === 'selbst') return prosa(f.selbst.t) + f.selbst.q.map(zit).join('');
-    if (art === 'andere') return '<ul class="fn-andere">' + f.andere.map(function (a) {
-      return '<li><button type="button" class="fn-von" data-id="' + a.von + '">' + esc(byId[a.von].name) + ' →</button>' + (a.q ? '<p>' + esc(a.t) + '</p>' + zit(a.q) : '<p class="fn-deutung"><span class="label">Deutung</span>' + esc(a.t) + '</p>') + '</li>';
-    }).join('') + '</ul>';
-    if (art === 'stand') {
-      var bz = D.kanten.filter(function (k) { return k.a === f.id || k.b === f.id; }).map(function (k) {
-        var o = byId[k.a === f.id ? k.b : k.a]; return '<li><b>' + esc(k.w) + '</b>' + esc(o.name) + ': ' + esc(k.t) + '</li>';
-      }).join('');
-      return prosa(f.stand) + '<ul class="fn-bez">' + bz + '</ul>';
-    }
-    if (art === 'konflikt') return prosa(f.konflikt);
-    return '<ol class="fn-akte">' + f.akte.map(function (t, i) { return '<li><span>' + ['I', 'II', 'III'][i] + '</span><p>' + esc(t) + '</p></li>'; }).join('') + '</ol>';
-  }
-  var aktiv = null, reiter = 'selbst';
-  function zeichne(f) {
-    blatt.innerHTML = '<p class="label">Porträt aus mehreren Sichten</p><h3 tabindex="-1">' + esc(f.name) + '</h3><p class="fn-rolle">' + esc(f.rolle) + ' · ' + esc(f.alter) + '</p>' +
-      '<blockquote class="fn-zit"><p>«' + esc(f.zitat.z) + '»</p><footer>' + esc(f.zitat.wer) + ', S. ' + esc(f.zitat.s) + '</footer></blockquote>' +
-      '<div class="fn-reiter" role="tablist" aria-label="Sichten">' + REIT.map(function (r) { return '<button type="button" role="tab" id="fnr-' + r[0] + '" data-r="' + r[0] + '" aria-selected="false" tabindex="-1">' + r[1] + '</button>'; }).join('') + '</div>' +
-      '<div class="fn-inhalt" role="tabpanel" tabindex="0"></div>' +
-      '<button type="button" class="fn-zurueck">← Zurück zur Karte<kbd>Esc</kbd></button>';
-    zeigeReiter(f, reiter, false);
-  }
-  function zeigeReiter(f, r, anim) {
-    reiter = r;
-    [].forEach.call(blatt.querySelectorAll('[role=tab]'), function (b) { var an = b.dataset.r === r; b.setAttribute('aria-selected', an); b.tabIndex = an ? 0 : -1; });
-    var c = blatt.querySelector('.fn-inhalt'); c.setAttribute('aria-labelledby', 'fnr-' + r); c.innerHTML = inhalt(f, r); c.scrollTop = 0;
-    if (anim) { c.classList.remove('neu'); void c.offsetWidth; c.classList.add('neu'); }
-  }
-  blatt.addEventListener('click', function (e) {
-    var t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.r) zeigeReiter(byId[aktiv], t.dataset.r, true);
-    else if (t.classList.contains('fn-zurueck')) schliesse(true);
-    else if (t.dataset.id) oeffne(t.dataset.id, false, true);
-  });
-  blatt.addEventListener('keydown', function (e) {
-    var t = e.target; if (!t.dataset || !t.dataset.r) return;
-    var bs = [].slice.call(blatt.querySelectorAll('[role=tab]')), i = bs.indexOf(t), n = null;
-    if (e.key === 'ArrowRight') n = bs[(i + 1) % bs.length]; else if (e.key === 'ArrowLeft') n = bs[(i + bs.length - 1) % bs.length];
-    else if (e.key === 'Home') n = bs[0]; else if (e.key === 'End') n = bs[bs.length - 1];
-    if (n) { e.preventDefault(); n.focus(); zeigeReiter(byId[aktiv], n.dataset.r, true); }
-  });
-
-  function oeffne(id, vomKnoten, ohneFokus) {
-    if (!gross.matches) return;
-    aktiv = id; if (vomKnoten) reiter = 'selbst';
-    zeichne(byId[id]);
-    wurzel.dataset.zustand = 'figur'; blatt.inert = false; blatt.setAttribute('aria-hidden', 'false'); hov = null;
-    start();
-    setTimeout(function () { var h = blatt.querySelector('h3'); if (h && !ohneFokus) h.focus({ preventScroll: true }); }, reduziert ? 0 : 420);
-  }
-  function schliesse(fokus) {
-    if (!aktiv) return; var id = aktiv; aktiv = null;
-    wurzel.dataset.zustand = 'karte'; blatt.inert = true; blatt.setAttribute('aria-hidden', 'true');
-    start();
-    if (fokus) byId[id].b.focus({ preventScroll: true });
-  }
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && aktiv) { e.preventDefault(); schliesse(true); } });
+  /* Klick: das Porträt öffnet sich als Vollbild (js/figuren-portraet.js) */
+  var aktiv = null; // das Netz bleibt immer in der Kartenansicht
+  function oeffne(id) { if (gross.matches && window.FN_PORTRAET) window.FN_PORTRAET.oeffne(id, byId[id].b); }
+  function schliesse() { if (window.FN_PORTRAET) window.FN_PORTRAET.schliesse(); }
 
   /* ───────── Bewegung ───────── */
   var W = 1000, H = 700, hov = null, hovK = null;
@@ -209,6 +147,7 @@
   function schritt(now) {
     id = 0; if (!laeuft) return;
     var dt = Math.min(.033, (now - letzte) / 1000 || .016); letzte = now;
+    if (window.FN_PORTRAET && window.FN_PORTRAET.zustand().offen) { id = requestAnimationFrame(schritt); return; } // hinter dem Porträt ruht das Netz
     var ruhig = bewege(null, now - t0, dt);
     if (reduziert && ruhig) { laeuft = false; return; }
     id = requestAnimationFrame(schritt);
@@ -221,5 +160,5 @@
   (gross.addEventListener ? gross.addEventListener.bind(gross, 'change') : gross.addListener.bind(gross))(function () { if (!gross.matches) { aktiv = null; wurzel.dataset.zustand = 'karte'; halt(); } else { mass(); start(); } });
 
   /* Prüfzugang für Messungen (kein Einfluss auf die Seite) */
-  window.__fn = { oeffne: oeffne, schliesse: schliesse, messen: function () { return { W: W, H: H, g: g, laeuft: laeuft, aktiv: aktiv }; } };
+  window.__fn = { messen: function () { return { W: W, H: H, g: g, laeuft: laeuft, aktiv: aktiv }; } };
 })();

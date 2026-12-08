@@ -3,6 +3,9 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-08 (abends) · Justin (mit Claude)
+- Figuren: Klick öffnet jetzt ein Vollbild-Porträt. Der Kreis wächst aus dem Medaillon, das Gesicht fährt gross nach links, rechts liegt die Akte mit sechs Reitern (Zitat, Selbstbild, Sicht der anderen, Stand und Rolle, Konflikt und Schuld, Entwicklung). Pfeiltasten wechseln die Reiter, Esc schliesst, Beziehungs-Chips wechseln zur anderen Person. Neu: `js/figuren-portraet.js`, `css/figuren-portraet.css`. Zitate weiter von `tools/figuren-pruefen.mjs` geprüft.
+
 ## 2026-12-08 (später) · Justin (mit Claude)
 - Figuren-Abschnitt randlos: dunkles Leder in voller Breite, oben und unten mit je einem eigenen Übergangsband (`ue-fig-vor`, `ue-fig-nach`) wie die anderen Abschnitte; Netz ohne Kasten. Prüfung bei 1440 und 1280, keine Lücken, kein Seitenüberlauf.
 
