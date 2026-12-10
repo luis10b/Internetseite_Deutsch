@@ -6,6 +6,7 @@ Neueste Einträge **oben**. Format:
 ## 2026-12-10 11:20 · Claude (Luis)
 - Podcast: alle fünf Skripte gesprochener formuliert (keine Doppelpunkte in den Sprechtexten), Zitate wortwörtlich gegen `00_buch/` geprüft, Seitenliste `SEITEN-PRUEFEN.md` aktualisiert. Nur diese Dateien, Justins Website ist unverändert.
 - Aufnahme: eingesprochen wird von Luis, Joel und Justin selbst.
+- Die fünf Skripte gibt es auch als Word-Dateien in `01_pflicht/04_podcast/word/` (gleicher Inhalt wie die `.md`-Dateien).
 
 ## 2026-12-08 (Nacht) · Justin (mit Claude)
 - Figuren: Porträts stark ausgebaut. Pro Figur (alle 8, auch Adam und Wolfram) sieben Reiter: Steckbrief (8 Punkte), Akte (Vorgeschichte, Rolle in Akt I bis III, Wandel, Schicksal), Beziehungen (zu jeder anderen Figur + Sicht der anderen), Innenleben (Motive, Ehrbegriff, Wünsche, Ängste), Schuld, Themen (Deutung, Ehre, Moral, Schuld, Enge), Stellen (6 bis 8 Zitate mit Seite). Texte je rund 2400 Wörter in `js/figuren-text-<id>.js`, geschrieben aus dem Buchtext; was nicht im Text steht, ist als «im Text nicht angegeben» oder «Deutung:» gekennzeichnet. `tools/figuren-pruefen.mjs` prüft jetzt 226 Zitate und den Aufbau jeder Datei.
