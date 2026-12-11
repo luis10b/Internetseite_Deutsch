@@ -1,0 +1,104 @@
+/* Pflichtteil 2: Kommunikationsmodell. Karteikarten aus Papier, Siegel für die Methoden, Tinte für die Linien, Gold nur auf dem Hauptpfad.
+   Das Schaubild lebt in einem festen Entwurfsraum (1360 × 792), den modell.js auf die Bühne skaliert. */
+#site .modell { background: transparent; padding-bottom: 0; }
+#site .modell .mo-lede { max-width: 44rem; font-family: var(--t-zit); font-size: clamp(19px, 1.5vw, 22px); line-height: 1.6; color: var(--grau); }
+#site .modell .kopf { margin-bottom: clamp(24px, 3vw, 44px); }
+
+#site .mo-bruecke { height: 300vh; height: 300svh; position: relative; }
+#site .mo-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; place-items: center; overflow: hidden; }
+#site .mo-rahmen { position: relative; flex: none; }
+#site .mo-brett { position: absolute; left: 0; top: 0; transform-origin: 0 0; font-family: var(--t-text); font-size: 14px; line-height: 1.25; color: var(--holz-dunkel); }
+#site .mo-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+
+/* Linien */
+#site .mo-linie { fill: none; stroke: var(--holz); stroke-width: 1.6; stroke-linecap: round; opacity: calc(.15 + var(--v, 0)); transition: stroke .2s, stroke-width .2s; }
+#site .mo-linie.gold { stroke: var(--messing); stroke-width: 2.4; }
+#site .mo-kopf { fill: var(--holz); opacity: var(--v, 0); }
+#site .mo-kopf.gold { fill: var(--messing); }
+#site .mo-linie.hl, #site .mo-kopf.hl { stroke: var(--holz-dunkel); stroke-width: 2.8; } #site .mo-kopf.hl { fill: var(--holz-dunkel); }
+#site .mo-linie.gold.hl { stroke: var(--messing); stroke-width: 3.6; } #site .mo-kopf.gold.hl { fill: var(--messing); }
+
+/* Beschriftungen auf den Linien */
+#site .mo-lab { position: absolute; white-space: nowrap; font-family: var(--t-zit); font-style: italic; font-weight: 600; font-size: 15px; color: var(--grau); opacity: var(--v, 0); pointer-events: none; }
+#site .mo-lab.m { transform: translate(-50%, -100%); }
+#site .mo-lab.l { transform: translateY(-50%); }
+#site .mo-lab.k { transform: translate(-50%, -50%); font-style: normal; font-weight: 700; font-size: 18px; color: var(--holz-dunkel); padding: 0 6px; background: var(--papier); }
+#site .mo-lab.hl { color: var(--holz-dunkel); }
+
+/* Teile: Erscheinen über --v */
+#site .mo-teil { position: absolute; opacity: var(--v, 0); pointer-events: none; }
+#site .mo-teil.da { pointer-events: auto; cursor: pointer; }
+#site .mo-fokus .mo-teil.da:not(.hl), #site .mo-fokus .mo-linie:not(.hl), #site .mo-fokus .mo-kopf:not(.hl), #site .mo-fokus .mo-lab:not(.hl) { opacity: calc(var(--v, 0) * .28); }
+#site .mo-teil, #site .mo-linie, #site .mo-lab { transition: opacity .25s, box-shadow .25s, border-color .25s; }
+
+/* Fragenleiste */
+#site .mo-fragen { list-style: none; margin: 0; padding: 0; }
+#site .mo-frage { top: 0; width: 172px; height: 78px; padding: 5px 10px 4px; background: var(--karte); border: 1px solid var(--linie); border-top: 2px solid var(--leder); border-radius: var(--r1); box-shadow: 0 6px 14px -10px var(--schatten); transform: translateY(calc((1 - var(--v, 0)) * -10px)); pointer-events: auto; font-size: 14px; line-height: 1.2; }
+#site .mo-frage b { display: block; font-family: var(--t-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .12em; color: var(--leder); margin-bottom: 3px; }
+
+/* Kästen: Karteikarten */
+#site .mo-kasten { padding: 8px 12px 6px; background: var(--karte); border: 1px solid rgba(107,65,38,.42); border-radius: var(--r1); box-shadow: 0 8px 16px -12px var(--schatten), 0 1px 0 rgba(255,255,255,.6) inset; transform: translateY(calc((1 - var(--v, 0)) * 14px)); overflow: hidden; text-align: left; }
+#site .mo-kasten h3 { font-family: var(--t-zit); font-weight: 700; font-size: 18px; line-height: 1.1; color: var(--holz-dunkel); margin-bottom: 4px; padding-bottom: 3px; border-bottom: 1px solid var(--linie); }
+#site .mo-kasten ul { list-style: none; margin: 0; padding: 0; }
+#site .mo-kasten li { padding-left: 10px; position: relative; line-height: 1.22; margin-bottom: 1px; }
+#site .mo-kasten li::before { content: ""; position: absolute; left: 1px; top: .58em; width: 4px; height: 4px; background: var(--leder); border-radius: 1px; }
+#site .mo-kasten li b { font-weight: 600; color: var(--leder); }
+#site .mo-kasten.gross li { white-space: nowrap; }
+#site .mo-kasten.schwach { background: rgba(251,245,232,.6); } #site .mo-kasten.schwach li { color: var(--grau); }
+#site .mo-beleg { position: absolute; right: 8px; top: 9px; font-style: normal; font-family: var(--t-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--messing); border: 1px solid var(--messing); padding: 1px 5px; border-radius: 1px; }
+#site .mo-kasten.da:hover, #site .mo-kasten.hl { border-color: var(--holz); box-shadow: 0 14px 22px -12px rgba(42,24,18,.32); }
+
+/* Pillen: AUTOR, WERK, LESER */
+#site .mo-pille { display: grid; place-items: center; padding: 0; border: 1.5px solid var(--holz); border-radius: 3px; background: var(--karte); font-family: var(--t-mono); font-weight: 500; font-size: 14px; letter-spacing: .06em; color: var(--holz-dunkel); box-shadow: 0 5px 12px -8px var(--schatten); transform: scale(calc(.86 + var(--v, 0) * .14)); }
+#site .mo-pille.haupt { border-color: var(--messing); border-width: 2px; font-weight: 600; background: #fbf1da; }
+#site .mo-pille.klein { font-family: var(--t-text); font-weight: 600; letter-spacing: 0; font-size: 13px; border-radius: 15px; border-style: dashed; border-color: var(--leder); }
+#site .mo-pille.da:hover, #site .mo-pille.hl { background: var(--holz-dunkel); color: var(--papier); border-color: var(--holz-dunkel); }
+
+/* Siegel: Methoden */
+#site .mo-siegel { display: grid; place-items: center; text-align: center; border: 1.6px solid var(--leder); border-radius: 50%; background: rgba(122,74,46,.07); color: var(--leder); transform: rotate(calc((1 - var(--v, 0)) * -6deg)) scale(calc(1.3 - var(--v, 0) * .3)); }
+#site .mo-siegel::before { content: ""; position: absolute; inset: 4px; border: 1px dotted rgba(122,74,46,.55); border-radius: 50%; pointer-events: none; }
+#site .mo-siegel-text { display: block; padding: 0 14px; line-height: 1.18; }
+#site .mo-siegel-text b { display: block; font-weight: 600; font-size: 13.5px; color: var(--leder); hyphens: manual; }
+#site .mo-siegel-text em { display: block; margin-top: 3px; font-style: italic; font-family: var(--t-zit); font-size: 15px; font-weight: 600; color: var(--grau); }
+#site .mo-siegel.da:hover, #site .mo-siegel.hl { background: rgba(122,74,46,.18); }
+
+#site .mo-teil:focus-visible { outline: 2px solid var(--bernstein); outline-offset: 3px; }
+
+/* Detail-Blatt */
+#site .mo-blatt { position: absolute; z-index: 5; left: 50%; top: 50%; width: min(520px, calc(100% - 32px)); max-height: min(78vh, 640px); overflow: auto; padding: 22px 26px 22px; background: var(--karte); border: 1px solid rgba(107,65,38,.5); border-top: 3px solid var(--messing); border-radius: var(--r2); box-shadow: 0 30px 60px -20px rgba(42,24,18,.5); font-family: var(--t-zit); font-size: 18px; line-height: 1.5; opacity: 0; transform: translate(-50%, calc(-50% + 12px)); transition: opacity .2s, transform .2s; }
+#site .mo-blatt.auf { opacity: 1; transform: translate(-50%, -50%); }
+#site .mo-blatt[hidden] { display: none; }
+#site .mo-blatt-h { font-family: var(--t-titel); font-weight: 600; font-size: 24px; letter-spacing: -.02em; line-height: 1.1; margin: 0 28px 12px 0; }
+#site .mo-blatt p + p, #site .mo-zitat { margin-top: .8em; }
+#site .mo-zu { position: absolute; right: 10px; top: 8px; width: 32px; height: 32px; border: 0; background: none; font-size: 24px; line-height: 1; color: var(--leder); cursor: pointer; }
+#site .mo-zitat { padding: 10px 14px; background: var(--papier-hell); border: 1px solid var(--linie); border-left: 2px solid var(--messing); border-radius: var(--r1); }
+#site .mo-zitat blockquote { font-style: italic; color: var(--holz-dunkel); }
+#site .mo-zitat figcaption { margin-top: 4px; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--leder); }
+
+/* Knopf unten rechts */
+#site .mo-alles { position: absolute; right: 20px; bottom: 16px; z-index: 4; font-family: var(--t-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--leder); background: var(--karte); border: 1px solid var(--linie); border-radius: var(--r1); padding: 8px 14px; cursor: pointer; }
+#site .mo-alles:hover { color: var(--holz-dunkel); border-color: var(--holz); }
+#site .mo-alles[hidden] { display: none; }
+#site .mo-hinweis { position: absolute; left: 20px; bottom: 14px; z-index: 3; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--grau); opacity: 0; transition: opacity .4s; pointer-events: none; }
+#site .mo-buehne.mo-fertig .mo-hinweis { opacity: .8; }
+
+/* Liste: nur schmal */
+#site .mo-liste { display: none; }
+
+/* Ruhig oder schmal: keine Brücke, alles steht */
+#site .modell.mo-statisch .mo-bruecke { height: auto; }
+#site .modell.mo-statisch .mo-buehne { position: relative; height: auto; padding-block: 12px clamp(40px, 6vw, 80px); display: block; overflow: visible; }
+#site .modell.mo-statisch .mo-rahmen { margin-inline: auto; }
+#site .modell.mo-statisch .mo-alles { display: none; }
+#site .modell.mo-statisch .mo-blatt { position: fixed; z-index: 60; }
+#site .modell.mo-schmal .mo-rahmen, #site .modell.mo-schmal .mo-hinweis { display: none; }
+#site .modell.mo-schmal .mo-liste { display: block; max-width: 40rem; margin-inline: auto; padding-inline: var(--rand); }
+#site .mo-liste-fragen { list-style: none; margin: 0 0 28px; padding: 0; font-family: var(--t-zit); font-size: 19px; line-height: 1.45; }
+#site .mo-liste-fragen li { padding: 8px 0; border-bottom: 1px solid var(--linie); } #site .mo-liste-fragen b { font-family: var(--t-mono); font-size: 12px; letter-spacing: .12em; color: var(--leder); font-weight: 500; }
+#site .mo-karte { margin-bottom: 16px; padding: 18px 20px; background: var(--karte); border: 1px solid var(--linie); border-radius: var(--r2); font-family: var(--t-zit); font-size: 18px; line-height: 1.5; }
+#site .mo-karte ul { margin: 0 0 .6em 1.1em; font-family: var(--t-text); font-size: 15px; color: var(--grau); }
+#site .mo-karte .mo-blatt-h { margin-right: 0; font-size: 21px; } #site .mo-karte p + p { margin-top: .7em; } #site .mo-karte .mo-zitat { margin-top: .8em; }
+@media (prefers-reduced-motion: reduce) { #site .mo-teil, #site .mo-linie, #site .mo-blatt { transition: none; } }
+
+#site .faden.mo-weg { opacity: 0; pointer-events: none; }
+#site .mo-buehne.mo-offen .mo-rahmen { filter: saturate(.8); } #site .mo-buehne.mo-offen .mo-brett { opacity: .55; transition: opacity .2s; }

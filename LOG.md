@@ -3,6 +3,9 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 · Justin (mit Claude)
+- Pflichtaufgabe 2: Kommunikationsmodell als Abschnitt `#modell` (`04_website/css/modell.css`, `js/modell.js`, `js/modell-daten.js`). Schaubild wie in der Vorlage, ausgefüllt, baut sich beim Scrollen auf; Kästen anklickbar mit Langtext und Textstellen. 8 Zitate geprüft (`tools/modell-pruefen.mjs`). Unter 1000 px Breite als Liste.
+
 ## 2026-12-11 22:00 · Claude (Luis) · Blog: neu verteilt und überarbeitet
 - Einträge 1 bis 3 gehören Luis, 4 bis 6 Justin, 7 bis 9 Joel (je drei, leicht anderer Stil). Alle mit Luis' eigenen Antworten als Grundlage, kürzer und mit mehr Eigenem. Eintrag 4 hat ein neues Thema (Antons Vergangenheit statt Wortzählung), das Diagramm ist entfernt.
 - Alle Zitate wortwörtlich gegen `00_buch/` geprüft. @Justin @Joel: bitte eure drei Einträge lesen und die Meinungen durch eure eigenen ersetzen, sie stammen aus Luis' Antworten. Seitenzahlen mit dem gedruckten Heft abgleichen.

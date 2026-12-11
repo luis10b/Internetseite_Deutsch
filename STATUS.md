@@ -5,7 +5,7 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Bereich | Aufgabe | Wer | Status |
 |---|---|---|---|
 | Pflicht | 1 Kritik | | offen |
-| Pflicht | 2 Kommunikationsmodell | | offen |
+| Pflicht | 2 Kommunikationsmodell | Justin (mit Claude) | fertig (11.12.): Abschnitt `#modell`, scroll-gesteuertes Schaubild nach der Vorlage, ausgefüllt für Maria Magdalena (Prüfung `node 04_website/tools/modell-pruefen.mjs`) |
 | Pflicht | 3 Interpretation | Justin (mit Claude) | fertig (11.12.): «Ehre als Gefängnis», Abschnitt `#interpretation` auf der Seite (`04_website/`, Prüfung `node 04_website/tools/interpretation-pruefen.mjs`) |
 | Pflicht | 4 Podcast Folge 1 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 2 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
