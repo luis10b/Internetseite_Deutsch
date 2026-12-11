@@ -521,3 +521,22 @@
   #geschichte .gs-skip, #geschichte .gs-neu { min-height: 48px; font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { #geschichte .gb-umschlag, #geschichte .gb-um-faecher, #geschichte .gb-um-wurf, #geschichte .gb-um-licht { display: none !important; } }
+
+/* ───────── Letzte Runde: ruhiger Auftritt ───────── */
+/* Rille und Fortschrittsbalken gehören erst zum offenen Buch: beim Aufgehen des Deckels zeigten sie sich als falscher Balken innen. */
+#geschichte .gb::after { opacity: var(--lp, 0); }
+#geschichte .gb-bar, #geschichte .gb-band { opacity: var(--lp, 0); }
+#geschichte[data-zustand="zu"] .gb-bar, #geschichte[data-zustand="zu"] .gb-band { visibility: hidden; }
+/* Vorsatzseite: Kerze tiefer, damit sie nicht an der Oberkante klebt */
+#geschichte .gb-vorsatz { padding-top: clamp(36px, 9vh, 96px); }
+#geschichte .gb-pg.einzel .gb-vorsatz { padding-top: 10px; }
+/* Scrollende Seitenfläche: statt Maske (flackert in 3D-Ebenen) ein Verlauf am unteren Rand */
+#geschichte .gb-fluss.mehr { -webkit-mask-image: none; mask-image: none; }
+#geschichte .gb-fluss.mehr::after { content: ""; display: block; flex: none; position: sticky; bottom: 0; height: 34px; margin-top: -34px; pointer-events: none; background: linear-gradient(180deg, rgba(246, 239, 226, 0), var(--g-papier) 90%); }
+/* Szenenbilder bekommen eine feste Ebene, damit sie beim Blättern nicht neu aufgebaut werden */
+#geschichte .gb-flaeche { transform: translateZ(0); -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+#geschichte .gb-seite { -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+/* Einband: Goldprägung auf dem Titel */
+#geschichte .gb-um-kl { background: linear-gradient(180deg, #e8c987 0%, #c79a55 46%, #8f6430 54%, #d2a964 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; text-shadow: none; filter: drop-shadow(0 -1px 0 rgba(0, 0, 0, .7)) drop-shadow(0 1px 0 rgba(255, 214, 180, .22)); }
+#geschichte .gb-um-du { color: #c9a06a; }
+#geschichte .gb-um-rahmen::before { border-color: rgba(214, 178, 112, .62); }

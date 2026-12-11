@@ -55,7 +55,6 @@
 #site .bl .bl-punkte button[aria-current="true"]::before { background: var(--leder); transform: scale(1.55); }
 #site .bl .bl-stand { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .18em; color: var(--grau); min-width: 5.5em; }
 /* Lesezeichenband am Kopf der Bühne: wächst mit dem Lesefortschritt */
-#site .bl .bl-band { position: absolute; top: 0; right: clamp(70px, 9vw, 150px); z-index: 210; width: 22px; height: calc(34px + var(--prog, 0) * 70px); background: linear-gradient(90deg, #6b4126, #8a5a3a 50%, #6b4126); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 9px), 0 100%); box-shadow: 0 6px 12px rgba(0,0,0,.3); pointer-events: none; }
 
 /* Statisch: schmal, ohne JS, reduzierte Bewegung */
 @media (max-width: 999px) { #site .bl .bl-bruecke { height: auto; } #site .bl .bl-buehne { position: static; height: auto; min-height: 0; overflow: visible; display: block; padding-block: var(--luft); } }
@@ -66,5 +65,5 @@
 #site .bl.bl-statisch .bl-papier { padding-left: clamp(40px, 8vw, 70px); } #site .bl.bl-statisch .bl-nr { font-size: 84px; }
 #site .bl.bl-statisch .bl-text { overflow: visible; }
 #site .bl.bl-statisch .bl-papier::after { display: none; }
-#site .bl.bl-statisch .bl-pfeil, #site .bl.bl-statisch .bl-fuss, #site .bl.bl-statisch .bl-band, #site .bl.bl-statisch .bl-skip { display: none; }
+#site .bl.bl-statisch .bl-pfeil, #site .bl.bl-statisch .bl-fuss, #site .bl.bl-statisch .bl-skip { display: none; }
 #site .bl.bl-statisch .bl-kopf { padding: 0 clamp(16px, 4vw, 48px); max-width: 56rem; margin-inline: auto; }

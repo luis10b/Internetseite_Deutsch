@@ -1,0 +1,16 @@
+/* Auftakt: Personenreihe als Scherenschnitt. Blendet nach dem Titel ein (Klasse .in setzt js/site.js). */
+.auftakt-reihe { width: min(640px, 88vw); margin: clamp(14px, 2.6vh, 28px) auto 0; line-height: 0; pointer-events: none; }
+.auftakt-reihe svg { display: block; width: 100%; height: auto; overflow: visible; }
+.auftakt-reihe .ar-boden { transform-origin: 50% 50%; }
+
+/* Ohne JS und bei reduced-motion: sofort still sichtbar. */
+.js #site .auftakt-reihe .ar-f,
+.js #site .auftakt-reihe .ar-boden { opacity: 0; }
+.js #site .auftakt-reihe .ar-f { transform-box: fill-box; translate: 0 5px; }
+.js #site .auftakt-reihe.in .ar-boden { animation: ar-ein .9s cubic-bezier(.22,.7,.2,1) .35s both; }
+.js #site .auftakt-reihe.in .ar-f { animation: ar-auf .8s cubic-bezier(.22,.7,.2,1) calc(.4s + var(--k) * .2s) both; }
+@keyframes ar-ein { from { opacity: 0 } to { opacity: 1 } }
+@keyframes ar-auf { from { opacity: 0; translate: 0 5px } to { opacity: 1; translate: 0 0 } }
+@media (prefers-reduced-motion: reduce) {
+  .js #site .auftakt-reihe .ar-f, .js #site .auftakt-reihe .ar-boden { opacity: 1 !important; translate: none !important; animation: none !important; }
+}

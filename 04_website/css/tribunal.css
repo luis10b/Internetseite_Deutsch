@@ -523,3 +523,9 @@
 #site .tribunal .tr-kommentar-blatt { background: transparent; color: var(--tr-papier); box-shadow: none; border-radius: 0; padding: 30px 0 8px; border-top: 1px solid rgba(227,166,63,.55); }
 #site .tribunal .tr-kommentar h3 { color: var(--tr-papier); }
 #site .tribunal .tr-kommentar p { color: rgba(245,239,228,.78); }
+
+/* Schlussrunde 11.12.: Beim Hineinkommen sitzt die Fallwahl (Fall I bis III) am Mac unten auf dem Tisch statt oben an dessen Kante. Nur Lage, keine Mechanik. */
+@media (min-width: 900px) and (min-height: 640px) {
+  #site .tribunal.gs-an .tr-app:has(.tr-mappen) { display: flex; flex-direction: column; }
+  #site .tribunal.gs-an .tr-app:has(.tr-mappen) > * { margin-top: auto; padding-bottom: clamp(10px, 3.5vh, 40px); }
+}

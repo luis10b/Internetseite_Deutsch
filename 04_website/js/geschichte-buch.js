@@ -300,7 +300,7 @@
         ])
       ], unten: [h('div', { class: 'gb-zeile' }, [
         knopf('Noch einmal anders lesen', nochmal, 'voll'),
-        h('a', { class: 'gb-knopf rand', href: '#projekt' }, [h('span', { text: 'Zu unseren Arbeiten' })])
+        h('a', { class: 'gb-knopf rand', href: '#auftakt' }, [h('span', { text: 'Zurück zum Anfang' })])
       ])], nr: nr() + 1 };
     }
   }

@@ -126,8 +126,9 @@
     s = statisch ? Math.min(1.2, w / DW) : Math.min(1.25, w / DW, (h - 4) / DH);
     brett.style.transform = 'scale(' + s + ')'; rahmen.style.width = DW * s + 'px'; rahmen.style.height = DH * s + 'px';
   }
+  var gesehen = false;
   function fortschritt() {
-    if (schmal || ruhig) return 1;
+    if (schmal || ruhig || gesehen) return 1;
     var r = bruecke.getBoundingClientRect(), spanne = Math.max(1, bruecke.offsetHeight - innerHeight);
     return klemme(-r.top / spanne / 0.84);
   }
@@ -163,5 +164,6 @@
     scrollTo({ top: top + spanne * 0.86, behavior: ruhig ? 'auto' : 'smooth' });
   });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+  if (window.Einmal) Einmal.registriere(bruecke, function () { gesehen = true; bruecke.classList.add('einmal'); layout(); ist = ziel = 1; zeichne(1); });
   layout(); ziel = fortschritt(); ist = ziel; zeichne(ist);   // Neuladen und Menüsprung: sofort im richtigen Zustand
 })();

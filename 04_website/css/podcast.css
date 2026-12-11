@@ -1,0 +1,102 @@
+/* Pflichtaufgabe 5: Lesetagebuch. Sticky Bühne in hoher Brücke, Karten fächern sich vom Scrollstand aus auf.
+   Unter 1000 px und bei reduzierter Bewegung: einfache Liste. */
+#site .sek.pc:not(.geschichte):not(.tribunal) { --pc-n: 9; position: relative; padding-block: 0; background: transparent; }
+#site .pc .pc-bruecke { position: relative; height: calc(100vh + (var(--pc-n) - 1) * 72vh); }
+#site .pc .pc-buehne { position: sticky; top: 0; height: 100vh; min-height: 560px; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; }
+
+#site .pc .pc-kopf { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: clamp(20px, 3.4vh, 38px) clamp(24px, 5vw, 80px) 0; position: relative; z-index: 200; }
+#site .pc .pc-kopf .nr { margin-bottom: 8px; }
+#site .pc .pc-h2 { font-family: var(--t-titel); font-weight: 700; font-size: clamp(30px, 4.4vw, 64px); line-height: 1; letter-spacing: -.03em; color: var(--holz-dunkel); }
+#site .pc .pc-h2 em { font-style: normal; color: var(--leder); }
+#site .pc .pc-skip { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--leder); background: none; border: 0; border-bottom: 1px solid var(--linie); padding: 6px 2px; cursor: pointer; margin-bottom: 8px; transition: border-color .3s var(--ease), color .3s var(--ease); }
+#site .pc .pc-skip:hover { color: var(--holz-dunkel); border-color: var(--leder); }
+
+/* Bühne mit Karten */
+#site .pc .pc-karten-huelle { position: relative; min-height: 0; }
+#site .pc .pc-karten { position: absolute; inset: 0; margin: 0; padding: 0; perspective: 1900px; perspective-origin: 50% 40%; touch-action: pan-y; cursor: grab; }
+#site .pc .pc-karten.zieht { cursor: grabbing; user-select: none; }
+#site .pc .pc-k { --d: 0; --dim: 0; position: absolute; left: 50%; top: 50%; width: min(70vw, 940px); height: min(74%, 600px); margin: 0; will-change: transform, opacity; transform-style: preserve-3d; list-style: none; }
+#site .pc .pc-papier { position: relative; height: 100%; display: flex; flex-direction: column; padding: clamp(20px, 2.6vw, 34px) clamp(26px, 3.4vw, 50px) clamp(18px, 2.2vw, 28px) clamp(54px, 5.4vw, 84px); border: 1px solid var(--linie); border-radius: var(--r2); color: var(--holz-dunkel);
+  background:
+    linear-gradient(90deg, transparent calc(clamp(54px, 5.4vw, 84px) - 14px), rgba(122,74,46,.28) calc(clamp(54px, 5.4vw, 84px) - 14px), rgba(122,74,46,.28) calc(clamp(54px, 5.4vw, 84px) - 13px), transparent calc(clamp(54px, 5.4vw, 84px) - 13px)),
+    repeating-linear-gradient(180deg, transparent 0, transparent 27px, rgba(107,65,38,.07) 27px, rgba(107,65,38,.07) 28px),
+    var(--karte);
+  box-shadow: 0 1px 0 #efe3c8, 3px 3px 0 -1px #f0e4cb, 3px 3px 0 0 var(--linie), 7px 7px 0 -1px #e9dcbf, 7px 7px 0 0 var(--linie), 0 38px 60px -34px rgba(42,24,18,.5); }
+#site .pc .pc-papier::before { content: ""; position: absolute; left: clamp(14px, 1.6vw, 24px); top: 0; bottom: 0; width: 14px; background: radial-gradient(circle at 50% 50%, rgba(42,24,18,.2) 0 4px, transparent 5px) 0 18px / 14px 64px repeat-y; opacity: .7; }
+#site .pc .pc-papier::after { content: ""; position: absolute; inset: 0; background: #2a1812; opacity: var(--dim); pointer-events: none; border-radius: inherit; transition: none; }
+#site .pc .pc-nr { position: absolute; right: clamp(20px, 2.6vw, 38px); top: clamp(4px, 1vw, 14px); font-family: var(--t-titel); font-weight: 700; font-size: clamp(96px, 12vw, 190px); line-height: 1; letter-spacing: -.06em; color: var(--messing); opacity: .2; pointer-events: none; translate: var(--par, 0px) 0; }
+#site .pc .pc-eintrag { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--leder); }
+#site .pc .pc-titel { position: relative; margin: 6px 0 4px; max-width: 82%; font-family: var(--t-titel); font-weight: 700; font-size: clamp(22px, 2.5vw, 37px); line-height: 1.12; letter-spacing: -.02em; display: grid; }
+#site .pc .pc-titel > * { grid-area: 1 / 1; }
+#site .pc .pc-geist { visibility: hidden; }
+#site .pc .pc-tipp::after { content: ""; display: inline-block; width: 2px; height: .9em; margin-left: 3px; vertical-align: -.08em; background: var(--leder); opacity: 0; }
+#site .pc .pc-schreibt .pc-tipp::after { opacity: 1; animation: pc-blink .7s steps(1) infinite; }
+@keyframes pc-blink { 50% { opacity: 0; } }
+#site .pc .pc-gelesen { font-family: var(--t-zit); font-style: italic; font-size: clamp(15px, 1.2vw, 18px); color: var(--grau); padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--linie); }
+#site .pc .pc-text { flex: 1; min-height: 0; overflow: auto; padding-right: 10px; font-family: var(--t-text); font-size: clamp(14.5px, 1.1vw, 16.5px); line-height: 1.58; scrollbar-width: thin; scrollbar-color: rgba(107,65,38,.35) transparent; overscroll-behavior: contain; }
+#site .pc .pc-text p + p { margin-top: .75em; }
+#site .pc .pc-text a { color: var(--leder); text-decoration: underline; text-decoration-color: rgba(168,128,60,.6); text-underline-offset: 3px; }
+#site .pc .pc-text a:hover { color: var(--holz-dunkel); }
+/* Zitate: dezent hinterlegt, Beleg klein in Mono */
+#site .pc .pc-text q { quotes: none; font-family: var(--t-zit); font-style: italic; font-size: 1.12em; line-height: 1.3; color: var(--holz); background: linear-gradient(transparent 58%, rgba(168,128,60,.24) 58%); padding-inline: 1px; }
+#site .pc .pc-text cite { font-style: normal; font-family: var(--t-mono); font-size: .76em; letter-spacing: .04em; color: var(--leder); white-space: nowrap; }
+
+/* Bedienung: Pfeile, Lesezeichenband, Punkte */
+#site .pc .pc-pfeil { position: absolute; top: 50%; translate: 0 -50%; z-index: 150; width: 48px; height: 48px; display: grid; place-items: center; background: var(--papier-hell); border: 1px solid var(--linie); border-radius: 50%; color: var(--leder); cursor: pointer; box-shadow: 0 10px 22px -14px var(--schatten); transition: background .3s var(--ease), color .3s var(--ease), opacity .3s var(--ease); }
+#site .pc .pc-pfeil:hover:not(:disabled) { background: var(--leder); color: var(--papier-hell); }
+#site .pc .pc-pfeil:disabled { opacity: .25; cursor: default; }
+#site .pc .pc-pfeil svg { width: 20px; height: 20px; }
+#site .pc .pc-zurueck { left: clamp(10px, 2.4vw, 40px); } #site .pc .pc-vor { right: clamp(10px, 2.4vw, 40px); }
+#site .pc .pc-fuss { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 0 0 clamp(18px, 3.2vh, 34px); position: relative; z-index: 200; }
+#site .pc .pc-punkte { display: flex; gap: 8px; list-style: none; margin: 0; padding: 0; }
+#site .pc .pc-punkte button { width: 26px; height: 26px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; padding: 0; }
+#site .pc .pc-punkte button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgba(107,65,38,.28); transition: transform .35s var(--ease), background .35s var(--ease); }
+#site .pc .pc-punkte button:hover::before { background: var(--leder); }
+#site .pc .pc-punkte button[aria-current="true"]::before { background: var(--leder); transform: scale(1.55); }
+#site .pc .pc-stand { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .18em; color: var(--grau); min-width: 5.5em; }
+/* Lesezeichenband am Kopf der Bühne: wächst mit dem Lesefortschritt */
+
+/* Statisch: schmal, ohne JS, reduzierte Bewegung */
+@media (max-width: 999px) { #site .pc .pc-bruecke { height: auto; } #site .pc .pc-buehne { position: static; height: auto; min-height: 0; overflow: visible; display: block; padding-block: var(--luft); } }
+#site .pc.pc-statisch .pc-bruecke, html:not(.js) #site .pc .pc-bruecke { height: auto; }
+#site .pc.pc-statisch .pc-buehne, html:not(.js) #site .pc .pc-buehne { position: static; height: auto; min-height: 0; overflow: visible; display: block; padding-block: var(--luft); }
+#site .pc.pc-statisch .pc-karten, html:not(.js) #site .pc .pc-karten { position: relative; perspective: none; display: grid; gap: 28px; padding: 28px clamp(16px, 4vw, 48px) 0; cursor: auto; max-width: 56rem; margin-inline: auto; }
+#site .pc.pc-statisch .pc-k, html:not(.js) #site .pc .pc-k { position: static; width: auto; height: auto; transform: none !important; opacity: 1 !important; }
+#site .pc.pc-statisch .pc-papier { padding-left: clamp(40px, 8vw, 70px); } #site .pc.pc-statisch .pc-nr { font-size: 84px; }
+#site .pc.pc-statisch .pc-text { overflow: visible; }
+#site .pc.pc-statisch .pc-papier::after { display: none; }
+#site .pc.pc-statisch .pc-pfeil, #site .pc.pc-statisch .pc-fuss, #site .pc.pc-statisch .pc-skip { display: none; }
+#site .pc.pc-statisch .pc-kopf { padding: 0 clamp(16px, 4vw, 48px); max-width: 56rem; margin-inline: auto; }
+
+/* Podcast-Karte: Motiv links, Text und Player rechts */
+#site .pc .pc-bruecke.einmal { height: 100vh; height: 100svh; }
+#site .pc .pc-papier { flex-direction: row; gap: clamp(18px, 2.6vw, 40px); padding-right: clamp(26px, 3.4vw, 50px); }
+#site .pc .pc-links { flex: 0 0 31%; display: grid; place-items: center; border-radius: 3px; background: radial-gradient(ellipse 80% 70% at 50% 28%, rgba(241,217,160,.55), transparent 70%), linear-gradient(180deg, #efe1c3, #e4d1ac); box-shadow: inset 0 0 0 1px rgba(107,65,38,.18); overflow: hidden; }
+#site .pc .pc-motiv { width: 100%; height: auto; max-height: 100%; }
+#site .pc .pc-rechts { flex: 1; min-width: 0; display: flex; flex-direction: column; position: relative; z-index: 1; }
+#site .pc .pc-titel { max-width: 88%; }
+#site .pc .pc-text { flex: 0 1 auto; overflow: auto; max-height: 9.2em; }
+#site .pc .pc-spieler { margin-top: auto; padding-top: 16px; display: flex; align-items: center; gap: 16px; min-height: 66px; }
+#site .pc .pc-folgt { margin: 0; font-family: var(--t-mono); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--grau); padding: 12px 18px; background: rgba(107,65,38,.07); border-radius: 2px; }
+#site .pc .pc-play { flex: 0 0 auto; width: 58px; height: 58px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--leder); color: var(--papier-hell); cursor: pointer; box-shadow: 0 10px 20px -10px rgba(42,24,18,.7); transition: background .3s var(--ease), transform .3s var(--ease); }
+#site .pc .pc-play:hover { background: var(--holz-dunkel); transform: scale(1.05); }
+#site .pc .pc-play svg { width: 26px; height: 26px; fill: currentColor; }
+#site .pc .pc-p2, #site .pc .spielt .pc-p1 { display: none; } #site .pc .spielt .pc-p2 { display: block; }
+#site .pc .pc-bahn { flex: 1; min-width: 0; display: grid; gap: 6px; }
+#site .pc .pc-fort { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; margin: 0; background: transparent; cursor: pointer; --f: 0%; }
+#site .pc .pc-fort::-webkit-slider-runnable-track { height: 7px; border-radius: 4px; background: linear-gradient(90deg, var(--leder) var(--f), rgba(107,65,38,.2) var(--f)); }
+#site .pc .pc-fort::-moz-range-track { height: 7px; border-radius: 4px; background: rgba(107,65,38,.2); }
+#site .pc .pc-fort::-moz-range-progress { height: 7px; border-radius: 4px; background: var(--leder); }
+#site .pc .pc-fort::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; margin-top: -4.5px; border-radius: 50%; background: var(--papier-hell); border: 3px solid var(--holz-dunkel); }
+#site .pc .pc-fort::-moz-range-thumb { width: 10px; height: 10px; border-radius: 50%; background: var(--papier-hell); border: 3px solid var(--holz-dunkel); }
+#site .pc .pc-fort:focus-visible { outline: 2px solid var(--bernstein); outline-offset: 2px; }
+#site .pc .pc-zeiten { display: flex; justify-content: space-between; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .1em; color: var(--grau); }
+@media (prefers-reduced-motion: no-preference) {
+  #site .pc .pc-k[aria-hidden="false"] .pc-ring { transform-box: fill-box; transform-origin: 50% 50%; animation: pc-puls 3.4s ease-in-out infinite; }
+  #site .pc .pc-k[aria-hidden="false"] .r2 { animation-delay: .35s; } #site .pc .pc-k[aria-hidden="false"] .r3 { animation-delay: .7s; }
+  #site .pc .pc-k[aria-hidden="false"] .pc-bal { transform-box: fill-box; transform-origin: 50% 50%; animation: pc-bal 2.2s ease-in-out infinite; animation-delay: calc(var(--k) * -.11s); }
+  #site .pc .spielt ~ * { }
+}
+@keyframes pc-puls { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.05); opacity: .55; } }
+@keyframes pc-bal { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.55); } }
+@media (max-width: 999px) { #site .pc .pc-papier { flex-direction: column; } #site .pc .pc-links { flex-basis: auto; height: 190px; } #site .pc .pc-text { max-height: none; } }

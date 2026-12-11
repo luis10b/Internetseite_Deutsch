@@ -9,9 +9,10 @@
 #site .profile { background: linear-gradient(180deg, var(--papier) 0, #ead9b6 520px, #ead9b6 100%); }
 
 /* ---------- Auf einen Blick: das Auge ---------- */
-#site .auge { grid-column: 1 / -1; margin: clamp(56px, 8vw, 120px) auto 0; width: min(560px, 100%); text-align: center; }
+/* Das Auge sitzt im Kopf von «Auf einen Blick», links neben den Kästchen, unter der Überschrift (klebt mit dem Kopf mit) */
+#site .auge { margin: clamp(36px, 4.4vw, 64px) 0 0; width: min(400px, 100%); }
+@media (max-width: 899px) { #site .auge { width: min(320px, 80%); margin: 28px auto 36px; } }
 #site .auge svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 14px 18px rgba(42,24,18,.16)); }
-#site .auge figcaption { margin-top: 18px; font: italic 500 clamp(18px, 1.6vw, 22px)/1.35 var(--t-zit); color: var(--leder); }
 
 /* ---------- Warum Maria Magdalena? ---------- */
 #site .titel-bild { margin-top: clamp(20px, 3vw, 40px); width: min(260px, 70%); }
@@ -94,16 +95,33 @@
 #site .gross-zitat.blase footer::before { content: ""; display: block; width: 36px; height: 1px; background: rgba(42,24,18,.4); margin-bottom: 14px; }
 #site .schluss .deutung { margin-top: clamp(30px, 4vw, 56px); }
 
-/* ---------- Quellen mit KI-Tafel ---------- */
+/* ---------- Quellen mit KI-Tafel: Liste links, Tafel rechts, keine Striche ---------- */
+#quellen .nr::after { display: none; }
 #site .q-zeile { display: grid; gap: clamp(32px, 4vw, 56px); align-items: start; }
 @media (min-width: 1000px) { #site .q-zeile { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(48px, 6vw, 110px); } }
-#site .ki-tafel { position: relative; padding: clamp(26px, 3vw, 40px); background: var(--karte); border: 1px solid rgba(122,74,46,.35); border-radius: var(--r2); box-shadow: 0 22px 44px -22px var(--schatten); }
-#site .ki-tafel::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(122,74,46,.18); border-radius: 2px; pointer-events: none; }
-#site .ki-zahl { font: 600 clamp(72px, 8vw, 118px)/.9 var(--t-zit); letter-spacing: -.03em; color: var(--holz-dunkel); }
-#site .ki-titel { margin-top: 10px; font: 600 12px/1.4 var(--t-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--leder); }
+#site .quellen-liste { gap: clamp(20px, 2.2vw, 30px); max-width: none; padding-right: 0; }
+#site .quellen-liste li { padding: 0; border: 0; display: grid; grid-template-columns: minmax(84px, 112px) minmax(0, 1fr); column-gap: 20px; align-items: baseline; }
+#site .q-label { font: 500 11.5px/1.5 var(--t-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--leder); }
+#site .q-text { max-width: 62ch; }
+@media (max-width: 560px) { #site .quellen-liste li { grid-template-columns: 1fr; row-gap: 4px; } }
+
+#site .ki-tafel { padding: clamp(26px, 3vw, 40px); background: var(--karte); border: 0; border-radius: var(--r2); box-shadow: 0 22px 44px -22px var(--schatten); font-family: "Instrument Sans", "Inter", system-ui, sans-serif; }
+#site .ki-titel { margin: 0; font: 600 12px/1.4 "Instrument Sans", "Inter", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--leder); }
 #site .ki-titel span { color: var(--grau); font-weight: 500; }
-#site .ki-text { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--linie); font-size: 16px; line-height: 1.65; color: var(--ink); max-width: 46ch; }
-#site .ki-koop { margin-top: 22px; font: italic 500 clamp(20px, 1.7vw, 23px)/1.3 var(--t-zit); color: var(--leder); }
+#site .ki-ring { position: relative; width: clamp(150px, 14vw, 190px); aspect-ratio: 1; margin: 22px 0 26px; }
+#site .ki-ring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+#site .ki-ring circle { fill: none; stroke-width: 7; }
+#site .ki-spur { stroke: rgba(122,74,46,.12); }
+#site .ki-bogen { stroke: var(--leder); stroke-linecap: round; stroke-dasharray: 20 100; stroke-dashoffset: 0; }
+.js #site .ki-bogen { stroke-dashoffset: 20; }
+.js #site .ki-tafel.in .ki-bogen { stroke-dashoffset: 0; transition: stroke-dashoffset 1.4s cubic-bezier(.16,.8,.3,1) .35s; }
+#site .ki-zahl { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; font: 500 clamp(34px, 3.2vw, 44px)/1 "DM Mono", var(--t-mono); letter-spacing: -.02em; color: var(--holz-dunkel); }
+#site .ki-punkte { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 15.5px; line-height: 1.55; color: var(--ink); max-width: 48ch; }
+#site .ki-punkte li { position: relative; padding-left: 18px; }
+#site .ki-punkte li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--leder); }
+#site .ki-koop { display: flex; align-items: center; gap: 9px; margin: 26px 0 0; font: 500 14px/1.3 "Instrument Sans", "Inter", system-ui, sans-serif; color: var(--grau); }
+#site .ki-funke { flex: none; }
+@media (prefers-reduced-motion: reduce) { .js #site .ki-bogen { stroke-dashoffset: 0; transition: none !important; } }
 
 /* ---------- Fuss: «Zurück zum Anfang» in Weiss ---------- */
 #site .fuss a { color: #fffdf8; border-bottom-color: rgba(255,253,248,.7); }
@@ -114,3 +132,38 @@
 #site .thema q { quotes: "«" "»"; font-family: var(--t-zit); font-style: italic; font-weight: 500; font-size: 1.12em; color: var(--leder); }
 #site .thema q[data-s]::after { content: " (S. " attr(data-s) ")"; font: 400 .66em var(--t-mono); font-style: normal; color: var(--grau); letter-spacing: .02em; }
 #site .zs-h .h4 i { color: #e3cfa8 !important; }
+
+#site .fuss .ki-label { font-family: "Instrument Sans", "Inter", system-ui, sans-serif; max-width: none; }
+
+/* ---------- Schlussrunde 11.12.: Zeitstrahl kräftiger, Vorwort als ruhige Karte ---------- */
+#site .zs-phase span { border-bottom: 0; padding-bottom: 10px; background: linear-gradient(90deg, rgba(122,74,46,.55), rgba(122,74,46,.12)) left bottom / 100% 3px no-repeat; border-radius: 0; }
+#site .zs-p2 span { background-image: linear-gradient(90deg, rgba(42,24,18,.75), rgba(42,24,18,.2)); }
+#site .zs-pkt { width: 18px; height: 18px; top: 2.5px; border-width: 3px; }
+#site .zs-pf { height: 3px; top: 10px; border-radius: 3px; opacity: 1; background: linear-gradient(90deg, rgba(122,74,46,.35), var(--leder)); }
+#site .zs-pf::after { width: 11px; height: 11px; top: -4px; right: 1px; border-top-width: 3px; border-right-width: 3px; border-radius: 0 2px 0 0; }
+#site .zs-wende { height: 3px; }
+#site .zs-wende b { top: -26px; }
+#site .vw { border-left: 0; padding: clamp(26px, 3vw, 40px) clamp(26px, 3.4vw, 48px); background: rgba(122,74,46,.075); border-radius: 4px; max-width: 72ch; position: relative; }
+#site .vw::before { content: "«"; position: absolute; left: clamp(14px, 1.8vw, 24px); top: -.32em; font: 500 clamp(64px, 6vw, 92px)/1 var(--t-zit); color: rgba(122,74,46,.35); }
+#site .vw p { font: 400 clamp(18px, 1.45vw, 21px)/1.6 'Instrument Sans', var(--t-text, system-ui), sans-serif; font-style: normal; letter-spacing: -.003em; max-width: 60ch; }
+#site .vw q { font: inherit; font-weight: 600; font-style: normal; color: var(--holz-dunkel, #2a1812); }
+#site .vw footer { margin-top: 16px; }
+@media (max-width: 899px) { #site .vw { margin-left: 0; } }
+
+/* ---------- Hebbel: Lebensstationen gestaffelt einblenden (einmal, dezent) ---------- */
+.js #site .zeit li.rv { translate: -14px 0; transition-duration: .9s; }
+.js #site .zeit li.rv.in { translate: none; }
+#site .zeit li:nth-child(1) { --i: 0; } #site .zeit li:nth-child(2) { --i: 1.4; } #site .zeit li:nth-child(3) { --i: 2.8; } #site .zeit li:nth-child(4) { --i: 4.2; }
+#site .zeit li:nth-child(5) { --i: 5.6; } #site .zeit li:nth-child(6) { --i: 7; } #site .zeit li:nth-child(7) { --i: 8.4; } #site .zeit li:nth-child(8) { --i: 9.8; }
+
+/* ---------- Schlusswort: Blase in warmem Elfenbein, rundlicher, gerade; kein Strich über der Deutung ---------- */
+#site .gross-zitat.blase { background: #f3e9d6; border-radius: 34px; rotate: none; transform: none; box-shadow: 0 30px 60px -22px rgba(0,0,0,.55); }
+#site .gross-zitat.blase::after { background: #f3e9d6; left: clamp(56px, 8vw, 128px); bottom: -30px; width: 40px; height: 34px; clip-path: path('M0 0 H40 C30 8 22 20 6 34 C10 22 10 10 0 0 Z'); }
+#site .gross-zitat.blase footer::before { display: none; }
+#site .deutung { border-top: 0; padding-top: 0; }
+
+/* KI-Ring: der Bogen kreist langsam um den Ring */
+@media (prefers-reduced-motion: no-preference) {
+  #site .ki-tafel.in .ki-bogen { transform-box: fill-box; transform-origin: 50% 50%; animation: ki-dreh 16s linear 1.9s infinite; }
+}
+@keyframes ki-dreh { to { transform: rotate(360deg); } }

@@ -1,0 +1,25 @@
+/* Pflichtteil 1: Kritik. Papier, schmale Serif-Spalte, Zitate als dezente Karten, zwei Wertungsbalken füllen sich einmal. */
+#site .kritik { background: transparent; }
+#site .kritik .kr-spalte { max-width: 46rem; margin-inline: auto; font-family: var(--t-zit); font-size: clamp(19px, 1.5vw, 22px); line-height: 1.7; }
+#site .kritik .kr-these { font-size: clamp(26px, 3.2vw, 40px); line-height: 1.25; font-weight: 500; color: var(--holz-dunkel); padding-left: 22px; border-left: 2px solid var(--messing); margin-bottom: 28px; }
+#site .kritik .kr-kriterien { font-style: italic; color: var(--grau); margin-bottom: clamp(48px, 7vw, 88px); }
+#site .kritik .kr-kat { margin-bottom: clamp(56px, 8vw, 104px); padding: clamp(24px, 3.4vw, 44px); background: var(--papier-hell); border: 1px solid var(--linie); border-radius: var(--r2); box-shadow: 0 18px 40px -28px var(--schatten); }
+#site .kritik .kr-kat p + p, #site .kritik .kr-einwand p + p, #site .kritik .kr-z + p { margin-top: 1em; }
+#site .kritik .kr-kopf { display: grid; gap: 6px; margin-bottom: 22px; }
+#site .kritik .kr-nr { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--leder); }
+#site .kritik .kr-h { font-family: var(--t-titel); font-weight: 600; font-size: clamp(26px, 3vw, 38px); line-height: 1.1; letter-spacing: -.02em; }
+#site .kritik .kr-h2 { font-size: clamp(22px, 2.2vw, 28px); margin-bottom: 12px; }
+#site .kritik .kr-wert { display: flex; align-items: center; gap: 16px; margin-top: 10px; }
+#site .kritik .kr-note { font-family: var(--t-mono); font-size: 14px; color: var(--holz); white-space: nowrap; }
+#site .kritik .kr-note small { font-size: 11px; color: var(--grau); }
+#site .kritik .kr-bal { flex: 1; height: 4px; background: var(--linie); border-radius: 2px; overflow: hidden; }
+#site .kritik .kr-bal i { display: block; height: 100%; width: var(--w); background: linear-gradient(90deg, var(--leder), var(--messing)); transform-origin: left; }
+.js #site .kritik .kr-wert:not(.in) .kr-bal i { transform: scaleX(0); }
+.js #site .kritik .kr-wert .kr-bal i { transition: transform 1.4s var(--ease) .25s; }
+#site .kritik .kr-z { margin: 1.2em 0; padding: 14px 18px; background: var(--karte); border: 1px solid var(--linie); border-left: 2px solid var(--messing); border-radius: var(--r1); }
+#site .kritik .kr-z blockquote { font-style: italic; color: var(--holz-dunkel); }
+#site .kritik .kr-z figcaption { margin-top: 6px; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--leder); }
+#site .kritik .kr-urteil { margin-top: 1.4em; padding-top: 1em; border-top: 1px solid var(--linie); font-weight: 600; color: var(--holz); }
+#site .kritik .kr-einwand, #site .kritik .kr-vergleich { margin-bottom: clamp(36px, 5vw, 60px); }
+#site .kritik .kr-fazit { padding: 0 0 0 22px; border-left: 2px solid var(--messing); }
+@media (prefers-reduced-motion: reduce) { .js #site .kritik .kr-wert .kr-bal i { transition: none; transform: none !important; } }

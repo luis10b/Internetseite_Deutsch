@@ -2,8 +2,12 @@
 // Dazu Prozentzahl und Leiste. Ist alles bereit, wird das Buch zur Flamme, die Flamme zündet die Kerze an, und erst dann wird es hell.
 // Eigene Datei ohne Module: läuft sofort, noch während three.js und die Halle geladen werden.
 (() => {
+  // Vorhang (inline in index.html) deckt alles ab, bis der Ladebildschirm selbst steht: so blitzt beim Laden nie die Seite durch.
+  const vorhang = document.getElementById('vorhang');
+  const vorhangWeg = () => { if (!vorhang || vorhang.classList.contains('weg')) return; vorhang.classList.add('weg'); setTimeout(() => vorhang.remove(), 600); };
+  setTimeout(vorhangWeg, 5000);
   const wurzel = document.getElementById('intro-load');
-  if (!wurzel) return;
+  if (!wurzel) { vorhangWeg(); return; }
   const buch = wurzel.querySelector('.il-buch');
   const bilder = [...wurzel.querySelectorAll('.il-buch img')];
   const elFuell = document.getElementById('il-fuell'), elText = document.getElementById('il-text'), elZahl = document.getElementById('il-zahl');
@@ -35,6 +39,7 @@
     const m = `matrix3d(${h[0]},${h[3]},0,${h[6]},${h[1]},${h[4]},0,${h[7]},0,0,1,0,${h[2]},${h[5]},0,1)`;
     for (const b of bilder) b.style.transform = m;
     wurzel.classList.add('buch-da');
+    setTimeout(vorhangWeg, 80);
   }
   const gelesen = Promise.all(bilder.map((b) => (b.complete ? Promise.resolve() : new Promise((ok) => { b.onload = b.onerror = ok; }))));
   gelesen.then(passe);
@@ -84,7 +89,7 @@
   const fuss = wurzel.querySelector('.il-fuss');
   const start = () => window.__start;
   const hole = () => window.__start || (window.__start = { hell: 1, kerze: 1, titel: 1, fl: { x: 0.5, y: 0.5, g: 0.2, s: 0 }, kerzeX: 0.5, kerzeY: 0.5, kerzeG: 0.02 });
-  let rafId = 0, fertigGesetzt = false;
+  let rafId = 0, fertigGesetzt = false, schauBegonnen = false;
   // Endwerte: die Szene steht so da, wie sie ohne Ladebildschirm stünde.
   function ende() {
     cancelAnimationFrame(rafId); lauf = false; fertigGesetzt = true;
@@ -99,7 +104,7 @@
     // Flamme in Bild-UV (y nach oben): Fuss etwas unterhalb der Buchmitte, damit die Flammenmitte auf der Buchmitte liegt
     const ax = (rb.left + rb.width / 2 - w.left) / w.width;
     const ay = 1 - (rb.top + rb.height / 2 - w.top + 0.06 * w.height) / w.height;
-    wurzel.classList.add('auf');
+    wurzel.classList.add('auf'); schauBegonnen = true;
     let t0 = 0;
     function bild(jetzt) {
       if (fertigGesetzt) return;
@@ -136,6 +141,9 @@
     const skip = document.getElementById('intro-skip');
     if (skip) skip.addEventListener('click', stop, { once: true });
   }
+
+  // Zeitlimit: bleibt die Halle länger als 6 s aus, kommt die Seite trotzdem (ohne Schau), nie ein hängender Ladebildschirm.
+  setTimeout(() => { if (!fertigGesetzt && !schauBegonnen) { ziel = 1; wert = 1; zeige(); ende(); vorhangWeg(); } }, 6000);
 
   window.__laden = {
     setze(anteil, text) { ziel = Math.max(ziel, Math.min(1, anteil)); if (text) elText.textContent = text; },

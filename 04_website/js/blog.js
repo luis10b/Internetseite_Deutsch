@@ -25,7 +25,7 @@
       '<p class="bl-gelesen">Gelesen: ' + esc(e.gelesen) + '</p><div class="bl-text" tabindex="0">' + e.text.map(absatz).join('') + '</div></div></li>';
   }).join('');
   var ks = [].slice.call(karten.children), tipp = ks.map(function (k) { return k.querySelector('.bl-tipp'); });
-  var punkte = sek.querySelector('.bl-punkte'), stand = sek.querySelector('.bl-stand'), band = sek.querySelector('.bl-band');
+  var punkte = sek.querySelector('.bl-punkte'), stand = sek.querySelector('.bl-stand');
   punkte.innerHTML = D.eintraege.map(function (e, i) { return '<li><button type="button" data-i="' + i + '" aria-label="Eintrag ' + e.n + ': ' + esc(e.titel) + '"></button></li>'; }).join('');
   var pb = [].slice.call(punkte.querySelectorAll('button')), zurueck = sek.querySelector('.bl-zurueck'), vor = sek.querySelector('.bl-vor');
 
@@ -36,11 +36,11 @@
     ks.forEach(function (k, i) { k.style.cssText = ''; tipp[i].textContent = D.eintraege[i].titel; });
     if (!statisch) { messen(); pos = ziel; zeichne(true); }
   }
-  var top0 = 0, spanne = 1;
+  var top0 = 0, spanne = 1, gesehen = false;
   function messen() { var r = bruecke.getBoundingClientRect(); top0 = r.top + scrollY; spanne = Math.max(1, bruecke.offsetHeight - innerHeight); }
   // Kleine Haftung an ganzen Zahlen: Karten verweilen, ohne dass Scrollen blockiert.
   function haften(x) { var i = Math.floor(x), t = x - i, s = t * t * (3 - 2 * t); return i + t * .45 + s * .55; }
-  function leseZiel() { var t = Math.min(1, Math.max(0, (scrollY - top0) / spanne)); ziel = haften(t * (N - 1)); ziel = Math.min(N - 1, Math.max(0, ziel)); }
+  function leseZiel() { if (gesehen) return; var t = Math.min(1, Math.max(0, (scrollY - top0) / spanne)); ziel = haften(t * (N - 1)); ziel = Math.min(N - 1, Math.max(0, ziel)); }
   function schreibe(i) {
     cancelAnimationFrame(tw); var voll = D.eintraege[i].titel, el = tipp[i], k = ks[i], t0 = performance.now();
     k.classList.add('bl-schreibt');
@@ -66,7 +66,6 @@
       stand.textContent = (n + 1) + ' / ' + N; zurueck.disabled = n === 0; vor.disabled = n === N - 1;
       if (!hart) schreibe(n);
     }
-    band.style.setProperty('--prog', (pos / (N - 1)).toFixed(3));
   }
   function schritt(now) {
     var dt = Math.min(.05, (now - letzt) / 1000 || .016); letzt = now;
@@ -86,7 +85,9 @@
 
   // Alle Bedienung geht über die Scrollposition, damit es nur eine Quelle der Wahrheit gibt.
   function zuEintrag(i) {
-    i = Math.max(0, Math.min(N - 1, i)); messen();
+    i = Math.max(0, Math.min(N - 1, i));
+    if (gesehen) { ziel = i; wecken(); return; }
+    messen();
     scrollTo({ top: top0 + (i / (N - 1)) * spanne, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
   zurueck.addEventListener('click', function () { zuEintrag(aktiv - 1); });
@@ -101,13 +102,14 @@
   });
   // Maus-Drag und Trackpad-Wischen (seitlich): verschiebt den Scrollstand
   var drag = null, moved = false;
-  karten.addEventListener('pointerdown', function (e) { if (statisch || e.button !== 0 || e.pointerType === 'touch' || e.target.closest('a,.bl-text')) return; drag = { x: e.clientX, y: scrollY }; moved = false; });
-  addEventListener('pointermove', function (e) { if (!drag) return; var dx = e.clientX - drag.x; if (Math.abs(dx) > 4) { moved = true; karten.classList.add('zieht'); } if (moved) scrollTo(0, drag.y - dx * (spanne / (N - 1)) / (Math.min(innerWidth * .7, 940) * .6)); });
-  function ende() { if (!drag) return; drag = null; karten.classList.remove('zieht'); if (moved) { var i = Math.round(Math.min(1, Math.max(0, (scrollY - top0) / spanne)) * (N - 1)); setTimeout(function () { moved = false; }, 0); zuEintrag(i); } }
+  karten.addEventListener('pointerdown', function (e) { if (statisch || e.button !== 0 || e.pointerType === 'touch' || e.target.closest('a,.bl-text')) return; drag = { x: e.clientX, y: scrollY, z: ziel }; moved = false; });
+  addEventListener('pointermove', function (e) { if (!drag) return; var dx = e.clientX - drag.x; if (Math.abs(dx) > 4) { moved = true; karten.classList.add('zieht'); } if (moved) { if (gesehen) { ziel = Math.min(N - 1, Math.max(0, drag.z - dx / (Math.min(innerWidth * .7, 940) * .6))); wecken(); } else scrollTo(0, drag.y - dx * (spanne / (N - 1)) / (Math.min(innerWidth * .7, 940) * .6)); } });
+  function ende() { if (!drag) return; drag = null; karten.classList.remove('zieht'); if (moved) { var i = gesehen ? Math.round(ziel) : Math.round(Math.min(1, Math.max(0, (scrollY - top0) / spanne)) * (N - 1)); setTimeout(function () { moved = false; }, 0); zuEintrag(i); } }
   addEventListener('pointerup', ende); addEventListener('pointercancel', ende);
-  karten.addEventListener('wheel', function (e) { if (statisch || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); scrollBy(0, e.deltaX * (spanne / (N - 1)) / 420); }, { passive: false });
+  karten.addEventListener('wheel', function (e) { if (statisch || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); if (gesehen) { ziel = Math.min(N - 1, Math.max(0, ziel + e.deltaX / 420)); wecken(); } else scrollBy(0, e.deltaX * (spanne / (N - 1)) / 420); }, { passive: false });
   sek.querySelector('.bl-skip').addEventListener('click', function () {
     var n = sek.nextElementSibling; scrollTo({ top: (n ? n.getBoundingClientRect().top + scrollY : sek.offsetTop + sek.offsetHeight) - 0, behavior: 'smooth' });
   });
+  if (window.Einmal) Einmal.registriere(bruecke, function () { if (statisch) return; gesehen = true; bruecke.classList.add('einmal'); ziel = pos = 0; zeichne(true); });
   modus();
 })();

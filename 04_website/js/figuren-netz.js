@@ -14,7 +14,7 @@
   var reduziert = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var gross = window.matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
   var mitAuftritt = AUFTRITT && !reduziert;
-  var NACHT_AUFTRITT = .94, NACHT_FREI = .78, AKT = { I: 'Erster Akt', II: 'Zweiter Akt', III: 'Dritter Akt' };
+  var NACHT_AUFTRITT = 1, NACHT_FREI = .78, AKT = { I: 'Erster Akt', II: 'Zweiter Akt', III: 'Dritter Akt' };
 
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
   var NS = 'http://www.w3.org/2000/svg';
@@ -53,7 +53,7 @@
     k.frisch.setAttribute('pathLength', '1');   // Strich wächst über dashoffset 1 → 0, auch wenn sich der Faden mitbewegt
     k.wp = sv('path'); k.wp.id = 'fn-wp-' + i;
     k.wort = sv('text'); var tp = sv('textPath'); tp.setAttribute('href', '#fn-wp-' + i); tp.setAttribute('startOffset', '50%'); tp.textContent = k.feder; k.wort.appendChild(tp);
-    var ti = sv('title'); ti.textContent = byId[k.a].name + ' – ' + byId[k.b].name + ': ' + k.feder + '\n«' + k.beleg.z + '»\n' + k.beleg.wer + ', S. ' + k.beleg.s; k.fang.appendChild(ti);
+    var ti = sv('title'); ti.textContent = byId[k.a].name + ' und ' + byId[k.b].name + ': ' + k.feder + '\n«' + k.beleg.z + '»\n' + k.beleg.wer + ', S. ' + k.beleg.s; k.fang.appendChild(ti);
     defs.appendChild(k.wp); gRuhe.appendChild(k.ruhe); gFrisch.appendChild(k.frisch); gWort.appendChild(k.wort); gFang.appendChild(k.fang);
     k.fang.addEventListener('pointerenter', function () { hovK = k; wecke(); });
     k.fang.addEventListener('pointerleave', function () { if (hovK === k) hovK = null; wecke(); });
@@ -196,6 +196,7 @@
     if (Math.abs(zielP - p) > .25) p = zielP;
   }
   window.addEventListener('scroll', function () { if (sichtbar) { lies(); wecke(); } }, { passive: true });
+  if (window.Einmal && mitAuftritt) Einmal.registriere(bruecke, function () { mitAuftritt = false; geschrieben = true; bruecke.classList.add('fn-ohne'); lies(); wecke(); });
 
   /* ───────── Mitbewegung: das Blatt folgt der Maus federnd, vorne mehr als hinten, dazu ruhiges Atmen ───────── */
   var ox = 0, oy = 0, vx = 0, vy = 0;
@@ -310,10 +311,14 @@
       ctx.fillStyle = g; ctx.fillRect(x0, y0, bw, bh);
       ctx.globalCompositeOperation = 'source-over';
       var c = ctx.createRadialGradient(x, y, 0, x, y, rr);
-      c.addColorStop(0, 'rgba(255,200,125,' + (.2 * w).toFixed(3) + ')'); c.addColorStop(.35, 'rgba(240,165,85,' + (.1 * w).toFixed(3) + ')'); c.addColorStop(1, 'rgba(220,140,60,0)');
+      c.addColorStop(0, 'rgba(240,190,140,' + (.2 * w).toFixed(3) + ')'); c.addColorStop(.35, 'rgba(220,160,110,' + (.1 * w).toFixed(3) + ')'); c.addColorStop(1, 'rgba(200,130,85,0)');
       ctx.fillStyle = c; ctx.fillRect(x0, y0, bw, bh);
     }
     ctx.globalCompositeOperation = 'source-over';
+    // Ränder oben und unten laufen in die Lederfarbe aus: keine sichtbare Kante zum Abschnitt und zu den Übergangsbändern
+    var ek = ch * .16, eg = ctx.createLinearGradient(0, 0, 0, ek), ug = ctx.createLinearGradient(0, ch, 0, ch - ek);
+    [[0, 1], [.25, .8], [.5, .5], [.75, .2], [1, 0]].forEach(function (s) { var f = 'rgba(42,24,18,' + s[1] + ')'; eg.addColorStop(s[0], f); ug.addColorStop(s[0], f); });
+    ctx.fillStyle = eg; ctx.fillRect(0, 0, cw, ek); ctx.fillStyle = ug; ctx.fillRect(0, ch - ek, cw, ek);
     // die Flamme selbst: nur frei und mit der Maus auf der Bühne; sie sitzt genau am Zeiger
     var an = zustand === 'frei' && maus && !portraetOffen() ? 1 : 0;
     if (an !== flammeAn) { flammeAn = an; flamme.classList.toggle('an', !!an); }

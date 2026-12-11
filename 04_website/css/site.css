@@ -402,3 +402,48 @@
 #site .pj-platz-blog i { height: 84px; }
 #site .pj-folgt { background: transparent; border: 1px solid var(--bernstein); color: var(--holz); }
 @media (min-width: 900px) { #site .pj-medien { grid-template-columns: 1fr 1fr; gap: 18px; } }
+
+/* Schlussrunde 11.12.: Auftakt als ruhige Titelseite, mittig gesetzt.
+   «Maria» aufrecht und weit gesperrt, «Magdalena» kursiv darunter; ohne Goldlinie, ohne Gelb. */
+#site .auftakt .wrap { padding-block: clamp(96px, 16vh, 180px) clamp(28px, 5vh, 56px); }
+#site .auftakt-mitte { justify-items: center; text-align: center; gap: clamp(6px, 1.2vh, 14px); }
+#site .titel { font-size: clamp(60px, min(12.5vw, 17vh), 210px); line-height: .9; letter-spacing: 0; text-align: center; }
+#site .titel .z:first-child > span { font-weight: 500; letter-spacing: .14em; margin-right: -.14em; font-size: .62em; text-transform: uppercase; }
+#site .titel .z:nth-child(2) { padding-left: 0; }
+#site .titel em { font-weight: 400; letter-spacing: -.01em; color: var(--leder); }
+#site .titel-linie { display: none; }
+#site .auftakt .autor { margin-top: clamp(10px, 2vh, 22px); font-family: var(--t-zit); font-weight: 500; font-size: clamp(22px, 2.2vw, 32px); letter-spacing: .04em; }
+#site .auftakt .auftakt-reihe { margin-block: clamp(14px, 3vh, 34px) clamp(8px, 1.6vh, 18px); }
+#site .auftakt .projekt-von { letter-spacing: .22em; }
+#site .auftakt::before { background: radial-gradient(closest-side, rgba(226,140,88,.20), rgba(226,140,88,.07) 55%, rgba(226,140,88,0)); }
+/* Weiterscrollen: kleines Wort, darunter ein Tropfen, der langsam nach unten gleitet */
+#site .auftakt .weiter { justify-self: center; display: grid; justify-items: center; gap: 10px; border: 0; padding: 8px 12px; font-size: 10.5px; letter-spacing: .26em; }
+#site .auftakt .weiter i { position: relative; display: block; width: 16px; height: 26px; border-radius: 9px; box-shadow: inset 0 0 0 1.5px var(--leder); opacity: .8; }
+#site .auftakt .weiter i::after { content: ""; position: absolute; left: 50%; top: 6px; width: 3px; height: 6px; margin-left: -1.5px; border-radius: 2px; background: var(--leder); animation: weiterscrollen 2.6s cubic-bezier(.45, 0, .3, 1) infinite; }
+@keyframes weiterscrollen { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: 1; } 70% { transform: translateY(9px); opacity: 0; } 100% { opacity: 0; } }
+#site .auftakt .weiter:hover { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { #site .auftakt .weiter i::after { animation: none; opacity: 1; } }
+
+/* Lesezeichen oben rechts: hängt wie ein Band und pendelt kaum merklich */
+#site .lz-band { transform-origin: 50% 0; animation: lz-pendeln 7.5s ease-in-out infinite; }
+#site .lz-band[aria-expanded="true"] { animation: none; }
+@keyframes lz-pendeln { 0%, 100% { rotate: -.7deg; } 50% { rotate: .7deg; } }
+@media (prefers-reduced-motion: reduce) { #site .lz-band { animation: none; } }
+
+/* Menü: beim Öffnen schwingt das Band ein paar Mal aus und kommt zur Ruhe */
+#site .lz.offen .lz-band { animation: lz-schwingen 1.9s .2s cubic-bezier(.3, .6, .4, 1) 1 both; }
+@keyframes lz-schwingen { 0% { rotate: 0deg; } 14% { rotate: 3.2deg; } 30% { rotate: -2.4deg; } 46% { rotate: 1.5deg; } 62% { rotate: -.9deg; } 80% { rotate: .4deg; } 100% { rotate: 0deg; } }
+@media (prefers-reduced-motion: reduce) { #site .lz.offen .lz-band { animation: none; } }
+
+/* Zweiter Durchlauf: geführte Brücken sind auf Bühnenhöhe verkürzt (js/einmal.js). */
+html { overflow-anchor: none; }
+#site .mo-bruecke.einmal, #site .bl .bl-bruecke.einmal { height: 100vh; height: 100svh; }
+
+/* Hebbel: Name, Lebensdaten und Stationen kommen nacheinander, erst das Jahr, dann der Text */
+#site .heb-leben { display: flex; align-items: baseline; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-family: var(--t-mono); font-size: 13px; letter-spacing: .16em; color: var(--leder); }
+#site .heb-leben i { width: 5px; height: 5px; border-radius: 50%; background: var(--bernstein); align-self: center; }
+#site .heb-leben em { font-family: var(--t-zit); font-style: italic; font-size: 18px; letter-spacing: 0; color: var(--grau); margin-left: 6px; }
+.js #hebbel .zeit li .jahr { opacity: 0; translate: -22px 0; transition: opacity .7s var(--ease) .1s, translate .8s var(--ease) .1s; }
+.js #hebbel .zeit li p { opacity: 0; translate: 0 12px; transition: opacity .8s var(--ease) .3s, translate .9s var(--ease) .3s; }
+.js #hebbel .zeit li.in .jahr, .js #hebbel .zeit li.in p { opacity: 1; translate: none; }
+@media (prefers-reduced-motion: reduce) { .js #hebbel .zeit li .jahr, .js #hebbel .zeit li p { opacity: 1; translate: none; transition: none; } }
