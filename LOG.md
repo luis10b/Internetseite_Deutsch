@@ -80,6 +80,10 @@ Neueste Einträge **oben**. Format:
 
 
 
+
+## 2026-12-11 · Justin (mit Claude)
+- «Unsere Blogs» steht jetzt direkt unter dem Kommunikationsmodell (vor «Du bist Klara»); Menü, Faden und Nummern angepasst.
+
 ## 2026-12-11 · Justin (mit Claude)
 - Blog-Abschnitt heisst jetzt «Unsere Blogs». Der Abschnitt «Kritik» soll fast ans Ende vor «Quellen»; er ist noch nicht im Repo, beim Einbau dort platzieren.
 
