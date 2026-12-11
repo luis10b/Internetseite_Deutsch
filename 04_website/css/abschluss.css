@@ -161,9 +161,3 @@
 #site .gross-zitat.blase::after { background: #f3e9d6; left: clamp(56px, 8vw, 128px); bottom: -30px; width: 40px; height: 34px; clip-path: path('M0 0 H40 C30 8 22 20 6 34 C10 22 10 10 0 0 Z'); }
 #site .gross-zitat.blase footer::before { display: none; }
 #site .deutung { border-top: 0; padding-top: 0; }
-
-/* KI-Ring: der Bogen kreist langsam um den Ring */
-@media (prefers-reduced-motion: no-preference) {
-  #site .ki-tafel.in .ki-bogen { transform-box: fill-box; transform-origin: 50% 50%; animation: ki-dreh 16s linear 1.9s infinite; }
-}
-@keyframes ki-dreh { to { transform: rotate(360deg); } }

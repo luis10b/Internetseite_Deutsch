@@ -506,7 +506,6 @@
     }
   }
   schmal.addEventListener('change', modus);
-  if (window.Einmal) Einmal.registriere(bruecke, function () { gesehen = true; modus(); });
   var rzT = 0; addEventListener('resize', function () { clearTimeout(rzT); rzT = setTimeout(function () { masse(); einmalMessen(); lastT = ''; if (ruhig) modus(); else zeichne(S.pg, true); }, 120); });
   var ioB = new IntersectionObserver(function (es) { S.sichtbar = es[es.length - 1].isIntersecting; if (S.sichtbar) { einmalMessen(); starteBild(); } }, { rootMargin: '40% 0px' }); ioB.observe(bruecke);
   var ioH = new IntersectionObserver(function (es) { S.imBild = es[es.length - 1].isIntersecting; }, { threshold: 0.5 }); ioH.observe(box);

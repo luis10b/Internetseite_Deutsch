@@ -22,15 +22,30 @@
   function motiv(i) {
     var bal = '', h;
     for (var k = 0; k < 21; k++) { h = 10 + Math.abs(Math.sin((k + 1) * (1.3 + i * .37)) * 26) + Math.abs(Math.cos(k * .8 + i)) * 12; bal += '<rect class="pc-bal" style="--k:' + k + '" x="' + (14 + k * 11.2) + '" y="' + (150 - h / 2).toFixed(1) + '" width="5" height="' + h.toFixed(1) + '" rx="2.5"/>'; }
+    var id = 'pc' + i;
     return '<svg class="pc-motiv" viewBox="0 0 250 300" aria-hidden="true" focusable="false">' +
-      '<defs><radialGradient id="pc-licht' + i + '" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#f1d9a0" stop-opacity=".75"/><stop offset="1" stop-color="#f1d9a0" stop-opacity="0"/></radialGradient></defs>' +
-      '<path d="M125 0 L20 210 L230 210 Z" fill="url(#pc-licht' + i + ')"/>' +
-      '<circle cx="125" cy="108" r="86" fill="none" stroke="#b89150" stroke-opacity=".45" stroke-width="1.6" class="pc-ring r1"/>' +
-      '<circle cx="125" cy="108" r="64" fill="none" stroke="#8a5a3a" stroke-opacity=".5" stroke-width="1.6" class="pc-ring r2"/>' +
-      '<circle cx="125" cy="108" r="42" fill="none" stroke="#6b4126" stroke-opacity=".6" stroke-width="1.6" class="pc-ring r3"/>' +
-      '<rect x="105" y="66" width="40" height="64" rx="20" fill="#6b4126"/><path d="M105 82h40M105 96h40M105 110h40" stroke="#f4ead6" stroke-opacity=".35" stroke-width="1.4"/>' +
-      '<path d="M94 112a31 31 0 0 0 62 0M125 143v28M104 171h42" fill="none" stroke="#6b4126" stroke-width="5" stroke-linecap="round"/>' +
-      '<g fill="#8a5a3a" fill-opacity=".8" transform="translate(0 94)">' + bal + '</g></svg>';
+      '<defs>' +
+      '<radialGradient id="' + id + 'l" cx="50%" cy="0%" r="95%"><stop offset="0" stop-color="#f6e2b0" stop-opacity=".9"/><stop offset=".6" stop-color="#f1d9a0" stop-opacity=".18"/><stop offset="1" stop-color="#f1d9a0" stop-opacity="0"/></radialGradient>' +
+      '<linearGradient id="' + id + 'k" x1="0" x2="1"><stop offset="0" stop-color="#3b2216"/><stop offset=".38" stop-color="#8a5a3a"/><stop offset=".62" stop-color="#6b4126"/><stop offset="1" stop-color="#2f1a10"/></linearGradient>' +
+      '<linearGradient id="' + id + 'g" x1="0" x2="1"><stop offset="0" stop-color="#9c7436"/><stop offset=".45" stop-color="#e6c98a"/><stop offset="1" stop-color="#8a6428"/></linearGradient>' +
+      '<clipPath id="' + id + 'c"><rect x="97" y="52" width="56" height="92" rx="28"/></clipPath>' +
+      '</defs>' +
+      '<path d="M125 0 L8 236 L242 236 Z" fill="url(#' + id + 'l)"/>' +
+      '<g fill="none" stroke="#b89150" stroke-linecap="round" class="pc-wellen">' +
+        '<path class="pc-ring r1" d="M50 66a96 96 0 0 0 0 108M200 66a96 96 0 0 1 0 108" stroke-width="3" stroke-opacity=".38"/>' +
+        '<path class="pc-ring r2" d="M66 80a74 74 0 0 0 0 80M184 80a74 74 0 0 1 0 80" stroke-width="3" stroke-opacity=".55"/>' +
+        '<path class="pc-ring r3" d="M80 94a52 52 0 0 0 0 52M170 94a52 52 0 0 1 0 52" stroke-width="3" stroke-opacity=".75"/>' +
+      '</g>' +
+      '<ellipse cx="125" cy="236" rx="58" ry="8" fill="#2a1812" opacity=".22"/>' +
+      '<path d="M125 190v34M96 232h58" stroke="#4a2d1e" stroke-width="7" stroke-linecap="round"/>' +
+      '<path d="M82 104v22a43 43 0 0 0 86 0v-22" fill="none" stroke="url(#' + id + 'g)" stroke-width="5" stroke-linecap="round"/>' +
+      '<rect x="97" y="52" width="56" height="92" rx="28" fill="url(#' + id + 'k)"/>' +
+      '<g clip-path="url(#' + id + 'c)" stroke="#f1d9a0" stroke-opacity=".28" stroke-width="1.2">' +
+        '<path d="M97 70h56M97 84h56M97 98h56M97 112h56M97 126h56"/><path d="M111 52v92M125 52v92M139 52v92"/>' +
+      '</g>' +
+      '<rect x="97" y="96" width="56" height="7" fill="url(#' + id + 'g)"/>' +
+      '<path d="M108 62a22 22 0 0 1 12-8" stroke="#fff4d8" stroke-opacity=".6" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+      '<g class="pc-bal-g" fill="#8a5a3a" fill-opacity=".85" transform="translate(0 112)">' + bal + '</g></svg>';
   }
   karten.innerHTML = D.eintraege.map(function (e, i) {
     return '<li class="pc-k" id="pc-k' + (i + 1) + '" data-i="' + i + '" aria-label="Folge ' + e.n + ': ' + esc(e.titel) + '"><div class="pc-papier">' +
@@ -150,6 +165,5 @@
   sek.querySelector('.pc-skip').addEventListener('click', function () {
     var n = sek.nextElementSibling; scrollTo({ top: (n ? n.getBoundingClientRect().top + scrollY : sek.offsetTop + sek.offsetHeight) - 0, behavior: 'smooth' });
   });
-  if (window.Einmal) Einmal.registriere(bruecke, function () { if (statisch) return; gesehen = true; bruecke.classList.add('einmal'); ziel = pos = 0; zeichne(true); });
   modus();
 })();

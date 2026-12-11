@@ -399,7 +399,7 @@
       seiteL.replaceChildren(); if (neu.l) seiteL.appendChild(neu.l); seiteR.replaceChildren(neu.r);
       passe(neu.l); passe(neu.r); fertig(); return;
     }
-    if (mqLeise.matches || (klein && false)) {
+    if (true) {   /* Seitenwechsel als ruhiges Überblenden: keine 3D-Ebenen, kein Flackern */
       seiteL.replaceChildren(); if (neu.l) seiteL.appendChild(neu.l); seiteR.replaceChildren(neu.r);
       [neu.l, neu.r].forEach(function (x) { if (x) x.classList.add('ein'); });
       passe(neu.l); passe(neu.r);

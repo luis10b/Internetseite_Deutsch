@@ -540,3 +540,21 @@
 #geschichte .gb-um-kl { background: linear-gradient(180deg, #e8c987 0%, #c79a55 46%, #8f6430 54%, #d2a964 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; text-shadow: none; filter: drop-shadow(0 -1px 0 rgba(0, 0, 0, .7)) drop-shadow(0 1px 0 rgba(255, 214, 180, .22)); }
 #geschichte .gb-um-du { color: #c9a06a; }
 #geschichte .gb-um-rahmen::before { border-color: rgba(214, 178, 112, .62); }
+
+/* ───────── Flach statt 3D: robuster Auftritt in allen Browsern ─────────
+   Kein perspective/preserve-3d mehr. Der Deckel geht als flache Breitenänderung auf (--wx vorn, --wl innen),
+   im offenen Zustand trägt das Buch gar keine Transformation mehr. */
+#geschichte .gb-um-faecher, #geschichte .gb-um-wurf, #geschichte .gb-um-licht { display: none !important; }
+#geschichte .gb-block { perspective: none; }
+#geschichte .gb-blatt { display: none !important; }
+#geschichte.anim .gb { transform: translateX(calc((1 - var(--o)) * -25%)) scale(calc(.8 + .2 * var(--e))); transform-origin: 50% 55%; }
+#geschichte.anim[data-zustand="offen"] .gb { transform: none; opacity: 1; clip-path: none; }
+#geschichte.anim .gb-umschlag { transform: none; transform-style: flat; will-change: auto; }
+#geschichte.anim .gb-um-vorn { transform: scaleX(var(--wx)); transform-origin: 0 50%; backface-visibility: visible; -webkit-backface-visibility: visible; }
+#geschichte.anim .gb-um-hinten { transform: translateX(-100%) scaleX(var(--wl)); transform-origin: 100% 50%; backface-visibility: visible; -webkit-backface-visibility: visible; opacity: 1; }
+#geschichte.anim .gb-um-hinten .gb-um-tiefe { opacity: calc(var(--wl) * .0); }
+@media (max-width: 699px) {
+  #geschichte.anim .gb { transform: scale(calc(.82 + .18 * var(--e))); }
+  #geschichte.anim[data-zustand="offen"] .gb { transform: none; }
+  #geschichte.anim .gb-um-hinten { display: none; }
+}

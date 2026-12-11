@@ -110,6 +110,5 @@
   sek.querySelector('.bl-skip').addEventListener('click', function () {
     var n = sek.nextElementSibling; scrollTo({ top: (n ? n.getBoundingClientRect().top + scrollY : sek.offsetTop + sek.offsetHeight) - 0, behavior: 'smooth' });
   });
-  if (window.Einmal) Einmal.registriere(bruecke, function () { if (statisch) return; gesehen = true; bruecke.classList.add('einmal'); ziel = pos = 0; zeichne(true); });
   modus();
 })();
