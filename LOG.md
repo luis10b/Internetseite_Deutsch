@@ -3,6 +3,11 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 21:30 · Claude (Luis) · Podcast-Skripte alle fünf Folgen neu geschrieben
+- Alle fünf Skripte nach dem Buch neu geschrieben und mit dem Humanizer-Regelwerk überarbeitet (keine Floskeln, keine Gedankenstriche ausser in Zitaten, kein Vergleich mit Gruppenchat).
+- Fehler aus der alten Fassung korrigiert: Die goldene Kette ist nur eine Frage von Klara (S. 37), im Text trägt sie niemand um den Hals. Karl wird zwischen Akt 1 und 2 verhaftet, ist in Akt 2 im Gefängnis, wird freigesprochen und kommt in Akt 3 nach Hause. Lessing, Schiller und Emilia Galotti stehen nicht im Vorwort und sind jetzt als unser Vergleich markiert.
+- 96 Zitate wortwörtlich gegen `00_buch/` geprüft (Build ohne Fehler). Word-Dateien neu erzeugt. Offen: `SEITEN-PRUEFEN.md` mit der gedruckten Reclam-Ausgabe abgleichen. @Joel @Justin: bitte die Folgen einmal laut lesen.
+
 ## 2026-12-11 (abends) · Justin (mit Claude)
 - «Du bist Klara»: Buch öffnet sich beim Hereinscrollen (Deckel klappt auf, Bühne bleibt stehen, «Buch gleich öffnen» überspringt; reduzierte Bewegung = ohne Auftritt). Seiten wie ein liniertes Heft mit Handschrift (Playwrite DE Grund, lokal in `assets/fonts/`), Text liegt auf den Linien.
 - Geschichte durch den Humanizer (Szenen, Entscheidungen, Enden; Zitate unverändert, `node tools/geschichte-pruefen.mjs` grün). Die Hilfe-Box «Die Dargebotene Hand 143» und der Hinweis auf der Titelseite sind entfernt.

@@ -7,7 +7,7 @@
 
 *[KALTSTART vor dem Jingle: Hammerschlag auf Holz, Stimmengemurmel, das verstummt]*
 
-**JUSTIN:** Ruhe bitte. Wir verhandeln den Fall Klara. Todesursache ist der Brunnen. Gefragt ist aber nicht, wer sie hineingestossen hat, sondern wer ihr keinen anderen Weg gelassen hat. Als Klara sich von Leonhard verabschiedet, sagt sie «Mich trifft’s immer!» (III,4; **S. 84**) Die Verhandlung ist eröffnet.
+**JUSTIN:** Ruhe bitte. Wir verhandeln den Fall Klara. Todesursache ist der Brunnen. Keiner hat sie hineingestossen. Die Frage ist, wer ihr keinen anderen Weg gelassen hat. Im Streit mit Leonhard sagt sie «Mich trifft’s immer!» (III,4; **S. 84**) Die Verhandlung ist eröffnet.
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
@@ -27,15 +27,15 @@
 
 **JUSTIN:** Welcher stimmt?
 
-**LUIS:** Alle drei haben Argumente. Wichtig ist, dass man sagen kann, wofür man sich entscheidet und warum. Ich finde den ersten am stärksten, weil das Stück zeigt, wie sehr alle auf andere schauen. Anton sieht die Nachbarn, Leonhard den Bürgermeister und Klara den Vater.
+**LUIS:** Alle drei lassen sich mit dem Text belegen. Ich finde den ersten am stärksten, weil das Stück zeigt, wie sehr alle auf andere schauen. Anton sieht die Nachbarn, Leonhard den Bürgermeister und Klara den Vater.
 
 *[SOUND: Holzhammer, ein Schlag, wie beim Gericht]*
 
-**JOEL:** Und jetzt der Prozess. Wer ist schuld an Klaras Tod? Ich übernehme die Anklage gegen Leonhard. Er hat Klara fallen gelassen und schon eine andere gefunden. Er sagt ihr sogar, sie könne ihrem Vater ins Gesicht sagen, «dass er allein schuld ist!» (III,4; **S. 82**) Und als sie vor ihm bettelte, sagte er «Hand und Hals sind nahe Vettern.» (III,2; **S. 79**) Kälter geht es kaum.
+**JOEL:** Und jetzt der Prozess. Wer ist schuld an Klaras Tod? Ich übernehme die Anklage gegen Leonhard. Er hat Klara fallen gelassen und schon eine andere gefunden. Er sagt ihr sogar, sie könne ihrem Vater ins Gesicht sagen, «dass er allein schuld ist!» (III,4; **S. 82**) Und als sie vor ihm bettelte, sagte er «Hand und Hals sind nahe Vettern.» (III,2; **S. 79**) Das zeigt, wie er über Klara denkt.
 
 **LUIS:** Ich klage den Vater an. Er hat ihr den Schwur abgenommen. Und selbst als die Magd sagt, was sie am Brunnen gesehen hat, geht es ihm zuerst darum, ob sie sich nicht irrt.
 
-**JUSTIN:** Ich bin das Gericht. Mein Urteil ist unsere Deutung und nicht Hebbels Wort. Keiner hat Klara in den Brunnen gestossen. Aber Leonhard hat eine Tür zugemacht, der Vater die zweite, und der Sekretär hat sie mit seiner Pistole auch nicht geöffnet. Alle drei folgen ihren Regeln und nicht ihr. Das nennt Hebbel wohl tragisch.
+**JUSTIN:** Ich bin das Gericht. Mein Urteil ist unsere Deutung und nicht Hebbels Wort. Keiner hat Klara in den Brunnen gestossen. Aber Leonhard hat eine Tür zugemacht, der Vater die zweite, und der Sekretär hat sie mit seiner Pistole auch nicht geöffnet. Alle drei folgen ihren Regeln und nicht ihr.
 
 **JOEL:** Man kann das auch anders sehen. Darum geht es ja bei einer Interpretation.
 
@@ -45,7 +45,7 @@
 
 **JUSTIN:** Fangen wir damit an, was von einer Tochter erwartet wird. Die Mutter gibt Klara einen Rat mit auf den Weg, den schon ihre eigene Mutter ihr gegeben hat. Sie sagt «liebe ihn, wie er Gott liebt, nicht mehr, nicht weniger» (I,3; **S. 39**). So klingt das. Eine Frau soll lieben, aber mit Mass.
 
-**JOEL:** Der Wert einer Frau hängt an ihrer Ehre, und die hängt an ihrem Verhalten. Anton sagt zu Klara «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» (I,7; **S. 60**) Und er fürchtet, dass seine Tochter ein Kind bekommt, er sagt «dass du in die Wochen gekommen seist» (II,1; **S. 63**). Die Ehre der Tochter heisst hier, keusch zu bleiben. Das ist unsere Deutung.
+**JOEL:** Der Wert einer Frau hängt an ihrer Ehre, und die hängt an ihrem Verhalten. Anton sagt zu Klara «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» (I,7; **S. 60**) Und er träumt sogar davon, «dass du in die Wochen gekommen seist» (II,1; **S. 63**), dass seine Tochter also ein uneheliches Kind bekommt. Für die Ehre der Tochter heisst das, dass sie keusch bleiben muss. Das ist unsere Deutung.
 
 **LUIS:** Der zweite Punkt ist das Geld. Die Zukunft einer Frau hängt an der Aussteuer und am Mann. Das sieht man bei Leonhard. Er denkt über Anton «Wer die Aussteuer seiner Tochter wegschenkt, der muss sich nicht wundern, dass sie sitzen bleibt.» (III,4; **S. 82**) Die Tochter ist hier fast eine Ware, deren Preis gesunken ist.
 
@@ -65,7 +65,7 @@
 
 **JUSTIN:** Und war Klaras Entscheidung nun frei oder nicht?
 
-**LUIS:** Ich glaube, beides. Sie übernimmt Verantwortung, denn sie sagt «Aber was ich jetzt tu, das kommt über mich allein!» (III,4; **S. 84**) Aber wenn jede andere Tür zu ist, ist es dann noch eine Wahl? Eine Antwort habe ich nicht, und Hebbel will wohl auch keine einfache geben. Hier schreibt ausserdem ein Mann über eine Frau. Das Frauenbild im Stück ist Hebbels Blick und nicht die Stimme einer Frau dieser Zeit.
+**LUIS:** Ich glaube, beides. Sie übernimmt Verantwortung, denn sie sagt «Aber was ich jetzt tu, das kommt über mich allein!» (III,4; **S. 84**) Aber wenn jede andere Tür zu ist, ist es dann noch eine Wahl? Ich weiss es nicht. Hier schreibt ausserdem ein Mann über eine Frau. Das Frauenbild im Stück ist Hebbels Blick, nicht die Stimme einer Frau dieser Zeit.
 
 *[SOUND: leises Brunnenplätschern, 3 Sek.]*
 
@@ -75,13 +75,13 @@
 
 **LUIS:** Ich finde schon. Die Ehre von damals ist nicht mehr dieselbe. Aber den Druck, was die anderen sagen, kennen wir immer noch, zum Beispiel als Gerede, als Gruppendruck oder als das Gefühl, perfekt sein zu müssen. Das ist unsere Meinung.
 
-**JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ganz erledigt ist das Thema aber nicht. Ein Beispiel ist die Schweiz, denn hier durften Frauen auf Bundesebene erst seit 1971 wählen.
+**JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ein Beispiel dafür, wie spät sich das geändert hat: In der Schweiz durften Frauen auf Bundesebene erst ab 1971 wählen.
 
 **JOEL:** Was nehmen wir mit?
 
 **LUIS:** Hebbel zeigt in «Maria Magdalena», wie eine enge Moral Menschen zerstört. Bei Klara sieht man es am deutlichsten, denn sie hat als Frau fast keine Wahl ausser dem Tod.
 
-**JUSTIN:** Damit sind wir am Ende von fünf Folgen. Am Anfang stand die Frage, was bei Hebbel «traurig» und was «tragisch» ist. Jetzt wisst ihr, wie Menschen an ihren eigenen Regeln zerbrechen können. Danke fürs Zuhören!
+**JUSTIN:** Damit sind wir am Ende von fünf Folgen. Am Anfang stand die Frage, was bei Hebbel «traurig» und was «tragisch» ist. Die Antwort aus dem Stück ist: Wenn Menschen ihren eigenen Regeln mehr folgen als einander, endet es nicht nur traurig, sondern tragisch. Danke fürs Zuhören.
 
 **JOEL:** Wenn ihr mehr wissen wollt, schaut auf unsere Website.
 

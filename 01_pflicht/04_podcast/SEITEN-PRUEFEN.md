@@ -6,7 +6,7 @@ Luis prüft jede Seitenzahl in den Skripten mit dem **gedruckten** Heft. Die Zah
 
 **Schon erledigt:** Der Text im Repo (`00_buch/`) ist Wort für Wort mit dem E-Book verglichen. Die 89 Seitenmarker im Repo stimmen mit den E-Book-Seiten überein. Offen ist nur der Vergleich mit dem Papier.
 
-Insgesamt **93** verschiedene Zitate in den fünf Folgen.
+Insgesamt **96** verschiedene Zitate in den fünf Folgen.
 
 ## Wo beginnt welche Szene (zur Orientierung)
 
@@ -24,6 +24,7 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **29** | Widmung |  | «in tiefster Ehrfurcht gewidmet» |
 | ☐ | **25** | Vorwort |  | «Es ist ein bürgerliches Trauerspiel.» |
 | ☐ | **25** | Vorwort |  | «in Deutschland in Misskredit geraten» |
+| ☐ | **26** | Vorwort |  | «dreißig Taler» |
 | ☐ | **25** | Vorwort |  | «schroffen Geschlossenheit» |
 | ☐ | **25** | Vorwort |  | «Gebundenheit des Lebens in der Einseitigkeit» |
 | ☐ | **25** | Vorwort |  | «Zusammenstoßen des dritten Standes mit dem zweiten und ersten in Liebesaffären» |
@@ -36,8 +37,10 @@ Vorwort S. 3–28, Widmung S. 29, Personenverzeichnis S. 33.
 | ☐ | **35** | I,1 | Mutter | «Dies Kleid war schon zehnmal aus der Mode, und kam immer wieder hinein.» |
 | ☐ | **37** | I,2 | Klara | «Eine goldene Kette? Woher hast du die?» |
 | ☐ | **43** | I,4 | Klara | «Mein Tod wär’s, wenn ich nicht bald dein Weib würde» |
+| ☐ | **51** | I,5 | Meister Anton | «Vielleicht sag ich nicht Nein!» |
 | ☐ | **58** | I,7 | Adam | «Sein Sohn hat Juwelen gestohlen.» |
 | ☐ | **58** | I,7 | Mutter | «Jesus!» *(kommt auch auf S. 93 vor)* |
+| ☐ | **58** | I,7 | Leonhard | «Aber gut für mich!» |
 | ☐ | **60** | I,7 | Klara | «Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!» |
 | ☐ | **64** | II,1 | Meister Anton | «rasieren» |
 | ☐ | **74** | II,5 | Klara | «Er oder der Tod!» |

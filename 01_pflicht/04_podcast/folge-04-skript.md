@@ -21,15 +21,13 @@
 
 **LUIS:** Wann taucht er zum ersten Mal auf?
 
-**JUSTIN:** Schon ganz am Anfang, und völlig harmlos. Die Mutter wird misstrauisch, und Klara antwortet ihr «Bleib ich etwa zu lange weg, wenn ich abends zum Brunnen gehe» (I,3; **S. 38**) Der Brunnen ist hier ihre Ausrede, wenn sie abends weggeht. Er ist also zuerst ein Ort der heimlichen Treffen und am Ende der Ort des Todes.
+**JUSTIN:** Schon ganz am Anfang, und völlig harmlos. Die Mutter fragt nach, und Klara antwortet ihr «Bleib ich etwa zu lange weg, wenn ich abends zum Brunnen gehe» (I,3; **S. 38**) Der Brunnen ist hier der Grund, warum sie abends aus dem Haus geht. Am Anfang ist er also ein harmloser Ort, am Ende der Ort ihres Todes.
 
-**JOEL:** Danach wird er Schritt für Schritt dunkler. Im zweiten Akt macht sich Klara auf den Weg zu Leonhard und sagt zu sich selbst «Drei Brunnen triffst du auf dem Weg zu ihm» (II,6; **S. 77**). Gleich darauf ermahnt sie sich «Dass du mir an keinem stehen bleibst!» (II,6; **S. 77**) Das ist unsere **Schlüsselstelle**. Sie geht zu dem Mann, der sie fallen liess, und denkt dabei schon an den Brunnen. Im dritten Akt sagt sie dann, sie hole Karl ein Glas Wasser vom Brunnen. Karl antwortet «Nimm dich aber in Acht, das Brett ist wohl noch immer nicht wieder vorgenagelt!» (III,8; **S. 92**)
-
-**LUIS:** Da liest man die Gefahr schon mit.
+**JOEL:** Danach wird er Schritt für Schritt dunkler. Im zweiten Akt macht sich Klara auf den Weg zu Leonhard und sagt zu sich selbst «Drei Brunnen triffst du auf dem Weg zu ihm» (II,6; **S. 77**). Gleich darauf ermahnt sie sich «Dass du mir an keinem stehen bleibst!» (II,6; **S. 77**) Das ist unsere **Schlüsselstelle**. Klara geht zu dem Mann, der sie fallen liess, und denkt dabei schon an den Brunnen. Im dritten Akt sagt sie dann, sie hole Karl ein Glas Wasser vom Brunnen. Karl antwortet «Nimm dich aber in Acht, das Brett ist wohl noch immer nicht wieder vorgenagelt!» (III,8; **S. 92**)
 
 **JOEL:** Und kurz vor dem Schluss ruft Karl den Satz, den wir aus Folge 2 kennen, nämlich «Vater, Vater, es liegt jemand im Brunnen!» (III,11; **S. 94**)
 
-**LUIS:** Da bekomme ich Gänsehaut. Das Wasser, das man zum Leben braucht, ist auch das, was sie tötet.
+**LUIS:** Das Wasser, das Karl zum Trinken will, ist am Ende das Wasser, in dem Klara stirbt.
 
 *[SOUND: Stoff raschelt, ein Schrank wird geschlossen]*
 
@@ -39,19 +37,17 @@
 
 **JOEL:** Ja, genau das ist eine Vorausdeutung. Klara sagt zum Beispiel «Dreimal träumt ich, sie läge im Sarg» (I,3; **S. 39**). Und die Mutter wirft die Blumen ins frische Grab und sagt «nun ist’s besetzt!» (I,6; **S. 56**) Wenig später stirbt sie selbst.
 
-**LUIS:** Also liegt schon im ersten Akt der Tod in der Luft.
+**LUIS:** Der Tod ist also schon im ersten Akt dauernd Thema.
 
-**JUSTIN:** Genau, das Stück lässt früh keinen Zweifel, wohin es geht.
-
-**JOEL:** Kurz gesagt sind Brunnen und Kleid Symbole. Sie kommen mehrmals vor und deuten das Ende an.
+**JUSTIN:** Ja. Brunnen und Kleid kommen mehrmals vor und deuten beide das Ende an.
 
 *[SOUND: Übergang, leises Glockenläuten]*
 
 **LUIS:** Das dritte Motiv ist die Ehre.
 
-**JUSTIN:** Das Wort steht nicht in jedem zweiten Satz, aber es steuert alles. Hebbel nennt im Vorwort «der Familie, der Ehre und der Moral» (Vorwort, **S. 28**) als die sittlichen Mächte im Hintergrund seines Stücks. Meister Anton sagt es in Akt 2 so, «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» (II,1; **S. 65**) Schon am Ende des ersten Akts, nach dem Tod der Mutter, sagt er «Wir wollen Spießruten laufen, straßauf, straßab!» (I,7; **S. 60**) Spiessrutenlaufen war früher eine Strafe, bei der man durch eine Reihe von Männern gehen musste, die einen schlugen. Anton meint damit, dass die ganze Stadt sie verachten wird.
+**JUSTIN:** Das Wort steht nicht in jedem zweiten Satz, aber es steuert alles. Hebbel nennt im Vorwort «der Familie, der Ehre und der Moral» (Vorwort, **S. 28**) als die sittlichen Mächte im Hintergrund seines Stücks. Meister Anton sagt es in Akt 2 so, «alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!» (II,1; **S. 65**) Schon am Ende des ersten Akts, nach dem Tod der Mutter, sagt er «Wir wollen Spießruten laufen, straßauf, straßab!» (I,7; **S. 60**) Spiessrutenlaufen war früher eine Strafe, bei der man durch eine Reihe von Männern gehen musste, die einen schlugen. Wir verstehen das so, dass er die Verachtung der ganzen Stadt erwartet.
 
-**JOEL:** Auffällig ist auch, dass Anton in Bildern aus seiner Werkstatt spricht. Er sagt zum Beispiel «Ich hoble mir die Bretter wohl zurecht mit meinem Eisen, aber nie die Menschen mit meinen Gedanken.» (I,5; **S. 47**) Der Tischler denkt in Holz. Hebbel schreibt im Vorwort sogar, woher solche Bilder kommen. Der Handwerker, sagt er, liest sie sich «in seiner Werkstatt» (Vorwort, **S. 27**) «zusammen» (Vorwort, **S. 9**).
+**JOEL:** Auffällig ist auch, dass Anton in Bildern aus seiner Werkstatt spricht. Er sagt zum Beispiel «Ich hoble mir die Bretter wohl zurecht mit meinem Eisen, aber nie die Menschen mit meinen Gedanken.» (I,5; **S. 47**) Er denkt eben wie ein Tischler. Hebbel schreibt im Vorwort sogar, woher solche Bilder kommen. Der Handwerker, sagt er, liest sie sich «in seiner Werkstatt» (Vorwort, **S. 27**) «zusammen» (Vorwort, **S. 9**).
 
 *[SOUND: Hobeln, 3 Sek.]*
 
@@ -59,25 +55,23 @@
 
 **JOEL:** Die Bibel kommt aber noch an anderen Stellen vor. Gleich am Anfang erzählt die Mutter von «jene sieben Jungfrauen im Evangelium» (I,1; **S. 36**), eine Geschichte, die Klara ihr am Abend zuvor vorlesen musste. Im Gleichnis im Matthäus-Evangelium sind es übrigens zehn Jungfrauen. Ob die Mutter es einfach falsch im Kopf hat oder ob Hebbel sich verschrieben hat, lässt sich aus dem Text nicht sagen. Vor dem Gang zum Brunnen betet Klara das Vaterunser und bleibt bei einer Bitte hängen, nämlich «Vergib uns unsere Schuld, wie wir vergeben unsern Schuldigern!» (III,8; **S. 91**) Dann sagt sie, dass sie ihm vergibt. Wir lesen das als ihren Abschied von Leonhard. Und Anton erwähnt Kain, den ersten Mörder der Bibel, mit den Worten «raufte er sich nicht die Haare über Kain?» (II,1; **S. 65**)
 
-**JUSTIN:** Das nennt man **Intertextualität**. Der Text bezieht sich auf einen anderen, hier auf die Bibel. Die Figuren leben in einer christlichen Welt, und ihre Regeln kommen daher.
+**JUSTIN:** Das ist wieder **Intertextualität**, diesmal mit der Bibel. Die Figuren leben in einer christlichen Welt, und ihre Regeln kommen von dort.
 
 **LUIS:** Jetzt noch zur Sprache. Wie schreibt Hebbel?
 
 **JOEL:** Mir sind drei Dinge aufgefallen. Das Stück ist in Prosa geschrieben, also nicht in Versen, und das passt zu Handwerkern. Die Figuren sprechen auch unterschiedlich. Der Sekretär redet viel und gebildet, er sagt zum Beispiel «was vergisst man nicht über Justinian und Gajus!» (II,5; **S. 71**), er kennt sich also im römischen Recht aus. Anton redet in derben Bildern aus der Werkstatt, und Klara spricht oft in Sätzen, die abbrechen. Und drittens reden sich Anton und Leonhard mit «Er» an, nicht mit «du» oder «Sie». Auch Klara sagt zu ihrem Vater «Er». Sie sagt zum Beispiel «Vater, Er sollte sich eine halbe Stunde niederlegen!» (II,1; **S. 63**)
 
-**JUSTIN:** Die abgebrochenen Sätze sieht man bei Klara gut. Beim Schwur spricht sie Wort für Wort, nämlich «Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!» (I,7; **S. 60**) Später sagt sie «Ich bettle ja nicht um ein Glück, ich bettle um mein Elend» (II,6; **S. 77**). Man merkt, dass sie nichts Gutes mehr erwartet.
+**JUSTIN:** Die abgebrochenen Sätze sieht man bei Klara gut. Beim Schwur spricht sie Wort für Wort, nämlich «Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!» (I,7; **S. 60**) Später sagt sie «Ich bettle ja nicht um ein Glück, ich bettle um mein Elend» (II,6; **S. 77**). Sie erwartet kein Glück mehr, nur noch ihr Elend.
 
 **LUIS:** Und Karl singt, oder?
 
-**JOEL:** Ja, er singt Seemannslieder, zum Beispiel «Dort bläht ein Schiff die Segel, Frisch saust hinein der Wind!» (III,8; **S. 89**) Das ist ein Gegensatz zur Enge im Haus. Das Lied steht für das, was er will, nämlich Freiheit.
+**JOEL:** Ja, er singt Seemannslieder, zum Beispiel «Dort bläht ein Schiff die Segel, Frisch saust hinein der Wind!» (III,8; **S. 89**) Das ist ein Gegensatz zur Enge im Haus. Das Lied zeigt, was er will, nämlich weg von zu Hause.
 
-**JUSTIN:** Und was nehmen wir mit?
-
-**JOEL:** Der Brunnen ist das Symbol für Klaras Tod, und das Kleid steht für Hochzeit und Tod zugleich. Dazu kommt die Ehre als Motiv, das alle Figuren steuert. Hebbel schreibt in Prosa, und jede Figur spricht anders.
+**JUSTIN:** Zusammengefasst: Der Brunnen steht für Klaras Tod, das Kleid für Hochzeit und Tod. Die Ehre bestimmt, wie alle handeln. Hebbel schreibt in Prosa, und jede Figur spricht anders.
 
 **LUIS:** In Folge 5 gibt es einen Prozess. Wir fragen, wer schuld ist an Klaras Tod. Bis bald!
 
-**JOEL:** «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; **S. 56**) Das war keine Dekoration, das war Vorausdeutung.
+**JOEL:** «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; **S. 56**) Jetzt wisst ihr, warum wir das eine Vorausdeutung nennen.
 
 *[SOUND: Outro-Jingle]*
 
