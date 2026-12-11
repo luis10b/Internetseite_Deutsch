@@ -3,6 +3,10 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 21:00 · Claude (Luis) · Blog-Einträge 1 bis 9 neu geschrieben
+- Alle neun Einträge nach dem Buch neu geschrieben und mit dem Humanizer-Regelwerk überarbeitet. Korrigiert: Karl ist in Eintrag 9 nicht «kleiner Bruder» und nicht «kurz vorher verhaftet» (er wurde freigesprochen); Eintrag 2 und 8 ohne erfundene Details (weisses Kleid als «Vorhersage», Klaras Ruhe).
+- 31 Zitate wortwörtlich gegen `00_buch/` geprüft (Build ohne Fehler). Das Redeanteile-Diagramm bleibt, der Text nennt nur noch ungefähre Zahlen. @Luis: Einträge lesen und in eigene Worte bringen.
+
 ## 2026-12-11 21:30 · Claude (Luis) · Podcast-Skripte alle fünf Folgen neu geschrieben
 - Alle fünf Skripte nach dem Buch neu geschrieben und mit dem Humanizer-Regelwerk überarbeitet (keine Floskeln, keine Gedankenstriche ausser in Zitaten, kein Vergleich mit Gruppenchat).
 - Fehler aus der alten Fassung korrigiert: Die goldene Kette ist nur eine Frage von Klara (S. 37), im Text trägt sie niemand um den Hals. Karl wird zwischen Akt 1 und 2 verhaftet, ist in Akt 2 im Gefängnis, wird freigesprochen und kommt in Akt 3 nach Hause. Lessing, Schiller und Emilia Galotti stehen nicht im Vorwort und sind jetzt als unser Vergleich markiert.
