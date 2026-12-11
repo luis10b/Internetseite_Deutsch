@@ -1,6 +1,7 @@
 /* Figuren: Kopfdaten und Beziehungen. Die ausführlichen Porträts liegen in js/figuren-text-<id>.js.
    Jedes Zitat steht wörtlich im Drama (00_buch/maria-magdalena-drama.md), Seiten nach Reclam UB 3173.
-   Prüfung: node tools/figuren-pruefen.mjs. pos = [x, y, z] im Netz. */
+   Prüfung: node tools/figuren-pruefen.mjs. pos = [x, y, z] im Netz.
+   Kanten: w = Stichwort im Porträt, n = Reihenfolge in der Handlung (Scroll-Auftritt), feder = Wort in Schreibschrift am Faden, beleg = Zitat dazu. */
 window.FIGUREN = {
   figuren: [
     {"id":"klara","name":"Klara","rolle":"Tochter","alter":"jung, unverheiratet","pos":[0,0,0.25],"kurz":"Sie schweigt wegen ihres Schwurs und opfert sich am Ende, um den Vater zu schützen.","zitat":{"z":"Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!","s":"60","wer":"Klara am Sarg der Mutter, Akt I"}},
@@ -13,17 +14,17 @@ window.FIGUREN = {
     {"id":"adam","name":"Adam","rolle":"Gerichtsdiener","alter":"Amtsperson","pos":[-1,0.7,-0.45],"kurz":"Er hat mit Anton eine alte Rechnung offen und verhaftet Karl genüsslich.","zitat":{"z":"Wühl ich dem alten Kerl in den Taschen?","s":"59","wer":"Adam im Hause Anton, Akt I"}}
   ],
   kanten: [
-    {"a":"klara","b":"anton","w":"Schwur","t":"Am Sarg der Mutter verlangt Anton den Schwur, nie Schande zu machen (S. 60)."},
-    {"a":"klara","b":"mutter","w":"Tochter","t":"Klara verschweigt der kranken Mutter ihr Geheimnis; die Mutter stirbt in Akt I."},
-    {"a":"klara","b":"karl","w":"Geschwister","t":"Bruder und Schwester, im gleichen engen Haus."},
-    {"a":"klara","b":"leonhard","w":"Verlobung, Kind","t":"Leonhard ist ihr Verlobter und der Vater ihres Kindes; er löst die Verlobung."},
-    {"a":"klara","b":"sekretaer","w":"Jugendliebe","t":"Friedrich liebt Klara seit der Jugend und erfährt von ihrer Not."},
-    {"a":"anton","b":"mutter","w":"Ehe","t":"Seit Jahrzehnten verheiratet; sie vermittelt, er bestimmt."},
-    {"a":"anton","b":"karl","w":"Vater, Sohn","t":"Spannungen über Gehorsam, Arbeit und Karls Zukunft."},
-    {"a":"anton","b":"adam","w":"alte Rechnung","t":"Adam hasst Anton seit einem Streit im Wirtshaus."},
-    {"a":"karl","b":"adam","w":"Verhaftung","t":"Adam verhaftet Karl wegen des Diebstahlsverdachts."},
-    {"a":"karl","b":"wolfram","w":"Verdacht","t":"Wolfram verdächtigt Karl, weil er den Sekretär poliert hatte."},
-    {"a":"wolfram","b":"adam","w":"Anzeige","t":"Adam zeigt den Fall an, gegen Wolframs Wunsch nach Schonung."},
-    {"a":"leonhard","b":"sekretaer","w":"Duell","t":"Der Sekretär fordert Leonhard; das Duell endet für beide tödlich."}
+    {"a":"klara","b":"anton","w":"Schwur","t":"Am Sarg der Mutter verlangt Anton den Schwur, nie Schande zu machen (S. 60).","n":10,"feder":"Schwur","akt":"I","beleg":{"z":"Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!","s":"60","wer":"Anton zu Klara, Akt I"}},
+    {"a":"klara","b":"mutter","w":"Tochter","t":"Klara verschweigt der kranken Mutter ihr Geheimnis; die Mutter stirbt in Akt I.","n":1,"feder":"Tochter","akt":"I","beleg":{"z":"Hör davon auf, liebe Mutter, dich greift’s an!","s":"36","wer":"Klara zur Mutter, Akt I"}},
+    {"a":"klara","b":"karl","w":"Geschwister","t":"Bruder und Schwester, im gleichen engen Haus.","n":3,"feder":"Geschwister","akt":"I","beleg":{"z":"Er ist ja dein Sohn, er ist ja mein Bruder!","s":"59","wer":"Klara zu Anton, Akt I"}},
+    {"a":"klara","b":"leonhard","w":"Verlobung, Kind","t":"Leonhard ist ihr Verlobter und der Vater ihres Kindes; er löst die Verlobung.","n":5,"feder":"verlobt","akt":"I","beleg":{"z":"Freilich, das vergaß ich, du bist Braut!","s":"73","wer":"der Sekretär zu Klara, Akt II"}},
+    {"a":"klara","b":"sekretaer","w":"Jugendliebe","t":"Friedrich liebt Klara seit der Jugend und erfährt von ihrer Not.","n":11,"feder":"Jugendliebe","akt":"II","beleg":{"z":"Mädchen, du liebst ihn nicht, du hast dein Wort zurück","s":"76","wer":"der Sekretär zu Klara, Akt II"}},
+    {"a":"anton","b":"mutter","w":"Ehe","t":"Seit Jahrzehnten verheiratet; sie vermittelt, er bestimmt.","n":2,"feder":"Eheleute","akt":"I","beleg":{"z":"Gute Nacht, Therese! Du starbst, als du’s hörtest!","s":"58","wer":"Anton zur toten Frau, Akt I"}},
+    {"a":"anton","b":"karl","w":"Vater, Sohn","t":"Spannungen über Gehorsam, Arbeit und Karls Zukunft.","n":4,"feder":"Vater und Sohn","akt":"I","beleg":{"z":"Dein Bruder ist der schlechteste Sohn, werde du die beste Tochter!","s":"63","wer":"Anton zu Klara, Akt I"}},
+    {"a":"anton","b":"adam","w":"alte Rechnung","t":"Adam hasst Anton seit einem Streit im Wirtshaus.","n":8,"feder":"Hass","akt":"I","beleg":{"z":"ich hasse ihn, wie ich nur hassen kann","s":"59","wer":"Adam über Anton, Akt I"}},
+    {"a":"karl","b":"adam","w":"Verhaftung","t":"Adam verhaftet Karl wegen des Diebstahlsverdachts.","n":9,"feder":"verhaftet","akt":"I","beleg":{"z":"Straßauf, straßab, über den Markt, wie den Fastnachtsochsen, aber zweifle Er nicht, auch den werd ich bezahlen, eh ich gehe!","s":"93","wer":"Karl zu Anton über Adam, Akt III"}},
+    {"a":"karl","b":"wolfram","w":"Verdacht","t":"Wolfram verdächtigt Karl, weil er den Sekretär poliert hatte.","n":6,"feder":"Verdacht","akt":"I","beleg":{"z":"Dass mein Verdacht, bei aller Achtung vor Ihrem Vater, auf Ihren Bruder fiel, war natürlich, er hatte den Sekretär poliert","s":"69","wer":"Wolfram zu Klara, Akt II"}},
+    {"a":"wolfram","b":"adam","w":"Anzeige","t":"Adam zeigt den Fall an, gegen Wolframs Wunsch nach Schonung.","n":7,"feder":"Anzeige","akt":"I","beleg":{"z":"dieser wollte von keiner Schonung wissen","s":"69","wer":"Wolfram über Adam, Akt II"}},
+    {"a":"leonhard","b":"sekretaer","w":"Duell","t":"Der Sekretär fordert Leonhard; das Duell endet für beide tödlich.","n":12,"feder":"Duell","akt":"III","beleg":{"z":"Einer von uns beiden muss sterben! Sterben! Und das sogleich!","s":"85","wer":"der Sekretär zu Leonhard, Akt III"}}
   ]
 };

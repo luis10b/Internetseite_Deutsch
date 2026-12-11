@@ -8,6 +8,7 @@
   var DEFS = '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>' +
     '<pattern id="fn-h1" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="3.4" stroke="' + INK + '" stroke-width=".85"/></pattern>' +
     '<pattern id="fn-h2" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)"><line x1="0" y1="0" x2="0" y2="2.8" stroke="' + INK + '" stroke-width=".8"/></pattern>' +
+    '<radialGradient id="fn-hl" cx="36%" cy="28%" r="75%"><stop offset="0" stop-color="#fff6e2" stop-opacity=".62"/><stop offset="1" stop-color="#fff6e2" stop-opacity="0"/></radialGradient>' +
     '<radialGradient id="fn-bg" cx="38%" cy="30%" r="85%"><stop offset="0" stop-color="#f6ebd0"/><stop offset="1" stop-color="' + PAP2 + '"/></radialGradient>' +
     '</defs></svg>';
 
@@ -41,19 +42,19 @@
   function kopf(p) {
     p = Object.assign({ cx: 100, cy: 96, rx: 35, ry: 45, jaw: .8, kinn: .5, ey: 92, edx: 15, ew: 7, eh: 3.4, lid: 0, gaze: [0, .4],
       btilt: 0, bdick: 2.2, by: 79, nlen: 20, nw: 5, my: 124, mw: 10, mc: 0, falten: '', schatten: .5, ohr: 1 }, p);
-    var cx = p.cx, id = p.id, d = kopfPfad(p), ny = p.ey + p.nlen;
+    var cx = p.cx, id = p.id, d = kopfPfad(p), ny = p.ey + p.nlen, HAUT = p.haut || PAP;
     var s = '';
     // Ohren
     if (p.ohr) {
-      s += '<ellipse cx="' + (cx - p.rx - 1) + '" cy="' + (p.ey + 6) + '" rx="4.6" ry="8" fill="' + PAP + '" stroke="' + INK + '" stroke-width="1.3"/>' +
-           '<ellipse cx="' + (cx + p.rx + 1) + '" cy="' + (p.ey + 6) + '" rx="4.6" ry="8" fill="' + PAP + '" stroke="' + INK + '" stroke-width="1.3"/>';
+      s += '<ellipse cx="' + (cx - p.rx - 1) + '" cy="' + (p.ey + 6) + '" rx="4.6" ry="8" fill="' + HAUT + '" stroke="' + INK + '" stroke-width="1.3"/>' +
+           '<ellipse cx="' + (cx + p.rx + 1) + '" cy="' + (p.ey + 6) + '" rx="4.6" ry="8" fill="' + HAUT + '" stroke="' + INK + '" stroke-width="1.3"/>';
     }
     // Hals
     var hw = p.hals || 20;
-    s += '<path d="M' + (cx - hw) + ',' + (p.cy + p.ry - 8) + ' L' + (cx - hw - 3) + ',170 L' + (cx + hw + 3) + ',170 L' + (cx + hw) + ',' + (p.cy + p.ry - 8) + 'Z" fill="' + PAP + '" stroke="' + INK + '" stroke-width="1.3"/>' +
+    s += '<path d="M' + (cx - hw) + ',' + (p.cy + p.ry - 8) + ' L' + (cx - hw - 3) + ',170 L' + (cx + hw + 3) + ',170 L' + (cx + hw) + ',' + (p.cy + p.ry - 8) + 'Z" fill="' + HAUT + '" stroke="' + INK + '" stroke-width="1.3"/>' +
          '<path d="M' + (cx + 2) + ',' + (p.cy + p.ry - 6) + ' L' + (cx + 2) + ',172 L' + (cx + hw + 4) + ',172 L' + (cx + hw) + ',' + (p.cy + p.ry - 8) + 'Z" fill="url(#fn-h1)" opacity=".55"/>';
     // Kopf
-    s += '<path d="' + d + '" fill="' + PAP + '" stroke="' + INK + '" stroke-width="1.7" stroke-linejoin="round"/>';
+    s += '<path d="' + d + '" fill="' + HAUT + '" stroke="' + INK + '" stroke-width="1.7" stroke-linejoin="round"/>';
     s += '<clipPath id="fnc-' + id + '"><path d="' + d + '"/></clipPath><g clip-path="url(#fnc-' + id + ')">' +
          '<rect x="' + (cx + p.rx * .3) + '" y="' + (p.cy - p.ry) + '" width="' + p.rx + '" height="' + p.ry * 2.1 + '" fill="url(#fn-h1)" opacity="' + p.schatten + '"/>' +
          '<rect x="' + (cx + p.rx * .62) + '" y="' + (p.cy - p.ry) + '" width="' + p.rx + '" height="' + p.ry * 2.1 + '" fill="url(#fn-h2)" opacity="' + (p.schatten * .8) + '"/>' +
@@ -206,15 +207,38 @@
           '<circle cx="100" cy="64" r="5" fill="' + MESS + '" stroke="' + INK + '" stroke-width="1.1"/><path d="M97,62 L100,66 L103,62" stroke="' + INK + '" stroke-width=".8" fill="none"/>'
   };
 
+  /* Kolorierte Radierung: Tinte und Schraffur bleiben, darunter gedämpfte Lasuren je Figur (kein Grün, kein Rot).
+     grund = Papierton des Medaillons, kleid = Tintenflächen in «vor», haar = Tintenflächen in «nach», haut = Gesicht. */
+  var FARBE = {
+    klara:     { grund: '#c9cfd6', kleid: '#5d6f8c', haar: '#4a2c1a', haut: '#f1dcc4' },
+    anton:     { grund: '#e3cf9f', kleid: '#4b3a2c', haar: '#8a8378', haut: '#e2c29c' },
+    mutter:    { grund: '#d4cdd6', kleid: '#6a6274', haar: '#3a2e3e', haut: '#efdcc8' },
+    karl:      { grund: '#c6d0d8', kleid: '#2f3a52', haar: '#3a2416', haut: '#e8cba8', ersetze: [[HOLZ, '#b88a2e']] },
+    leonhard:  { grund: '#d6c8cf', kleid: '#4e3546', haar: '#22160f', haut: '#ecd4b8' },
+    sekretaer: { grund: '#e6d9b0', kleid: '#2c3446', haar: '#a88a55', haut: '#efd8bd' },
+    wolfram:   { grund: '#dcc4a2', kleid: '#5a3a22', haar: '#6b5a48', haut: '#e6caa6' },
+    adam:      { grund: '#cfcac0', kleid: '#3b3f48', haar: '#2a2a2e', haut: '#dcb994' }
+  };
+  var INKF = 'fill="' + INK + '"';
+  function faerbe(teil, farbe, F) {
+    if (!teil) return '';
+    var t = teil.split(INKF).join('fill="' + farbe + '"');
+    // Haar nur aus Schraffur (Anton, Wolfram): Farbfläche unter die Schraffur legen
+    t = t.replace(/<path d="([^"]+)" fill="url\(#fn-h1\)" stroke=/g, function (m, d) { return '<path d="' + d + '" fill="' + farbe + '"/>' + m; });
+    (F.ersetze || []).forEach(function (r) { t = t.split(r[0]).join(r[1]); });
+    return t;
+  }
+
   function svg(id) {
     var g = G[id]; if (!g) return '';
-    var p = Object.assign({ id: id }, g.p);
+    var F = FARBE[id] || { grund: PAP2, kleid: INK, haar: INK, haut: PAP };
+    var p = Object.assign({ id: id, haut: F.haut }, g.p);
     return '<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">' +
       '<clipPath id="fnk-' + id + '"><circle cx="100" cy="100" r="96"/></clipPath>' +
-      '<circle cx="100" cy="100" r="98" fill="url(#fn-bg)"/>' +
+      '<circle cx="100" cy="100" r="98" fill="' + F.grund + '"/><circle cx="100" cy="100" r="98" fill="url(#fn-hl)"/>' +
       '<g clip-path="url(#fnk-' + id + ')">' +
       '<path d="M200,70 A110,110 0 0 1 60,200 L200,200Z" fill="url(#fn-h1)" opacity=".18"/>' +
-      (g.vor || '') + kopf(p) + (g.nach || '') +
+      faerbe(g.vor, F.kleid, F) + kopf(p) + faerbe(g.nach, F.haar, F) +
       '</g><circle cx="100" cy="100" r="96" fill="none" stroke="' + INK + '" stroke-width="1.6"/></svg>';
   }
 

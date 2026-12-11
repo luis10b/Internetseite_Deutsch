@@ -60,5 +60,8 @@ for (const f of F.figuren) {
   wandere(o, T);
 }
 for (const k of F.kanten) for (const id of [k.a, k.b]) if (!ids.includes(id)) meld('KANTE UNBEKANNT', id);
+// Fäden im Netz: Wort in Schreibschrift, Beleg wörtlich im Drama, Reihenfolge der Handlung 1…n lückenlos
+F.kanten.forEach((k, i) => { const o = 'kante ' + k.a + '–' + k.b; str(o + '/feder', k.feder); if (!['I', 'II', 'III'].includes(k.akt)) meld('AKT', o); if (!k.beleg) meld('KEIN BELEG', o); else pruefeZitat(o + '/beleg', k.beleg); });
+if (F.kanten.map(k => k.n).sort((a, b) => a - b).join() !== F.kanten.map((k, i) => i + 1).join()) meld('REIHENFOLGE n NICHT 1…' + F.kanten.length);
 console.log(n + ' Zitate geprüft, ' + (nur ? nur : ids.length + ' Figuren') + ': ' + (fehler ? fehler + ' Probleme' : 'alles stimmt'));
 process.exit(fehler ? 1 : 0);

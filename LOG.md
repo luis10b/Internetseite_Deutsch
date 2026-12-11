@@ -3,6 +3,11 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 · Justin (mit Claude)
+- Figuren-Netz neu: «Ein Blatt Papier bei Nacht». Die Maus ist die Kerze (Lichtkreis, ausserhalb ist es dunkel, die Namen bleiben ahnbar). Die Beziehungen sind Tintenfäden; auf jedem Faden steht ein Wort in Schreibschrift (z. B. «Schwur», «Duell»), beim Darüberfahren zeigt ein Hinweis das Zitat mit Seite. Hover oder Tab auf eine Figur hebt die Kerze und schreibt ihre Fäden frisch. Die Porträts sind jetzt koloriert (gedämpfte Farben, kein Grün, kein Rot). Kein 3D mehr, die Figuren stehen fest.
+- Daten: jede Beziehung hat jetzt Wort, Akt, Reihenfolge in der Handlung und ein Zitat; `node 04_website/tools/figuren-pruefen.mjs` prüft 238 Zitate, alles stimmt.
+- Handy: unverändert die Liste, mit farbigen Porträts.
+
 ## 2026-12-10 11:20 · Claude (Luis)
 - Podcast: alle fünf Skripte gesprochener formuliert (keine Doppelpunkte in den Sprechtexten), Zitate wortwörtlich gegen `00_buch/` geprüft, Seitenliste `SEITEN-PRUEFEN.md` aktualisiert. Nur diese Dateien, Justins Website ist unverändert.
 - Aufnahme: eingesprochen wird von Luis, Joel und Justin selbst.
