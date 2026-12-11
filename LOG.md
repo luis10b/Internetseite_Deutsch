@@ -6,6 +6,7 @@ Neueste Einträge **oben**. Format:
 ## 2026-12-11 (abends) · Justin (mit Claude)
 - «Du bist Klara»: Buch öffnet sich beim Hereinscrollen (Deckel klappt auf, Bühne bleibt stehen, «Buch gleich öffnen» überspringt; reduzierte Bewegung = ohne Auftritt). Seiten wie ein liniertes Heft mit Handschrift (Playwrite DE Grund, lokal in `assets/fonts/`), Text liegt auf den Linien.
 - Geschichte durch den Humanizer (Szenen, Entscheidungen, Enden; Zitate unverändert, `node tools/geschichte-pruefen.mjs` grün). Die Hilfe-Box «Die Dargebotene Hand 143» und der Hinweis auf der Titelseite sind entfernt.
+- Kritik-Durchgang: Logikbrüche behoben (Hochzeitskleid der Mutter nicht mehr im Ende «Ehe», Vater-Ende ohne doppeltes Geständnis, Friedrich gesteht Klara alles, Tempus-/Grammatikfehler).
 - Übergang unten in den Kommentar: Farbe läuft aus, keine Kante mehr.
 
 ## 2026-12-11 · Justin (mit Claude)

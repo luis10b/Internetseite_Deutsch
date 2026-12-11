@@ -14,7 +14,7 @@ window.GESCHICHTE = {
     kleid: {
       art: 'gegenstand', titel: 'Das Kleid', ort: 'Sonntagmorgen · die Stube', ton: 'tag',
       text: [
-        'Mutter steht mitten im Raum und trägt ihr Hochzeitskleid. Du hast es seit Jahren nicht gesehen. Es roch immer nach Lavendel und Truhe, und sie hat es nie angezogen, weil sie sagt, es sei jetzt ihr Leichenkleid. Heute passt es ihr, als wäre es gestern genäht worden.',
+        'Mutter steht mitten in der Stube und trägt ihr Hochzeitskleid. Jahrelang hing es weiss im Schrank und roch nach Lavendel, anziehen wollte sie es nie, es sei jetzt ihr Leichenkleid. Heute passt es ihr, als wäre es gestern genäht worden.',
         'Sie ist seit ein paar Tagen wieder auf den Beinen. Sie geht zum Abendmahl und möchte dabei weiss sein. In der Krankheit hat sie dich ein gutes Gemüt genannt.',
         'In dir liegt etwas, das sie nicht wissen darf. Es liegt dort seit vierzehn Tagen, seit dem Abend in der Laube, und es wird nicht kleiner.'
       ],
@@ -28,7 +28,7 @@ window.GESCHICHTE = {
     leonhard1: {
       art: 'dialog', titel: 'Leonhard', ort: 'Kurz darauf · die Stube', ton: 'tag',
       text: [
-        'Du denkst an die Laube. An die Bank, den Mond, der hinter Wolken verschwand, und an den Rosenbusch, der dein Kleid festhielt, als du wegrennen wolltest. Seitdem trägst du etwas mit dir, das zu Hause niemand weiss und das nicht mehr lange verborgen bleibt.',
+        'Du denkst an die Bank, an den Mond, der hinter Wolken verschwand, und an den Rosenbusch, der dein Kleid festhielt, als du wegrennen wolltest. Seitdem trägst du etwas mit dir, das zu Hause niemand weiss und das nicht mehr lange verborgen bleibt.',
         'Leonhard tritt ein. Vierzehn Tage hat er sich nicht blicken lassen, jetzt ist er guter Dinge. «Ich habe die Stelle», sagt er, «ich bin Kassierer.» Er will heute noch bei deinem Vater um dich anhalten. «Ist dir’s nicht recht?»'
       ],
       frage: 'Was sagst du?',
@@ -95,7 +95,7 @@ window.GESCHICHTE = {
           beleg: { z: [{ wer: 'Klara', z: 'Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!', s: '60' }],
             warum: 'Im Stück zerfällt der Satz in einzelne Wörter, so spricht ein Kind ein Gedicht, dessen Sinn es nicht fasst. Der Vater verlangt den Schwur, weil bei ihm die Ehre vor der Tochter kommt: Sie soll bürgen für den Namen, den ihr Bruder beschädigt hat.' } },
         { id: 'b', label: '«Das kann ich nicht schwören, Vater.»', kurz: 'Du verweigerst den Schwur.', ziel: 'sonne', flag: 'verweigert',
-          folge: 'Seine Hand lässt die deine los. Er antwortet nicht, aber er vergisst es auch nicht.',
+          folge: 'Seine Hand lässt die deine los. «Dann schwöre ich», sagt er. Er sagt nicht, was.',
           beleg: { z: [{ wer: 'Meister Anton', z: 'halte du deinen Schwur, damit ich den meinigen nicht zu halten brauche!', s: '66' }],
             warum: 'Dein Nein ändert nichts. Der Vater hat seinen eigenen Schwur, und der bindet auch dich, ob du schwörst oder nicht. Im Stück sagt er es am nächsten Nachmittag, und es klingt, als hätte sie längst zugestimmt.' } }
       ]
@@ -121,7 +121,7 @@ window.GESCHICHTE = {
       text: [
         'Es klopft nicht. Friedrich, der Sekretär, steht in der Stube, und zuerst redet er nur: über die Schränke, an denen ihr als Kinder den Zucker gesucht habt, über Bücher, über das Wetter. Er redet, weil er etwas sagen will und nicht weiss, wie.',
         'Dann sagt er, dass dein Bruder heute Abend nach Hause kommt. Und dann ohne Umweg: «Klara, werde mein Weib.» Er schaffe dir dein Wort zurück.',
-        'Es ist der, den du immer gemeint hast. Er hält dir eine Tür auf, und sie führt hinaus.'
+        'Es ist der, den du immer gemeint hast. Du sagst es ihm, und dann sagst du ihm alles. Er wird bleich, aber er bleibt.'
       ],
       frage: 'Was antwortest du?',
       stueck: 'a',
@@ -195,7 +195,7 @@ window.GESCHICHTE = {
       text: [
         'Seine Antwort kommt höflich. Er habe sich in diesen acht Tagen gebunden, ein Wort gegeben, eins empfangen, und das Recht dazu habe er gehabt, denn du hast nicht widersprochen. Mit dem Bürgermeister sei nicht zu spassen. Er bedaure es sehr.',
         'Dann kommt der Satz, auf den du nicht gefasst warst: Dein Vater sei allein schuld. Das könntest du ihm ruhig ins Gesicht sagen. Wer die Aussteuer seiner Tochter wegschenke, dürfe sich nicht wundern. Er bietet sogar an, mit ihm zu reden. Er habe den Mut.',
-        'Du richtest dich auf. «Ich danke dir», sagst du, «wie ich einer Schlange danken würde, die mich umknotet hätte und mich von selbst wieder ließe.» Du sagst es leise, ohne Zorn. Sie lässt dich los, weil ihr eine andere Beute lockt.',
+        'Du richtest dich auf. «Ich danke dir», sagst du, «wie ich einer Schlange danken würde, die mich umknotet hätte und mich von selbst wieder ließe.» Du sagst es leise, ohne Zorn. Die Schlange, meinst du, lässt nur los, weil sie eine andere Beute lockt.',
         'Die Tür ist offen. Leonhard steht da und ist für einen Augenblick unsicher, als zweifle er an seiner eigenen Rechnung.'
       ],
       frage: 'Gehst du?',
@@ -206,7 +206,7 @@ window.GESCHICHTE = {
           beleg: { z: [{ wer: 'Klara', z: 'Fort von hier! Der Mensch kann sprechen!', s: '84' }, { wer: 'Klara', z: 'Ich danke dir, wie ich einer Schlange danken würde', s: '83' }],
             warum: 'Klara geht, weil ihr gegen die Unterwerfung nur noch die Würde bleibt: Sie dankt ihm und lässt ihn stehen. Es ist ihr stärkster Auftritt im Stück. Er führt sie aus der Tür, aber nicht in die Rettung.' } },
         { id: 'b', label: 'Du bleibst stehen und wartest.', kurz: 'Du bleibst stehen.', ziel: 'pistolen',
-          folge: 'Leonhard sagt etwas vor sich hin. Dann klopft jemand, ohne zu klopfen.',
+          folge: 'Leonhard sagt etwas vor sich hin. Auf der Treppe sind Schritte.',
           beleg: { z: [{ wer: 'Leonhard', z: 'Ich muss! Ich muss sie heiraten!', s: '84' }, { wer: 'Leonhard', z: 'Ich muss ihr nach!', s: '84' }],
             warum: 'Leonhard schwankt im Stück tatsächlich, aber nur, weil ihn das Gerede stört, und in dem Moment ist Klara fort. Wärst du geblieben, hätte keine Einsicht ihn bewegt. Was ihn bewegt hätte, wäre Gewalt.' } }
       ]
@@ -229,9 +229,9 @@ window.GESCHICHTE = {
     heim: {
       art: 'szene', titel: 'Zu Hause', ort: 'Spät · die Stube', ton: 'nacht',
       text: [
-        'Zu Hause brennt Licht. Karl sitzt am Tisch, frei, lauter als sonst, ein Glas in der Hand. Er sieht den Brief in deiner Hand und hat ihn dir abgenommen, bevor du etwas sagen kannst. Er liest ihn. «Kerl, den Arm, der das schrieb, schlag ich dir lahm!»',
+        'Zu Hause brennt Licht. Karl sitzt am Tisch, frei, lauter als sonst, ein Glas in der Hand. Er sieht den Brief, den du wieder eingesteckt hast, und nimmt ihn dir ab, bevor du etwas sagen kannst. Er liest ihn. «Kerl, den Arm, der das schrieb, schlag ich dir lahm!»',
         'Dann kippt sein Ton. Er redet vom Vater, der nie an seiner Schuld gezweifelt habe. «Ich möcht ihn sehen, wenn du ein Weiberschicksal hättest!» Er lacht, er meint es nicht gegen dich. Morgen will er zur See, und er singt schon davon.',
-        'Der Vater kommt erst später. Es liegt Papier in der Schublade der Mutter, und dein Bruder ist noch hier.'
+        'Der Vater kommt erst später. Bis dahin seid ihr zu zweit.'
       ],
       frage: 'Was tust du?',
       stueck: 'b',
@@ -257,7 +257,7 @@ window.GESCHICHTE = {
         'Du schreibst langsam. Du streichst nichts durch, denn Streichen heisst, dass man Zeit hat.',
         'Dann fällt dir ein, was du in dieser Stunde schon weisst: Der Vater kann nicht lesen. Es müsste ihm jemand vorlesen, der Kantor, der Pfarrer, Karl. Der erste, der es erführe, wäre nicht er.'
       ],
-      briefEigen: ['Lieber Vater,', 'was ich dir nicht sagen kann, schreibe ich. Ich bekomme ein Kind, von Leonhard. Er will mich nicht. Ich habe getan, was du fürchtest, und ich habe es nicht gewollt, und beides ist wahr.', 'Deine Klara'],
+      briefEigen: ['Lieber Vater,', 'Leonhard nimmt mich nicht. Ich bekomme sein Kind. Ich habe getan, was du fürchtest, und ich habe es nicht gewollt, und beides ist wahr.', 'Deine Klara'],
       frage: 'Der Brief liegt vor dir.',
       stueck: 'a',
       optionen: [
@@ -276,7 +276,7 @@ window.GESCHICHTE = {
       art: 'szene', titel: 'Karl hört zu', ort: 'Spät · die Stube', ton: 'nacht', abweichung: true,
       text: [
         'Karl hört zu. Sein Gesicht wird weiss, dann rot, und dann ist er an der Tür, mit dem Hut, den er sonst nie aufsetzt. Er fragt, wo Leonhard wohnt, aber er weiss es.',
-        'Du rufst ihn. Er hört dich nicht, oder er will nicht. Draussen schlägt eine Tür. Die Suppe auf dem Herd kocht über.'
+        'Du rufst ihn. Er hört dich nicht, oder er will nicht. Draussen schlägt eine Tür. Der Abendtrank für den Vater steht noch am Feuer.'
       ],
       fund: {
         z: [{ wer: 'Karl', z: 'Wer es auch sei: auf gutes Gelingen!', s: '89' }],
@@ -322,7 +322,7 @@ window.GESCHICHTE = {
     ende_ehe: {
       art: 'ende', titel: 'Der Name', ort: 'Januar', ton: 'nacht', ende: 'ehe', abweichung: true,
       text: [
-        'Ihr heiratet im Januar. Es ist eine kleine Hochzeit, der Bürgermeister kommt nicht. Du trägst Mutters Kleid, die Ärmel hat man enger genäht. Leonhard spricht mit dir nur, wenn Gäste dabei sind.',
+        'Ihr heiratet im Januar. Es ist eine kleine Hochzeit, der Bürgermeister kommt nicht. Du trägst ein geliehenes Kleid, Mutters liegt mit ihr im Grab. Leonhard spricht mit dir nur, wenn Gäste dabei sind.',
         'Du hast, was du erbeten hast: einen Namen, ein Dach, einen Mann, der dich nicht fragt, ob du ihn liebst. Du hast auch, was du versprochen hast: Du schweigst. Der Vater schläft ruhig. Er hat nie erfahren, wie nah sein Schwur war.',
         'Friedrich ist abgereist, ohne sich zu verabschieden. Es gibt jetzt nur noch dich und diesen Haushalt. Es ist eine Lösung, und sie sieht aus wie das, was du damals im Zimmer angeboten hast.'
       ],
@@ -337,9 +337,9 @@ window.GESCHICHTE = {
       art: 'ende', titel: 'Platz machen', ort: 'Später Abend', ton: 'nacht', ende: 'vater', abweichung: true,
       text: [
         { wenn: 'briefGelegt', t: 'Der Brief liegt auf dem Tisch. Der Vater kommt spät heim, dreht ihn um, hält ihn gegen das Licht und kann nichts damit anfangen. Er schickt Karl zum Kantor. Zwei Stunden später weiss es mehr als eine Familie.' },
-        { nicht: 'briefGelegt', t: 'Du wartest. Als der Vater in die Stube tritt, setzt du dich nicht, damit du nicht zitterst. Du sagst es ihm in einem Satz.' },
-        'Er setzt sich. Er steht wieder auf. Er steckt beide Hände in die Taschen. Er sagt nicht Nein, er sagt gar nichts, aber er gibt dir die Hand nicht. Am nächsten Morgen steht die Haustür offen. Er hat dich nicht hinausgeschickt, er hat nur Platz gemacht.',
-        'Draussen redet die Stadt schon. Eine Frau ohne Mann und ohne Namen hat hier wenige Türen. Die des Vaters ist zu. Die des Ehemanns hat es nie gegeben. Die Kirche öffnet nur denen, die Busse tun. Du bist am Leben. Das Stück rechnet nicht damit, dass das reicht.'
+        { nicht: 'briefGelegt', t: 'Du wartest. Als der Vater in die Stube tritt, setzt du dich nicht, damit du nicht zitterst. Du sagst ihm, dass Leonhard dich nicht nimmt und das Kind trotzdem kommt.' },
+        'Er setzt sich. Er steht wieder auf. Er steckt beide Hände in die Taschen und sagt nichts, die Hand gibt er dir nicht. In der Nacht hörst du ihn in der Werkstatt. Am Morgen ist sie leer, die Haustür steht offen. Er hat dich nicht hinausgeschickt, er hat Platz gemacht.',
+        'Draussen redet die Stadt schon. Eine Frau ohne Mann und ohne Namen hat hier wenige Türen. Die des Vaters steht offen, und niemand ist mehr dahinter. Die des Ehemanns hat es nie gegeben. Die Kirche öffnet nur denen, die Busse tun. Du bist am Leben. Das Stück rechnet nicht damit, dass das reicht.'
       ],
       fund: {
         z: [{ wer: 'Meister Anton', z: 'Aber ich werde ihr Platz machen', s: '94' }],
@@ -351,9 +351,9 @@ window.GESCHICHTE = {
     ende_karl: {
       art: 'ende', titel: 'Karls Faust', ort: 'Am Morgen', ton: 'nacht', ende: 'karl', abweichung: true,
       text: [
-        'Am Morgen ist die Stadt voll davon. Es hat vor Leonhards Haus eine Schlägerei gegeben, und der Sohn des Tischlers steht beim Bürgermeister. Derselbe Bürgermeister, dieselben Gerichtsdiener, zum zweiten Mal in einer Woche.',
+        'Am Morgen ist die Stadt voll davon. Es hat vor Leonhards Haus eine Schlägerei gegeben, und der Sohn des Tischlers steht beim Bürgermeister. Derselbe Bürgermeister, dieselben Gerichtsdiener, zum zweiten Mal in zwei Tagen.',
         'Der Vater hört alles in einer Stunde: erst, was dein Bruder getan hat, dann, warum. Er sagt nur: «Beide.» Dann sitzt er an der Hobelbank mit der Mütze auf dem Kopf, und niemand bringt Arbeit.',
-        'Du hast Karl nicht gerettet und dich nicht. Du hast ihm gegeben, was er längst in der Hand hielt: einen Grund.'
+        'Du hast Karl nicht gerettet und dich nicht. Du hast einer Faust, die längst geballt war, einen Namen gegeben.'
       ],
       fund: {
         z: [{ wer: 'Karl', z: 'Hat man ihn nicht schon oft angefallen?', s: '89' }],
