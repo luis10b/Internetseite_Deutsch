@@ -9,7 +9,7 @@
   var site = document.getElementById('site'), sek = document.getElementById('figuren');
   if (!D || !GESICHT || !site || !sek) return;
 
-  var AUFTRITT = false;   // Scroll-Auftritt an (aus: das Netz steht sofort geschrieben da)
+  var AUFTRITT = true;   // Scroll-Auftritt an (aus: das Netz steht sofort geschrieben da)
   var reduziert = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var gross = window.matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
   var mitAuftritt = AUFTRITT && !reduziert;
@@ -63,8 +63,8 @@
     b.appendChild(bild); b.appendChild(nm); buehne.appendChild(b);
     f.b = b; f.bild = bild; f.nm = nm; f.op = 1; f.aus = {};
     b.addEventListener('click', function () { if (geschrieben) oeffne(f.id); });
-    b.addEventListener('pointerenter', function () { hov = f; wecke(); }); b.addEventListener('pointerleave', function () { if (hov === f) hov = null; wecke(); });
-    b.addEventListener('focus', function () { hov = f; wecke(); }); b.addEventListener('blur', function () { if (hov === f) hov = null; wecke(); });
+    b.addEventListener('pointerenter', function () { hovM = f; wecke(); }); b.addEventListener('pointerleave', function () { if (hovM === f) hovM = null; wecke(); });
+    b.addEventListener('focus', function () { fok = f; maus = false; wecke(); }); b.addEventListener('blur', function () { if (fok === f) fok = null; wecke(); });
   });
 
   var nacht = el('canvas', 'fn-nacht'); nacht.setAttribute('aria-hidden', 'true'); buehne.appendChild(nacht);
@@ -175,7 +175,7 @@
   }
 
   /* ───────── Eingaben ───────── */
-  var hov = null, hovK = null, maus = false, mx = 0, my = 0;
+  var hov = null, hovM = null, fok = null, hovK = null, maus = false, mx = 0, my = 0;   // hov = Maus auf einer Figur, sonst Tastaturfokus, solange die Maus ruht
   buehne.addEventListener('pointermove', function (e) { var r = buehne.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; maus = true; wecke(); });
   buehne.addEventListener('pointerleave', function () { maus = false; wecke(); });
 
@@ -228,6 +228,7 @@
   }
 
   function frei(dt, t) {
+    hov = hovM || (maus ? null : fok);
     var a = reduziert ? 1 : 1 - Math.exp(-dt * 8), ar = reduziert ? 1 : 1 - Math.exp(-dt * 5), ruhig = true;
     // Licht: Hover/Fokus hebt die Kerze bis zur fernsten Nachbarfigur, sonst folgt es der Maus, ohne Maus Klara
     var zx, zy, zr = R0;

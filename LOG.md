@@ -4,6 +4,7 @@ Neueste Einträge **oben**. Format:
 
 ```
 ## 2026-12-11 · Justin (mit Claude)
+- Figuren-Netz, zweiter Schritt: Scroll-Auftritt. Beim Hereinscrollen bleibt die Bühne stehen, die Kerze wird bei Klara entzündet und die Feder schreibt die zwölf Beziehungen in der Reihenfolge der Handlung (oben links: Erster/Zweiter/Dritter Akt). Danach ist das Netz frei (Maus, Tab, Klick). «Überspringen» unten rechts. Einmal geschrieben bleibt es geschrieben; Handy und reduzierte Bewegung ohne Auftritt.
 - Figuren-Netz neu: «Ein Blatt Papier bei Nacht». Die Maus ist die Kerze (Lichtkreis, ausserhalb ist es dunkel, die Namen bleiben ahnbar). Die Beziehungen sind Tintenfäden; auf jedem Faden steht ein Wort in Schreibschrift (z. B. «Schwur», «Duell»), beim Darüberfahren zeigt ein Hinweis das Zitat mit Seite. Hover oder Tab auf eine Figur hebt die Kerze und schreibt ihre Fäden frisch. Die Porträts sind jetzt koloriert (gedämpfte Farben, kein Grün, kein Rot). Kein 3D mehr, die Figuren stehen fest.
 - Daten: jede Beziehung hat jetzt Wort, Akt, Reihenfolge in der Handlung und ein Zitat; `node 04_website/tools/figuren-pruefen.mjs` prüft 238 Zitate, alles stimmt.
 - Handy: unverändert die Liste, mit farbigen Porträts.
