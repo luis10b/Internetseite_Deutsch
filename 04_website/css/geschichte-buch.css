@@ -41,26 +41,17 @@
 #geschichte .gb-pg :focus-visible, #geschichte .gb-dunkel :focus-visible { box-shadow: 0 0 0 5px var(--g-papier); }
 #geschichte .gs-rahmen {
   display: grid; gap: 14px; justify-items: center; width: 100%; max-width: 1280px; margin-inline: auto;
-  grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "titel steuer" "buch buch";
+  grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "buch" "fuss";
 }
 #geschichte .gs-kopf { grid-area: titel; justify-self: start; align-self: end; display: flex; align-items: baseline; gap: 14px; min-width: 0; padding-left: 8px; }
 #geschichte .gs-nr { font: 500 12px/1 var(--g-m); letter-spacing: .1em; text-transform: uppercase; color: rgba(244, 236, 221, .72); margin: 0; }
 #geschichte .gs-kopf h2 { font: 700 clamp(24px, 2.4vw, 32px)/1 var(--g-d); letter-spacing: -.02em; color: var(--g-papier); margin: 0; }
-#geschichte .gs-steuer { grid-area: steuer; display: flex; gap: 10px; }
-#geschichte .gs-steuer button {
-  font: 500 15px/1 var(--g-t); min-height: 44px; padding: 0 20px; border-radius: 4px; cursor: pointer; color: var(--g-papier);
-  background: rgba(244, 236, 221, .08); border: 1.5px solid rgba(244, 236, 221, .34); transition: background-color .3s ease, border-color .3s ease, transform .3s ease;
-}
-#geschichte .gs-steuer button:hover { background: rgba(244, 236, 221, .16); border-color: rgba(244, 236, 221, .6); }
 #geschichte .gs-fortschritt { display: none; }
 
 /* ───────── Das Buch: Einband ───────── */
 #geschichte .gb {
   grid-area: buch; position: relative; height: var(--h); width: min(100%, calc(var(--h) * 1.64), 1240px);
   padding: 14px; border-radius: 4px;
-  background:
-    radial-gradient(120% 90% at 30% 0%, rgba(255, 190, 150, .13), rgba(255, 190, 150, 0) 55%),
-    linear-gradient(135deg, #6d2c20 0%, #4e1f16 55%, #3a150f 100%);
   box-shadow: 0 2px 0 rgba(255, 214, 180, .16) inset, 0 -2px 0 rgba(0, 0, 0, .35) inset, 0 40px 60px -18px rgba(0, 0, 0, .75), 0 12px 22px rgba(0, 0, 0, .5);
 }
 #geschichte .gb::before { /* geprägte Kante */
@@ -337,11 +328,9 @@
 @media (max-width: 699px) {
   #geschichte { --h: min(80vh, 760px); --h: min(80svh, 760px); --tbase: 17px; --minpx: 16px; }
   #site section.geschichte { padding: 14px 10px 54px; }
-  #geschichte .gs-rahmen { grid-template-columns: 1fr; grid-template-areas: "titel" "buch" "steuer"; gap: 10px; }
+  #geschichte .gs-rahmen { grid-template-columns: 1fr; grid-template-areas: "titel" "buch" "fuss"; gap: 10px; }
   #geschichte .gs-kopf { padding-left: 6px; }
   #geschichte .gs-nr { display: none; }
-  #geschichte .gs-steuer { width: 100%; }
-  #geschichte .gs-steuer button { flex: 1; min-height: 48px; font-size: 16px; }
   #geschichte .gb { width: 100%; padding: 9px; border-radius: 4px; }
   #geschichte .gb::before { inset: 3px; border-radius: 4px; }
   #geschichte .gb::after { display: none; }
@@ -415,45 +404,120 @@
 #geschichte .gb-fund, #geschichte .gb-warum { margin: 0; }
 
 /* ───────── Buchdeckel und Scroll-Auftritt ───────── */
-#geschichte { --e: 1; --o: 1; --lp: 1; }
+#geschichte { --e: 1; --o: 1; --lp: 1; --fa: 0; --wx: 0; --wl: 1; }
 #geschichte.anim { --e: 0; --o: 0; --lp: 0; }
 #geschichte.anim { height: calc(100svh + 125svh); }
 @supports not (height: 1svh) { #geschichte.anim { height: 225vh; } }
-#geschichte.anim .gs-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 0; overflow: hidden; }
-#geschichte.anim .gs-kopf, #geschichte.anim .gs-steuer { opacity: calc(var(--o) * 1.2); }
+#geschichte.anim { --h: min(80vh, 880px); --h: min(80svh, 880px); }
+#geschichte.anim .gs-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 0; overflow: hidden; padding-top: clamp(10px, 2vh, 22px); padding-bottom: clamp(10px, 2vh, 22px); }
+#geschichte.anim .gs-kopf { opacity: calc(var(--o) * 1.2); }
+#geschichte.anim .gs-fuss { opacity: calc(var(--e) * 1.4); }
 #geschichte.anim .gb { transform: perspective(1800px) translateX(calc((1 - var(--o)) * -25%)) rotateX(calc((1 - var(--e)) * 24deg)) scale(calc(.8 + .2 * var(--e)));
   transform-origin: 50% 60%; opacity: calc(.15 + .85 * var(--e));
-  clip-path: inset(-80px -80px -80px calc(50% * (1 - var(--o)) * (1 - var(--o)))); }
+  clip-path: inset(-80px -80px -80px calc(50% * (1 - min(1, var(--wl) * 1.2)))); }
 #geschichte.anim[data-zustand="offen"] .gb { clip-path: none; }
 #geschichte.anim .gb-links { opacity: var(--lp); }
 #geschichte.anim .gb-band, #geschichte.anim .gb-bar { opacity: var(--lp); }
-.gb-umschlag { display: none; }
-#geschichte.anim .gb-umschlag {
-  display: block; position: absolute; z-index: 9; top: -14px; bottom: -14px; left: 50%; width: calc(50% + 14px); transform-origin: 0 50%; transform-style: preserve-3d;
-  transform: rotateY(calc(var(--o) * -180deg)); pointer-events: none; will-change: transform; opacity: calc(1 - var(--lp));
+
+/* Fuss unter dem Buch: ein Satz und «Überspringen», danach «Neu beginnen» */
+#geschichte .gs-fuss { grid-area: fuss; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 20px; min-height: 44px; position: relative; z-index: 10; }
+#geschichte .gs-satz { margin: 0; font: italic 400 clamp(17px, 1.45vw, 20px)/1.3 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; color: rgba(244, 236, 221, .8); text-align: center; text-wrap: balance; }
+#geschichte .gs-skip, #geschichte .gs-neu { min-height: 44px; padding: 0 18px; border-radius: 4px; cursor: pointer; font: 500 14px/1 var(--g-t); letter-spacing: .02em; color: var(--g-papier);
+  background: rgba(244, 236, 221, .08); border: 1px solid rgba(244, 236, 221, .34); transition: background-color .3s ease, border-color .3s ease; }
+#geschichte .gs-skip:hover, #geschichte .gs-neu:hover { background: rgba(244, 236, 221, .16); border-color: rgba(244, 236, 221, .6); }
+#geschichte .gs-neu { background: none; border-color: transparent; text-decoration: underline; text-underline-offset: 4px; color: rgba(244, 236, 221, .78); }
+#geschichte .gs-neu:hover { background: none; border-color: transparent; color: var(--g-papier); }
+#geschichte .gs-skip[hidden], #geschichte .gs-neu[hidden], #geschichte .gs-satz[hidden] { display: none; }
+
+/* Einband: Leinen mit Lederprägung, gleiche Fläche für Buchrücken, Deckel und Innenseite */
+#geschichte {
+  --g-korn: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='l' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='.62' numOctaves='3' seed='4' stitchTiles='stitch' result='t'/><feDiffuseLighting in='t' lighting-color='white' surfaceScale='2.2' diffuseConstant='1.05'><feDistantLight azimuth='225' elevation='64'/></feDiffuseLighting></filter><rect width='240' height='240' filter='url(%23l)'/></svg>");
+  --g-vorsatz: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34'><path d='M17 0 34 17 17 34 0 17Z' fill='none' stroke='%237a4a2e' stroke-opacity='.2' stroke-width='.8'/><path d='M17 8 26 17 17 26 8 17Z' fill='none' stroke='%237a4a2e' stroke-opacity='.12' stroke-width='.7'/><circle cx='17' cy='17' r='1.3' fill='%237a4a2e' fill-opacity='.22'/></svg>");
+}
+#geschichte .gb, #geschichte .gb-um-vorn, #geschichte .gb-um-hinten {
+  background-color: #3f180f;
+  background-image:
+    var(--g-korn),
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, .09) 0 1px, rgba(0, 0, 0, 0) 1px 3px),
+    repeating-linear-gradient(90deg, rgba(255, 214, 180, .05) 0 1px, rgba(0, 0, 0, 0) 1px 3px),
+    radial-gradient(120% 90% at 28% 0%, rgba(255, 190, 150, .15), rgba(255, 190, 150, 0) 58%),
+    linear-gradient(135deg, #6a3220 0%, #4d2216 55%, #35150d 100%);
+  background-blend-mode: multiply, normal, normal, normal, normal;
 }
 #geschichte .gb-um-vorn, #geschichte .gb-um-hinten { position: absolute; inset: 0; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
-#geschichte .gb-um-vorn {
-  border-radius: 6px 26px 26px 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; color: #ecd6c1;
-  background: radial-gradient(120% 90% at 30% 0%, rgba(255, 190, 150, .16), rgba(255, 190, 150, 0) 55%), linear-gradient(135deg, #6d2c20 0%, #4e1f16 55%, #3a150f 100%);
-  box-shadow: 0 2px 0 rgba(255, 214, 180, .16) inset, 0 -2px 0 rgba(0, 0, 0, .35) inset, 0 30px 50px -16px rgba(0, 0, 0, .7);
+#geschichte .gb-um-vorn > span, #geschichte .gb-um-hinten > span { pointer-events: none; }
+
+.gb-umschlag, .gb-um-faecher, .gb-um-wurf, .gb-um-licht { display: none; }
+#geschichte.anim .gb-umschlag {
+  display: block; position: absolute; z-index: 9; top: -14px; bottom: -14px; left: 50%; width: calc(50% + 14px); transform-origin: 0 50%; transform-style: preserve-3d;
+  transform: rotateY(calc(var(--o) * -180deg)); pointer-events: none; will-change: transform;
 }
-#geschichte .gb-um-vorn::before { content: ""; position: absolute; inset: 12px 12px 12px 22px; border-radius: 4px 18px 18px 4px; border: 1px solid rgba(255, 214, 180, .22); }
-#geschichte .gb-um-vorn::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 7%; background: linear-gradient(90deg, rgba(0, 0, 0, .38), rgba(0, 0, 0, 0)); border-radius: 6px 0 0 6px; }
-#geschichte .gb-um-etikett { font: 500 12px/1 var(--g-m); letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
-#geschichte .gb-um-titel { font: 700 clamp(34px, 5.4vw, 78px)/.96 var(--g-d); letter-spacing: -.03em; color: #f1dcc6; text-shadow: 0 -1px 0 rgba(0, 0, 0, .5), 0 1px 0 rgba(255, 214, 180, .18); }
-#geschichte .gb-um-zeile { font: 500 13px/1 var(--g-m); letter-spacing: .08em; opacity: .8; }
-#geschichte .gb-um-hinten { transform: rotateY(180deg); border-radius: 6px 0 0 6px; width: calc(100% - 14px); }
-#geschichte .gs-skip { position: absolute; z-index: 10; left: 50%; bottom: clamp(14px, 3vh, 30px); transform: translateX(-50%); min-height: 44px; padding: 0 22px; border-radius: 4px; cursor: pointer;
-  font: 500 15px/1 var(--g-t); color: var(--g-papier); background: rgba(244, 236, 221, .1); border: 1.5px solid rgba(244, 236, 221, .38); }
-#geschichte .gs-skip:hover { background: rgba(244, 236, 221, .2); }
-#geschichte .gs-skip[hidden] { display: none; }
-#geschichte:not(.anim) .gs-skip { display: none; }
+#geschichte.anim[data-zustand="offen"] .gb-umschlag, #geschichte.anim[data-zustand="offen"] .gb-um-faecher,
+#geschichte.anim[data-zustand="offen"] .gb-um-wurf, #geschichte.anim[data-zustand="offen"] .gb-um-licht { display: none; }
+
+/* Vorderseite */
+#geschichte .gb-um-vorn {
+  border-radius: 2px 4px 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(10px, 2.2vh, 22px); text-align: center; padding-left: 12%;
+  color: #5a291b; overflow: hidden;
+  box-shadow: 0 2px 0 rgba(255, 214, 180, .14) inset, 0 -2px 0 rgba(0, 0, 0, .35) inset, -1px 0 0 rgba(0, 0, 0, .4) inset;
+}
+#geschichte .gb-um-vorn > span { position: relative; }
+#geschichte .gb-um-falz { position: absolute !important; left: 0; top: 0; bottom: 0; width: 12%; /* Rückenfalz: Kante, Rille, Wulst */
+  background: linear-gradient(90deg, rgba(0, 0, 0, .46) 0, rgba(0, 0, 0, 0) 6%, rgba(0, 0, 0, 0) 58%, rgba(0, 0, 0, .55) 72%, rgba(255, 214, 180, .17) 78%, rgba(255, 214, 180, 0) 88%); }
+#geschichte .gb-um-rahmen { position: absolute !important; top: 16px; bottom: 16px; left: calc(12% + 6px); right: 16px; border-radius: 2px;
+  border: 1px solid rgba(0, 0, 0, .38); box-shadow: 0 1px 0 rgba(255, 214, 180, .13), inset 0 1px 0 rgba(255, 214, 180, .1); }
+#geschichte .gb-um-rahmen::before { content: ""; position: absolute; inset: 7px; border-radius: 1px; border: 1px solid rgba(206, 170, 108, .5); }
+#geschichte .gb-um-etikett { font: 500 11px/1 var(--g-m); letter-spacing: .16em; text-transform: uppercase; color: #3b2a1e; padding: 9px 16px 8px; margin-bottom: clamp(4px, 1.4vh, 14px);
+  background: #e8dbc2; border: 1px solid rgba(58, 34, 20, .4); border-radius: 2px; box-shadow: 0 1px 2px rgba(0, 0, 0, .55), 0 0 0 3px rgba(0, 0, 0, .12); }
+#geschichte .gb-um-titel { color: #94604b; display: flex; flex-direction: column; align-items: center; gap: .1em; font-family: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .7), 0 1px 0 rgba(255, 214, 180, .24), 0 0 1px rgba(0, 0, 0, .4); }
+#geschichte .gb-um-du { font-style: italic; font-weight: 500; font-size: clamp(22px, calc(var(--h) * .046), 40px); line-height: 1; letter-spacing: .04em; }
+#geschichte .gb-um-kl { font-weight: 600; font-size: clamp(40px, calc(var(--h) * .118), 104px); line-height: 1; letter-spacing: .2em; margin-right: -.2em; text-transform: uppercase; }
+#geschichte .gb-um-zeile { font: italic 500 clamp(14px, calc(var(--h) * .024), 19px)/1 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif; letter-spacing: .06em; margin-top: clamp(6px, 1.6vh, 16px); color: #85543f;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .6), 0 1px 0 rgba(255, 214, 180, .2); }
+/* Glanz: ein Lichtband, das mit dem Scrollen über den Einband wandert */
+#geschichte .gb-um-glanz { position: absolute !important; inset: 0; border-radius: inherit; background-repeat: no-repeat; background-size: 280% 100%;
+  background-image: linear-gradient(105deg, rgba(255, 226, 196, 0) 38%, rgba(255, 226, 196, .1) 46%, rgba(255, 232, 206, .2) 50%, rgba(255, 226, 196, .1) 54%, rgba(255, 226, 196, 0) 62%);
+  background-position: calc(100% - (var(--e) * 52% + var(--o) * 48%)) 0; }
+#geschichte .gb-um-tiefe { position: absolute !important; inset: 0; border-radius: inherit; background: #1c0a05; }
+#geschichte .gb-um-vorn .gb-um-tiefe { opacity: calc(var(--o) * .6); }
+
+/* Innenseite des Deckels: Vorsatzpapier mit Muster, Lederkante rundum */
+#geschichte .gb-um-hinten { transform: rotateY(180deg); border-radius: 4px 2px 2px 4px; width: calc(100% - 14px); opacity: calc(1 - var(--lp)); }
+#geschichte .gb-um-vorsatz { position: absolute !important; top: 14px; bottom: 14px; left: 14px; right: 0;
+  background-color: #eadfc8;
+  background-image:
+    linear-gradient(90deg, rgba(60, 30, 12, 0) 78%, rgba(50, 24, 8, .26)),
+    var(--g-vorsatz),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .12  0 0 0 .07 0'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");
+  box-shadow: 0 0 0 1px rgba(40, 18, 8, .5), inset 0 0 22px rgba(90, 56, 24, .2); border-radius: 1px 0 0 1px; }
+#geschichte .gb-um-hinten .gb-um-falz { left: auto; right: 0; background: linear-gradient(270deg, rgba(0, 0, 0, .5) 0, rgba(0, 0, 0, 0) 7%); width: 10%; }
+#geschichte .gb-um-hinten .gb-um-tiefe { opacity: calc((1 - var(--o)) * .55); }
+
+/* Tiefe beim Öffnen: Schatten des Deckels auf den Seiten, Fächerblätter am Bund, warmes Licht aus dem Buch */
+#geschichte.anim .gb-um-wurf { display: block; position: absolute; z-index: 8; left: 50%; top: 0; bottom: 0; width: 50%; pointer-events: none; transform-origin: 0 50%;
+  transform: scaleX(calc(var(--wx) * .85 + .15)); opacity: calc(var(--fa) * 1.15);
+  background: linear-gradient(90deg, rgba(20, 8, 2, .62), rgba(20, 8, 2, .3) 55%, rgba(20, 8, 2, 0)); border-radius: 0 4px 4px 0; }
+#geschichte.anim .gb-um-licht { display: block; position: absolute; z-index: 8; left: 50%; top: -6%; bottom: -6%; width: 96%; margin-left: -48%; pointer-events: none; opacity: calc(var(--fa) * .8);
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(255, 198, 132, .46), rgba(255, 170, 100, .17) 46%, rgba(255, 170, 100, 0) 74%); }
+#geschichte.anim .gb-um-faecher { display: block; position: absolute; z-index: 7; left: 50%; top: 0; bottom: 0; width: 50%; pointer-events: none; transform-style: preserve-3d; }
+#geschichte .gb-um-faecher i { position: absolute; inset: 0; transform-origin: 0 50%; clip-path: inset(0 80% 0 0); border-radius: 3px 0 0 3px;
+  background: linear-gradient(90deg, #cdbd9f, #f1e8d6 40%, #ece1cd); box-shadow: 2px 0 8px rgba(30, 12, 4, .35); }
+#geschichte .gb-um-faecher i:nth-child(1) { transform: rotateY(calc(var(--fa) * -17deg)); }
+#geschichte .gb-um-faecher i:nth-child(2) { transform: rotateY(calc(var(--fa) * -11deg)); }
+#geschichte .gb-um-faecher i:nth-child(3) { transform: rotateY(calc(var(--fa) * -5deg)); }
+
 @media (max-width: 699px) {
+  #geschichte.anim { --h: min(70vh, 700px); --h: min(70svh, 700px); }
   #geschichte.anim .gb { transform: perspective(1400px) rotateX(calc((1 - var(--e)) * 18deg)) scale(calc(.82 + .18 * var(--e))); clip-path: none; }
+  #geschichte.anim .gb-block { perspective: 1500px; }
   #geschichte.anim .gb-umschlag { left: -9px; width: calc(100% + 18px); top: -9px; bottom: -9px; }
   #geschichte .gb-um-hinten { width: 100%; }
-  #geschichte .gs-skip { bottom: 12px; min-height: 48px; font-size: 16px; }
-  #geschichte.anim .gs-steuer { position: relative; z-index: 11; }
+  #geschichte .gb-um-vorn { padding-left: 14%; }
+  #geschichte .gb-um-falz, #geschichte .gb-um-rahmen { }
+  #geschichte .gb-um-rahmen { left: calc(12% + 4px); top: 12px; bottom: 12px; right: 12px; }
+  #geschichte .gb-um-faecher, #geschichte .gb-um-wurf, #geschichte .gb-um-licht { display: none !important; }
+  #geschichte .gs-fuss { gap: 2px 14px; }
+  #geschichte .gs-skip, #geschichte .gs-neu { min-height: 48px; font-size: 16px; }
 }
-@media (prefers-reduced-motion: reduce) { #geschichte .gb-umschlag { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { #geschichte .gb-umschlag, #geschichte .gb-um-faecher, #geschichte .gb-um-wurf, #geschichte .gb-um-licht { display: none !important; } }

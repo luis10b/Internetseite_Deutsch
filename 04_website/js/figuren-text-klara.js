@@ -75,7 +75,7 @@ window.FIGUREN_TEXT.klara = {
     gegen:['Leonhard hat sie in der Laube unter Druck gesetzt (S. 42 f.).', 'Der Vater zwingt ihr den Schwur an der Leiche der Mutter ab (S. 60).', 'Der Vater droht, sich bei Schande das Leben zu nehmen (S. 64).', 'Leonhard weist sie ab und verweigert Hilfe (S. 82).'],
     urteil:'Deutung: Klara opfert sich und ihr Kind, damit der Vater seine Ehre behält. Die Tat folgt aus dem Schwur, den ihr der Vater aufgezwungen hat. Die Hauptschuld liegt nach dieser Deutung bei den Männern, die sie unter Druck setzen: Leonhard, der sie abweist, und Anton, der ihr den Schwur abnimmt.'
   },
-  deutung: 'Deutung: Klara steht für die Frau im Bürgertum des 19. Jahrhunderts, deren Wert an Ruf und Gehorsam hängt. Sie hat im Stück keine eigene Entscheidung, die nicht von Vater oder Verlobtem bestimmt wird. Ihr Selbstmord ist der einzige Entschluss, der ganz ihr gehört, und er macht den Vater zum Schuldigen. Das Stück zeigt damit, dass die strenge Ehre Anton nicht schützt, sondern seine Tochter zerstört.',
+  deutung: 'Deutung: Klara steht für die Frau im Bürgertum des 19. Jahrhunderts, deren Wert an Ruf und Gehorsam hängt. Sie hat im Stück keine eigene Entscheidung, die nicht von Vater oder Verlobtem bestimmt wird. Ihr Selbstmord ist der einzige Entschluss, der ganz ihr gehört, und er macht den Vater zum Schuldigen. Antons strenge Ehre schützt ihn nicht, sie zerstört seine Tochter.',
   themen: {
     ehre:'Klaras Ehre ist die des Vaters. Seit dem Schwur wacht sie darüber, dass er «nie Schande» erleidet. Deutung: Die Ehre der Familie gilt mehr als ihr Leben.',
     moral:'Klara hält sich an die Gebote: Sie betet, hält den Schwur und verschweigt die Sünde. Leonhard dagegen handelt nach Vorteil, und der Vater nach dem Ruf.',

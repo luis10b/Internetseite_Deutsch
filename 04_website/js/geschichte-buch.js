@@ -1,21 +1,21 @@
 /* «Du bist Klara» als Buch in index.html (#geschichte). Nutzt js/geschichte-daten.js (Text, Zitate) und js/geschichte-szenen.js (Vektor-Bilder).
-   Zustand in localStorage (geschichte-v1), dasselbe Format wie geschichte.html. Walkthrough: geschichte-so-v1.
+   Zustand in localStorage (geschichte-v1), dasselbe Format wie geschichte.html. Kein Hinweis-Dialog mehr: ein Satz unter dem Buch erklärt es.
    Jede Seitenwende ist ein 3D-gedrehtes Blatt (CSS), vor und zurück. Mobil (<700 px): eine Seite, seitliches Blättern.
    Kein Scroll-Trick: die Sektion liegt im normalen Seitenfluss, das Buch hat feste Höhe. */
 (function () {
   'use strict';
   var wurzel = document.getElementById('geschichte');
   if (!wurzel || !window.GESCHICHTE || !window.SZENEN) return;
-  var G = window.GESCHICHTE, K = G.knoten, Z = window.SZENEN, KEY = 'geschichte-v1', HILFE_KEY = 'geschichte-so-v1';
+  var G = window.GESCHICHTE, K = G.knoten, Z = window.SZENEN, KEY = 'geschichte-v1';
   var buch = wurzel.querySelector('.gb'), seiteL = wurzel.querySelector('.gb-links'), seiteR = wurzel.querySelector('.gb-rechts');
   var block = wurzel.querySelector('.gb-block'), mess = wurzel.querySelector('.gb-mess');
   var blatt = wurzel.querySelector('.gb-blatt'), vorn = blatt.querySelector('.gb-vorn'), hinten = blatt.querySelector('.gb-hinten');
-  var btnNeu = document.getElementById('gb-neu'), btnSo = document.getElementById('gb-so');
+  var btnNeu = document.getElementById('gb-neu'), satz = document.getElementById('gb-satz');
   var live = document.getElementById('gb-live'), balken = document.getElementById('gb-balken');
   var mqLeise = window.matchMedia('(prefers-reduced-motion: reduce)'), mqKlein = window.matchMedia('(max-width: 699px)');
   var DAUER = 780;
   var AKT = { kleid: ['Akt I', 'Der Sonntag in der Stube'], sonne: ['Akt II', 'Der Tag danach'], leonhard2: ['Akt III', 'Die Nacht'] };
-  var timer = null, beenden = null, dialog = null, neuTimer = null, S;
+  var timer = null, beenden = null, neuTimer = null, S;
 
   /* ---------- Zustand ---------- */
   function frisch() { return { k: G.start, flags: {}, wahl: [], reveal: null, nachricht: '', stack: [], schritte: 0, ohneZeit: false, auf: 0, teil: 0 }; }
@@ -83,7 +83,6 @@
   function gehe(ziel) { S.k = ziel; S.reveal = null; S.nachricht = ''; S.schritte++; S.auf = 0; S.teil = 0; }
   function aktion(fn, dir) {
     if (beenden) beenden();
-    if (dialog) return;
     if (fn() === false) return;
     speichere(); zeige(dir, true);
   }
@@ -109,7 +108,6 @@
   function zurWahl() { aktion(function () { if (S.teil) return false; schiebe(); S.teil = 1; }, 1); }
   function beginnen() {
     aktion(function () { if (S.k !== G.start) S = frisch(); schiebe(); gehe(K[G.start].weiter); }, 1);
-    if (!hilfeGesehen()) setTimeout(function () { walkthrough(); }, DAUER + 200);
   }
   function zurueck() {
     if (!S.stack.length) return;
@@ -133,7 +131,7 @@
     var gesamt = t.node.zeit * 1000, rest = gesamt, letzte = Date.now();
     timer = setInterval(function () {
       var jetzt = Date.now(), dt = jetzt - letzte; letzte = jetzt;
-      if (document.hidden || beenden || dialog || wurzel.closest('[inert]') || !imBild()) return;
+      if (document.hidden || beenden || wurzel.closest('[inert]') || !imBild()) return;
       rest -= dt;
       t.zahl.textContent = 'noch ' + Math.max(0, Math.ceil(rest / 1000)) + ' s';
       t.bar.style.transform = 'scaleX(' + Math.max(0, rest / gesamt) + ')';
@@ -430,54 +428,10 @@
     var t = setTimeout(fertig, DAUER + 40); beenden = function () { clearTimeout(t); fertig(); };
   }
 
-  /* ---------- Hinweis «So geht’s» ---------- */
-  function hilfeGesehen() { try { return localStorage.getItem(HILFE_KEY) === '1'; } catch (e) { return true; } }
-  function hilfeMerken() { try { localStorage.setItem(HILFE_KEY, '1'); } catch (e) { /* ohne Speicher */ } }
-  var SCHRITTE = [
-    { t: 'Du entscheidest', p: 'Zu jeder Entscheidung bekommst du zwei oder drei Möglichkeiten. Tippe eine an, oder drücke die Ziffer davor.',
-      b: function () { return [h('span', { class: 'gb-mini an' }, [h('b', { text: '1' }), 'Ich sage es ihr.']), h('span', { class: 'gb-mini' }, [h('b', { text: '2' }), 'Ich schweige.'])]; } },
-    { t: 'Dann blätterst du zum Stück', p: 'Danach siehst du die Stelle aus dem Stück mit Seitenzahl und liest, warum es dort so ausgeht. Erst dann geht es weiter.',
-      b: function () { return [h('span', { class: 'gb-mini zit', text: '«Zitat aus dem Stück» (Hebbel, S. 35)' })]; } },
-    { t: 'Zurück und Neu', p: 'Mit dem Pfeil unten links blätterst du zurück und probierst eine andere Entscheidung. «Neu beginnen» startet von vorn. Dein Stand bleibt auf diesem Gerät gespeichert.',
-      b: function () { return [h('span', { class: 'gb-rund zeig', text: '‹' }), h('span', { class: 'gb-mini', text: 'Neu beginnen' })]; } }
-  ];
-  function walkthrough() {
-    if (dialog) return;
-    var i = 0, vorher = document.activeElement;
-    var dunkel = h('div', { class: 'gb-dunkel' });
-    var karte = h('div', { class: 'gb-so', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'gb-so-t', tabindex: '-1' });
-    dunkel.appendChild(karte); buch.appendChild(dunkel); dialog = dunkel;
-    function zu() { hilfeMerken(); dunkel.remove(); dialog = null; document.removeEventListener('keydown', taste, true); if (vorher && vorher.focus) vorher.focus({ preventScroll: true }); }
-    function taste(e) {
-      if (e.key === 'Escape') { e.preventDefault(); zu(); return; }
-      if (e.key === 'Tab') {
-        var fz = [].slice.call(karte.querySelectorAll('button')); if (!fz.length) return;
-        var a = fz.indexOf(document.activeElement);
-        if (e.shiftKey && a <= 0) { e.preventDefault(); fz[fz.length - 1].focus(); }
-        else if (!e.shiftKey && (a === fz.length - 1 || a < 0)) { e.preventDefault(); fz[0].focus(); }
-      }
-    }
-    function zeichne() {
-      var st = SCHRITTE[i], letzter = i === SCHRITTE.length - 1;
-      karte.replaceChildren(
-        h('div', { class: 'gb-so-kopf' }, [h('p', { class: 'gb-ort', text: 'So geht’s · ' + (i + 1) + ' von 3' }),
-          h('div', { class: 'gb-punkte', 'aria-hidden': 'true' }, SCHRITTE.map(function (_, j) { return h('i', { class: j === i ? 'an' : '' }); }))]),
-        h('div', { class: 'gb-so-bild', 'aria-hidden': 'true' }, st.b()),
-        h('h3', { id: 'gb-so-t', text: st.t }), h('p', { text: st.p }),
-        h('div', { class: 'gb-zeile' }, [
-          h('button', { class: 'gb-link', type: 'button', onclick: zu, text: 'Überspringen' }),
-          h('button', { class: 'gb-knopf voll', type: 'button', onclick: function () { if (letzter) zu(); else { i++; zeichne(); karte.querySelector('.voll').focus(); } } }, [h('span', { text: letzter ? 'Los geht’s' : 'Weiter' })])
-        ]));
-    }
-    document.addEventListener('keydown', taste, true);
-    zeichne(); karte.querySelector('.voll').focus({ preventScroll: true });
-  }
-
   /* ---------- Steuerung ---------- */
-  btnSo.addEventListener('click', walkthrough);
   btnNeu.addEventListener('click', neuBeginnen);
   wurzel.addEventListener('keydown', function (e) {
-    if (e.ctrlKey || e.metaKey || e.altKey || dialog) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || wurzel.getAttribute('data-zustand') !== 'offen') return;
     if (e.target.closest && e.target.closest('input, textarea, select')) return;
     if (e.key === 'ArrowLeft') { e.preventDefault(); zurueck(); }
     else if (e.key === 'ArrowRight') {
@@ -507,11 +461,18 @@
     if (z === zustand) return; zustand = z; wurzel.setAttribute('data-zustand', z);
     blaetter.forEach(function (b) { if (z === 'offen') b.removeAttribute('inert'); else b.setAttribute('inert', ''); });
     if (skipBtn) skipBtn.hidden = z === 'offen';
+    if (satz) satz.hidden = z === 'offen';
+    btnNeu.hidden = z !== 'offen';
   }
   function anwenden() {
     wurzel.style.setProperty('--e', ist.e.toFixed(4));
     wurzel.style.setProperty('--o', ist.o.toFixed(4));
     wurzel.style.setProperty('--lp', ss(0.82, 1, ist.o).toFixed(4));
+    /* Hilfsgrössen für Deckelschatten und Buchlicht: fa = Schwung (0 zu, 1 halb offen, 0 offen), wx/wl = Deckelweite rechts bzw. links (wl steuert auch den sichtbaren Ausschnitt des Buchs) */
+    var w = Math.PI * ist.o;
+    wurzel.style.setProperty('--fa', Math.sin(w).toFixed(4));
+    wurzel.style.setProperty('--wx', Math.max(0, Math.cos(w)).toFixed(4));
+    wurzel.style.setProperty('--wl', Math.max(0, -Math.cos(w)).toFixed(4));
     setzeZustand(ist.o > 0.995 ? 'offen' : ist.o > 0.004 ? 'oeffnend' : 'zu');
   }
   function messen() {

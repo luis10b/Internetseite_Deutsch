@@ -13,12 +13,12 @@
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="css/intro.css?v=20261208j">
 <link rel="stylesheet" href="css/site.css?v=20261208j">
-<link rel="stylesheet" href="css/geschichte-buch.css?v=20261211a">
+<link rel="stylesheet" href="css/geschichte-buch.css?v=20261211o">
 <link rel="stylesheet" href="css/tribunal.css?v=20261208j">
 <link rel="stylesheet" href="css/gerichtssaal.css?v=20261208j">
 <link rel="stylesheet" href="css/uebergaenge.css?v=20261208j">
 <link rel="stylesheet" href="css/figuren-netz.css?v=20261211r">
-<link rel="stylesheet" href="css/figuren-portraet.css?v=20261211k">
+<link rel="stylesheet" href="css/figuren-portraet.css?v=20261211n">
 <link rel="stylesheet" href="css/kommentar.css?v=20261211b">
 <link rel="stylesheet" href="css/profile.css?v=20261208uf3">
 <link rel="stylesheet" href="css/abschluss.css?v=20261211b">
@@ -161,12 +161,12 @@
       </article>
     </div>
 
-    <h3 class="pj-gruppe rv">Wahlaufgaben <small>vier zur Wahl, jede mit eingeklapptem Kommentar</small></h3>
+    <h3 class="pj-gruppe rv">Wahlelemente <small>vier zur Wahl, jede mit eingeklapptem Kommentar</small></h3>
     <ol class="pj-liste">
-      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">Eigener Vorschlag</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Interaktive Geschichte mit acht Entscheidungen und vier Enden, dazu die Originalstelle.</p><span class="pj-stand">fertig</span></li>
-      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">Nr. 10</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Gerichtsverhandlung mit drei Fällen: Anklage und Verteidigung mit Textstellen, am Ende urteilst du.</p><span class="pj-stand">fertig</span></li>
-      <li class="pj rv" id="pj-portraet"><span class="pj-nr">Nr. 2</span><h4><a href="#figuren">Porträt aus mehreren Sichten</a></h4><p>Acht Figuren im Beziehungsnetz, jede mit Porträt, Sicht der anderen und Textstellen.</p><span class="pj-stand">fertig</span></li>
-      <li class="pj rv" id="pj-profile"><span class="pj-nr">Nr. 3</span><h4><a href="#profile">Tinder-Profile</a></h4><p>Sieben Figuren als Profile auf dem Handy: wischen, urteilen, nachlesen.</p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">Wahlelement 1</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Interaktive Geschichte mit acht Entscheidungen und vier Enden, dazu die Originalstelle.</p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">Wahlelement 2</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Gerichtsverhandlung mit drei Fällen: Anklage und Verteidigung mit Textstellen, am Ende urteilst du.</p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-portraet"><span class="pj-nr">Wahlelement 3</span><h4><a href="#figuren">Porträt aus mehreren Sichten</a></h4><p>Acht Figuren im Beziehungsnetz, jede mit Porträt, Sicht der anderen und Textstellen.</p><span class="pj-stand">fertig</span></li>
+      <li class="pj rv" id="pj-profile"><span class="pj-nr">Wahlelement 4</span><h4><a href="#profile">Tinder-Profile</a></h4><p>Sieben Figuren als Profile auf dem Handy: wischen, urteilen, nachlesen.</p><span class="pj-stand">fertig</span></li>
     </ol>
   </div>
 </section>
@@ -178,12 +178,8 @@
   <div class="gs-buehne">
   <div class="gs-rahmen">
     <div class="gs-kopf">
-      <p class="gs-nr">Eigener Vorschlag · Interaktive Geschichte</p>
+      <p class="gs-nr">Wahlelement 1 · Eigener Vorschlag</p>
       <h2 id="h-geschichte">Du bist Klara</h2>
-    </div>
-    <div class="gs-steuer">
-      <button type="button" id="gb-so" aria-haspopup="dialog">So geht’s</button>
-      <button type="button" id="gb-neu">Neu beginnen</button>
     </div>
     <div class="gb" role="group" aria-label="Das Buch «Du bist Klara»: links Bild und Stelle aus dem Stück, rechts Text und deine Entscheidung">
       <div class="gb-block">
@@ -191,22 +187,35 @@
         <div class="gb-seite gb-rechts"><noscript><p style="padding:2rem;color:#1d1410">Diese Geschichte braucht JavaScript.</p></noscript></div>
         <div class="gb-mess" aria-hidden="true"></div>
         <div class="gb-blatt" hidden aria-hidden="true"><div class="gb-papier gb-vorn"></div><div class="gb-papier gb-hinten"></div></div>
+        <div class="gb-um-faecher" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="gb-um-wurf" aria-hidden="true"></div>
+        <div class="gb-um-licht" aria-hidden="true"></div>
         <div class="gb-umschlag" aria-hidden="true">
-          <div class="gb-um-vorn"><span class="gb-um-etikett">Nach Friedrich Hebbel</span><span class="gb-um-titel">Du bist<br>Klara</span><span class="gb-um-zeile">Maria Magdalena, 1844</span></div>
-          <div class="gb-um-hinten gb-papier"></div>
+          <div class="gb-um-vorn">
+            <span class="gb-um-falz"></span><span class="gb-um-rahmen"></span>
+            <span class="gb-um-etikett">Nach Friedrich Hebbel</span>
+            <span class="gb-um-titel"><span class="gb-um-du">Du bist</span><span class="gb-um-kl">Klara</span></span>
+            <span class="gb-um-zeile">Maria Magdalena, 1844</span>
+            <span class="gb-um-glanz"></span><span class="gb-um-tiefe"></span>
+          </div>
+          <div class="gb-um-hinten"><span class="gb-um-falz"></span><span class="gb-um-vorsatz"></span><span class="gb-um-tiefe"></span></div>
         </div>
       </div>
       <div class="gb-band" aria-hidden="true"></div>
       <div class="gb-bar" role="progressbar" aria-label="Fortschritt der Geschichte" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="gb-balken"></span></div>
     </div>
-    <button type="button" id="gb-skip" class="gs-skip">Buch gleich öffnen</button>
+    <div class="gs-fuss">
+      <p class="gs-satz" id="gb-satz">Scrolle, um das Buch zu öffnen. Am Ende jeder Seite wählst du, wie Klara handelt.</p>
+      <button type="button" id="gb-skip" class="gs-skip">Überspringen</button>
+      <button type="button" id="gb-neu" class="gs-neu" hidden>Neu beginnen</button>
+    </div>
     <p id="gb-live" class="gb-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></p>
   </div>
   </div>
 </section>
 
 <section class="km-sek" id="km-geschichte-sek">
-<details class="km" id="km-geschichte"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlaufgabe · Eigener Vorschlag</span><span class="km-sum-t">Kommentar zu «Du bist Klara»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-geschichte-h">Du bist Klara</h3>
+<details class="km" id="km-geschichte"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 1 (eigener Vorschlag)</span><span class="km-sum-t">Kommentar zu «Du bist Klara»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-geschichte-h">Du bist Klara</h3>
   <p class="km-meta">Eine interaktive Geschichte mit acht Entscheidungen und vier Enden.</p>
 
   <h4>Aufgabe und Form</h4>
@@ -283,7 +292,7 @@
   <div class="tr-teaser" id="tr-teaser">
     <div class="tr-teaser-mitte">
       <div class="tr-teaser-kopf">
-        <p class="tr-etikett-nr">W2 · Aktendeckel</p>
+        <p class="tr-etikett-nr">Wahlelement 2 · Aktendeckel</p>
         <h2 id="h-tribunal">Wer ist schuld?</h2>
         <p class="tr-hinweis-scroll" aria-hidden="true">Weiter scrollen</p>
       </div>
@@ -293,7 +302,7 @@
   <div id="tr-overlay" class="tr-overlay" role="dialog" aria-modal="true" aria-labelledby="h-tribunal-saal" tabindex="-1">
     <div class="tr-saal">
       <div class="tr-etikett">
-        <p class="tr-etikett-nr">W2 · Aktendeckel</p>
+        <p class="tr-etikett-nr">Wahlelement 2 · Aktendeckel</p>
         <h2 id="h-tribunal-saal">Wer ist schuld?</h2>
       </div>
     </div>
@@ -303,11 +312,11 @@
     <div class="gs-knoepfe"><button type="button" class="gs-verlassen">Saal verlassen</button></div>
   </div>
   <div class="tr-kommentar km-sek">
-<details class="km" id="km-tribunal"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlaufgabe Nr. 10</span><span class="km-sum-t">Kommentar zu «Wer ist schuld?»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-tribunal-h">Wer ist schuld?</h3>
+<details class="km" id="km-tribunal"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 2</span><span class="km-sum-t">Kommentar zu «Wer ist schuld?»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-tribunal-h">Wer ist schuld?</h3>
   <p class="km-meta">Ein Gerichtssaal, drei Fälle, ein Urteil für dich.</p>
 
   <h4>Aufgabe und Form</h4>
-  <p>Unser eigener Vorschlag fragt nach dem, was beim Lesen sofort auffällt: Klara stirbt, und niemand hat es gewollt. Ein Prozess ist die Form, in der man Schuld prüft, mit Anklage, Verteidigung und Beweisen. Die Beweise sind Textstellen, und so ist der Saal zugleich eine Übung im Belegen.</p>
+  <p>Dieses Wahlelement fragt nach dem, was beim Lesen sofort auffällt: Klara stirbt, und niemand hat es gewollt. Ein Prozess ist die Form, in der man Schuld prüft, mit Anklage, Verteidigung und Beweisen. Die Beweise sind Textstellen, und so ist der Saal zugleich eine Übung im Belegen.</p>
 
   <h4>Idee und Aufbau</h4>
   <p>Drei Fälle: Der Schwur (Nötigung, angeklagt ist Meister Anton), Der Kassierer (Täuschung, angeklagt ist Leonhard) und Die Hand (unterlassene Hilfe, angeklagt sind der Sekretär, Karl und Anton). Anklage und Verteidigung führen ihre Beweise, im Fall Leonhard gibt es ein Kreuzverhör. Am Ende urteilst du, danach siehst du ein Musterurteil, zum Beispiel «Ungültig, aber wirksam» für den Schwur und «Alle drei sind teilschuldig» für die Hand.</p>
@@ -490,7 +499,7 @@
 </section>
 
 <section class="km-sek" id="km-portraet-sek">
-<details class="km" id="km-portraet"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlaufgabe Nr. 2</span><span class="km-sum-t">Kommentar zu «Porträt aus mehreren Sichten»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-portraet-h">Porträt aus mehreren Sichten</h3>
+<details class="km" id="km-portraet"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 3</span><span class="km-sum-t">Kommentar zu «Porträt aus mehreren Sichten»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-portraet-h">Porträt aus mehreren Sichten</h3>
   <p class="km-meta">Acht Figuren, je ein Porträt, verbunden zu einem Netz.</p>
 
   <h4>Aufgabe und Form</h4>
@@ -554,7 +563,7 @@
         <button type="button" class="pf-skip">Überspringen</button>
       </div>
       <div class="pf-kopf">
-        <p class="nr"><span>Wahlaufgabe Nr. 3 · Tinder-Profile</span></p>
+        <p class="nr"><span>Wahlelement 4 · Tinder-Profile</span></p>
         <h2 id="h-profile" class="pf-titel">Und wenn sie <em>heute</em> swipen würden?</h2>
         <p class="pf-lead">Wen man heiratet, entscheidet bei Hebbel nicht die Liebe, sondern der Stand: Mitgift, Beruf, Leumund. Klara wird nicht gefragt, sie wird eingeschätzt. Ein Dating-Profil führt diese Rechnung heute noch vor: ein Bild, ein paar Zeilen, ein Urteil in drei Sekunden.</p>
         <span class="pf-weiter" aria-hidden="true">Weiter scrollen</span>
@@ -582,7 +591,7 @@
 <div class="ue ue-profil-vor" aria-hidden="true"></div>
 
 <section class="km-sek" id="km-profile-sek">
-<details class="km" id="km-profile"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlaufgabe Nr. 3</span><span class="km-sum-t">Kommentar zu «Tinder-Profile»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-profile-h">Tinder-Profile</h3>
+<details class="km" id="km-profile"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 4</span><span class="km-sum-t">Kommentar zu «Tinder-Profile»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-profile-h">Tinder-Profile</h3>
   <p class="km-meta">Sieben Figuren, sieben Profile, ein Urteil in drei Sekunden.</p>
 
   <h4>Aufgabe und Form</h4>
@@ -772,22 +781,22 @@
 <script type="module" src="js/intro/main.js?v=20261208j"></script>
 <script src="js/geschichte-daten.js?v=20261211a"></script>
 <script src="js/geschichte-szenen.js?v=20261208j"></script>
-<script src="js/geschichte-buch.js?v=20261211a"></script>
+<script src="js/geschichte-buch.js?v=20261211n"></script>
 <script src="js/tribunal-daten.js?v=20261208j"></script>
 <script src="js/tribunal.js?v=20261211b"></script>
 <script type="module" src="js/gerichtssaal.js?v=20261208j"></script>
 <script src="js/figuren-daten.js?v=20261211k"></script>
 <script src="js/figuren-gesichter.js?v=20261211k"></script>
-<script src="js/figuren-text-klara.js?v=20261211k"></script>
+<script src="js/figuren-text-klara.js?v=20261211n"></script>
 <script src="js/figuren-text-anton.js?v=20261211k"></script>
 <script src="js/figuren-text-mutter.js?v=20261211k"></script>
-<script src="js/figuren-text-karl.js?v=20261211k"></script>
-<script src="js/figuren-text-leonhard.js?v=20261211k"></script>
-<script src="js/figuren-text-sekretaer.js?v=20261211k"></script>
-<script src="js/figuren-text-wolfram.js?v=20261211k"></script>
+<script src="js/figuren-text-karl.js?v=20261211n"></script>
+<script src="js/figuren-text-leonhard.js?v=20261211n"></script>
+<script src="js/figuren-text-sekretaer.js?v=20261211n"></script>
+<script src="js/figuren-text-wolfram.js?v=20261211n"></script>
 <script src="js/figuren-text-adam.js?v=20261211k"></script>
 <script src="js/figuren-netz.js?v=20261211r" defer></script>
-<script src="js/figuren-portraet.js?v=20261211k" defer></script>
+<script src="js/figuren-portraet.js?v=20261211n" defer></script>
 <script src="js/profile-daten.js?v=20261208uf3" defer></script>
 <script src="js/profile.js?v=20261208uf3" defer></script>
 <script src="js/site.js?v=20261208j" defer></script>

@@ -63,7 +63,7 @@ window.FIGUREN_TEXT.sekretaer = {
   deutung: 'Deutung: Friedrich steht für die Hoffnung, es gebe einen Weg aus der Enge. Er kennt Klara von klein auf und liebt sie. Gerade er zeigt aber, dass auch der Gebildete nicht frei ist: «Darüber kann kein Mann weg!» Seine einzige Antwort ist das Duell, also wieder ein Mittel der Ehre. Damit wird er zu einer Figur, die verändern will und doch im Denken der Zeit bleibt.',
   themen: {
     ehre:'Friedrich schlägt ein Duell vor, um Klaras Ehre zu retten. Deutung: Damit folgt er dem Ehrbegriff der Zeit, obwohl er Klaras Schande nicht verurteilt.',
-    moral:'Er will Klara heiraten, obwohl sie ein Kind von einem anderen erwartet. Deutung: Das zeigt eine menschlichere Moral als die von Anton, kommt aber zu spät.',
+    moral:'Er will Klara heiraten, obwohl sie ein Kind von einem anderen erwartet. Deutung: Seine Moral ist menschlicher als die von Anton, kommt aber zu spät.',
     schuld:'Er sagt selbst «ich bin schuld» und zahlt mit der eigenen Verwundung. Deutung: Er ist bereit, Schuld zu tragen, wo die anderen sie abschieben.',
     enge:'Enge der Gesellschaft: Er kehrt aus der Welt der Akademie zurück und wird trotzdem von denselben Regeln von Ruf und Schande eingeholt. Deutung: Auch Bildung öffnet keinen Ausweg.'
   },

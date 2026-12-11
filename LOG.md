@@ -163,3 +163,7 @@ Neueste Einträge **oben**. Format:
 - Genau 4 Wahlaufgaben; Klaras Tagebuch und Platzhalter «Ein anderes Ende» entfernt; alle Kommentare eingeklappt (`<details>`, Tastatur bedienbar).
 - Neu: Auge unter «Auf einen Blick» (folgt der Maus), Titel-Zeichnung und Randnotiz, Zeitstrahl in «Epoche», Sprechblase im Schlusswort, KI-Tafel «20 %» bei den Quellen, Figuren-Auftritt doppelt so lang, Übergänge um die Tinder-Profile. Handlung und Themen sprachlich überarbeitet (Humanizer), Themen mit Belegen. Disclaimer im Tribunal entfernt.
 - Hinweis: Die 20 % KI stehen auf Justins Wunsch laut Arbeitsblatt-Vorgabe auf der Seite; die Absprache vom 6.12. (Grenze entfällt) bleibt gültig, der Text sagt offen, dass Design und Bau deutlich mehr KI enthalten.
+
+## 2026-12-11 (Abend) · Justin (mit Claude)
+- Wahlaufgaben heissen überall «Wahlelement 1–4». «Du bist Klara»: neues Leinen-Cover mit Prägung, Deckelschwung mit Schatten und Licht, Rückseite als Vorsatzpapier (kein Aufblitzen), «So geht's» ersetzt durch einen Satz mit «Überspringen», «Neu beginnen» im offenen Buch.
+- Porträt-Ansicht: ohne Gelb, kräftigere Schrift, ruhigere Trenner, runder Zurück-Knopf, Texte ohne Gedankenstrich-Einschübe (Zitate wörtlich).

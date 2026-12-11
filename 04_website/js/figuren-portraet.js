@@ -92,7 +92,7 @@
       '<div class="fo-bild" aria-hidden="true"></div></div>' +
       '<div class="fo-name"><h2 tabindex="-1"></h2><p class="fo-rolle"></p></div>' +
       '<div class="fo-chips" aria-label="Beziehungen"></div></div>' +
-    '<div class="fo-rechts"><div class="fo-kopfzeile"><p class="label">Porträt aus mehreren Sichten</p><button type="button" class="fo-zurueck">← Zurück zur Karte<kbd>Esc</kbd></button></div>' +
+    '<div class="fo-rechts"><div class="fo-kopfzeile"><p class="label">Porträt aus mehreren Sichten</p><button type="button" class="fo-zurueck"><span class="pf" aria-hidden="true">←</span>Zurück zur Karte<kbd>Esc</kbd></button></div>' +
       '<div class="fo-reiter" role="tablist" aria-label="Sichten">' + REIT.map(function (r) { return '<button type="button" role="tab" id="for-' + r[0] + '" data-r="' + r[0] + '" aria-selected="false" aria-controls="fo-feld" tabindex="-1">' + r[1] + '</button>'; }).join('') + '<span class="fo-strich" aria-hidden="true"></span></div>' +
       '<div class="fo-feld" id="fo-feld" role="tabpanel" tabindex="0"></div></div>';
   site.appendChild(ov);

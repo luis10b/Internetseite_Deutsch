@@ -41,7 +41,7 @@ window.FIGUREN_TEXT.leonhard = {
              'Nach Klaras Abgang zweifelt er kurz, dann kommt der Sekretär mit Pistolen. Jetzt bietet er an, Klara zu heiraten (S. 85).'],
      q:{z:'Ein Mensch, von dem du dies alles erwartest, überrascht dich doch nicht, wenn er Nein sagt?', s:'80', wer:'Leonhard zu Klara, Akt III'}}
   ],
-  wandel: 'Leonhard ändert sich im Stück kaum. In Akt I plant er seinen Aufstieg, in Akt III weist er Klara mit den gleichen Gründen ab: Amt, Ansehen, Bürgermeister. Erst als der Sekretär ihm die Pistole zeigt, bietet er an, Klara zu heiraten (S. 85), und will sich noch am selben Abend verloben (S. 86). Deutung: Das ist kein Wandel der Gesinnung, sondern Angst.',
+  wandel: 'Leonhard ändert sich im Stück kaum. In Akt I plant er seinen Aufstieg, in Akt III weist er Klara mit den gleichen Gründen ab: Amt, Ansehen, Bürgermeister. Erst als der Sekretär ihm die Pistole zeigt, bietet er an, Klara zu heiraten (S. 85), und will sich noch am selben Abend verloben (S. 86). Deutung: Die Gesinnung hat sich nicht gewandelt, er hat Angst.',
   schicksal: 'Der Sekretär führt ihn mit Pistolen aus dem Haus (S. 86). Das Duell wird nicht gezeigt. Später sagt der Sekretär: «Sie ist gerächt – Der Bube liegt» (S. 93). Dass Leonhard tot ist, steht nicht ausdrücklich im Text. Deutung: Gemeint ist Leonhard, er fällt im Duell.',
   beziehungen: [
     {mit:'klara', art:'Verlobter und Vater ihres Kindes', t:'Er drängt Klara, löst sich dann von ihr und schickt den Absagebrief am Todestag ihrer Mutter. Als Klara ihn in Akt III um die Heirat bittet, lehnt er ab, obwohl sie ein Kind erwartet. Danach lässt er sie gehen, obwohl sie ihren Tod ankündigt.',
@@ -88,7 +88,7 @@ window.FIGUREN_TEXT.leonhard = {
            'Nach ihrem Abgang sagt er sich: «Ich muss sie heiraten!» (S. 84). Er schwankt, ist also nicht ganz ohne Gewissen.'],
     urteil:'Deutung: Leonhard hat Klara nicht in den Brunnen gestossen, aber er hätte sie retten können. Seine Schuld ist die Gleichgültigkeit: Er weiss, was sie erwartet, und entscheidet sich für seinen Vorteil.'
   },
-  deutung: 'Deutung: Leonhard steht für den Mann, der in der bürgerlichen Welt aufsteigen will und dafür Wort und Gefühl opfert. Er nennt sich «Mann von Wort» und bricht sein Wort. Er ist kein Monster, sondern handelt so, wie es in seiner Welt üblich ist: Er rechnet. Gerade das macht ihn gefährlich. Er zeigt, dass die Frau in dieser Welt an ihrem Ruf hängt und der Mann sein Ansehen auf ihre Kosten schützt.',
+  deutung: 'Deutung: Leonhard steht für den Mann, der in der bürgerlichen Welt aufsteigen will und dafür Wort und Gefühl opfert. Er nennt sich «Mann von Wort» und bricht sein Wort. Er handelt so, wie es in seiner Welt üblich ist: Er rechnet, und gerade das macht ihn gefährlich. An ihm sieht man, dass die Frau in dieser Welt an ihrem Ruf hängt und der Mann sein Ansehen auf ihre Kosten schützt.',
   themen: {
     ehre:'Leonhard denkt bei Ehre an Amt und Ansehen. Seine Ehre ist Fassade: Er beruft sich auf sein Wort, um Klara abzuweisen (S. 82).',
     moral:'Er kennt die Regeln, die Bibel und die Tugenden, und benutzt sie für sich. Klaras Schwur versteht er nicht (S. 81).',
