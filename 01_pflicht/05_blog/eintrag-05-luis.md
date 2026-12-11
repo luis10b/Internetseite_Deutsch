@@ -2,10 +2,10 @@
 
 *Gelesen: Erster Akt, siebente Szene*
 
-Diese Szene hat mich beim Lesen am meisten mitgenommen, weil in ein paar Minuten so viel passiert. Zwei Gerichtsdiener kommen ins Haus. Adam sagt, worum es geht: «Sein Sohn hat Juwelen gestohlen.» (I,7; **S. 58**) Gemeint ist Karl, Antons Sohn. Die Mutter sagt nur «Jesus!» (I,7; **S. 58**) und stirbt. Hebbel erklärt nichts. Das macht die Stelle für mich so stark.
+In dieser Szene passiert in wenigen Minuten sehr viel. Zwei Gerichtsdiener kommen ins Haus, und Adam sagt, worum es geht: «Sein Sohn hat Juwelen gestohlen.» (I,7; **S. 58**) Die Mutter sagt nur «Jesus!» (I,7; **S. 58**) und stirbt. Hebbel erklärt dazu nichts, und genau das macht die Stelle für mich so stark.
 
-Klara wehrt sich sofort für ihren Bruder: «Vater, er ist unschuldig! Er muss unschuldig sein!» (I,7; **S. 59**) Anton antwortet: «Unschuldig, und ein Muttermörder?» (I,7; **S. 59**) Für ihn ist Karl damit nicht nur ein möglicher Dieb, sondern auch schuld am Tod der Mutter. Gleich darauf nennt er seinen Sohn einen Stümper, weil er «die Mutter umgebracht» (I,7; **S. 59**) habe.
+Danach hat mich Anton am meisten beschäftigt. Klara ruft «Vater, er ist unschuldig! Er muss unschuldig sein!» (I,7; **S. 59**), und Anton antwortet: «Unschuldig, und ein Muttermörder?» (I,7; **S. 59**) Kurz darauf sagt er, Karl sei ein Stümper, weil er «die Mutter umgebracht» (I,7; **S. 59**) habe. Ich finde, Anton übertreibt. Seine Frau ist gerade gestorben, und er ist sofort hart zu seinen Kindern, auch zu Klara.
 
-Dann bringt eine Magd einen Brief von Leonhard, und Anton sagt, noch bevor Klara ihn gelesen hat: «Du brauchst ihn nicht zu lesen!» (I,7; **S. 59**) Leonhard sagt sich darin von ihr los. Der Brief kommt also in derselben Szene, in der die Mutter stirbt und der Bruder verdächtigt wird. Ob Leonhard das so geplant hat, steht nirgends. Für Klara kommt alles auf einmal.
+Schuld am Tod der Mutter ist Karl für mich nicht. Und eine einzelne andere Person auch nicht. Die Mutter war schwer krank gewesen und hatte sich gerade erholt. Wenn man ein Haus durchsucht, rechnet man nicht damit, dass jemand stirbt. Dass ein Falscher verdächtigt wird, kann auch in der Wirklichkeit passieren.
 
-Den ganzen Ablauf erzählen wir in [Folge 2](../04_podcast/folge-02-skript.md).
+In derselben Szene bringt eine Magd noch einen Brief von Leonhard, in dem er sich von Klara lossagt. Für sie kommt also alles auf einmal. Den ganzen Ablauf erzählen wir in [Folge 2](../04_podcast/folge-02-skript.md).
