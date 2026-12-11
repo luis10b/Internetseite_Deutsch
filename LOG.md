@@ -180,3 +180,6 @@ Neueste Einträge **oben**. Format:
 ## 2026-12-11 (Abend) · Justin (mit Claude)
 - Wahlaufgaben heissen überall «Wahlelement 1–4». «Du bist Klara»: neues Leinen-Cover mit Prägung, Deckelschwung mit Schatten und Licht, Rückseite als Vorsatzpapier (kein Aufblitzen), «So geht's» ersetzt durch einen Satz mit «Überspringen», «Neu beginnen» im offenen Buch.
 - Porträt-Ansicht: ohne Gelb, kräftigere Schrift, ruhigere Trenner, runder Zurück-Knopf, Texte ohne Gedankenstrich-Einschübe (Zitate wörtlich).
+
+## 2026-12-11 (Abend) · Justin (mit Claude)
+- Pflichtaufgabe 3 Interpretation: Thema «Ehre als Gefängnis: Wer ist schuld an Klaras Tod?», Leitthese, 5 Teilthesen mit 17 geprüften Textstellen (Seitenzahlen gegen `00_buch` abgeglichen), Bezüge Zeitgeschichte, Autor, Vergleich, Gegenwart, Gegenposition, Fazit. Abschnitt nach «Handlung», Leitlinie zeichnet sich beim Scrollen. Menü neu nummeriert.

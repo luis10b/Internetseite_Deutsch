@@ -6,7 +6,7 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 |---|---|---|---|
 | Pflicht | 1 Kritik | | offen |
 | Pflicht | 2 Kommunikationsmodell | | offen |
-| Pflicht | 3 Interpretation | | offen |
+| Pflicht | 3 Interpretation | Justin (mit Claude) | fertig (11.12.): «Ehre als Gefängnis», Abschnitt `#interpretation` auf der Seite (`04_website/`, Prüfung `node 04_website/tools/interpretation-pruefen.mjs`) |
 | Pflicht | 4 Podcast Folge 1 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 2 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 3 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |

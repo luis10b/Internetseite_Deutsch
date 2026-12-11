@@ -1,0 +1,54 @@
+/* Pflichtaufgabe 3: Interpretation. Papier, zentrierte Lesespalte, Leitlinie mit Stationsstempeln, Zitate als Karten. */
+#site .ip { background: transparent; }
+#site .ip .ip-spalte { max-width: 50rem; margin-inline: auto; font-family: var(--t-zit); font-size: clamp(19px, 1.5vw, 22px); line-height: 1.7; color: var(--holz-dunkel); }
+#site .ip .ip-frage { font-style: italic; color: var(--grau); font-size: 1.08em; margin-bottom: clamp(28px, 4vw, 44px); }
+#site .ip .ip-kicker { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--leder); margin-bottom: 10px; }
+
+#site .ip .ip-these { padding: clamp(26px, 4vw, 52px); background: var(--papier-hell); border: 1px solid var(--linie); border-top: 6px solid var(--leder); border-radius: var(--r2); box-shadow: 0 26px 50px -34px var(--schatten); margin-bottom: clamp(28px, 4vw, 44px); }
+#site .ip .ip-these-text { font-size: clamp(25px, 3vw, 37px); line-height: 1.28; font-weight: 500; letter-spacing: -.005em; }
+#site .ip .ip-einl { color: var(--grau); margin-bottom: clamp(52px, 7vw, 96px); }
+
+/* Leitlinie */
+#site .ip .ip-stationen { --ip-links: clamp(64px, 8vw, 96px); list-style: none; margin: 0 0 clamp(56px, 8vw, 104px); padding: 0 0 0 var(--ip-links); position: relative; --p: 0; }
+#site .ip .ip-stationen::before, #site .ip .ip-stationen::after { content: ""; position: absolute; left: calc(var(--ip-links) / 2 - 3px); top: 28px; bottom: 28px; width: 6px; border-radius: 3px; }
+#site .ip .ip-stationen::before { background: rgba(107, 65, 38, .2); }
+#site .ip .ip-stationen::after { background: linear-gradient(180deg, var(--leder), var(--messing)); transform-origin: top; transform: scaleY(var(--p)); }
+#site .ip .ip-st { position: relative; padding-bottom: clamp(52px, 7vw, 96px); }
+#site .ip .ip-st:last-child { padding-bottom: 0; }
+#site .ip .ip-stempel { position: absolute; left: calc(-1 * var(--ip-links) / 2); top: 0; translate: -50% 0; width: clamp(48px, 5vw, 60px); height: clamp(48px, 5vw, 60px); display: grid; place-items: center; z-index: 1; border-radius: 50%; border: 3px solid var(--leder); background: var(--papier); color: var(--leder); font-family: var(--t-titel); font-weight: 700; font-size: clamp(20px, 2vw, 26px); transition: background .5s var(--ease), color .5s var(--ease), transform .5s var(--ease); }
+#site .ip .ip-st.on .ip-stempel { background: var(--leder); color: var(--papier-hell); }
+#site .ip .ip-t { font-family: var(--t-titel); font-weight: 700; font-size: clamp(22px, 2.5vw, 31px); line-height: 1.18; letter-spacing: -.015em; margin: 8px 0 18px; color: var(--holz-dunkel); }
+#site .ip .ip-in p + p, #site .ip .ip-in figure + p, #site .ip .ip-in p + figure { margin-top: 1em; }
+#site .ip .ip-in q { font-style: italic; color: var(--holz); }
+
+/* Zitatkarte */
+#site .ip .ip-zit { margin: 1.3em 0; padding: 16px 22px 14px; background: var(--karte); border: 1px solid var(--linie); border-left: 4px solid var(--messing); border-radius: var(--r1); box-shadow: 0 16px 34px -26px var(--schatten); }
+#site .ip .ip-zit blockquote { font-style: italic; font-size: 1.12em; line-height: 1.45; color: var(--holz-dunkel); }
+#site .ip .ip-zit blockquote::before { content: "«"; } #site .ip .ip-zit blockquote::after { content: "»"; }
+#site .ip .ip-zit figcaption { margin-top: 8px; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--leder); }
+
+/* Bezug-Chips in Brauntönen */
+#site .ip .ip-bezug { margin-top: 1.2em; padding: 12px 16px 12px 18px; border-left: 2px solid var(--linie); font-size: .93em; line-height: 1.6; color: var(--grau); }
+#site .ip .ip-chip { display: inline-block; margin-right: 10px; padding: 2px 10px 1px; font-family: var(--t-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; border-radius: var(--r1); vertical-align: 2px; }
+#site .ip .c-zeit { background: #e6d3b1; color: #5a3a24; }
+#site .ip .c-autor { background: #c9a67a; color: #2a1812; }
+#site .ip .c-verg { background: #8a5a3a; color: #f7efdf; }
+#site .ip .c-heute { background: #3a2418; color: #f4ead6; }
+
+/* Gegenposition und Fazit */
+#site .ip .ip-gegen { padding: clamp(24px, 3.4vw, 44px); background: #ecdfc6; border: 1px solid var(--linie); border-radius: var(--r2); margin-bottom: clamp(56px, 8vw, 104px); }
+#site .ip .ip-gegen p + p { margin-top: 1em; }
+#site .ip .ip-g { font-family: var(--t-titel); font-weight: 600; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.15; letter-spacing: -.015em; margin-bottom: 16px; }
+#site .ip .ip-fazit { padding-left: 22px; border-left: 6px solid var(--leder); }
+#site .ip .ip-fazit-text { font-size: clamp(23px, 2.5vw, 31px); line-height: 1.38; font-weight: 500; }
+#site .ip .ip-hinweis { margin-top: 28px; font-family: var(--t-mono); font-size: 12px; letter-spacing: .04em; color: var(--grau); }
+
+/* Einblenden (nur mit JS und ohne reduzierte Bewegung, siehe js-Klasse am html) */
+.js #site .ip .ip-st:not(.on) .ip-t, .js #site .ip .ip-st:not(.on) .ip-in > p { opacity: 0; translate: 0 18px; }
+.js #site .ip .ip-st:not(.on) .ip-zit, .js #site .ip .ip-st:not(.on) .ip-bezug { opacity: 0; translate: 0 12px; }
+.js #site .ip .ip-st .ip-t, .js #site .ip .ip-st .ip-in > p { transition: opacity .8s var(--ease), translate .8s var(--ease); }
+.js #site .ip .ip-st .ip-zit, .js #site .ip .ip-st .ip-bezug { transition: opacity 1.1s var(--ease) .25s, translate 1.1s var(--ease) .25s; }
+.js #site .ip .ip-st.on .ip-in > p:nth-of-type(2) { transition-delay: .12s; } .js #site .ip .ip-st.on .ip-in > p:nth-of-type(3) { transition-delay: .24s; }
+.js #site .ip .ip-stempel { transition: background .5s var(--ease), color .5s var(--ease); }
+@media (max-width: 760px) { #site .ip .ip-stationen { --ip-links: 52px; } #site .ip .ip-stempel { width: 40px; height: 40px; font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) { #site .ip .ip-stationen::after { transform: none; } #site .ip .ip-st .ip-stempel { background: var(--leder); color: var(--papier-hell); } }
