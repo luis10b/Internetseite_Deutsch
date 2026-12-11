@@ -12,7 +12,7 @@
 }
 /* Jedes Band überlappt seine Nachbarn um 1 px (Anfangs- und Endfarbe stimmen mit ihnen überein): bei krummen Seitenhöhen und
    beim Scrollen über die klebende Buchbühne blitzt so nie eine Papierzeile zwischen zwei dunklen Flächen durch. */
-#site .ue { display: block; position: relative; z-index: 1; margin: -1px 0; padding: 0; padding: 0; border: 0; pointer-events: none; overflow: hidden; --nach: var(--ue-papier); }
+#site .ue { display: block; position: relative; z-index: 1; margin: -1px 0; padding: 0; padding: 0; border: 0; pointer-events: none; --nach: var(--ue-papier); }
 /* Auftakt → Projekt: Papier hellt sich auf */
 #site .ue-auftakt { height: clamp(40px, 6vw, 80px); }
 
