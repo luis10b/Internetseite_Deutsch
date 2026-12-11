@@ -1,13 +1,9 @@
-# Eintrag 4: Wer redet hier eigentlich am meisten?
+# Eintrag 4: Warum Anton so geworden ist
 
-*Gelesen: Erster Akt, fünfte Szene, und danach habe ich gezählt*
+*Gelesen: Erster Akt, fünfte Szene*
 
-Meister Anton ist Tischler, und man hört es an seiner Sprache. Er sagt über sich: «Ich hoble mir die Bretter wohl zurecht mit meinem Eisen, aber nie die Menschen mit meinen Gedanken.» (I,5; **S. 47**) Mit Holz kennt er sich aus, mit Menschen nicht, und das weiss er selbst. Kurz darauf sagt er über Kinder: «Kinder sind wie Äcker, man sät sein gutes Korn hinein, und dann geht Unkraut auf.» (I,5; **S. 49**)
+Bis hierhin fand ich Anton einfach unsympathisch, weil er so streng und ungerecht ist. In dieser Szene hat sich das ein bisschen geändert. Er erzählt Leonhard von seiner Jugend: Sein Vater arbeitete sich «schon in seinem dreißigsten Jahre zu Tode» (I,5; **S. 52**), und er selbst sei nicht als Igel zur Welt gekommen, «aber ich bin nach und nach einer geworden» (I,5; **S. 52**). Das Bild finde ich gut. Anton hat sich Stacheln zugelegt, damit ihm niemand mehr wehtun kann.
 
-Mir kam es vor, als redete Anton im Stück ständig. Deshalb habe ich gezählt, wer wie viele Wörter spricht. Das Bild zeigt das Ergebnis.
+Dazu passt, dass er heimlich seine tausend Taler an seinen alten Meister verschenkt hat. Er ist also nicht kalt. Er zeigt es nur nicht, und er kann es offenbar niemandem sagen, nicht einmal seiner Familie. Ich glaube, dass genau das später zum Problem wird. Wer so gelernt hat, hart zu sein, kann Klara im entscheidenden Moment keine Hilfe sein.
 
-![Balkendiagramm: Wer redet wie viel? Meister Anton am meisten, dann Klara, Leonhard, der Sekretär, Karl, die Mutter und Wolfram.](bilder/redeanteile.png)
-
-*Bild: eigene Zählung nach dem Reclam-Text (Luis, mit Claude). Gezählt sind alle Wörter, die eine Figur spricht, ohne Regieanweisungen.*
-
-Anton spricht mit rund 4500 Wörtern am meisten. Klara folgt mit deutlich über 3000 Wörtern, danach kommen Leonhard und der Sekretär. Das Stück heisst nach einer Frau, aber der Vater redet am meisten. Das passt zu unserem Thema, dem Bild der Frau im 19. Jahrhundert. Klara hat die Hauptrolle, und trotzdem bestimmt der Vater, was gesagt wird.
+Trotzdem entschuldigt es für mich nicht alles. Dass Anton arm war und es schwer hatte, erklärt, warum er so ist. Es erklärt nicht, warum er seine Tochter später an der toten Mutter schwören lässt. Ich bin mir noch unsicher, wie ich ihn beurteilen soll, und ich glaube, Hebbel wollte das auch so.
