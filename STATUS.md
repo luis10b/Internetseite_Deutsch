@@ -13,7 +13,7 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Pflicht | 4 Podcast Folge 4 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast Folge 5 | Luis (mit Claude); Aufnahme zu dritt | Entwurf (Skript, nicht aufgenommen) |
 | Pflicht | 4 Podcast: Seitenzahlen mit gedrucktem Reclam-Heft vergleichen (`01_pflicht/04_podcast/SEITEN-PRUEFEN.md`) | Luis | offen |
-| Pflicht | 5 Blog Einträge 1–9 (`01_pflicht/05_blog/blog-final.md`, Abschnitt `#blog` «Lesetagebuch», Prüfung `node 04_website/tools/blog-pruefen.mjs`) | Justin, Luis, Joel | auf Website (11.12.) |
+| Pflicht | 5 Blog Einträge 1–9 (`01_pflicht/05_blog/blog-final.md`, Abschnitt `#blog` «Unsere Blogs», Prüfung `node 04_website/tools/blog-pruefen.mjs`) | Justin, Luis, Joel | auf Website (11.12.) |
 | Pflicht | 6 Eigene Inhalte | | offen |
 | Wahl | Eigener Vorschlag: interaktive Geschichte «Du bist Klara» (Buch, 4 Enden), Kommentar `#km-geschichte` (eingeklappt) | Justin | fertig, auf Website (11.12.) |
 | Wahl | Nr. 10 Gerichtsverhandlung «Wer ist schuld?» (3 Fälle, 3D-Saal), Kommentar im Saal-Abschnitt | Justin | fertig, auf Website (Kommentar eingeklappt, 11.12.) |

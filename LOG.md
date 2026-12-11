@@ -79,6 +79,10 @@ Neueste Einträge **oben**. Format:
 ---
 
 
+
+## 2026-12-11 · Justin (mit Claude)
+- Blog-Abschnitt heisst jetzt «Unsere Blogs». Der Abschnitt «Kritik» soll fast ans Ende vor «Quellen»; er ist noch nicht im Repo, beim Einbau dort platzieren.
+
 ## 2026-12-11 · Justin (mit Claude)
 - Pflichtaufgabe 5: Blog als Abschnitt `#blog` «Lesetagebuch» (nach Interpretation): 9 Karten als scroll-gesteuertes Karussell (`04_website/css/blog.css`, `js/blog.js`, `js/blog-daten.js`), Pfeile, Punkte, Drag, Lesezeichenband; unter 1000 px Liste. Menü und Faden ergänzt, Karte in «Unsere Arbeiten» auf «fertig».
 - Texte gegen den Buchtext geprüft (`node 04_website/tools/blog-pruefen.mjs`: 34 Zitate, alle wörtlich und mit richtiger Seite). Korrigiert: E3 (Apotheker-Konkurs: Leonhard rechtfertigt sich, fragt nicht von sich aus), E4 (tausend Taler: Gebhard, Anton erzählt es Leonhard), E7 («Darüber kann kein Mann weg» wird von «Ärmste!» gefolgt, also nicht Ablehnung), E1 (Reihenfolge Widmung/Vorwort), kleine Unschärfen in E5, E8, E9. Namen der Verfasser nicht mehr angezeigt.
