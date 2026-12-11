@@ -100,3 +100,6 @@
 @keyframes pc-puls { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.05); opacity: .55; } }
 @keyframes pc-bal { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.55); } }
 @media (max-width: 999px) { #site .pc .pc-papier { flex-direction: column; } #site .pc .pc-links { flex-basis: auto; height: 190px; } #site .pc .pc-text { max-height: none; } }
+
+/* Ausserhalb des Bildes stehen alle Animationen still: kein Dauer-Neuzeichnen im Rest der Seite */
+#site .pc.pc-ruht *, #site .pc.pc-ruht *::before, #site .pc.pc-ruht *::after { animation-play-state: paused !important; }

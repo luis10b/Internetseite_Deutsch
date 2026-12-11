@@ -135,7 +135,7 @@
   addEventListener('resize', function () { if (statisch) return; messen(); leseZiel(); pos = ziel; zeichne(true); });
   addEventListener('load', function () { if (!statisch) { messen(); leseZiel(); pos = ziel; zeichne(true); } });
   if (mq.addEventListener) mq.addEventListener('change', modus);
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { sichtbar = es[0].isIntersecting; if (sichtbar) { messen(); leseZiel(); wecken(); } }, { rootMargin: '30% 0px' }).observe(sek);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { sichtbar = es[0].isIntersecting; sek.classList.toggle('pc-ruht', !sichtbar); if (sichtbar) { messen(); leseZiel(); wecken(); } }, { rootMargin: '30% 0px' }).observe(sek);
   else sichtbar = true;
 
   // Alle Bedienung geht über die Scrollposition, damit es nur eine Quelle der Wahrheit gibt.
