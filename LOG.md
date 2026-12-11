@@ -56,6 +56,9 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-11 · Claude (Luis)
+- Podcast-Skripte Folge 1–5 überarbeitet: Gruppenchat-Vergleich und die Sätze «Am Ende könnt ihr …» entfernt, Quizfragen am Ende weg, Sprache durchgehend gesprochener und einfacher. Fakten und Zitate unverändert (Build prüft alle Zitate wörtlich). Word-Dateien neu erzeugt. @Luis liest sie noch einmal durch und passt an, was nicht nach ihm klingt.
+
 ## 2026-12-08 03:00 · Justin (mit Claude)
 - Naht Intro → Auftakt: die Linie war die Oberkante des Kerzenlicht-Glühens im Titelblatt (Maske stand an der Blattkante noch bei 66 %); Maske blendet jetzt bis zur Blattkante ganz aus, Kante weg.
 - Lesezeichen-Menü: dunkelbrauner Rand, gestrichelte Steppkante innen, kräftigerer Schatten; auf hellem und dunklem Grund geprüft, kein Gelb.

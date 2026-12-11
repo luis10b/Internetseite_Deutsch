@@ -7,15 +7,15 @@
 
 *[KALTSTART vor dem Jingle: Joel allein, ruhig]*
 
-**JOEL:** Die Mutter erzählt im ersten Akt, wie sie einem Totengräber begegnet ist. Er hat ein frisches Grab gemacht, und sie hat Blumen hineingeworfen. Sie sagt dazu «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; **S. 56**) Kurz danach ist sie selbst tot. War das Zufall? Darum geht es heute.
+**JOEL:** Die Mutter erzählt im ersten Akt, wie sie einem Totengräber begegnet ist. Er hat gerade ein frisches Grab gegraben, und sie hat Blumen hineingeworfen. Sie sagt dazu «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; **S. 56**) Kurz danach ist sie selbst tot. War das Zufall? Darum geht es heute.
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
-**LUIS:** Willkommen zu Folge 4. Zuerst die Auflösung der Quizfrage. Zwei schlechte Möglichkeiten nennt man ein Dilemma. Und Klaras Jugendfreund ist der Sekretär und nicht Leonhard. Leonhard ist der, der sie später fallen lässt.
+**LUIS:** Willkommen zu Folge 4.
 
-**JUSTIN:** Heute geht es um Dinge im Stück, die mehr bedeuten, als man zuerst denkt. Am Ende könnt ihr Motiv, Symbol und Vorausdeutung auseinanderhalten.
+**JUSTIN:** Heute geht es um Dinge im Stück, die mehr bedeuten, als man zuerst denkt. Zum Beispiel um den Brunnen und um ein Kleid.
 
-**JOEL:** Ich fange mit den Begriffen an. Die Vergleiche dazu sind von uns und nicht von Hebbel. Ein **Motiv** kommt im Text immer wieder vor, ähnlich wie der Refrain in einem Lied. Ein **Symbol** ist ein Ding, das für etwas anderes steht, ähnlich wie ein Herz-Emoji. Der Brunnen ist beides, denn er kommt oft vor und steht am Schluss für den Tod.
+**JOEL:** Ich fange kurz mit drei Begriffen an. Ein **Motiv** kommt im Text immer wieder vor. Ein **Symbol** ist ein Ding, das für etwas anderes steht. Und bei einer **Vorausdeutung** deutet der Text früh an, was später passiert. Der Brunnen ist Motiv und Symbol zugleich, denn er kommt oft vor und steht am Schluss für den Tod.
 
 *[SOUND: leises Brunnenplätschern, 3 Sek.]*
 
@@ -33,11 +33,11 @@
 
 *[SOUND: Stoff raschelt, ein Schrank wird geschlossen]*
 
-**JUSTIN:** Das zweite Symbol ist das Kleid. Gleich am Anfang trägt die Mutter ihr Hochzeitskleid. Klara erinnert sich, dass die Mutter früher von diesem Kleid gesagt hat «mein Brautkleid ist’s nicht mehr, es ist nun mein Leichenkleid» (I,1; **S. 35**). Dasselbe Kleid steht also für die Hochzeit und für den Tod. Für Klara gilt später genau das. Das ist unsere Deutung, aber statt der Hochzeit bekommt sie den Tod.
+**JUSTIN:** Das zweite Symbol ist das Kleid. Gleich am Anfang trägt die Mutter ihr Hochzeitskleid. Klara erinnert sich, dass die Mutter früher von diesem Kleid gesagt hat «mein Brautkleid ist’s nicht mehr, es ist nun mein Leichenkleid» (I,1; **S. 35**). Dasselbe Kleid steht also für die Hochzeit und für den Tod. Das ist unsere Deutung, aber bei Klara passiert genau das. Statt der Hochzeit bekommt sie den Tod.
 
 **LUIS:** Das ist doch auch eine Vorausdeutung, oder?
 
-**JOEL:** Ja, und das ist der nächste Begriff. Bei einer **Vorausdeutung** deutet der Text früh an, was später passiert, ähnlich wie ein Spoiler im Trailer. Klara sagt zum Beispiel «Dreimal träumt ich, sie läge im Sarg» (I,3; **S. 39**). Und die Mutter wirft die Blumen ins frische Grab und sagt «nun ist’s besetzt!» (I,6; **S. 56**) Wenig später stirbt sie selbst.
+**JOEL:** Ja, genau das ist eine Vorausdeutung. Klara sagt zum Beispiel «Dreimal träumt ich, sie läge im Sarg» (I,3; **S. 39**). Und die Mutter wirft die Blumen ins frische Grab und sagt «nun ist’s besetzt!» (I,6; **S. 56**) Wenig später stirbt sie selbst.
 
 **LUIS:** Also liegt schon im ersten Akt der Tod in der Luft.
 
@@ -55,17 +55,15 @@
 
 *[SOUND: Hobeln, 3 Sek.]*
 
-**LUIS:** Und der Titel? In Folge 1 haben wir gesagt, dass wir ihn später erklären. Maria Magdalena wird im Stück nie erwähnt. Dafür fällt am Schluss ein anderes Bibelwort. Der Sekretär sagt zu Anton voraus, dass er einmal wünschen wird, Klara hätte ihm «das Kopfschütteln und Achselzucken der Pharisäer» (III,11; **S. 95**) nicht erspart. Pharisäer sind in der Bibel die Selbstgerechten, die über andere urteilen. Der Titel spielt auf die biblische Sünderin an, die traditionell mit Maria Magdalena gleichgesetzt wird. Unsere Deutung ist, dass Klara wie sie von den Selbstgerechten verurteilt wird.
+**LUIS:** Und der Titel? In Folge 1 haben wir versprochen, dass wir ihn noch erklären. Maria Magdalena wird im Stück nie erwähnt. Dafür fällt am Schluss ein anderes Bibelwort. Der Sekretär sagt zu Anton voraus, dass er einmal wünschen wird, Klara hätte ihm «das Kopfschütteln und Achselzucken der Pharisäer» (III,11; **S. 95**) nicht erspart. Pharisäer sind in der Bibel die Selbstgerechten, die über andere urteilen. Der Titel spielt auf die biblische Sünderin an, die traditionell mit Maria Magdalena gleichgesetzt wird. Unsere Deutung ist, dass Klara wie sie von den Selbstgerechten verurteilt wird.
 
-**JOEL:** Und sonst die Bibel? Die kommt natürlich noch dran.
-
-**JOEL:** Gleich am Anfang erzählt die Mutter von «jene sieben Jungfrauen im Evangelium» (I,1; **S. 36**), eine Geschichte, die Klara ihr am Abend zuvor vorlesen musste. Im Gleichnis im Matthäus-Evangelium sind es übrigens zehn Jungfrauen. Ob die Mutter es einfach falsch im Kopf hat oder ob Hebbel sich verschrieben hat, lässt sich aus dem Text nicht sagen. Vor dem Gang zum Brunnen betet Klara das Vaterunser und bleibt bei einer Bitte hängen, nämlich «Vergib uns unsere Schuld, wie wir vergeben unsern Schuldigern!» (III,8; **S. 91**) Dann sagt sie, dass sie ihm vergibt. Wir lesen das als ihren Abschied von Leonhard. Und Anton erwähnt Kain, den ersten Mörder der Bibel, mit den Worten «raufte er sich nicht die Haare über Kain?» (II,1; **S. 65**)
+**JOEL:** Die Bibel kommt aber noch an anderen Stellen vor. Gleich am Anfang erzählt die Mutter von «jene sieben Jungfrauen im Evangelium» (I,1; **S. 36**), eine Geschichte, die Klara ihr am Abend zuvor vorlesen musste. Im Gleichnis im Matthäus-Evangelium sind es übrigens zehn Jungfrauen. Ob die Mutter es einfach falsch im Kopf hat oder ob Hebbel sich verschrieben hat, lässt sich aus dem Text nicht sagen. Vor dem Gang zum Brunnen betet Klara das Vaterunser und bleibt bei einer Bitte hängen, nämlich «Vergib uns unsere Schuld, wie wir vergeben unsern Schuldigern!» (III,8; **S. 91**) Dann sagt sie, dass sie ihm vergibt. Wir lesen das als ihren Abschied von Leonhard. Und Anton erwähnt Kain, den ersten Mörder der Bibel, mit den Worten «raufte er sich nicht die Haare über Kain?» (II,1; **S. 65**)
 
 **JUSTIN:** Das nennt man **Intertextualität**. Der Text bezieht sich auf einen anderen, hier auf die Bibel. Die Figuren leben in einer christlichen Welt, und ihre Regeln kommen daher.
 
 **LUIS:** Jetzt noch zur Sprache. Wie schreibt Hebbel?
 
-**JOEL:** Es sind drei Dinge. Das Stück ist in Prosa geschrieben, also nicht in Versen, und das passt zu Handwerkern. Die Figuren sprechen auch unterschiedlich. Der Sekretär redet viel und gebildet, er sagt zum Beispiel «was vergisst man nicht über Justinian und Gajus!» (II,5; **S. 71**), er kennt sich also im römischen Recht aus. Anton redet in derben Bildern aus der Werkstatt, und Klara spricht oft in Sätzen, die abbrechen. Und drittens reden sich Anton und Leonhard mit «Er» an, nicht mit «du» oder «Sie». Auch Klara sagt zu ihrem Vater «Er». Sie sagt zum Beispiel «Vater, Er sollte sich eine halbe Stunde niederlegen!» (II,1; **S. 63**)
+**JOEL:** Mir sind drei Dinge aufgefallen. Das Stück ist in Prosa geschrieben, also nicht in Versen, und das passt zu Handwerkern. Die Figuren sprechen auch unterschiedlich. Der Sekretär redet viel und gebildet, er sagt zum Beispiel «was vergisst man nicht über Justinian und Gajus!» (II,5; **S. 71**), er kennt sich also im römischen Recht aus. Anton redet in derben Bildern aus der Werkstatt, und Klara spricht oft in Sätzen, die abbrechen. Und drittens reden sich Anton und Leonhard mit «Er» an, nicht mit «du» oder «Sie». Auch Klara sagt zu ihrem Vater «Er». Sie sagt zum Beispiel «Vater, Er sollte sich eine halbe Stunde niederlegen!» (II,1; **S. 63**)
 
 **JUSTIN:** Die abgebrochenen Sätze sieht man bei Klara gut. Beim Schwur spricht sie Wort für Wort, nämlich «Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!» (I,7; **S. 60**) Später sagt sie «Ich bettle ja nicht um ein Glück, ich bettle um mein Elend» (II,6; **S. 77**). Man merkt, dass sie nichts Gutes mehr erwartet.
 
@@ -77,7 +75,7 @@
 
 **JOEL:** Der Brunnen ist das Symbol für Klaras Tod, und das Kleid steht für Hochzeit und Tod zugleich. Dazu kommt die Ehre als Motiv, das alle Figuren steuert. Hebbel schreibt in Prosa, und jede Figur spricht anders.
 
-**LUIS:** Noch eine Quizfrage. Wie nennt man es, wenn ein Text früh auf das Ende hindeutet, und welche zwei Beispiele haben wir genannt? Die Auflösung kommt in Folge 5, und dort gibt es einen Prozess. Wer ist schuld an Klaras Tod? Bis bald!
+**LUIS:** In Folge 5 gibt es einen Prozess. Wir fragen, wer schuld ist an Klaras Tod. Bis bald!
 
 **JOEL:** «Ich warf meine Blumen hinein und sprach: nun ist’s besetzt!» (I,6; **S. 56**) Das war keine Dekoration, das war Vorausdeutung.
 

@@ -11,39 +11,39 @@
 
 *[SOUND: Jingle, 5 Sek., danach leise Werkstatt-Atmosphäre]*
 
-**JOEL:** Willkommen zur letzten Folge! Zuerst die Auflösung der Quizfrage. Wenn ein Text früh auf das Ende hindeutet, nennt man das Vorausdeutung. Unsere Beispiele waren der Traum vom Sarg und die Blumen im Grab.
+**JOEL:** Willkommen zur letzten Folge!
 
-**JUSTIN:** Heute geht es um die grosse Frage, wozu das alles gut ist und was Hebbel zeigen will. Luis fasst es zusammen. Wir haben drei Teile, nämlich Thema und Deutungen, den Prozess und das Bild der Frau.
+**JUSTIN:** Heute geht es um die grosse Frage, was Hebbel mit dem Stück zeigen will. Wir haben drei Teile: Thema und Deutungen, den Prozess und das Bild der Frau.
 
-**LUIS:** Zuerst das Thema. Man könnte sagen, es geht um Ehre. Genauer gesagt geht es darum, was passiert, wenn Menschen nur noch nach Regeln leben und nicht nach dem, was dem anderen guttut. Hebbel spricht im Vorwort von der «schroffen Geschlossenheit» (Vorwort, **S. 25**), mit der sich die Menschen gegenüberstehen. Anton hat seine Regeln, Leonhard hat seine, und jeder bleibt in seinem Kreis.
+**LUIS:** Zuerst das Thema. Man könnte sagen, es geht um Ehre. Genauer gesagt darum, was passiert, wenn Menschen nur noch nach Regeln leben und nicht nach dem, was dem anderen guttut. Hebbel spricht im Vorwort von der «schroffen Geschlossenheit» (Vorwort, **S. 25**), mit der sich die Menschen gegenüberstehen. Anton hat seine Regeln, Leonhard hat seine, und jeder bleibt in seinem Kreis.
 
 **JUSTIN:** Und diese Regeln töten?
 
 **LUIS:** Am Schluss sagt es der Sekretär dem Vater direkt. «Er hat sie auf den Weg des Todes hinaus gewiesen» (III,11; **S. 94**), sagt er. Das ist unsere **Schlüsselstelle**. Der Vater hat Klara nicht in den Brunnen gestossen, aber sein Schwur und seine Drohung haben ihr, so sehen wir es, keinen anderen Weg gelassen. Die Drohung wiederholt er sogar am Schluss, nämlich «Aber ich werde ihr Platz machen, und sie weiß das, ich hab’s ihr gesagt!» (III,11; **S. 94**)
 
-**JOEL:** Und Anton sagt am Ende nur «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Das ist der letzte Satz des Stücks, und man kann ihn verschieden lesen. Kurz davor begreift er etwas, denn er sagt «Ha, mir gehen die Augen auf! Hätt ich ihr nicht Unrecht getan?» (III,11; **S. 94**) Als die Magd erzählt, was sie gesehen hat, sagt er aber «Die soll sich’s überlegen, eh sie spricht!» (III,11; **S. 94**) Man kann es auf zwei Arten lesen. Entweder ist er ratlos, weil sein Weltbild nicht mehr aufgeht, und zieht keine Folgen daraus. Oder der Satz ist schon die Einsicht, dass seine Regeln ihm das Kind genommen haben. Sicher ist nur, dass er nicht versteht, und das Stück lässt offen, ob er es später lernt.
+**JOEL:** Und Anton sagt am Ende nur «Ich verstehe die Welt nicht mehr!» (III,11; **S. 95**) Das ist der letzte Satz des Stücks, und man kann ihn verschieden lesen. Kurz davor begreift er etwas, denn er sagt «Ha, mir gehen die Augen auf! Hätt ich ihr nicht Unrecht getan?» (III,11; **S. 94**) Als die Magd erzählt, was sie gesehen hat, sagt er aber «Die soll sich’s überlegen, eh sie spricht!» (III,11; **S. 94**) Man kann das auf zwei Arten lesen. Entweder ist er ratlos, weil sein Weltbild nicht mehr aufgeht, und zieht keine Folgen daraus. Oder der Satz ist schon die Einsicht, dass seine Regeln ihm das Kind genommen haben. Sicher ist nur, dass er es nicht versteht. Ob er es später lernt, lässt das Stück offen.
 
 **LUIS:** Das sind **Interpretationsansätze**, und ich nenne drei. Der erste ist **gesellschaftskritisch**. Das Stück kritisiert die enge Moral des Kleinbürgertums, denn die Menschen haben mehr Angst vor dem Gerede als vor dem Tod. Anton sagt «Ich kann’s in einer Welt nicht aushalten, wo die Leute mitleidig sein müssten, wenn sie nicht vor mir ausspucken sollen.» (II,1; **S. 64**) Der zweite ist **individuell**. Hier trägt jede Figur eigene Schuld, Anton wegen seiner Härte, Leonhard wegen seiner Berechnung und Karl wegen seines Leichtsinns. Der dritte ist **tragisch im Sinn von Hebbel**. Das Tragische muss laut Vorwort «als ein von vornherein mit Notwendigkeit Bedingtes» (Vorwort, **S. 26**) auftreten. Die Figuren können also gar nicht anders handeln. Das widerspricht dem zweiten Ansatz, denn wer nicht anders kann, ist kaum schuldig.
 
 **JUSTIN:** Welcher stimmt?
 
-**LUIS:** Alle drei haben Argumente. Man sollte sagen können, wofür man sich entscheidet und warum. Ich finde den ersten am stärksten, weil das Stück zeigt, wie sehr alle auf andere schauen. Anton sieht die Nachbarn, Leonhard den Bürgermeister und Klara den Vater.
+**LUIS:** Alle drei haben Argumente. Wichtig ist, dass man sagen kann, wofür man sich entscheidet und warum. Ich finde den ersten am stärksten, weil das Stück zeigt, wie sehr alle auf andere schauen. Anton sieht die Nachbarn, Leonhard den Bürgermeister und Klara den Vater.
 
 *[SOUND: Holzhammer, ein Schlag, wie beim Gericht]*
 
-**JOEL:** Und jetzt, wie versprochen, der Prozess. Wer ist schuld an Klaras Tod? Ich übernehme die Anklage gegen Leonhard. Er hat Klara fallen gelassen und schon eine andere gefunden. Er sagt ihr sogar, sie könne ihrem Vater ins Gesicht sagen, «dass er allein schuld ist!» (III,4; **S. 82**) Und als sie vor ihm bettelte, sagte er «Hand und Hals sind nahe Vettern.» (III,2; **S. 79**) Mehr Kälte geht kaum.
+**JOEL:** Und jetzt der Prozess. Wer ist schuld an Klaras Tod? Ich übernehme die Anklage gegen Leonhard. Er hat Klara fallen gelassen und schon eine andere gefunden. Er sagt ihr sogar, sie könne ihrem Vater ins Gesicht sagen, «dass er allein schuld ist!» (III,4; **S. 82**) Und als sie vor ihm bettelte, sagte er «Hand und Hals sind nahe Vettern.» (III,2; **S. 79**) Kälter geht es kaum.
 
 **LUIS:** Ich klage den Vater an. Er hat ihr den Schwur abgenommen. Und selbst als die Magd sagt, was sie am Brunnen gesehen hat, geht es ihm zuerst darum, ob sie sich nicht irrt.
 
 **JUSTIN:** Ich bin das Gericht. Mein Urteil ist unsere Deutung und nicht Hebbels Wort. Keiner hat Klara in den Brunnen gestossen. Aber Leonhard hat eine Tür zugemacht, der Vater die zweite, und der Sekretär hat sie mit seiner Pistole auch nicht geöffnet. Alle drei folgen ihren Regeln und nicht ihr. Das nennt Hebbel wohl tragisch.
 
-**JOEL:** Man kann das auch anders sehen. Das ist ja der Sinn von Interpretation.
+**JOEL:** Man kann das auch anders sehen. Darum geht es ja bei einer Interpretation.
 
 *[SOUND: Glocke, Übergang]*
 
 **JOEL:** Jetzt zum Bild der Frau im 19. Jahrhundert.
 
-**JUSTIN:** Fangen wir damit an, was von einer Tochter erwartet wird. Die Mutter gibt Klara einen Rat mit auf den Weg, den schon ihre eigene Mutter ihr gegeben hat. Sie sagt «liebe ihn, wie er Gott liebt, nicht mehr, nicht weniger» (I,3; **S. 39**). Das ist der Ton. Eine Frau soll lieben, aber mit Mass.
+**JUSTIN:** Fangen wir damit an, was von einer Tochter erwartet wird. Die Mutter gibt Klara einen Rat mit auf den Weg, den schon ihre eigene Mutter ihr gegeben hat. Sie sagt «liebe ihn, wie er Gott liebt, nicht mehr, nicht weniger» (I,3; **S. 39**). So klingt das. Eine Frau soll lieben, aber mit Mass.
 
 **JOEL:** Der Wert einer Frau hängt an ihrer Ehre, und die hängt an ihrem Verhalten. Anton sagt zu Klara «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» (I,7; **S. 60**) Und er fürchtet, dass seine Tochter ein Kind bekommt, er sagt «dass du in die Wochen gekommen seist» (II,1; **S. 63**). Die Ehre der Tochter heisst hier, keusch zu bleiben. Das ist unsere Deutung.
 
@@ -53,7 +53,7 @@
 
 **JOEL:** Und viertens hat Klara kaum Spielraum. Sie sagt «Beides lieber, als Vatermörderin!» (III,4; **S. 84**) Sie wählt den Tod, um den Vater zu schützen. Die Männer haben andere Wege. Karl will zur See, und Leonhard hat eine Stelle und eine neue Braut in Aussicht. Sie haben die Wahl, Klara nicht.
 
-**LUIS:** Leonhard sagt es ihr ins Gesicht, nämlich «Tausende haben das vor dir durchgemacht» (III,2; **S. 81**). Das heisst, damit musst du leben. Ob Hebbel zeigen will, dass es das Schicksal vieler Frauen ist, ist unsere Deutung.
+**LUIS:** Leonhard sagt es ihr ins Gesicht, nämlich «Tausende haben das vor dir durchgemacht» (III,2; **S. 81**). Das heisst, damit musst du eben leben. Ob Hebbel zeigen will, dass es das Schicksal vieler Frauen ist, ist unsere Deutung.
 
 **JUSTIN:** Heisst das, die Männer sind die Täter und die Frauen die Opfer?
 
@@ -73,15 +73,15 @@
 
 **JOEL:** Und heute? Hat das noch etwas mit uns zu tun?
 
-**LUIS:** Ich finde ja. Die Ehre von damals ist nicht mehr dieselbe. Aber den Druck, was die anderen sagen, kennen wir immer noch, zum Beispiel als Gerede, als Gruppendruck oder als das Gefühl, perfekt sein zu müssen. Das ist unsere Meinung.
+**LUIS:** Ich finde schon. Die Ehre von damals ist nicht mehr dieselbe. Aber den Druck, was die anderen sagen, kennen wir immer noch, zum Beispiel als Gerede, als Gruppendruck oder als das Gefühl, perfekt sein zu müssen. Das ist unsere Meinung.
 
 **JUSTIN:** Auch die Rolle der Frau ist heute eine andere. Ganz erledigt ist das Thema aber nicht. Ein Beispiel ist die Schweiz, denn hier durften Frauen auf Bundesebene erst seit 1971 wählen.
 
 **JOEL:** Was nehmen wir mit?
 
-**LUIS:** Hebbel zeigt in «Maria Magdalena», wie eine enge Moral Menschen zerstört. Klara zeigt es am deutlichsten, denn sie hat als Frau fast keine Wahl ausser dem Tod.
+**LUIS:** Hebbel zeigt in «Maria Magdalena», wie eine enge Moral Menschen zerstört. Bei Klara sieht man es am deutlichsten, denn sie hat als Frau fast keine Wahl ausser dem Tod.
 
-**JUSTIN:** Damit sind wir am Ende von fünf Folgen. Am Anfang stand die Frage, was bei Hebbel «traurig» und was «tragisch» ist. Jetzt wisst ihr, warum Menschen an ihren eigenen Regeln zerbrechen können. Danke fürs Zuhören!
+**JUSTIN:** Damit sind wir am Ende von fünf Folgen. Am Anfang stand die Frage, was bei Hebbel «traurig» und was «tragisch» ist. Jetzt wisst ihr, wie Menschen an ihren eigenen Regeln zerbrechen können. Danke fürs Zuhören!
 
 **JOEL:** Wenn ihr mehr wissen wollt, schaut auf unsere Website.
 
