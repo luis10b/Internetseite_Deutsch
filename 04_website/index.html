@@ -4,24 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maria Magdalena · Friedrich Hebbel</title>
+<meta name="claude:search" content="Interaktive Lern-Webseite zu Hebbels Drama «Maria Magdalena»: 3D-Bibliothek als Einstieg, Kommunikationsmodell, Blog, interaktive Geschichte als Buch, Personennetz, Podcast, Gerichtssaal, Tinder-Profile. Braun-Papier-Design, scrollgesteuert, auf Deutsch.">
 <meta name="description" content="Friedrich Hebbels bürgerliches Trauerspiel «Maria Magdalena» (1844): Handlung, Figuren, Themen und Epoche.">
 <meta name="theme-color" content="#050403">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>html,body{background:#050403}#vorhang{position:fixed;inset:0;z-index:2147483000;background:#050403;pointer-events:none;transition:opacity .5s}#vorhang.weg{opacity:0}</style>
+<script>if('scrollRestoration' in history&&!location.hash)history.scrollRestoration='manual';</script>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="css/intro.css?v=20261208j">
-<link rel="stylesheet" href="css/site.css?v=20261208j">
-<link rel="stylesheet" href="css/geschichte-buch.css?v=20261208j">
-<link rel="stylesheet" href="css/tribunal.css?v=20261208j">
+<link rel="stylesheet" href="css/site.css?v=20261211e6">
+<link rel="stylesheet" href="css/auftakt-reihe.css?v=20261211s1">
+<link rel="stylesheet" href="css/geschichte-buch.css?v=20261211k7">
+<link rel="stylesheet" href="css/kritik.css?v=20261211k1">
+<link rel="stylesheet" href="css/modell.css?v=20261211m5">
+<link rel="stylesheet" href="css/interpretation.css?v=20261211i1">
+<link rel="stylesheet" href="css/blog.css?v=20261211e1">
+<link rel="stylesheet" href="css/podcast.css?v=20261211e5">
+<link rel="stylesheet" href="css/tribunal.css?v=20261211k7">
 <link rel="stylesheet" href="css/gerichtssaal.css?v=20261208j">
-<link rel="stylesheet" href="css/uebergaenge.css?v=20261208j">
+<link rel="stylesheet" href="css/uebergaenge.css?v=20261211k7">
+<link rel="stylesheet" href="css/figuren-netz.css?v=20261211k7">
+<link rel="stylesheet" href="css/figuren-portraet.css?v=20261211n">
+<link rel="stylesheet" href="css/kommentar.css?v=20261211b">
+<link rel="stylesheet" href="css/profile.css?v=20261208uf3">
+<link rel="stylesheet" href="css/abschluss.css?v=20261211e3">
+<link rel="stylesheet" href="css/titel-fries.css?v=20261211s1">
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js" } }
 </script>
 </head>
 <body>
+<div id="vorhang" aria-hidden="true"></div>
 
 <!-- ============ INTRO: die Bibliothek ============ -->
 <section id="intro" aria-label="Einstieg: die Bibliothek">
@@ -69,17 +85,22 @@
   <i class="flamme" aria-hidden="true"></i>
   <ol>
     <li><a href="#auftakt"><span>Auftakt</span></a></li>
-    <li><a href="#projekt"><span>Projekt</span></a></li>
+        <li><a href="#modell"><span>Modell</span></a></li>
+    <li><a href="#blog"><span>Blog</span></a></li>
     <li><a href="#geschichte"><span>Geschichte</span></a></li>
     <li><a href="#blick"><span>Auf einen Blick</span></a></li>
-    <li><a href="#tribunal"><span>Tribunal</span></a></li>
-    <li><a href="#handlung"><span>Handlung</span></a></li>
     <li><a href="#figuren"><span>Figuren</span></a></li>
+    <li><a href="#podcast"><span>Podcast</span></a></li>
+    <li><a href="#handlung"><span>Handlung</span></a></li>
+    <li><a href="#interpretation"><span>Interpretation</span></a></li>
+    <li><a href="#tribunal"><span>Tribunal</span></a></li>
     <li><a href="#themen"><span>Themen</span></a></li>
+    <li><a href="#profile"><span>Tinder</span></a></li>
     <li><a href="#titel"><span>Der Titel</span></a></li>
     <li><a href="#epoche"><span>Epoche</span></a></li>
     <li><a href="#hebbel"><span>Hebbel</span></a></li>
     <li><a href="#schluss"><span>Schlusswort</span></a></li>
+    <li><a href="#kritik"><span>Kritik</span></a></li>
     <li><a href="#quellen"><span>Quellen</span></a></li>
   </ol>
 </nav>
@@ -89,101 +110,197 @@
     <p class="lz-kopf"><span>Maria Magdalena</span><small>Zu einem Abschnitt springen</small></p>
     <ol>
       <li><a href="#auftakt"><b>01</b>Auftakt</a></li>
-      <li><a href="#projekt"><b>02</b>Unsere Arbeiten</a></li>
-      <li><a href="#geschichte"><b>03</b>Du bist Klara</a></li>
-      <li><a href="#blick"><b>04</b>Auf einen Blick</a></li>
-      <li><a href="#tribunal"><b>05</b>Wer ist schuld?</a></li>
-      <li><a href="#handlung"><b>06</b>Handlung</a></li>
-      <li><a href="#figuren"><b>07</b>Figuren</a></li>
-      <li><a href="#themen"><b>08</b>Themen</a></li>
-      <li><a href="#titel"><b>09</b>Der Titel</a></li>
-      <li><a href="#epoche"><b>10</b>Epoche und Vorwort</a></li>
-      <li><a href="#hebbel"><b>11</b>Friedrich Hebbel</a></li>
-      <li><a href="#schluss"><b>12</b>Schlusswort</a></li>
-      <li><a href="#quellen"><b>13</b>Quellen</a></li>
+      <li><a href="#modell"><b>02</b>Kommunikationsmodell</a></li>
+      <li><a href="#blog"><b>03</b>Unsere Blogs</a></li>
+      <li><a href="#geschichte"><b>04</b>Du bist Klara</a></li>
+      <li><a href="#blick"><b>05</b>Auf einen Blick</a></li>
+      <li><a href="#figuren"><b>06</b>Figuren</a></li>
+      <li><a href="#podcast"><b>07</b>Der Podcast</a></li>
+      <li><a href="#handlung"><b>08</b>Handlung</a></li>
+      <li><a href="#interpretation"><b>09</b>Interpretation</a></li>
+      <li><a href="#tribunal"><b>10</b>Wer ist schuld?</a></li>
+      <li><a href="#themen"><b>11</b>Themen</a></li>
+      <li><a href="#profile"><b>12</b>Tinder-Profile</a></li>
+      <li><a href="#titel"><b>13</b>Der Titel</a></li>
+      <li><a href="#epoche"><b>14</b>Epoche und Vorwort</a></li>
+      <li><a href="#hebbel"><b>15</b>Friedrich Hebbel</a></li>
+      <li><a href="#schluss"><b>16</b>Schlusswort</a></li>
+      <li><a href="#kritik"><b>17</b>Kritik</a></li>
+      <li><a href="#quellen"><b>18</b>Quellen</a></li>
     </ol>
   </nav>
 </div>
 <!-- ===== 01 AUFTAKT ===== -->
 <header id="auftakt" class="auftakt">
   <div class="wrap">
-        <svg class="kerze" viewBox="0 0 60 150" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-      <ellipse class="k-glut" cx="30" cy="36" rx="26" ry="32"/>
-      <path class="k-flamme" d="M30 8 C40 22 44 32 30 50 C16 32 20 22 30 8 Z"/>
-      <path class="k-kern" d="M30 26 C35 34 35 40 30 46 C25 40 25 34 30 26 Z"/>
-      <rect class="k-docht" x="29" y="48" width="2" height="8" rx="1"/>
-      <path class="k-wachs" d="M14 58 H46 V140 Q46 146 40 146 H20 Q14 146 14 140 Z"/>
-      <path class="k-tropfen" d="M14 58 H46 V68 Q43 78 38 68 Q34 62 28 70 Q22 78 18 68 Q15 64 14 62 Z"/>
-    </svg>
 <div class="auftakt-mitte">
     <h1 class="titel"><span class="z"><span>Maria</span></span><span class="z"><span><em>Magdalena</em></span></span></h1>
-    <span class="titel-linie" aria-hidden="true"></span>
     <p class="autor rv" style="--i:2">Friedrich Hebbel</p>
-    <p class="projekt-von rv" style="--i:3">Projekt von Justin, Luis und Joel</p>
-    <p class="unterzeile rv" style="--i:4">Ein bürgerliches Trauerspiel in drei Akten</p>
+    <div class="auftakt-reihe rv" style="--i:3">
+<svg viewBox="0 0 640 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="ar-tinte" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a20"/><stop offset="1" stop-color="#1d1410"/></linearGradient>
+<linearGradient id="ar-boden" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2a1c13" stop-opacity="0"/><stop offset=".16" stop-color="#2a1c13" stop-opacity=".55"/><stop offset=".84" stop-color="#2a1c13" stop-opacity=".55"/><stop offset="1" stop-color="#2a1c13" stop-opacity="0"/></linearGradient>
+<radialGradient id="ar-schatten"><stop offset="0" stop-color="#1d1410" stop-opacity=".28"/><stop offset="1" stop-color="#1d1410" stop-opacity="0"/></radialGradient>
+</defs>
+<rect class="ar-boden" x="10" y="103.4" width="620" height="1.3" fill="url(#ar-boden)"/>
+<g class="ar-f" style="--k:4" transform="translate(56 104)"><!-- Adam, Gerichtsdiener -->
+<ellipse cx="0" cy="0" rx="19" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<path d="M-6.4-82.6 Q-6.2-89.6 .6-89.6 Q7.4-89.6 7.6-82.6 L13.6-81.4 Q14.8-79.8 12-79 L-8-79.4 L-8-81.6Z"/>
+<ellipse cx=".4" cy="-75.6" rx="4.8" ry="5.2"/>
+<path d="M-2.4-71 h5.6 l.8 3 h-7.2Z"/>
+<path d="M-10-67.6 Q.8-72 11.6-67.6 Q14.6-65 14.4-58 L13.6-46 L14-41 Q12-38 10.6-39 L9.6-36 L10.4-0 L2.4-0 L1.2-30 L-.6-30 L-2.4-0 L-10.4-0 L-10-36 L-11.6-39 Q-14-38 -14.8-41 L-14.4-58 Q-14.6-65 -10-67.6Z"/>
+<path d="M-12.4-2.4 Q-3-3.4 -2.4-2 L-2.4 0 L-13.6 0Z M2.4-2 Q3-3.4 12.6-2.4 L13.8 0 L2.4 0Z"/>
+<path d="M14.4-58 L15.6-60 L27-1.2 L24.6-.6Z"/><ellipse cx="15.2" cy="-60" rx="2.5" ry="2.2"/>
+</g>
+<path d="M-9.4-64 L-10.4-44 M9.6-64 L12.4-46" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/><path d="M-1.8-67 L-1.8-34" stroke="#f4ead6" stroke-opacity=".3" stroke-width=".8" fill="none"/>
+</g>
+<g class="ar-f" style="--k:3" transform="translate(124 104)"><!-- Wolfram, Kaufmann -->
+<ellipse cx="0" cy="0" rx="20" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<ellipse cx=".6" cy="-67.6" rx="5.4" ry="6"/>
+<path d="M-2.6-62 h6.4 l1 3 h-8.4Z"/>
+<path d="M-8.4-58.6 Q.8-62.4 10-58.6 Q15.6-55 16.4-45 Q17.4-34 11.6-29 L10.6-0 L2.2-0 L1.2-26 L-.2-26 L-1.4-0 L-10.2-0 L-10.6-29 Q-16.6-34 -15.4-45 Q-14.8-55 -8.4-58.6Z"/>
+<path d="M-12-2.4 Q-3-3.4 -2.2-2 L-2.2 0 L-13.2 0Z M2.6-2 Q3.4-3.4 12.4-2.4 L13.6 0 L2.6 0Z"/>
+</g>
+<path d="M-8.6-56 L-11.6-40 M9.6-56 L13.4-42" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/><path d="M.4-60 Q-1-46 .4-32" stroke="#f4ead6" stroke-opacity=".3" stroke-width=".8" fill="none"/><path d="M-4-46 Q4-43 8-47" stroke="#f4ead6" stroke-opacity=".35" stroke-width=".8" fill="none"/>
+</g>
+<g class="ar-f" style="--k:2" transform="translate(192 104)"><!-- Sekretär -->
+<ellipse cx="0" cy="0" rx="17" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<path d="M-5.6-91.6 L-4.8-103 Q.2-104.4 5.2-103 L6-91.6 Q9.6-91 9.6-89.6 Q.2-87.8 -9.2-89.6 Q-9.2-91 -5.6-91.6Z"/>
+<ellipse cx=".2" cy="-82.4" rx="5" ry="6.2"/>
+<path d="M-2.4-76.6 h5.2 l.6 3.2 h-6.4Z"/>
+<path d="M-9.8-70.6 Q.2-75.6 10.2-70.6 L11.6-52 L12-39 L12-28 Q12-16 10-8 L8.6-0 L2.4-0 L1.4-26 L-1-26 L-2-0 L-8.2-0 L-9.8-8 Q-12-16 -11.6-28 L-11.6-39 L-11.2-52Z"/>
+<path d="M-11.4-2.4 Q-3-3.4 -2-2 L-2 0 L-12.6 0Z M2.4-2 Q3-3.4 11.4-2.4 L12.6 0 L2.4 0Z"/>
+</g>
+<path d="M-9-66 L-10.6-38 M9.4-66 L11.6-38" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/><path d="M.2-74 L.2-38" stroke="#f4ead6" stroke-opacity=".3" stroke-width=".8" fill="none"/><path d="M-3-40 Q-6-30 -11.4-26 M3-40 Q6-30 12.2-26" stroke="#f4ead6" stroke-opacity=".3" stroke-width=".8" fill="none"/>
+</g>
+<g class="ar-f" style="--k:1" transform="translate(258 104)"><!-- Leonhard -->
+<ellipse cx="0" cy="0" rx="14" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<ellipse cx="0" cy="-83" rx="4.8" ry="6"/>
+<path d="M-2.2-77.4 h4.4 l.6 3.2 h-5.6Z"/>
+<path d="M-7.4-72.6 Q0-76 7.4-72.6 L8.6-52 L8.8-38 L9.6-28 Q10.4-16 8.6-8 L7.6-0 L1.6-0 L1-28 L-1-28 L-1.6-0 L-7.6-0 L-8.6-8 Q-10.4-16 -9.6-28 L-8.8-38 L-8.6-52Z"/>
+<path d="M-9.4-2.4 Q-2.4-3.4 -1.6-2 L-1.6 0 L-10.6 0Z M1.6-2 Q2.4-3.4 9.4-2.4 L10.6 0 L1.6 0Z"/>
+</g>
+<path d="M-6.6-68 L-7.6-40 M6.6-68 L8-40" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/><path d="M0-74 L0-34" stroke="#f4ead6" stroke-opacity=".3" stroke-width=".8" fill="none"/>
+</g>
+<g class="ar-f" style="--k:0" transform="translate(320 104)"><!-- Klara -->
+<ellipse cx="0" cy="0" rx="22" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<ellipse cx="2.6" cy="-77" rx="4.9" ry="5.8" transform="rotate(16 2.6 -77)"/>
+<circle cx="-2.4" cy="-79.6" r="3.5"/>
+<path d="M.4-72 L5.2-70.6 L4.6-67 L-.4-67.8Z"/>
+<path d="M-8-66 Q-1-69.6 7.6-67.4 Q10.4-65 9.6-58 L7.6-48 Q6.6-45 6.6-43.4 Q10-34 14.6-22 Q19-10 20-0 L-20-0 Q-19-10 -14.6-22 Q-10-34 -6.6-43.4 Q-6.6-45 -7.6-48 L-9-58 Q-9-64 -8-66Z"/>
+</g>
+<path d="M-8-62 L-8.6-52 Q-5-47 -2-46.4 Q2-47 5.6-50" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/><path d="M-3.4-44 Q-1-27 -6-4 M3.4-44 Q1-27 6-4" stroke="#f4ead6" stroke-opacity=".2" stroke-width=".8" fill="none"/>
+</g>
+<g class="ar-f" style="--k:1" transform="translate(382 104)"><!-- Karl -->
+<ellipse cx="0" cy="0" rx="17" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<g transform="rotate(3.5 0 0)">
+<path d="M-6-84.2 Q-4.8-91 2.4-91 Q8.4-90.4 8.6-84.2 L16.6-82.8 Q17.4-80.6 13-80 L-8.4-80.6Z"/>
+<ellipse cx="1.2" cy="-77.6" rx="4.8" ry="5.2"/>
+<path d="M-1.4-72.6 h5 l.6 3 h-6.2Z"/>
+<path d="M-9.4-68.6 Q1.2-72.4 11.4-68.4 Q14.6-66 14.2-58 L12.8-47 Q12.4-44 10.4-43.6 L9.6-38 Q10.4-18 11.4-0 L3.6-0 L1.2-26 L-1-26 L-4.2-0 L-12.4-0 Q-9.6-18 -9.4-38 L-11.4-43.6 Q-13.6-44 -14-47 L-14.6-58 Q-14.8-66 -9.4-68.6Z"/>
+<path d="M-14.4-2.4 Q-5-3.4 -4.2-2 L-4.2 0 L-15.6 0Z M3.6-2 Q4.4-3.4 13.6-2.4 L14.8 0 L3.6 0Z"/></g>
+</g>
+<path d="M-10-64 L-10.6-46 Q-8-42 -6-42 M12-62 L12.6-46 Q10-42 8-42" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none" transform="rotate(3.5)"/>
+</g>
+<g class="ar-f" style="--k:2" transform="translate(448 104)"><!-- Meister Anton -->
+<ellipse cx="0" cy="0" rx="19" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<ellipse cx=".6" cy="-85.4" rx="5.4" ry="6.4"/>
+<path d="M-4.6-83.6 q-2.6 2.6 -1.4 6.6 l1.6-2.6Z"/>
+<path d="M-2.4-79.4 h5.8 l.8 3.4 h-7.4Z"/>
+<path d="M-11.6-75.6 Q.8-80.4 13-75.6 Q16.6-72 16.8-62 L16.2-48 L16.6-40 Q15-37 13-38 L12.2-34 L13-0 L3-0 L1.4-30 L-1.2-30 L-3.2-0 L-13.4-0 L-12.4-34 L-13.6-38 Q-16-37 -17.4-40 L-17-48 L-16.8-62 Q-16.6-72 -11.6-75.6Z"/>
+<path d="M-15.4-2.4 Q-5-3.4 -3.2-2 L-3.2 0 L-16.6 0Z M3-2 Q4.8-3.4 15-2.4 L16.4 0 L3 0Z"/>
+</g>
+<path d="M-11.4-70 L-13.6-46 M13.4-70 L15.6-46" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/><path d="M-8-68 L-9-34 L10-34 L9.4-68 Z" stroke="#f4ead6" stroke-opacity=".32" stroke-width=".9" fill="none"/>
+</g>
+<g class="ar-f" style="--k:3" transform="translate(516 104)"><!-- Mutter -->
+<ellipse cx="0" cy="0" rx="25" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<path d="M-6.6-73 Q-7.4-83.4 .4-83.4 Q8-83.4 7.6-73.4 Q7-69.4 3.4-68.4 L-3.6-68.4 Q-6.4-69.6 -6.6-73Z"/>
+<path d="M-6.4-76 Q-12-74 -10.4-68.4 Q-8.6-70 -6-70Z"/>
+<path d="M-2.2-69 h5 l.4 2.4 h-5.8Z"/>
+<path d="M-9-66 Q.6-70.4 10-66 Q12.2-63 11.6-56 L10.2-50 Q9.4-46 11-43 Q19-30 22-14 Q23.4-6 24-0 L-24-0 Q-23.4-6 -22-14 Q-19-30 -10.6-43 Q-9-46 -9.6-50 L-10.4-56 Q-10.4-63 -9-66Z"/>
+</g>
+<path d="M-6-65 Q.4-58 7-65" stroke="#f4ead6" stroke-opacity=".35" stroke-width=".9" fill="none"/><path d="M-9.6-56 L-10-48 Q-4-44 .6-44.6 Q5-44 10-48 L10.4-56" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/>
+</g>
+<g class="ar-f" style="--k:4" transform="translate(584 104)"><!-- Knabe -->
+<ellipse cx="0" cy="0" rx="11" ry="2.2" fill="url(#ar-schatten)"/>
+<g fill="url(#ar-tinte)">
+<path d="M-4.4-54 Q-3.6-60 1-60 Q5.6-60 5.8-54 L10.6-53 Q10.6-51.4 7.4-51 L-5.2-51.4Z"/>
+<ellipse cx=".8" cy="-49" rx="4" ry="4.6"/>
+<path d="M-6-43.4 Q.8-46 7.6-43.4 Q10-41 9.4-32 L9-24 L7.4-22 L7.4-0 L1.8-0 L.9-16 L-.5-16 L-1.4-0 L-7-0 L-7-22 L-8.8-24 L-9.2-32 Q-9.6-41 -6-43.4Z"/>
+<path d="M-8.8-2.4 Q-1.6-3.2 -1.4-2 L-1.4 0 L-9.8 0Z M1.8-2 Q2-3.2 9.2-2.4 L10.2 0 L1.8 0Z"/>
+</g>
+<path d="M-6.4-40 L-7.2-28 M8.2-40 L8.8-28" stroke="#f4ead6" stroke-width=".95" stroke-opacity=".78" stroke-linecap="round" fill="none"/>
+</g>
+</svg>
+</div>
+    <p class="projekt-von rv" style="--i:4">Projekt von Joel, Luis und Justin</p>
     </div>
-    <a class="weiter rv" style="--i:6" href="#projekt">Zu unseren Arbeiten <span aria-hidden="true">↓</span></a>
+    <a class="weiter rv" style="--i:6" href="#modell" aria-label="Weiterscrollen"><span>Weiterscrollen</span><i aria-hidden="true"></i></a>
   </div>
 </header>
 
 <div class="ue ue-auftakt" aria-hidden="true"></div>
 
-<!-- ===== PROJEKT-GERÜST (Platzhalter, wird Teil für Teil gefüllt) ===== -->
-<section id="projekt" class="sek projekt" aria-labelledby="h-projekt">
+<!-- ===== P2 KOMMUNIKATIONSMODELL ===== -->
+<section id="modell" class="sek modell" aria-labelledby="h-modell">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">Projekt</p>
-      <h2 id="h-projekt" class="h2 rv" style="--i:1">Unsere <em>Arbeiten</em></h2>
+      <p class="nr rv">Pflichtteil 2 · Kommunikationsmodell</p>
+      <h2 id="h-modell" class="h2 rv" style="--i:1">Das <em>Kommunikationsmodell</em></h2>
+      <p class="mo-lede rv">Wer schreibt für wen, warum, wann, wo, welche Art Literatur, und wie wird sie aufgenommen? Das Schaubild baut sich beim Scrollen auf, danach lässt sich jeder Kasten anklicken.</p>
     </div>
-
-    <h3 class="pj-gruppe rv">Pflichtteil</h3>
-    <ol class="pj-liste">
-      <li class="pj rv" id="pj-kritik"><span class="pj-nr">P1</span><h4>Kritik</h4><p>Die zwei Hauptkategorien zur Bewertung aus dem Unterricht, mit Begründung und Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-modell"><span class="pj-nr">P2</span><h4>Literarisches Kommunikationsmodell</h4><p>Wer schreibt für wen, warum, wann, wo, welche Art Literatur, wie aufgenommen.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-interpretation"><span class="pj-nr">P3</span><h4>Interpretation</h4><p>Ein Thema nach Wahl: Thesen, Bezüge zu Zeitgeschichte und Autor, Textstellen.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-eigenes"><span class="pj-nr">P6</span><h4>Eigene Inhalte</h4><p>Was das Verständnis vertieft und über den Auftrag hinausgeht.</p><span class="pj-stand">in Arbeit</span></li>
-    </ol>
-
-    <h3 class="pj-gruppe rv">Podcast und Blog <small>Pflichtteil</small></h3>
-    <div class="pj-medien">
-      <article class="pj-medium rv" id="pj-podcast" aria-labelledby="h-podcast">
-        <span class="pj-nr">P4</span>
-        <h4 id="h-podcast">Podcast</h4>
-        <p>5 Folgen: ein Überblick über das Werk, selbst eingesprochen.</p>
-        <div class="pj-platz" role="img" aria-label="Platz für die Podcast-Folgen"><i></i><i></i><i></i><i></i><i></i></div>
-        <span class="pj-stand pj-folgt">folgt</span>
-      </article>
-      <article class="pj-medium rv" id="pj-blog" aria-labelledby="h-blog" style="--i:1">
-        <span class="pj-nr">P5</span>
-        <h4 id="h-blog">Blog</h4>
-        <p>9 Einträge: subjektiv, während der Lektüre, mit Bildern, Links und Textstellen.</p>
-        <div class="pj-platz pj-platz-blog" role="img" aria-label="Platz für die Blog-Einträge"><i></i><i></i><i></i></div>
-        <span class="pj-stand pj-folgt">folgt</span>
-      </article>
+  </div>
+  <div class="mo-bruecke">
+    <div class="mo-buehne">
+      <div class="mo-rahmen"></div>
+      <p class="mo-hinweis" aria-hidden="true">Anklicken öffnet den ganzen Text</p>
+      <button type="button" class="mo-alles">Alles zeigen</button>
+      <div class="mo-blatt" role="dialog" aria-modal="false" aria-label="Details zum Modell" hidden><button type="button" class="mo-zu" aria-label="Schliessen">×</button><div class="mo-blatt-innen"></div></div>
     </div>
+  </div>
+  <div class="mo-liste" aria-label="Das Modell als Liste"></div>
+</section>
 
-    <h3 class="pj-gruppe rv">Wahlaufgaben</h3>
-    <ol class="pj-liste">
-      <li class="pj rv" id="pj-geschichte"><span class="pj-nr">W1</span><h4><a href="#geschichte">Du bist Klara</a></h4><p>Interaktive Geschichte: An jedem Wendepunkt entscheidest du, dazu die Originalstelle. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-tribunal"><span class="pj-nr">W2</span><h4><a href="#tribunal">Wer ist schuld?</a></h4><p>Gerichtsverhandlung: Anklage und Verteidigung mit Textstellen, am Ende stimmst du ab. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-tagebuch"><span class="pj-nr">W3</span><h4>Klaras Tagebuch</h4><p>Einträge zu den wichtigsten Ereignissen, aus ihrer Sicht. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-      <li class="pj rv" id="pj-ende"><span class="pj-nr">W4</span><h4>Ein anderes Ende</h4><p>Der Schluss neu geschrieben, neben dem Original. Mit Kommentar.</p><span class="pj-stand">in Arbeit</span></li>
-    </ol>
+<!-- ===== P5 BLOG: Lesetagebuch ===== -->
+<section id="blog" class="sek bl" aria-labelledby="h-blog-sek">
+  <div class="bl-bruecke">
+    <div class="bl-buehne">
+      <div class="bl-kopf">
+        <div>
+          <p class="nr">Pflichtaufgabe 5 · Blog</p>
+          <h2 id="h-blog-sek" class="bl-h2">Unsere <em>Blogs</em></h2>
+        </div>
+        <button type="button" class="bl-skip">Überspringen ↓</button>
+      </div>
+      <div class="bl-karten-huelle">
+        <ol class="bl-karten" aria-label="Neun Blogeinträge, während der Lektüre geschrieben"><li><noscript>Für die Blogs wird JavaScript gebraucht.</noscript></li></ol>
+        <button type="button" class="bl-pfeil bl-zurueck" aria-label="Vorheriger Eintrag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="bl-pfeil bl-vor" aria-label="Nächster Eintrag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="bl-fuss"><ul class="bl-punkte"></ul><span class="bl-stand" aria-live="polite">1 / 9</span></div>
+    </div>
   </div>
 </section>
+<!-- ===== /BLOG ===== -->
 
 <div class="ue ue-buch" aria-hidden="true"></div>
 
 <!-- ===== W1 GESCHICHTE: «Du bist Klara» als Buch ===== -->
 <section id="geschichte" class="sek geschichte" aria-labelledby="h-geschichte">
+  <div class="gs-buehne">
   <div class="gs-rahmen">
     <div class="gs-kopf">
-      <p class="gs-nr">W1 · Interaktive Geschichte</p>
+      <p class="gs-nr">Wahlelement 1 · Eigener Vorschlag</p>
       <h2 id="h-geschichte">Du bist Klara</h2>
-    </div>
-    <div class="gs-steuer">
-      <button type="button" id="gb-so" aria-haspopup="dialog">So geht’s</button>
-      <button type="button" id="gb-neu">Neu beginnen</button>
     </div>
     <div class="gb" role="group" aria-label="Das Buch «Du bist Klara»: links Bild und Stelle aus dem Stück, rechts Text und deine Entscheidung">
       <div class="gb-block">
@@ -191,13 +308,54 @@
         <div class="gb-seite gb-rechts"><noscript><p style="padding:2rem;color:#1d1410">Diese Geschichte braucht JavaScript.</p></noscript></div>
         <div class="gb-mess" aria-hidden="true"></div>
         <div class="gb-blatt" hidden aria-hidden="true"><div class="gb-papier gb-vorn"></div><div class="gb-papier gb-hinten"></div></div>
+        <div class="gb-um-faecher" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="gb-um-wurf" aria-hidden="true"></div>
+        <div class="gb-um-licht" aria-hidden="true"></div>
+        <div class="gb-umschlag" aria-hidden="true">
+          <div class="gb-um-vorn">
+            <span class="gb-um-falz"></span><span class="gb-um-rahmen"></span>
+            <span class="gb-um-etikett">Nach Friedrich Hebbel</span>
+            <span class="gb-um-titel"><span class="gb-um-du">Du bist</span><span class="gb-um-kl">Klara</span></span>
+            <span class="gb-um-zeile">Maria Magdalena, 1844</span>
+            <span class="gb-um-glanz"></span><span class="gb-um-tiefe"></span>
+          </div>
+          <div class="gb-um-hinten"><span class="gb-um-falz"></span><span class="gb-um-vorsatz"></span><span class="gb-um-tiefe"></span></div>
+        </div>
       </div>
       <div class="gb-band" aria-hidden="true"></div>
       <div class="gb-bar" role="progressbar" aria-label="Fortschritt der Geschichte" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="gb-balken"></span></div>
     </div>
+    <div class="gs-fuss">
+      <p class="gs-satz" id="gb-satz">Scrolle, um das Buch zu öffnen. Am Ende jeder Seite wählst du, wie Klara handelt.</p>
+      <button type="button" id="gb-skip" class="gs-skip">Überspringen</button>
+      <button type="button" id="gb-neu" class="gs-neu" hidden>Neu beginnen</button>
+    </div>
     <p id="gb-live" class="gb-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></p>
   </div>
+  </div>
 </section>
+
+<section class="km-sek" id="km-geschichte-sek">
+<details class="km" id="km-geschichte"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 1 (eigener Vorschlag)</span><span class="km-sum-t">Kommentar zu «Du bist Klara»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-geschichte-h">Du bist Klara</h3>
+  <p class="km-meta">Eine interaktive Geschichte mit acht Entscheidungen und vier Enden.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Das ist unser eigener Vorschlag: eine Geschichte zum Mitentscheiden, die wichtige Stellen des Stücks neu erzählt und anders weiterführt. Wir haben dafür ein Buch gebaut, in dem man Klaras Tag entscheidet. Auf der linken Seite steht die Originalstelle aus dem Stück, rechts der Erzähltext und die Wahl. Die Form passt, weil man bei einem Drama über Zwang erst merkt, wie eng die Wege sind, wenn man sie selbst versuchen darf.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Die Geschichte folgt den drei Akten und hat acht Entscheidungen, etwa beim Brief, beim Schwur, beim Sekretär, bei Leonhard und beim Gang zum Brunnen. Vier Enden sind möglich. «Der Brunnen» ist das Original, die drei anderen («Der Name», «Platz machen» und «Karls Faust») weichen davon ab und sind als eigener Text kenntlich.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>An den Wendepunkten stehen wörtliche Stellen. Klaras Antwort an den Sekretär, der sie fragt, ob sie ihn liebe: <q data-s="74">Lieben? Er oder der Tod!</q> Der Vorschlag an Leonhard, der kaum zu überbieten ist: <q data-s="80">Heirate mich – ich lebe nicht lange.</q> Das Original endet mit dem Satz des Vaters: <q data-s="95">Ich verstehe die Welt nicht mehr!</q> Gerade dieser Schluss ist die Katastrophe im Sinn des Dramas: Der Mensch, der die Ordnung verteidigt, begreift nicht, was sie angerichtet hat.</p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Hebbel zeigt ein bürgerliches Trauerspiel ohne Bösewicht. Die abweichenden Enden prüfen das, und in jedem bleibt ein Rest. Die Ehe in «Der Name» rettet den Namen, nicht die Frau. In «Platz machen» schweigt der Vater und öffnet die Tür nach draussen. In «Karls Faust» trifft die Gewalt dieselbe Familie, deren Ehre sie verteidigen soll. Das ist unsere Deutung: Solange alle nach den Regeln ihres Standes handeln, gibt es bei Hebbel keinen Ausweg, der Klara hilft.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Eine Geschichte mit Wahl kann das Stück nicht ersetzen und macht es leichter, als es ist. Die Ersatzenden spielen Möglichkeiten durch, die Hebbel nicht ausführt. Die Struktur haben wir selbst entworfen und durchdacht, das Endresultat hat danach die KI ausgebaut. Wir haben es gelesen und an den Szenen des Stücks geprüft.</p>
+</div></details>
+</section>
+
 
 <div class="ue ue-aus-buch" aria-hidden="true"></div>
 
@@ -207,6 +365,32 @@
     <div class="kopf">
       <p class="nr rv">01</p>
       <h2 id="h-blick" class="h2 rv" style="--i:1">Auf einen <em>Blick</em></h2>
+      <figure class="auge rv" style="--i:2" id="auge" aria-label="Ein gezeichnetes Auge, das der Maus folgt">
+        <svg viewBox="0 0 480 240" role="img" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="auge-clip"><path id="auge-form" d="M30 120Q240 2 450 120Q240 218 30 120Z"/></clipPath>
+            <radialGradient id="auge-iris" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9a6139"/><stop offset=".55" stop-color="#6b4126"/><stop offset="1" stop-color="#2a1812"/></radialGradient>
+            <linearGradient id="auge-schatten" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1812" stop-opacity=".34"/><stop offset=".45" stop-color="#2a1812" stop-opacity="0"/></linearGradient>
+          </defs>
+          <path id="auge-weiss" d="M30 120Q240 2 450 120Q240 218 30 120Z" fill="#fbf5e8"/>
+          <g clip-path="url(#auge-clip)">
+            <g id="auge-blick">
+              <circle r="52" fill="url(#auge-iris)"/>
+              <circle r="52" fill="none" stroke="#1d1410" stroke-width="1.6"/>
+              <circle r="40" fill="none" stroke="#f4ead6" stroke-opacity=".16" stroke-width="22" stroke-dasharray="1.4 5.2"/>
+              <circle r="30" fill="none" stroke="#1d1410" stroke-opacity=".28" stroke-width="10" stroke-dasharray="1 4.4"/>
+              <circle r="21" fill="#120a06"/>
+              <circle cx="-15" cy="-17" r="7.5" fill="#fffdf6" fill-opacity=".92"/>
+              <circle cx="12" cy="14" r="3" fill="#fffdf6" fill-opacity=".5"/>
+            </g>
+            <path d="M30 120Q240 2 450 120Q240 218 30 120Z" id="auge-lid" fill="url(#auge-schatten)"/>
+          </g>
+          <path id="auge-falte" d="M64 92Q240 -34 416 92" fill="none" stroke="#2a1812" stroke-opacity=".5" stroke-width="1.2" stroke-linecap="round"/>
+          <path id="auge-wimpern" d="" fill="none" stroke="#1d1410" stroke-width="1.7" stroke-linecap="round"/>
+          <path id="auge-rand" d="M30 120Q240 2 450 120Q240 218 30 120Z" fill="none" stroke="#1d1410" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M44 146Q70 160 96 160M384 160Q410 160 436 146" fill="none" stroke="#2a1812" stroke-opacity=".35" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+      </figure>
     </div>
     <dl class="fakten" data-stagger>
       <div class="rv"><dt>Autor</dt><dd>Friedrich Hebbel</dd></div>
@@ -221,94 +405,12 @@
   </div>
 </section>
 
-<div class="ue ue-saal" aria-hidden="true"></div>
-
-<!-- ===== W2 TRIBUNAL: drei Verhandlungen zum Mitentscheiden ===== -->
-<section id="tribunal" class="sek tribunal" aria-labelledby="h-tribunal">
-  <div class="tr-teaser" id="tr-teaser">
-    <div class="tr-teaser-mitte">
-      <div class="tr-teaser-kopf">
-        <p class="tr-etikett-nr">W2 · Aktendeckel</p>
-        <h2 id="h-tribunal">Wer ist schuld?</h2>
-        <p class="tr-hinweis-scroll" aria-hidden="true">Weiter scrollen</p>
-      </div>
-      <button type="button" id="tr-betreten" class="tr-betreten" aria-label="Gerichtssaal betreten">Gerichtssaal betreten</button>
-    </div>
-  </div>
-  <div id="tr-overlay" class="tr-overlay" role="dialog" aria-modal="true" aria-labelledby="h-tribunal-saal" tabindex="-1">
-    <div class="tr-saal">
-      <div class="tr-etikett">
-        <p class="tr-etikett-nr">W2 · Aktendeckel</p>
-        <h2 id="h-tribunal-saal">Wer ist schuld?</h2>
-      </div>
-    </div>
-    <div class="tr-tisch">
-      <div id="tr-app" class="tr-app"><noscript>Für das Tribunal wird JavaScript gebraucht.</noscript></div>
-    </div>
-    <div class="gs-knoepfe"><button type="button" class="gs-verlassen">Saal verlassen</button></div>
-  </div>
-  <aside class="tr-kommentar" aria-label="Kommentar der Gruppe">
-    <div class="tr-kommentar-blatt">
-      <h3>Unser Kommentar</h3>
-      <p>[Platzhalter: von der Gruppe selbst zu schreiben. Warum diese drei Fälle? Welche Textstelle war am schwersten zu bewerten? Was hat sich beim Bauen an unserer Deutung verändert?]</p>
-    </div>
-  </aside>
-</section>
-
-<div class="ue ue-blick" aria-hidden="true"></div>
-
-<!-- ===== 03 HANDLUNG ===== -->
-<section id="handlung" class="sek handlung" aria-labelledby="h-handlung">
-  <div class="wrap">
-    <div class="kopf kopf-quer">
-      <p class="nr rv">02</p>
-      <h2 id="h-handlung" class="h2 rv" style="--i:1">Handlung in <em>drei Akten</em></h2>
-    </div>
-
-    <article class="akt">
-      <div class="akt-num rv" aria-hidden="true">I</div>
-      <div class="akt-text">
-        <h3 class="h3 rv">Erster Akt: Die Schande kommt ins Haus</h3>
-        <div class="fliess rv">
-          <p>Die Mutter ist von schwerer Krankheit genesen und geht im Hochzeitskleid, das einst ihr Totenkleid werden soll, zur Kirche. Klara ist von ihrem Verlobten Leonhard schwanger. Sie hat sich ihm hingegeben, weil er eifersüchtig auf den zurückgekehrten Sekretär war und einen Liebesbeweis verlangte.</p>
-          <p>Leonhard hat sich die Kassiererstelle erschlichen, indem er seinen Mitbewerber betrunken machte. Er hofft auf Klaras Mitgift und erfährt, dass Meister Anton die tausend Taler längst seinem alten Lehrmeister geliehen und die Schuld erlassen hat. Dann wird Karl beschuldigt, beim Kaufmann Wolfram Juwelen gestohlen zu haben; Gerichtsdiener Adam, der mit Anton eine alte Rechnung offen hat, verhaftet ihn genüsslich. Die Mutter stirbt am Schreck.</p>
-          <p>Leonhard nutzt die Schande als Vorwand und löst per Brief die Verlobung. Anton verlangt von Klara einen Schwur, dass sie ihm keine Schande macht.</p>
-        </div>
-        <p class="wende rv"><span class="label">Wendepunkt</span>Der Schwur bindet Klara: Sie darf ihr Geheimnis nun niemandem mehr anvertrauen.</p>
-      </div>
-    </article>
-
-    <article class="akt">
-      <div class="akt-num rv" aria-hidden="true">II</div>
-      <div class="akt-text">
-        <h3 class="h3 rv">Zweiter Akt: Die Drohung</h3>
-        <div class="fliess rv">
-          <p>Meister Anton droht, sich die Kehle durchzuschneiden, falls auch Klara ihm Schande macht. Kaufmann Wolfram bringt die Nachricht, dass Karl unschuldig ist: Wolframs geisteskranke Frau hatte die Juwelen an sich genommen.</p>
-          <p>Der Sekretär gesteht Klara seine Liebe, und sie gesteht ihm die Schwangerschaft. Sein Satz: <q class="zit">Darüber kann kein Mann weg!</q> Er will Leonhard zum Duell fordern. Klara geht zu Leonhard.</p>
-        </div>
-        <p class="wende rv"><span class="label">Wendepunkt</span>Auch der Mann, der sie liebt, kommt über die Schande nicht hinweg. Klara steht allein.</p>
-      </div>
-    </article>
-
-    <article class="akt">
-      <div class="akt-num rv" aria-hidden="true">III</div>
-      <div class="akt-text">
-        <h3 class="h3 rv">Dritter Akt: Der Brunnen</h3>
-        <div class="fliess rv">
-          <p>Klara fleht Leonhard an, sie zu heiraten, um den Vater zu retten. Er lehnt kalt ab; er will inzwischen die Nichte des Bürgermeisters heiraten. Der Sekretär erschiesst Leonhard im Duell, wird aber selbst tödlich verwundet. Karl, wieder frei, will als Matrose zur See.</p>
-          <p>Klara stürzt sich in den Brunnen. Es soll wie ein Unfall aussehen, doch eine Magd hat gesehen, dass sie sprang. Der sterbende Sekretär hält Anton vor, er habe seine Tochter auf den Weg des Todes gewiesen. Antons letzter Satz ist zugleich das Schlusswort des Stücks: <q class="zit">Ich verstehe die Welt nicht mehr!</q></p>
-        </div>
-        <p class="wende rv"><span class="label">Wendepunkt</span>Leonhard weist Klara ab. Von da an bleibt ihr nur noch der Tod, um den Vater zu schützen.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
+<div class="ue ue-fig-vor" aria-hidden="true"></div>
 <!-- ===== 04 FIGUREN ===== -->
 <section id="figuren" class="sek figuren" aria-labelledby="h-figuren">
   <div class="wrap">
     <div class="kopf kopf-quer">
-      <p class="nr rv">03</p>
+      <p class="nr rv">02</p>
       <h2 id="h-figuren" class="h2 rv" style="--i:1"><em>Figuren</em> und ihre Beziehungen</h2>
     </div>
 
@@ -419,6 +521,243 @@
   </div>
 </section>
 
+<section class="km-sek" id="km-portraet-sek">
+<details class="km" id="km-portraet"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 2</span><span class="km-sum-t">Kommentar zu «Porträt aus mehreren Sichten»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-portraet-h">Porträt aus mehreren Sichten</h3>
+  <p class="km-meta">Acht Figuren, je ein Porträt, verbunden zu einem Netz.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Verlangt ist ein Porträt, in dem verschiedene Personen über die Hauptfigur sprechen. Wir haben das auf alle acht Figuren ausgedehnt und als Beziehungsnetz gebaut: Wer ein Gesicht anklickt, liest dessen Porträt und kann von dort zu den anderen springen. So zeigt sich, was Klara über sich selbst sagt und wie die anderen sie sehen. Diese Form passt, weil das Stück selbst aus Blicken besteht. Kaum jemand im Haus spricht aus, was er denkt, und jeder urteilt über die anderen.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Jedes Porträt hat sieben Reiter: Steckbrief, Akte, Beziehungen, Innenleben, Schuld, Themen und Stellen. Unter «Beziehungen» steht, was eine Figur von den anderen hält, und «So sehen andere …» sammelt deren Urteile. Das Netz in der Mitte ist eine Figurenkonstellation: Klara steht im Zentrum, Linien führen zu Vater, Mutter, Bruder, Leonhard und Sekretär. Die Radierungen sind bewusst ohne Farbe gehalten, damit die Seite zum Buch passt.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Jedes Porträt stützt sich auf Textstellen. Für Klara ist es der Schwur am Sarg der Mutter: <q data-s="60">Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!</q> Für Anton ist es der Satz, der seine Haltung zusammenfasst: <q data-s="65">alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!</q> Leonhards Kälte zeigt sich in der Selbstbeschreibung als Mann der Regel: <q data-s="82">Eben weil ich ein Mann von Wort bin, muss ich dir antworten, wie ich dir geantwortet habe.</q></p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Direkt charakterisiert eine Figur sich oder andere durch Aussagen, indirekt durch ihr Handeln. Beides steht nebeneinander, und die beiden gehen oft auseinander: Anton sagt, er liebe seine Tochter, und droht ihr trotzdem mit dem Tod. Das ist unsere Interpretation, die wir an den Stellen oben festmachen. Sie passt zu Hebbels Anspruch im Vorwort, das Drama solle <q data-v="3">den jedesmaligen Welt- und Menschenzustand in seinem Verhältnis zur Idee</q> zeigen. Die Figuren tragen eine Ordnung, die sie alle gefangen hält.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Ein Porträt kürzt. Wolfram und Adam treten nur kurz auf, ihre Porträts stützen sich auf wenige Stellen. Ein Netz mit gleich grossen Gesichtern macht ausserdem alle gleich wichtig, obwohl Klara und ihr Vater das Stück tragen. Den Aufbau der Porträts haben wir selbst entworfen und durchdacht, das Endresultat hat danach die KI ausgebaut. Wir haben die Texte gelesen und mit dem Stück abgeglichen.</p>
+</div></details>
+</section>
+
+
+<div class="ue ue-fig-nach" aria-hidden="true"></div>
+<!-- ===== P4 PODCAST: fünf Folgen ===== -->
+<section id="podcast" class="sek pc" aria-labelledby="h-podcast-sek">
+  <div class="pc-bruecke">
+    <div class="pc-buehne">
+      <div class="pc-kopf">
+        <div>
+          <p class="nr">Pflichtaufgabe 4 · Podcast</p>
+          <h2 id="h-podcast-sek" class="pc-h2">Der <em>Podcast</em></h2>
+        </div>
+        <button type="button" class="pc-skip">Überspringen ↓</button>
+      </div>
+      <div class="pc-karten-huelle">
+        <ol class="pc-karten" aria-label="Fünf Podcast-Folgen"><li><noscript>Für den Podcast wird JavaScript gebraucht.</noscript></li></ol>
+        <button type="button" class="pc-pfeil pc-zurueck" aria-label="Vorherige Folge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="pc-pfeil pc-vor" aria-label="Nächste Folge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <div class="pc-fuss"><ul class="pc-punkte"></ul><span class="pc-stand" aria-live="polite">1 / 5</span></div>
+    </div>
+  </div>
+</section>
+<!-- ===== /PODCAST ===== -->
+
+<!-- ===== 03 HANDLUNG ===== -->
+<section id="handlung" class="sek handlung" aria-labelledby="h-handlung">
+  <div class="wrap">
+    <div class="kopf kopf-quer">
+      <p class="nr rv">03</p>
+      <h2 id="h-handlung" class="h2 rv" style="--i:1">Handlung in <em>drei Akten</em></h2>
+    </div>
+
+    <article class="akt">
+      <div class="akt-num rv" aria-hidden="true">I</div>
+      <div class="akt-text">
+        <h3 class="h3 rv">Erster Akt: Die Schande kommt ins Haus</h3>
+        <div class="fliess rv">
+          <p>Die Mutter ist von schwerer Krankheit genesen und geht im Hochzeitskleid, das einst ihr Totenkleid werden soll, zur Kirche. Klara ist von ihrem Verlobten Leonhard schwanger. Er war eifersüchtig auf den zurückgekehrten Sekretär und hatte einen Liebesbeweis verlangt, deshalb hat sie sich ihm hingegeben.</p>
+          <p>Leonhard hat sich die Kassiererstelle erschlichen: Er machte seinen Mitbewerber betrunken. Er hofft auf Klaras Mitgift, erfährt aber, dass Meister Anton die tausend Taler längst seinem alten Lehrmeister geliehen und die Schuld erlassen hat. Dann heisst es, Karl habe beim Kaufmann Wolfram Juwelen gestohlen. Gerichtsdiener Adam hat mit Anton noch eine alte Rechnung offen und verhaftet ihn mit sichtlichem Genuss. Die Mutter stirbt am Schreck.</p>
+          <p>Leonhard nimmt die Schande als Vorwand und löst die Verlobung per Brief. Anton lässt sich von Klara schwören, dass sie ihm keine Schande macht.</p>
+        </div>
+        <p class="wende rv"><span class="label">Wendepunkt</span>Der Schwur bindet Klara. Ihr Geheimnis kann sie nun niemandem mehr anvertrauen.</p>
+      </div>
+    </article>
+
+    <article class="akt">
+      <div class="akt-num rv" aria-hidden="true">II</div>
+      <div class="akt-text">
+        <h3 class="h3 rv">Zweiter Akt: Die Drohung</h3>
+        <div class="fliess rv">
+          <p>Meister Anton droht, sich die Kehle durchzuschneiden, falls auch Klara ihm Schande macht. Kaufmann Wolfram bringt die Nachricht, dass Karl unschuldig ist. Seine geisteskranke Frau hatte die Juwelen an sich genommen.</p>
+          <p>Der Sekretär gesteht Klara seine Liebe, und sie sagt ihm, dass sie schwanger ist. Seine Antwort: <q class="zit">Darüber kann kein Mann weg!</q> Er will Leonhard zum Duell fordern. Klara geht zu Leonhard.</p>
+        </div>
+        <p class="wende rv"><span class="label">Wendepunkt</span>Auch der Mann, der sie liebt, kommt über die Schande nicht hinweg. Klara bleibt allein.</p>
+      </div>
+    </article>
+
+    <article class="akt">
+      <div class="akt-num rv" aria-hidden="true">III</div>
+      <div class="akt-text">
+        <h3 class="h3 rv">Dritter Akt: Der Brunnen</h3>
+        <div class="fliess rv">
+          <p>Klara fleht Leonhard an, sie zu heiraten, um den Vater zu retten. Er lehnt kalt ab, denn er will inzwischen die Nichte des Bürgermeisters heiraten. Im Duell erschiesst der Sekretär Leonhard und wird selbst tödlich verwundet. Karl ist wieder frei und will als Matrose zur See.</p>
+          <p>Klara stürzt sich in den Brunnen. Es soll wie ein Unfall aussehen, aber eine Magd hat gesehen, dass sie sprang. Der sterbende Sekretär wirft Anton vor, er habe seine Tochter auf den Weg des Todes gewiesen. Antons letzter Satz ist zugleich das Schlusswort des Stücks: <q class="zit">Ich verstehe die Welt nicht mehr!</q></p>
+        </div>
+        <p class="wende rv"><span class="label">Wendepunkt</span>Leonhard weist Klara ab. Damit bleibt ihr nur noch der Tod, um den Vater zu schützen.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== INTERPRETATION ===== -->
+<section id="interpretation" class="sek ip" aria-labelledby="h-ip">
+  <div class="wrap">
+    <div class="kopf kopf-quer">
+      <p class="nr rv">Pflichtaufgabe 3 · Interpretation</p>
+      <h2 id="h-ip" class="h2 rv" style="--i:1">Ehre als <em>Gefängnis</em></h2>
+    </div>
+    <div class="ip-spalte">
+      <p class="ip-frage rv">Wer ist schuld an Klaras Tod? Der Konflikt zwischen bürgerlicher Moral und individueller Freiheit</p>
+
+      <aside class="ip-these rv" aria-labelledby="h-ip-these">
+        <p class="ip-kicker" id="h-ip-these">Leitthese</p>
+        <p class="ip-these-text">Klaras Tod hat keinen einzelnen Täter. Er folgt aus einem Ehrbegriff, den alle Figuren teilen und keine hinterfragt: Anton vollstreckt ihn, Leonhard nutzt ihn, der Sekretär bestätigt ihn. Die individuelle Freiheit, die Klara bräuchte, kommt in dieser Ordnung nicht vor.</p>
+      </aside>
+
+      <p class="ip-einl rv">Hebbel nennt sein Stück ein bürgerliches Trauerspiel und hält sich an die Gattung: Es fragt nach Schuld. Die Antwort fällt bei jeder Figur anders aus, und das ist der Befund. Fünf Thesen gehen der Frage am Text nach, jede an belegten Stellen. Zuletzt prüfen wir, ob die Leitthese einem Einwand standhält.</p>
+
+      <ol class="ip-stationen" id="ip-stationen">
+        <li class="ip-st" id="ip-s1">
+          <span class="ip-stempel" aria-hidden="true">1</span>
+          <div class="ip-in">
+            <h3 class="ip-t">Der Schwur am Sarg macht aus Klaras Lage ein Verbot, das keine Ausnahme kennt.</h3>
+            <p>Im ersten Akt ist die Mutter gestorben, Karl steht unter Diebstahlsverdacht, und Klara trägt ein Kind, von dem der Vater nichts weiss. In dieser Lage verlangt Anton einen Eid. Er verlangt eine Eigenschaft, die sich nicht prüfen lässt, nur behaupten oder verlieren. Damit ist die «Schande» als Leitmotiv gesetzt, das Klaras Handeln bis zum Schluss steuert.</p>
+            <figure class="ip-zit"><blockquote data-s="60">Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!</blockquote><figcaption>Anton, S. 60</figcaption></figure>
+            <p>Dramenbau und Symbolik greifen hier ineinander. Die Hand der Toten bürgt für die Moral der Lebenden, der Sarg macht aus einem Familiengespräch einen Rechtsakt. Von nun an kann Klara ihre Schwangerschaft nicht mehr gestehen. Die Vorgeschichte tritt nur stückweise ans Licht, ein analytisches Element, das den Zuschauern ein Wissen gibt, das Anton fehlt. Er schliesst die Szene mit einem Bild der Strafe: <q data-s="60">Wir wollen Spießruten laufen, straßauf, straßab!</q> Der Gang durch die Stadt wird zum Spiessrutenlauf, Richter ist der Blick der Nachbarn.</p>
+            <p class="ip-bezug"><span class="ip-chip c-zeit">Zeitgeschichte</span>Eine ledige Schwangerschaft bedeutete in einer Kleinstadt der 1840er Jahre soziale Vernichtung für die Frau und ihre Familie. Frauen standen unter der Vormundschaft von Vater oder Ehemann, die Ehe war Versorgung, Kirche und Ruf regelten das Leben, und jeder kannte jeden.</p>
+          </div>
+        </li>
+
+        <li class="ip-st" id="ip-s2">
+          <span class="ip-stempel" aria-hidden="true">2</span>
+          <div class="ip-in">
+            <h3 class="ip-t">Anton verteidigt seine Ehre so hart, weil sie sein einziges Kapital ist.</h3>
+            <p>Anton ist Tischlermeister, und seine Sicherheit ist brüchig. Das Geld hat er verliehen und die Schuld erlassen, geblieben ist sein Name. Bitter formuliert er das, als Karl verhaftet wird: <q data-s="58">ich hab die Ehrlichkeit in der Familie allein verbraucht!</q> Die Ironie schützt ihn für den Moment. Später fällt sie weg, und er sagt, was ihn trägt und worin er verletzbar ist:</p>
+            <figure class="ip-zit"><blockquote data-s="65">alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!</blockquote><figcaption>Anton, S. 65</figcaption></figure>
+            <p>Auch der Staat hilft ihm nicht. Der bestohlene Kaufmann ist der Schwager des Bürgermeisters, und Anton zweifelt, <q data-s="66">ob das Gesetzbuch ein Loch hat</q>. Wer von oben keinen Schutz erwartet, hält sich an die Sitte.</p>
+            <p class="ip-bezug"><span class="ip-chip c-zeit">Zeitgeschichte</span>Im Vormärz geriet das Handwerk unter Druck. Frühindustrialisierung und Gewerbefreiheit statt Zunftschutz (in Preussen seit 1810/11) nahmen dem Meister die Sicherheit. Die Ehre blieb sein Kapital.</p>
+            <p class="ip-bezug"><span class="ip-chip c-autor">Autor</span>Hebbel kannte diese Scham aus eigener Erfahrung. Er wurde 1813 in Wesselburen als Sohn eines Maurers geboren, die Familie verlor um 1826 wegen einer Bürgschaft das Haus, der Vater starb 1827. Hebbel arbeitete sich als Laufbursche und Schreiber hoch. Dass er daraus Antons Haltung formte, ist eine Deutung. Belegt sind Herkunft und Armut.</p>
+          </div>
+        </li>
+
+        <li class="ip-st" id="ip-s3">
+          <span class="ip-stempel" aria-hidden="true">3</span>
+          <div class="ip-in">
+            <h3 class="ip-t">Auch die Liebe bietet keinen Ausweg, denn Leonhard und der Sekretär messen mit demselben Massstab wie Anton.</h3>
+            <p>Leonhard ist der Aufsteiger, für den eine Ehe ein Geschäft ist.</p>
+            <figure class="ip-zit"><blockquote data-s="51">Ich hätte es gern gesehen, wenn Seine Tochter mir ein paar hundert Taler zugebracht hätte</blockquote><figcaption>Leonhard, S. 51</figcaption></figure>
+            <p>Sobald die Schande bekannt wird, löst er die Verlobung per Brief, und im dritten Akt weist er Klara kalt ab. Er ist der klarste Gegner und verstösst doch gegen keine Regel, die in der Stadt gilt. Der Sekretär liebt Klara und kommt zum selben Urteil: <q data-s="76">Darüber kann kein Mann weg!</q> Seine Begründung betrifft die eigene Stellung: <q data-s="76">Vor dem Kerl, dem man ins Gesicht spucken möchte, die Augen niederschlagen müssen</q>? Klara wiederholt den Satz allein auf der Bühne: <q data-s="76">Nein, darüber kann kein Mann weg!</q> Als Echo ist er ein Leitmotiv und zeigt, dass das Urteil sie erreicht hat. Der letzte mögliche Helfer entscheidet sich für die Ehre.</p>
+            <p class="ip-bezug"><span class="ip-chip c-autor">Autor</span>Elise Lensing trug Hebbel in Hamburg jahrelang finanziell und bekam zwei Kinder von ihm. 1846 heiratete er in Wien die Schauspielerin Christine Enghaus. Man kann darin einen Schatten über Leonhard sehen. Belegt ist die Parallele nicht, sie bleibt eine Deutung.</p>
+          </div>
+        </li>
+
+        <li class="ip-st" id="ip-s4">
+          <span class="ip-stempel" aria-hidden="true">4</span>
+          <div class="ip-in">
+            <h3 class="ip-t">Der Konflikt entsteht innerhalb eines einzigen Standes, und das macht die Schuldfrage unlösbar.</h3>
+            <p>Lessing lässt in «Emilia Galotti» (1772) einen Vater seine Tochter töten, doch der Gegner ist der Prinz. In Schillers «Kabale und Liebe» (1784) zerstört eine Intrige des Hofes die Liebe von Ferdinand und Luise. In beiden Stücken kommt der Druck von oben. Bei Hebbel tritt kein Adliger auf, die Ständeklausel, nach der Tragödie nur Hochgestellten gehört, ist erledigt. Druck erzeugen Antons Ehrbegriff, Leonhards Aufstiegsdenken, Adams Kränkung und das Gerede der Stadt. Die Moral, die bei Lessing noch schützt, wird zur Waffe gegen die eigene Tochter.</p>
+            <p class="ip-bezug"><span class="ip-chip c-verg">Vergleich</span>Als Massstab für sein Stück nennt Hebbel im Vorwort das Verhältnis der Geschichte zu den sittlichen Mächten, die darin wirken:</p>
+            <figure class="ip-zit"><blockquote data-s="28" data-q="vorwort">sittlichen Mächten der Familie, der Ehre und der Moral</blockquote><figcaption>Hebbel, Vorwort, S. 28</figcaption></figure>
+            <p>Klara nennt sich selbst nur noch Tochter: <q data-s="79">nur als Tochter des alten Mannes, der mir das Leben gegeben hat, stehe ich hier!</q> Eine eigene Rolle ausserhalb der Familie hat sie nicht. Leonhard antwortet mit der Statistik des Üblichen: <q data-s="81">Du sprichst, als ob du die Erste und Letzte wärst!</q> Was Tausenden zugestossen ist, gilt ihm als Normalfall, und für Normalfälle gibt es keine Ausnahme.</p>
+          </div>
+        </li>
+
+        <li class="ip-st" id="ip-s5">
+          <span class="ip-stempel" aria-hidden="true">5</span>
+          <div class="ip-in">
+            <h3 class="ip-t">In der Katastrophe rechnet Klara ihren Tod gegen das Leben des Vaters auf, und keiner der Überlebenden begreift, was geschehen ist.</h3>
+            <p>Klara sagt zu Leonhard, sie finde leichter eine Antwort auf die Frage, warum sie sich umgebracht habe, als auf diese:</p>
+            <figure class="ip-zit"><blockquote data-s="81">warum hast du deinen Vater so weit getrieben?</blockquote><figcaption>Klara, S. 81</figcaption></figure>
+            <p>Ihre Rechnung folgt Antons Drohung, sich die Kehle durchzuschneiden, wenn sie ihm Schande macht (<q data-s="79">Mein Vater schneidet sich die Kehle ab</q>). Im letzten Akt sagt Anton selbst: <q data-s="94">Aber ich werde ihr Platz machen, und sie weiß das, ich hab’s ihr gesagt!</q> Der sterbende Sekretär hält ihm vor: <q data-s="94">Er hat sie auf den Weg des Todes hinaus gewiesen</q>. Anton zweifelt an der Magd, die den Sprung gesehen hat, und beendet das Stück mit dem Satz:</p>
+            <figure class="ip-zit"><blockquote data-s="95">Ich verstehe die Welt nicht mehr!</blockquote><figcaption>Anton, S. 95</figcaption></figure>
+            <p>Hier liegt die tragische Schuld. Anton handelt nach den Regeln, die er für richtig hält, und erkennt bis zuletzt nicht, was sie anrichten. Das Stück endet ohne Versöhnung und ohne Einsicht und lässt die Zuschauer mit der Frage allein, die Anton nicht stellen kann. Der Sekretär räumt selbst Mitschuld ein, weil er Klara in ihrer Angst nicht in die Arme geschlossen hat.</p>
+            <p class="ip-bezug"><span class="ip-chip c-heute">Gegenwart</span>Der Mechanismus ist heute vertraut. Ein Ruf entsteht aus dem, was andere erzählen und weitergeben, und wer ihn verliert, kann sich selten wehren. Rufmord, geteilte Screenshots und Gerüchte in sozialen Medien arbeiten mit derselben Angst vor dem Gerede. Dazu kommt ein Erwartungsdruck, der Leistung und Unbescholtenheit verlangt und Abweichung bestraft, und ein Stigma, das Menschen auf einen einzigen Vorfall festlegt. Das Stück zeigt, wie früh Entlastung nötig ist: vor der Katastrophe, durch jemanden, der zuhört.</p>
+          </div>
+        </li>
+      </ol>
+
+      <article class="ip-gegen rv" aria-labelledby="h-ip-gegen">
+        <p class="ip-kicker">Gegenposition</p>
+        <h3 class="ip-g" id="h-ip-gegen">Ist Klara selbst schuld? Ist Anton Täter oder Opfer?</h3>
+        <p>Der Einwand lautet: Klara hat sich Leonhard hingegeben, sie hat geschwiegen, und die Entscheidung für den Tod hat sie am Ende selbst getroffen. Anton hat nichts getan, was ein Vater seiner Zeit nicht auch getan hätte, und er leidet selbst, an Karls Verhaftung und am Tod seiner Frau.</p>
+        <p>Beide Punkte haben Gewicht. Klara handelt, und das Stück spricht sie nicht frei. Es nimmt ihr aber die Alternativen. Ihre Hingabe geht auf Leonhards Eifersucht und seine Forderung nach einem Liebesbeweis zurück, ihr Schweigen auf den Schwur, ihre Entscheidung auf den Gedanken an den Vater. Nach Hebbels Vorwort steht der Einzelne im Drama den sittlichen Mächten in einem Kampf gegenüber, in den er verstrickt ist. Ein einzelner Fehltritt erklärt diesen Ausgang deshalb nicht.</p>
+        <p>Anton ist Täter, weil sein Wort Klara zur Verzweiflung bringt, und Opfer, weil er dieselbe Moral verinnerlicht hat, die ihn aufrecht hält. Beide Rollen fallen in einer Figur zusammen. Das schwächt die Leitthese nicht. Es zeigt, warum sie auf eine Ordnung zielt und auf keine einzelne Person.</p>
+      </article>
+
+      <div class="ip-fazit rv">
+        <p class="ip-kicker">Fazit</p>
+        <p class="ip-fazit-text">Wer ist schuld an Klaras Tod? Am nächsten steht Anton, dessen Wort und Drohung ihren Weg bestimmen. Die grösste moralische Schuld im Einzelfall trägt Leonhard. Der Sekretär hat mitgewirkt, als er sie in ihrer Angst allein liess. Hinter allen steht eine Ehre, die jeder für selbstverständlich hält und die aus Menschen, die einander lieben oder brauchen, Richter macht. Individuelle Freiheit hätte in diesem Stück einen Ort gebraucht, und Hebbel verweigert ihn mit Absicht. So wird die Katastrophe zur Anklage gegen eine Moral, die ihre Opfer als Normalfall behandelt.</p>
+        <p class="ip-hinweis">Wer selbst gerade belastet ist: Die Dargebotene Hand ist unter der Nummer 143 erreichbar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== /INTERPRETATION ===== -->
+
+<div class="ue ue-saal" aria-hidden="true"></div>
+
+<!-- ===== W2 TRIBUNAL: drei Verhandlungen zum Mitentscheiden ===== -->
+<section id="tribunal" class="sek tribunal" aria-labelledby="h-tribunal">
+  <div class="tr-teaser" id="tr-teaser">
+    <div class="tr-teaser-mitte">
+      <div class="tr-teaser-kopf">
+        <p class="tr-etikett-nr">Wahlelement 3 · Aktendeckel</p>
+        <h2 id="h-tribunal">Wer ist schuld?</h2>
+        <p class="tr-hinweis-scroll" aria-hidden="true">Weiter scrollen</p>
+      </div>
+      <button type="button" id="tr-betreten" class="tr-betreten" aria-label="Gerichtssaal betreten">Gerichtssaal betreten</button>
+    </div>
+  </div>
+  <div id="tr-overlay" class="tr-overlay" role="dialog" aria-modal="true" aria-labelledby="h-tribunal-saal" tabindex="-1">
+    <div class="tr-saal">
+      <div class="tr-etikett">
+        <p class="tr-etikett-nr">Wahlelement 3 · Aktendeckel</p>
+        <h2 id="h-tribunal-saal">Wer ist schuld?</h2>
+      </div>
+    </div>
+    <div class="tr-tisch">
+      <div id="tr-app" class="tr-app"><noscript>Für das Tribunal wird JavaScript gebraucht.</noscript></div>
+    </div>
+    <div class="gs-knoepfe"><button type="button" class="gs-verlassen">Saal verlassen</button></div>
+  </div>
+  <div class="tr-kommentar km-sek">
+<details class="km" id="km-tribunal"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 3</span><span class="km-sum-t">Kommentar zu «Wer ist schuld?»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-tribunal-h">Wer ist schuld?</h3>
+  <p class="km-meta">Ein Gerichtssaal, drei Fälle, ein Urteil für dich.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Dieses Wahlelement fragt nach dem, was beim Lesen sofort auffällt: Klara stirbt, und niemand hat es gewollt. Ein Prozess ist die Form, in der man Schuld prüft, mit Anklage, Verteidigung und Beweisen. Die Beweise sind Textstellen, und so ist der Saal zugleich eine Übung im Belegen.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Drei Fälle: Der Schwur (Nötigung, angeklagt ist Meister Anton), Der Kassierer (Täuschung, angeklagt ist Leonhard) und Die Hand (unterlassene Hilfe, angeklagt sind der Sekretär, Karl und Anton). Anklage und Verteidigung führen ihre Beweise, im Fall Leonhard gibt es ein Kreuzverhör. Am Ende urteilst du, danach siehst du ein Musterurteil, zum Beispiel «Ungültig, aber wirksam» für den Schwur und «Alle drei sind teilschuldig» für die Hand.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Den Schwur fordert Anton am Sarg der Mutter, und Klara spricht ihn Wort für Wort nach: <q data-s="60">Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!</q> Leonhard verteidigt sich mit einer Treue zum Wort: <q data-s="82">Eben weil ich ein Mann von Wort bin, muss ich dir antworten, wie ich dir geantwortet habe.</q> Karl bemerkt Klaras Zustand und tut nichts: <q data-s="90">Die kommt mir ganz sonderbar vor!</q> Das Schlussbild gehört dem Vater: <q data-s="95">Ich verstehe die Welt nicht mehr!</q></p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Juristische und tragische Schuld unterscheiden sich. Im Gerichtssaal lässt sich eine Handlung prüfen, im Stück aber geht die Schuld in einer Ordnung auf, die alle teilen. Hebbels Vorwort verlangt, dass das Drama den <q data-v="3">Menschenzustand in seinem Verhältnis zur Idee</q> zeige. Die Aufteilung der Schuld auf drei Fälle ist unsere Interpretation: Keine Figur ist allein verantwortlich, und gerade das macht das bürgerliche Trauerspiel bei Hebbel aus.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Das Recht von 1844 und das von heute stimmen nicht überein, und wir haben keine Gesetze zitiert. Die Tatbestände (Nötigung, Täuschung, unterlassene Hilfe) sind Begriffe, die wir zur Ordnung brauchen, keine rechtliche Prüfung. Die Muster-Urteile sind unsere Meinung. Die Verhandlung haben wir selbst entworfen und durchdacht, das Endresultat hat danach die KI ausgebaut. Wir haben sie am Stück geprüft.</p>
+</div></details>
+  </div>
+</section>
+
+<div class="ue ue-blick" aria-hidden="true"></div>
+
 <!-- ===== 05 THEMEN ===== -->
 <section id="themen" class="sek themen" aria-labelledby="h-themen">
   <div class="wrap">
@@ -430,38 +769,210 @@
       <li class="thema">
         <span class="thema-nr rv">a</span>
         <h3 class="h3g rv">Ehre und <span class="mark">Schande</span></h3>
-        <p class="rv" style="--i:1">Für Meister Anton ist Ehre kein Gefühl, sondern ein Besitz, den man vor den Nachbarn verteidigen muss. Klaras Schwangerschaft bedroht diesen Besitz, und deshalb zählt für ihn der Ruf mehr als das Kind.</p>
+        <p class="rv" style="--i:1">Für Meister Anton ist Ehre kein Gefühl, sondern ein Besitz, den er vor den Nachbarn verteidigen muss. Klaras Schwangerschaft bedroht diesen Besitz, und deshalb zählt für ihn der Ruf mehr als das Kind. Schon am Sarg der Mutter lässt er sich von Klara Wort für Wort schwören, dass sie ihm nie Schande machen will (S. 60). Wie weit er dafür geht, zeigt sein Satz <q class="zit" data-s="65">nur nicht die Schande!</q> Ehre heisst hier, dass wichtiger ist, was die anderen sehen, als was im Haus geschieht.</p>
       </li>
       <li class="thema">
         <span class="thema-nr rv">b</span>
         <h3 class="h3g rv">Die Enge der <span class="mark">Bürgerwelt</span></h3>
-        <p class="rv" style="--i:1">Alle achten darauf, was die Leute sagen. Die Regeln des Standes lassen keinen Spielraum für Fehler. Niemand will Böses, aber jeder handelt, wie es sich gehört, und gerade das zerstört die Familie.</p>
+        <p class="rv" style="--i:1">Alle achten darauf, was die Leute sagen, und die Regeln des Standes lassen keinen Spielraum für Fehler. Niemand will Böses, aber jeder handelt, wie es sich gehört. Leonhard beruft sich auf sein Wort, als er Klara abweist: <q class="zit" data-s="82">Eben weil ich ein Mann von Wort bin, muss ich dir antworten, wie ich dir geantwortet habe.</q> Karl sieht, dass mit seiner Schwester etwas nicht stimmt, und lässt es dabei bewenden: <q class="zit" data-s="90">Die kommt mir ganz sonderbar vor!</q> Was jeder für sich vertretbar findet, ergibt zusammen den Untergang der Familie.</p>
       </li>
       <li class="thema">
         <span class="thema-nr rv">c</span>
         <h3 class="h3g rv">Vater und <span class="mark">Tochter</span></h3>
-        <p class="rv" style="--i:1">Klara schweigt, weil sie dem Vater einen Schwur geleistet hat und ihn schützen will. Der Vater wiederum liebt seine Tochter und droht ihr trotzdem mit seinem Tod. Beide verstehen einander nicht mehr.</p>
+        <p class="rv" style="--i:1">Klara schweigt, weil sie dem Vater einen Schwur geleistet hat und ihn schützen will. Anton liebt seine Tochter und droht ihr trotzdem mit seinem Tod. Beide sorgen sich um den anderen, und gerade darum sprechen sie nicht miteinander. Das Stück endet mit Antons Satz <q class="zit" data-s="95">Ich verstehe die Welt nicht mehr!</q> Er begreift nicht, was seine Ordnung angerichtet hat.</p>
       </li>
       <li class="thema">
         <span class="thema-nr rv">d</span>
         <h3 class="h3g rv">Die Rolle der <span class="mark">Frau</span></h3>
-        <p class="rv" style="--i:1">Klara wird nicht gefragt, sondern beurteilt. Ihr Wert hängt an ihrer Unberührtheit, und das Urteil der Männer um sie herum fällt in jedem Fall gegen sie aus. Ihr bleibt nur, sich zu fügen oder zu verschwinden.</p>
+        <p class="rv" style="--i:1">Klara wird nicht gefragt, sondern beurteilt. Ihr Wert hängt an ihrer Unberührtheit, und das Urteil der Männer um sie herum fällt in jedem Fall gegen sie aus. Sie bittet sogar Leonhard, der sie verlassen hat, um die Ehe, um den Vater zu retten: <q class="zit" data-s="80">Heirate mich – ich lebe nicht lange.</q> Ihr bleibt nur, sich zu fügen oder zu verschwinden.</p>
       </li>
     </ol>
   </div>
 </section>
 
+<!-- ===== ZUGABE: TINDER-PROFILE, scroll-gesteuerter Walkthrough (js/profile.js) ===== -->
+<section id="profile" class="profile" aria-labelledby="h-profile">
+  <div class="pf-bruecke" id="pf-bruecke">
+    <div class="pf-buehne" id="pf-buehne">
+      <div class="pf-licht" aria-hidden="true"></div>
+      <div class="pf-knoepfe">
+        <button type="button" class="pf-nochmal" hidden>Zurück zum Anfang</button>
+        <button type="button" class="pf-skip">Überspringen</button>
+      </div>
+      <div class="pf-kopf">
+        <p class="nr"><span>Wahlelement 4 · Tinder-Profile</span></p>
+        <h2 id="h-profile" class="pf-titel">Und wenn sie <em>heute</em> swipen würden?</h2>
+        <p class="pf-lead">Wen man heiratet, entscheidet bei Hebbel nicht die Liebe, sondern der Stand: Mitgift, Beruf, Leumund. Klara wird nicht gefragt, sie wird eingeschätzt. Ein Dating-Profil führt diese Rechnung heute noch vor: ein Bild, ein paar Zeilen, ein Urteil in drei Sekunden.</p>
+        <span class="pf-weiter" aria-hidden="true">Weiter scrollen</span>
+      </div>
+      <div class="pf-seite pf-links" aria-hidden="true">
+        <div class="pf-satz"><span class="label">Die Partie</span><p>Früher verhandelten es die Väter, heute entscheidet ein Wisch.</p></div>
+        <div class="pf-satz"><span class="label">Heute Abend</span><p>Die Figuren des Stücks sind in deiner Nähe.</p><p>Du öffnest die App.</p></div>
+        <div class="pf-satz"><span class="label">Dein Urteil</span><p>Wische, urteile, lies nach.</p><p>Tippe auf eine Karte, um das ganze Profil zu lesen: mit Bio, roten Flaggen und Zitaten aus dem Stück.</p></div>
+      </div>
+      <div class="pf-seite pf-rechts">
+        <ul class="pf-tasten" aria-label="Bedienung">
+          <li><kbd>←</kbd> Nein</li>
+          <li><kbd>→</kbd> Ja</li>
+          <li><kbd>S</kbd> Super-Like</li>
+          <li><kbd>↑</kbd> Profil lesen</li>
+          <li><kbd>↓</kbd> Profil schliessen</li>
+        </ul>
+      </div>
+      <div class="pf-handy-box"><noscript><p>Für diesen Abschnitt wird JavaScript gebraucht.</p></noscript></div>
+      <p class="pf-fuss">Profile frei erfunden und zugespitzt. Zitate wörtlich aus Hebbels Drama. «Deutung» = unsere Interpretation.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ue ue-profil-vor" aria-hidden="true"></div>
+
+<section class="km-sek" id="km-profile-sek">
+<details class="km" id="km-profile"><summary class="km-sum"><span class="km-sum-l"><span class="km-kopf">Kommentar · Wahlelement 4</span><span class="km-sum-t">Kommentar zu «Tinder-Profile»</span></span><span class="km-pf" aria-hidden="true"></span></summary><div class="km-in"><h3 id="km-profile-h">Tinder-Profile</h3>
+  <p class="km-meta">Sieben Figuren, sieben Profile, ein Urteil in drei Sekunden.</p>
+
+  <h4>Aufgabe und Form</h4>
+  <p>Gefordert ist ein ausführliches fiktives Profil der Hauptfigur. Wir haben Klara in die Reihe von sieben Figuren gestellt, weil ein einzelnes Profil nicht zeigt, worum es im Stück geht: dass man nach einem Bild und ein paar Zeilen über andere urteilt. Beim Wischen erlebt man das selbst, bevor man das Profil liest. Dazu passt die Handy-Form, in der man links wegwischt und rechts zusagt.</p>
+
+  <h4>Idee und Aufbau</h4>
+  <p>Jedes Profil hat Bio, rote Flaggen, ein Zitat aus dem Stück und eine ausgeklappte «Deutung». Match gibt es bei Leonhard, beim Sekretär und bei Klara, kein Match bei Karl, Wolfram, Adam und Anton. Das ist unsere Setzung und deshalb Interpretation. Ein Match ist dabei kein Glück: Leonhards Antwort kommt sofort und handelt von Fristen, und bei Klara steht dabei, dass sie nicht zuerst schreibt. Sie hat geschworen zu schweigen, und ihr Profil enthält genau das nicht, was am wichtigsten wäre.</p>
+
+  <h4>Am Stück belegt</h4>
+  <p>Jedes Profil trägt eine Stelle aus dem Drama. Bei Karl steht, was ihn aus der Werkstatt treibt: <q data-s="89">Ja, wahrhaftig, jetzt hält mich nichts mehr an der Hobelbank fest!</q> In Klaras Profil steht als Angebot in der Not: <q data-s="80">Heirate mich – ich lebe nicht lange.</q> Die Zitate sind wörtlich, alles Übrige auf den Karten ist erfunden und zugespitzt.</p>
+
+  <h4>Deutung und Fachbegriffe</h4>
+  <p>Hier arbeiten wir mit Aktualisierung und Zuspitzung. Die Form der Dating-App verkürzt Menschen auf Bio und Bild. Das erinnert an die Ehre bei Hebbel, die ebenfalls am Urteil der anderen hängt: Anton fürchtet vor allem, was die Nachbarn sagen. Die Figurenkonstellation wird zum Match-Muster: Wer passt zu wem, wer wird abgewiesen. Die Übertragung hat eine Grenze, die wir nicht überspielen wollen. Wer heute wischt, wählt frei, Klara dagegen hat keine Wahl. Das Spiel zeigt also das Urteilen, die Zwangslage zeigt es nicht.</p>
+
+  <h4>Grenzen und KI</h4>
+  <p>Die Profile sind Satire und keine Charakteranalyse. Die Struktur der Profile haben wir selbst entworfen und durchdacht, das Endresultat hat danach die KI ausgebaut. Wir haben die Texte am Stück geprüft. Was in den Bios Satire ist und was im Text steht, trennt die Seite: Das Zitat steht im Stück, die Deutung ist unsere.</p>
+</div></details>
+</section>
+
+
+
+<div class="ue ue-profil-nach" aria-hidden="true"></div>
+
 <!-- ===== 06 DER TITEL ===== -->
 <section id="titel" class="sek titel-sek" aria-labelledby="h-titel">
-  <div class="wrap grid">
-    <div class="kopf">
+  <div class="wrap">
+    <div class="kopf kopf-quer">
       <p class="nr rv">05</p>
       <h2 id="h-titel" class="h2 rv" style="--i:1">Warum <em>«Maria Magdalena»?</em></h2>
     </div>
-    <div class="fliess gross rv">
-      <p>Der Titel verweist auf die biblische Maria Magdalena, die in der Tradition als reuige Sünderin gilt. Jesus vergibt ihr.</p>
-      <p>Klara ist die «Sünderin» des Stücks. Aber ihr vergibt niemand. Die bürgerliche Welt kennt keine Gnade, und so wird der Titel zur bitteren Umkehrung der biblischen Geschichte.</p>
-      <p class="rand-notiz">Ein Detail am Rand: Der Erstdruck trug durch einen Druckfehler den Titel «Maria Magdalene».</p>
+    <figure class="fries rv" style="--i:2">
+      <div class="fries-rahmen">
+        <svg viewBox="0 0 1000 230" role="img" aria-label="Federzeichnung in zwei Szenen. Links kniet eine Frau mit langem Haar zu Füssen des sitzenden Jesus, neben ihr ein Salbgefäss (Lukas 7). Rechts kniet Maria Magdalena im Garten vor dem stehenden Jesus, der die Hand abwehrend hebt, hinter ihnen das offene Grab im Morgenlicht (Johannes 20). Dazwischen eine Zypresse." focusable="false">
+          <defs>
+            <pattern id="fr-sch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0V5" stroke="#1d1410" stroke-width=".8" opacity=".55"/></pattern>
+            <pattern id="fr-sch2" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)"><path d="M0 0V4" stroke="#5d3b2a" stroke-width=".7" opacity=".5"/></pattern>
+            <linearGradient id="fr-bo" gradientUnits="userSpaceOnUse" x1="30" x2="975" y1="0" y2="0"><stop offset="0" stop-color="#1d1410" stop-opacity="0"/><stop offset=".12" stop-color="#1d1410" stop-opacity=".7"/><stop offset=".88" stop-color="#1d1410" stop-opacity=".7"/><stop offset="1" stop-color="#1d1410" stop-opacity="0"/></linearGradient>
+          </defs>
+
+          <rect class="fr-platte" x="6" y="6" width="988" height="218"/>
+          <rect class="fr-platte2" x="12" y="12" width="976" height="206"/>
+
+          <!-- Boden -->
+          <path class="fr-boden" d="M30 190H470M530 190H975" stroke="url(#fr-bo)"/>
+
+          <g transform="translate(-53 -38) scale(1.2)"><!-- Szene links: Lukas 7 -->
+          <g class="fr-still">
+            <path class="fr-d" d="M96 190V98C96 56 212 56 212 98V190"/><path class="fr-d" d="M104 190V100C104 66 204 66 204 100V190" opacity=".4"/>
+            <path class="fr-d" d="M150 190c2-6 4-6 5 0M205 190c1-8 4-8 5 0M430 190c2-9 5-9 6 0M444 190c1-6 3-6 4 0"/>
+          </g>
+          <!-- Jesus sitzend -->
+          <g class="fr-fig">
+            <path class="fr-f fz" pathLength="1" d="M162 86C152 108 146 140 144 190L250 190L250 162C252 152 244 147 230 147C214 147 204 140 198 128C194 112 192 98 184 86Z"/>
+            <path class="fr-h" d="M190 98C196 120 206 140 230 148C246 150 252 156 250 190L206 190C216 170 214 150 198 130Z"/>
+            <path class="fr-s fz" pathLength="1" d="M184 96C198 114 212 134 232 143"/>
+            <path class="fr-d" d="M158 130C170 150 172 170 168 190M176 126C186 150 188 172 186 190"/>
+            <circle class="fr-f fz" pathLength="1" cx="173" cy="73" r="13"/>
+                        <path class="fr-f fz" pathLength="1" d="M250 178C262 176 274 180 284 190L250 190Z"/>
+          </g>
+          <!-- Frau kniend -->
+          <g class="fr-fig">
+            <path class="fr-f fz" pathLength="1" d="M306 166C330 152 352 138 368 134C380 150 388 172 392 190L322 190C326 182 316 174 306 166Z"/>
+            <path class="fr-h" d="M356 140C372 152 384 174 392 190L348 190C358 172 360 156 352 140Z"/>
+            <path class="fr-d" d="M326 190C330 178 330 168 326 160M338 190C342 178 342 166 338 156"/>
+            <circle class="fr-f fz" pathLength="1" cx="297" cy="160" r="10"/>
+            <path class="fr-s fz" pathLength="1" d="M316 170C306 176 296 180 288 184"/>
+            <path class="fr-s fz" pathLength="1" d="M289 154C278 164 274 178 266 189M294 151C286 164 283 178 279 190M299 150C294 164 292 178 290 190"/>
+            <path class="fr-s fz" pathLength="1" d="M304 154C330 134 356 124 372 136C380 156 382 176 384 190"/>
+            <path class="fr-d" d="M322 150C340 142 356 138 366 144"/>
+          </g>
+          <!-- Salbgefäss -->
+          <g>
+            <path class="fr-f fz" pathLength="1" d="M401 190C397 176 401 164 407 160L407 154L419 154L419 160C425 164 429 176 425 190Z"/>
+            <path class="fr-s fz" pathLength="1" d="M404 154H422M404 176C410 180 418 180 424 176"/>
+            <path class="fr-d fr-duft" d="M413 144C410 138 416 134 413 128M420 146C418 140 423 136 421 131"/>
+          </g>
+
+          </g>
+          <!-- Zypresse als Trenner -->
+          <g class="fr-fig" transform="translate(-25 -9.5) scale(1.05)">
+            <path class="fr-f fz" pathLength="1" d="M500 44C514 82 518 140 512 190L488 190C482 140 486 82 500 44Z"/>
+            <path class="fr-h" d="M502 40C512 80 516 140 512 190L500 190C504 140 506 80 502 40Z"/>
+            <path class="fr-d" d="M500 56C494 90 494 140 496 188M507 70C510 100 510 150 508 188M492 100C490 130 490 160 492 186"/>
+          </g>
+
+          <g transform="translate(-145 -28.5) scale(1.15)"><!-- Szene rechts: Johannes 20 -->
+          <g class="fr-still">
+            <path class="fr-d" d="M540 172C620 152 700 162 790 150"/>
+            <path class="fr-d" d="M590 190c2-9 5-9 6 0M600 190c0-6 3-7 4 0M690 190c2-8 5-8 6 0M806 190c1-7 3-7 5 0M960 190c1-6 3-6 4 0"/>
+          </g>
+          <!-- Grab -->
+          <g class="fr-fig">
+            <path class="fr-f fz" pathLength="1" d="M846 190C846 142 882 112 926 112C956 112 972 142 974 190Z"/>
+            <path class="fr-h" d="M926 114C956 114 972 142 974 190L940 190C940 150 936 126 926 114Z"/>
+            <path class="fr-ink" d="M903 190C903 162 911 149 922 149C933 149 942 162 942 190Z"/>
+            <circle class="fr-f fz" pathLength="1" cx="871" cy="170" r="20"/>
+            <path class="fr-d" d="M859 162C866 156 876 158 882 166M858 172C866 168 876 170 884 178M862 182C868 180 876 182 880 186"/>
+          </g>
+          <!-- Jesus stehend -->
+          <g class="fr-fig">
+            <path class="fr-f fz" pathLength="1" d="M740 82C732 110 728 150 724 190L784 190C780 150 774 110 764 82Z"/>
+            <path class="fr-h" d="M757 84C764 110 770 150 784 190L758 190Z"/>
+            <path class="fr-d" d="M742 120C740 150 738 170 736 190M752 118C752 148 752 170 752 190"/>
+            <path class="fr-s fz" pathLength="1" d="M743 92C732 98 722 94 713 85"/>
+            <ellipse class="fr-f fz" pathLength="1" cx="709" cy="82" rx="5" ry="7" transform="rotate(-25 709 82)"/>
+            <path class="fr-s fz" pathLength="1" d="M764 92C772 118 774 140 772 160"/>
+            <circle class="fr-f fz" pathLength="1" cx="752" cy="68" r="12"/>
+                      </g>
+          <!-- Maria Magdalena kniend -->
+          <g class="fr-fig">
+            <path class="fr-f fz" pathLength="1" d="M660 124C646 134 636 158 628 190L696 190C692 166 688 140 682 124Z"/>
+            <path class="fr-h" d="M678 126C686 146 692 168 696 190L668 190C672 170 674 146 670 128Z"/>
+            <path class="fr-d" d="M648 150C644 164 640 178 638 190M660 150C658 164 656 178 656 190"/>
+            <circle class="fr-f fz" pathLength="1" cx="672" cy="115" r="10"/>
+            <path class="fr-s fz" pathLength="1" d="M664 112C650 124 646 150 640 176M668 118C660 134 656 156 652 180M672 120C668 136 666 156 664 176"/>
+            <path class="fr-s fz" pathLength="1" d="M682 134C694 136 700 132 708 124"/>
+            <path class="fr-s fz" pathLength="1" d="M708 124C712 122 714 124 713 127"/>
+          </g>
+
+          </g>
+          <!-- Morgenlicht -->
+          <g class="fr-licht">
+            <circle class="fr-sonne" cx="860" cy="64" r="15"/>
+            <path class="fr-sonne" d="M860 38V30M879 45L885 39M841 45L835 39M886 64H894M834 64H826M879 83L885 89M841 83L835 89"/>
+          </g>
+          <!-- Zuordnung -->
+          <g class="fr-beschr" aria-hidden="true">
+            <text x="250" y="212" text-anchor="middle">Lukas 7</text>
+            <text x="760" y="212" text-anchor="middle">Johannes 20</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="fries-leg">Links: Die Sünderin salbt Jesus die Füsse (Lukas 7). Rechts: Maria Magdalena begegnet Jesus am leeren Grab (Johannes 20).</figcaption>
+    </figure>
+    <div class="fries-text">
+      <div class="fliess gross rv">
+        <p>Der Titel verweist auf die biblische Maria Magdalena. Die Tradition setzt sie mit der namenlosen Sünderin gleich, die Jesus die Füsse salbt und der er vergibt: «Ihr sind viele Sünden vergeben» (Lukas 7,47). Am leeren Grab ist sie die Erste, die den Auferstandenen erkennt (Johannes 20).</p>
+        <p>Klara ist die «Sünderin» des Stücks. Aber ihr vergibt niemand. Die bürgerliche Welt kennt keine Gnade, und so wird der Titel zur bitteren Umkehrung der biblischen Geschichte.</p>
+      </div>
+      <aside class="rand-note rv" style="--i:1" aria-label="Detail am Rand">
+        <span class="rn-label">Am Rand</span>
+        <p class="rn-text">Der Erstdruck trug durch einen Druckfehler den Titel <span class="rn-titel">«Maria Magdalen<span class="rn-e">e</span>»</span>.</p>
+        <p class="rn-sub">Ein einziger Buchstabe, und der Name der Heiligen steht falsch auf dem Umschlag.</p>
+      </aside>
     </div>
   </div>
 </section>
@@ -479,22 +990,33 @@
         <p>Hebbel dreht das um. Im Vorwort erklärt er, das Tragische müsse aus der bürgerlichen Welt selbst kommen: aus ihrer starren Moral, ihrer Enge und ihrer Angst vor dem Gerede der Leute. Es gibt keinen adligen Bösewicht. Alle handeln nach den Regeln ihres Standes, und gerade daran geht die Familie zugrunde.</p>
       </div>
     </div>
-    <div class="vergleich" data-stagger>
-      <article class="vgl rv">
-        <p class="label">1772</p>
-        <h3 class="h4">Lessing<br><i>Emilia Galotti</i></h3>
-        <p>Bürgerliches Trauerspiel. Der Konflikt entsteht aus dem Gegensatz zwischen Adel und Bürgertum.</p>
-      </article>
-      <article class="vgl rv">
-        <p class="label">1784</p>
-        <h3 class="h4">Schiller<br><i>Kabale und Liebe</i></h3>
-        <p>Auch hier trennt der Standesunterschied zwischen Adel und Bürgertum die Liebenden.</p>
-      </article>
-      <article class="vgl vgl-h rv">
-        <p class="label">1844</p>
-        <h3 class="h4">Hebbel<br><i>Maria Magdalena</i></h3>
-        <p>Das Tragische kommt aus der bürgerlichen Welt selbst, aus ihrer Moral und ihrer Enge. Kein Adel, kein Bösewicht.</p>
-      </article>
+    <div class="zeitstrahl">
+      <p class="zs-phase zs-p1 rv"><span>Der Druck kommt von oben</span></p>
+      <p class="zs-phase zs-p2 rv"><span>Der Druck kommt aus der Mitte</span></p>
+      <ol class="zs">
+        <li class="zs-st rv">
+          <span class="zs-pkt" aria-hidden="true"></span><span class="zs-pf" aria-hidden="true"></span>
+          <p class="label">1772</p>
+          <h3 class="h4">Lessing<br><i>Emilia Galotti</i></h3>
+          <p>Ein Prinz begehrt die bürgerliche Emilia, sein Kammerherr lässt ihren Bräutigam töten. Am Ende stirbt Emilia. Der Gegner sitzt am Hof.</p>
+        </li>
+        <li class="zs-st rv" style="--i:1">
+          <span class="zs-pkt" aria-hidden="true"></span><span class="zs-pf zs-wende" aria-hidden="true"><b>Wende</b></span>
+          <p class="label">1784</p>
+          <h3 class="h4">Schiller<br><i>Kabale und Liebe</i></h3>
+          <p>Luise, die Tochter eines Stadtmusikers, liebt Ferdinand, den Sohn des Präsidenten. Eine Intrige des Hofes zerstört die Liebe, am Ende sterben beide.</p>
+        </li>
+        <li class="zs-st zs-h rv" style="--i:2">
+          <span class="zs-pkt" aria-hidden="true"></span>
+          <p class="label">1844</p>
+          <h3 class="h4">Hebbel<br><i>Maria Magdalena</i></h3>
+          <p>Kein Prinz, kein Intrigant. Die Familie scheitert an der eigenen Moral, an Ehre, Ruf und der Angst vor dem Gerede der Nachbarn.</p>
+        </li>
+      </ol>
+      <blockquote class="vw rv">
+        <p>Hebbels Vorwort verlangt vom Drama, den <q class="zit" data-v="3">Menschenzustand in seinem Verhältnis zur Idee</q> zu zeigen. Ein Einzelfall soll also mehr sein als ein Unglück: Er zeigt, wie eine ganze Lebensordnung ihre Menschen bindet.</p>
+        <footer class="label">Vorwort zur «Maria Magdalena», Paris 1844</footer>
+      </blockquote>
     </div>
   </div>
 </section>
@@ -505,6 +1027,7 @@
     <div class="kopf kopf-quer">
       <p class="nr rv">07</p>
       <h2 id="h-hebbel" class="h2 rv" style="--i:1">Friedrich <em>Hebbel</em></h2>
+      <p class="heb-leben rv" style="--i:3"><span>1813</span><i aria-hidden="true"></i><span>1863</span><em>Wesselburen, Paris, Wien</em></p>
     </div>
     <ol class="zeit">
       <li class="rv"><time class="jahr" datetime="1813-03-18">1813</time><p>Geboren am 18. März in Wesselburen in Dithmarschen, als Sohn eines Maurers. Er wächst arm auf.</p></li>
@@ -524,8 +1047,8 @@
 <!-- ===== 09 SCHLUSSWORT ===== -->
 <section id="schluss" class="schluss" aria-labelledby="h-schluss">
   <div class="wrap">
-    <p class="nr rv"><span id="h-schluss">08 · Schlusswort</span></p>
-    <blockquote class="gross-zitat rv" style="--i:1">
+    <p class="nr nr-ohne rv"><span id="h-schluss">08 · Schlusswort</span></p>
+    <blockquote class="gross-zitat blase rv" style="--i:1">
       <p>«Ich verstehe die Welt nicht&nbsp;mehr!»</p>
       <footer class="label">Meister Anton, letzter Satz des Stücks</footer>
     </blockquote>
@@ -538,6 +1061,69 @@
 
 <div class="ue ue-schluss-nach" aria-hidden="true"></div>
 
+<!-- ===== P1 KRITIK ===== -->
+<section id="kritik" class="sek kritik" aria-labelledby="h-kritik">
+  <div class="wrap">
+    <div class="kopf kopf-quer">
+      <p class="nr rv">Pflichtteil 1 · Kritik</p>
+      <h2 id="h-kritik" class="h2 rv" style="--i:1">Eine <em>Kritik</em></h2>
+    </div>
+    <div class="kr-spalte">
+      <p class="kr-these rv">Hebbels Trauerspiel überzeugt, weil es zeigt, wie ein Mensch an einer Moral zugrunde geht, die alle um ihn für ihre eigene halten.</p>
+      <p class="kr-kriterien rv">Wir beurteilen das Werk nach zwei Hauptkategorien, Inhalt und Aussage sowie Form und Gestaltung, und begründen jedes Urteil mit Textstellen, weil ein Drama nur gross ist, wenn sein Gehalt und seine Machart einander tragen.</p>
+
+      <article class="kr-kat rv" aria-labelledby="h-kr1">
+        <header class="kr-kopf">
+          <p class="kr-nr">Kategorie 1</p>
+          <h3 id="h-kr1" class="kr-h">Inhalt und Aussage</h3>
+          <div class="kr-wert rv"><span class="kr-note">5,5 <small>von 6</small></span><span class="kr-bal" style="--w:92%" role="img" aria-label="Wertung 5,5 von 6"><i></i></span></div>
+        </header>
+        <p>Das Thema ist eng und trägt weit: Die Ehre einer Handwerkerfamilie entscheidet über Leben und Tod der Tochter. Einen Bösewicht gibt es nicht. Der Konflikt entsteht, weil jede Figur im Rahmen ihrer Rolle folgerichtig handelt.</p>
+        <p>Meister Anton hat sein Urteil über Menschen durch Regeln ersetzt. Er erklärt es selbst, ohne es zu merken:</p>
+        <figure class="kr-z"><blockquote>Ich hoble mir die Bretter wohl zurecht mit meinem Eisen, aber nie die Menschen mit meinen Gedanken.</blockquote><figcaption>Meister Anton, S. 47</figcaption></figure>
+        <p>Wer so denkt, lässt die Norm für sich urteilen. Die Ehre sitzt bei ihm körperlich, sie ist ein Nerv:</p>
+        <figure class="kr-z"><blockquote>alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!</blockquote><figcaption>Meister Anton, S. 65</figcaption></figure>
+        <p>Klaras Lage zeigt, was diese Norm anrichtet. Sie sieht ihre Zwangslage klar:</p>
+        <figure class="kr-z"><blockquote>Mein Tod wär’s, wenn ich nicht bald dein Weib würde</blockquote><figcaption>Klara, S. 43</figcaption></figure>
+        <p>Am Schluss steht Anton unbelehrt da, und er sagt es selbst:</p>
+        <figure class="kr-z"><blockquote>Ich verstehe die Welt nicht mehr!</blockquote><figcaption>Meister Anton, S. 95</figcaption></figure>
+        <p class="kr-urteil">Urteil: Die Aussage ist unbequem, weil sie keine einzelne Person belastet. Dadurch wirkt sie glaubwürdig.</p>
+      </article>
+
+      <article class="kr-kat rv" aria-labelledby="h-kr2">
+        <header class="kr-kopf">
+          <p class="kr-nr">Kategorie 2</p>
+          <h3 id="h-kr2" class="kr-h">Form und Gestaltung</h3>
+          <div class="kr-wert rv"><span class="kr-note">5,0 <small>von 6</small></span><span class="kr-bal" style="--w:83%" role="img" aria-label="Wertung 5 von 6"><i></i></span></div>
+        </header>
+        <p>Der Bau ist geschlossen: drei Akte, wenige Räume, ein enger Zeitraum. Weil Klaras Schwangerschaft früh feststeht, liegt die Spannung bei der Frage, wer es wann erfährt. Das Publikum weiss mehr als die Figuren, und jedes freundliche Wort im Haus wird zur dramatischen Ironie.</p>
+        <p>Die Sprache ist Prosa im Alltagston der Handwerker, mit Sprichwörtern und Berufsbildern. Das gibt den Figuren eine Herkunft. Die Symbolik arbeitet ebenso leise. Schon in der ersten Szene steht das Hochzeitskleid der Mutter im Zeichen des Todes:</p>
+        <figure class="kr-z"><blockquote>Der Tod ist schrecklicher, als man glaubt, o, er ist bitter!</blockquote><figcaption>Mutter, S. 35</figcaption></figure>
+        <p>Der Brunnen, an den Klara abends geht, kehrt am Schluss als Todesort wieder. Der Tod geschieht hinter der Bühne und wird berichtet, was härter trifft als eine gespielte Szene:</p>
+        <figure class="kr-z"><blockquote>sie ist nicht hineingestürzt, sie ist hineingesprungen</blockquote><figcaption>Karl, S. 94</figcaption></figure>
+        <p class="kr-urteil">Urteil: Der Aufbau ist konsequent, die Motive tragen die Handlung. Abzüge gibt es beim Ausdruck, wie unten steht.</p>
+      </article>
+
+      <div class="kr-einwand rv">
+        <h3 class="kr-h kr-h2">Was uns nicht überzeugt</h3>
+        <p>Leonhard bleibt ein Typ: ein kalter Aufsteiger ohne Innenleben. Auch der Sekretär redet, als hätte der Autor ihm die Thesen in den Mund gelegt:</p>
+        <figure class="kr-z"><blockquote>Er war’s nicht wert, dass ihre Tat gelang!</blockquote><figcaption>Sekretär, S. 95</figcaption></figure>
+        <p>An solchen Stellen kippt die Gestaltung ins Pathos, und Klaras Selbstmord wirkt dadurch eher gesetzt als gewachsen. Zeitgebunden ist auch der Ehrbegriff von 1844. Aktuell bleibt der Mechanismus, sozialer Druck, der Menschen gegen ihr eigenes Interesse handeln lässt.</p>
+      </div>
+
+      <div class="kr-vergleich rv">
+        <h3 class="kr-h kr-h2">Im Vergleich</h3>
+        <p>In «Emilia Galotti» und «Kabale und Liebe» zerstört der Adel die bürgerliche Tugend von aussen. Bei Hebbel kommt der Druck aus der bürgerlichen Mitte selbst, das Stück ist damit moderner und bitterer. Heute heisst dieselbe Kraft Reputation: Wer im Netz bloss gestellt wird, kennt Antons Nerv.</p>
+      </div>
+
+      <div class="kr-fazit rv">
+        <h3 class="kr-h kr-h2">Fazit</h3>
+        <p>«Maria Magdalena» verdient 5,25 von 6. Der Inhalt ist stark und bleibt aktuell, die Form ist streng und wirkungsvoll, einzelne Figuren und der Schlusston sind schwächer. Wir empfehlen das Stück jedem, der verstehen will, wie Gesellschaft Menschen formt, und halten es für einen sehr guten Stoff für die mündliche Matura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== QUELLEN ===== -->
 <section id="quellen" class="sek quellen" aria-labelledby="h-quellen">
   <div class="wrap">
@@ -545,13 +1131,33 @@
       <p class="nr rv">Anhang</p>
       <h2 id="h-quellen" class="h2 rv" style="--i:1"><em>Quellen</em></h2>
     </div>
+    <div class="q-zeile">
     <ul class="quellen-liste rv">
-      <li><b>Drama:</b> Friedrich Hebbel, <i>Maria Magdalena. Ein bürgerliches Trauerspiel in drei Akten.</i> Reclam, Universal-Bibliothek Nr. 3173. Alle Zitate und Seitenzahlen («S. …») auf dieser Seite folgen dieser Ausgabe.</li>
-      <li><b>Vorwort:</b> Friedrich Hebbel, <i>Vorwort zur «Maria Magdalena», betreffend das Verhältnis der dramatischen Kunst zur Zeit und verwandte Punkte</i> (Paris, 4. März 1844), in derselben Reclam-Ausgabe. Das Werk ist gemeinfrei.</li>
-      <li><b>Bilder:</b> Das Intro zeigt den Umschlag der Reclam-Ausgabe. Alle anderen Grafiken und der 3D-Gerichtssaal sind selbst gebaut und mit Code gezeichnet.</li>
-      <li><b>3D-Figuren:</b> Modell von Quaternius («Universal Base Characters») und Bewegungen von Mesh2Motion, beide CC0. Dargestellt mit three.js (MIT).</li>
-      <li><b>Schriften:</b> Cormorant Garamond, Inter, Cinzel, Bricolage Grotesque, Instrument Sans und DM Mono über Google Fonts (SIL Open Font License).</li>
+      <li><span class="q-label">Drama</span><span class="q-text">Friedrich Hebbel, <i>Maria Magdalena. Ein bürgerliches Trauerspiel in drei Akten.</i> Reclam, Universal-Bibliothek Nr. 3173. Alle Zitate und Seitenzahlen («S. …») auf dieser Seite folgen dieser Ausgabe.</span></li>
+      <li><span class="q-label">Vorwort</span><span class="q-text">Friedrich Hebbel, <i>Vorwort zur «Maria Magdalena», betreffend das Verhältnis der dramatischen Kunst zur Zeit und verwandte Punkte</i> (Paris, 4. März 1844), in derselben Reclam-Ausgabe. Das Werk ist gemeinfrei.</span></li>
+      <li><span class="q-label">Bilder</span><span class="q-text">Das Intro zeigt den Umschlag der Reclam-Ausgabe. Alle anderen Grafiken und der 3D-Gerichtssaal sind selbst gebaut und mit Code gezeichnet.</span></li>
+      <li><span class="q-label">3D-Figuren</span><span class="q-text">Modell von Quaternius («Universal Base Characters») und Bewegungen von Mesh2Motion, beide CC0. Dargestellt mit three.js (MIT).</span></li>
+      <li><span class="q-label">Schriften</span><span class="q-text">Cormorant Garamond, Inter, Cinzel, Bricolage Grotesque, Instrument Sans und DM Mono über Google Fonts (SIL Open Font License).</span></li>
     </ul>
+    <aside class="ki-tafel rv" style="--i:1" aria-labelledby="ki-t">
+      <h3 id="ki-t" class="ki-titel">KI-Anteil <span>laut Auftrag</span></h3>
+      <div class="ki-ring" role="img" aria-label="20 Prozent">
+        <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <circle class="ki-spur" cx="60" cy="60" r="52" pathLength="100"/>
+          <circle class="ki-bogen" cx="60" cy="60" r="52" pathLength="100"/>
+        </svg>
+        <p class="ki-zahl" aria-hidden="true">20&thinsp;%</p>
+      </div>
+      <ul class="ki-punkte">
+        <li>Beim Design und beim Bau der Webseite haben wir deutlich mehr KI eingesetzt.</li>
+        <li>Die Struktur haben wir auch selbst gemacht. Die KI hat sie literarisch und intellektuell ausgebaut und verbessert, damit die Seite für Leserinnen und Leser besser wird.</li>
+        <li>Die 20&nbsp;% beziehen sich auf die Inhalte.</li>
+        <li>Die Inhalte haben wir ausgewählt und mit KI weiter verbessert, recherchiert und ausgebaut, damit wir den Besucherinnen und Besuchern mehr bieten können.</li>
+        <li>Alle Inhalte haben wir nach bestem Wissen geprüft.</li>
+      </ul>
+      <p class="ki-koop"><svg class="ki-funke" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><g stroke="#D97757" stroke-width="2.6" stroke-linecap="round"><path d="M12 12 12.4 2.6"/><path d="M12 12 16.6 3.4"/><path d="M12 12 20 8.2"/><path d="M12 12 21.6 12.6"/><path d="M12 12 19.6 17.8"/><path d="M12 12 16.2 21"/><path d="M12 12 11.4 21.6"/><path d="M12 12 7.2 20.4"/><path d="M12 12 3.8 16.6"/><path d="M12 12 2.4 11.4"/><path d="M12 12 4.6 6.6"/><path d="M12 12 8 3.4"/></g></svg>Erstellt in Kooperation mit Claude</p>
+    </aside>
+    </div>
   </div>
 </section>
 
@@ -560,21 +1166,45 @@
 <footer class="fuss">
   <div class="wrap fuss-in">
     <p>Eine Arbeit für den Deutschunterricht · 2026</p>
-    <p class="ki-label">Die Texte entstanden mit Unterstützung von Claude (KI) und wurden von uns geprüft.</p>
+    <p class="ki-label">Mit Claude und Claude Design erstellt</p>
+    <p class="ki-label">Hosting: GitHub</p>
     <a href="#intro">Zurück zum Anfang</a>
   </div>
 </footer>
 </main>
 
-<script src="js/intro/laden.js?v=20261208j"></script>
-<script type="module" src="js/intro/main.js?v=20261208j"></script>
-<script src="js/geschichte-daten.js?v=20261208j"></script>
+<script src="js/intro/laden.js?v=20261211e1"></script>
+<script type="module" src="js/intro/main.js?v=20261211g1"></script>
+<script src="js/geschichte-daten.js?v=20261211a"></script>
 <script src="js/geschichte-szenen.js?v=20261208j"></script>
-<script src="js/geschichte-buch.js?v=20261208j"></script>
+<script src="js/geschichte-buch.js?v=20261211f1"></script>
 <script src="js/tribunal-daten.js?v=20261208j"></script>
-<script src="js/tribunal.js?v=20261208j"></script>
-<script type="module" src="js/gerichtssaal.js?v=20261208j"></script>
+<script src="js/tribunal.js?v=20261211b"></script>
+<script type="module" src="js/gerichtssaal.js?v=20261211g1"></script>
+<script src="js/figuren-daten.js?v=20261211k"></script>
+<script src="js/figuren-gesichter.js?v=20261211k"></script>
+<script src="js/figuren-text-klara.js?v=20261211n"></script>
+<script src="js/figuren-text-anton.js?v=20261211k"></script>
+<script src="js/figuren-text-mutter.js?v=20261211k"></script>
+<script src="js/figuren-text-karl.js?v=20261211n"></script>
+<script src="js/figuren-text-leonhard.js?v=20261211n"></script>
+<script src="js/figuren-text-sekretaer.js?v=20261211n"></script>
+<script src="js/figuren-text-wolfram.js?v=20261211n"></script>
+<script src="js/figuren-text-adam.js?v=20261211k"></script>
+<script src="js/einmal.js?v=20261211e4" defer></script>
+<script src="js/figuren-netz.js?v=20261211s2" defer></script>
+<script src="js/figuren-portraet.js?v=20261211n" defer></script>
+<script src="js/profile-daten.js?v=20261208uf3" defer></script>
+<script src="js/podcast-daten.js?v=20261211e1" defer></script>
+<script src="js/podcast.js?v=20261211e5" defer></script>
+<script src="js/blog-daten.js?v=20261211b1" defer></script>
+<script src="js/blog.js?v=20261211b8" defer></script>
+<script src="js/interpretation.js?v=20261211i1" defer></script>
+<script src="js/profile.js?v=20261211p3" defer></script>
+<script src="js/modell-daten.js?v=20261211m6" defer></script>
+<script src="js/modell.js?v=20261211m6" defer></script>
 <script src="js/site.js?v=20261208j" defer></script>
 <script src="js/uebergaenge.js?v=20261208j" defer></script>
+<script src="js/auge.js?v=20261211a" defer></script>
 </body>
 </html>

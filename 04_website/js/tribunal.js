@@ -67,7 +67,7 @@
     var teile = [liste];
     var alle = D.faelle.every(function (f) { return S.f[f.id]; });
     if (alle) teile.push(abschluss());
-    else teile.push(el('p', 'tr-hinweis', 'Drei Fälle, je etwa fünf Minuten. Du entscheidest selbst, in welcher Reihenfolge. Deine Antworten bleiben nur in diesem Browser gespeichert.'));
+    else teile.push(el('p', 'tr-hinweis', 'Drei Fälle, je etwa fünf Minuten. Du entscheidest selbst, in welcher Reihenfolge.'));
     root.appendChild(aufbau(teile, 'breit'));
     if (nachScroll) zumTisch();
   }
@@ -434,7 +434,6 @@
     b.appendChild(el('div', 'tr-blatt-kopf', null, [el('span', 'tr-az', 'Fall ' + cur.nr + ' · Nach dem Urteil'), el('span', 'tr-siegel', 'Lesart')]));
     b.appendChild(el('h3', 'tr-titel', 'Musterlösung'));
     b.appendChild(el('p', 'tr-az leise', 'Wie wir es uns gedacht haben'));
-    b.appendChild(el('p', 'tr-text klein', m.hinweis));
     m.punkte.forEach(function (pk) { b.appendChild(musterZeile(pk, A)); });
     b.appendChild(el('p', 'tr-label', 'Warum so?'));
     b.appendChild(el('p', 'tr-text', m.warum));

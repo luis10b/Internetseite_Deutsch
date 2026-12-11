@@ -1,21 +1,21 @@
 /* «Du bist Klara» als Buch in index.html (#geschichte). Nutzt js/geschichte-daten.js (Text, Zitate) und js/geschichte-szenen.js (Vektor-Bilder).
-   Zustand in localStorage (geschichte-v1), dasselbe Format wie geschichte.html. Walkthrough: geschichte-so-v1.
+   Zustand in localStorage (geschichte-v1), dasselbe Format wie geschichte.html. Kein Hinweis-Dialog mehr: ein Satz unter dem Buch erklärt es.
    Jede Seitenwende ist ein 3D-gedrehtes Blatt (CSS), vor und zurück. Mobil (<700 px): eine Seite, seitliches Blättern.
    Kein Scroll-Trick: die Sektion liegt im normalen Seitenfluss, das Buch hat feste Höhe. */
 (function () {
   'use strict';
   var wurzel = document.getElementById('geschichte');
   if (!wurzel || !window.GESCHICHTE || !window.SZENEN) return;
-  var G = window.GESCHICHTE, K = G.knoten, Z = window.SZENEN, KEY = 'geschichte-v1', HILFE_KEY = 'geschichte-so-v1';
+  var G = window.GESCHICHTE, K = G.knoten, Z = window.SZENEN, KEY = 'geschichte-v1';
   var buch = wurzel.querySelector('.gb'), seiteL = wurzel.querySelector('.gb-links'), seiteR = wurzel.querySelector('.gb-rechts');
   var block = wurzel.querySelector('.gb-block'), mess = wurzel.querySelector('.gb-mess');
   var blatt = wurzel.querySelector('.gb-blatt'), vorn = blatt.querySelector('.gb-vorn'), hinten = blatt.querySelector('.gb-hinten');
-  var btnNeu = document.getElementById('gb-neu'), btnSo = document.getElementById('gb-so');
+  var btnNeu = document.getElementById('gb-neu'), satz = document.getElementById('gb-satz');
   var live = document.getElementById('gb-live'), balken = document.getElementById('gb-balken');
   var mqLeise = window.matchMedia('(prefers-reduced-motion: reduce)'), mqKlein = window.matchMedia('(max-width: 699px)');
   var DAUER = 780;
   var AKT = { kleid: ['Akt I', 'Der Sonntag in der Stube'], sonne: ['Akt II', 'Der Tag danach'], leonhard2: ['Akt III', 'Die Nacht'] };
-  var timer = null, beenden = null, dialog = null, neuTimer = null, S;
+  var timer = null, beenden = null, neuTimer = null, S;
 
   /* ---------- Zustand ---------- */
   function frisch() { return { k: G.start, flags: {}, wahl: [], reveal: null, nachricht: '', stack: [], schritte: 0, ohneZeit: false, auf: 0, teil: 0 }; }
@@ -68,12 +68,6 @@
     if (mitWarum && f.warum) teile.push(h('div', { class: 'gb-warum' }, [h('p', { class: 'gb-kopfzeile', text: 'Warum das so kommt' }), h('p', { text: f.warum })]));
     return h('section', { class: 'gb-fund' }, teile);
   }
-  function hilfe() {
-    return h('aside', { class: 'gb-hilfe', 'aria-label': 'Hilfe' }, [
-      h('p', { text: 'Wenn dich diese Geschichte beschäftigt, oder wenn du selbst an einen Punkt kommst, an dem es nicht mehr weitergeht: Sprich mit jemandem. Die Dargebotene Hand ist Tag und Nacht erreichbar, anonym und kostenlos.' }),
-      h('p', { class: 'gb-hilfe-zeile' }, [h('a', { href: 'tel:143', text: 'Telefon 143' }), ' · ', h('a', { href: 'https://www.143.ch', rel: 'noopener', target: '_blank', text: 'www.143.ch' })])
-    ]);
-  }
   function kopfzeilen(ort, titel, gross) {
     return [h('p', { class: 'gb-ort', text: ort }), h('h3', { class: 'gb-titel' + (gross ? ' gross' : ''), tabindex: '-1' }, typeof titel === 'string' ? [titel] : titel)];
   }
@@ -89,7 +83,6 @@
   function gehe(ziel) { S.k = ziel; S.reveal = null; S.nachricht = ''; S.schritte++; S.auf = 0; S.teil = 0; }
   function aktion(fn, dir) {
     if (beenden) beenden();
-    if (dialog) return;
     if (fn() === false) return;
     speichere(); zeige(dir, true);
   }
@@ -115,7 +108,6 @@
   function zurWahl() { aktion(function () { if (S.teil) return false; schiebe(); S.teil = 1; }, 1); }
   function beginnen() {
     aktion(function () { if (S.k !== G.start) S = frisch(); schiebe(); gehe(K[G.start].weiter); }, 1);
-    if (!hilfeGesehen()) setTimeout(function () { walkthrough(); }, DAUER + 200);
   }
   function zurueck() {
     if (!S.stack.length) return;
@@ -134,12 +126,12 @@
 
   /* ---------- Zeitdruck (nur sichtbar, nur im Bild, nie bei geöffnetem Hinweis) ---------- */
   function stoppeTimer() { if (timer) { clearInterval(timer); timer = null; } }
-  function imBild() { var r = buch.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight; }
+  function imBild() { var r = buch.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight && wurzel.getAttribute('data-zustand') !== 'zu'; }
   function starteTimer(t) {
     var gesamt = t.node.zeit * 1000, rest = gesamt, letzte = Date.now();
     timer = setInterval(function () {
       var jetzt = Date.now(), dt = jetzt - letzte; letzte = jetzt;
-      if (document.hidden || beenden || dialog || wurzel.closest('[inert]') || !imBild()) return;
+      if (document.hidden || beenden || wurzel.closest('[inert]') || !imBild()) return;
       rest -= dt;
       t.zahl.textContent = 'noch ' + Math.max(0, Math.ceil(rest / 1000)) + ' s';
       t.bar.style.transform = 'scaleX(' + Math.max(0, rest / gesamt) + ')';
@@ -176,7 +168,6 @@
         h('p', { text: 'Du bist die Tochter eines Tischlers in einer mittleren Stadt. Etwas hat dich verändert, und niemand im Haus weiss davon. Du entscheidest, was du sagst, was du tust und was du lässt.' }),
         h('p', { text: 'Etwa zehn Minuten. Nach jeder Entscheidung blätterst du zur Stelle aus dem Stück und liest, warum sie dort so ausgeht.' })
       ]),
-      h('p', { class: 'gb-hinweis', text: 'Hinweis: Die Geschichte erzählt vom Suizid einer jungen Frau, ohne Einzelheiten und ohne Wertung. Wenn dich das gerade belastet, lies sie lieber später.' })
     ]), unten: a, nr: nr() + 1 };
   }
 
@@ -205,7 +196,6 @@
     if (node.abweichung) fl.splice(1, 0, h('p', { class: 'gb-abweichung', text: 'Hier weicht die Geschichte vom Stück ab' }));
     fl.push(textBlock(node));
     if (node.briefEigen) fl.push(h('div', { class: 'gb-brief eigen' }, node.briefEigen.map(function (t) { return h('p', { text: t }); })));
-    if (node.hilfe) fl.push(hilfe());
     sp.r = { fluss: fl, unten: [knopf(node.weiterLabel || 'Weiter', weiter, 'voll', { 'data-pfeil': '1' })], nr: nr() + 1 };
   }
 
@@ -300,7 +290,7 @@
         h('p', { class: 'gb-ort', text: 'Auflösung · Das Stück' }), h('h3', { class: 'gb-titel klein', text: 'Was das Stück daraus macht' }),
         h('div', { class: 'gb-text' }, [h('p', { text: A.stueck })]),
         h('h4', { class: 'gb-kopfzeile', text: 'These fürs Gespräch' }), h('p', { class: 'gb-these', text: A.these })
-      ], unten: [hilfe()], nr: nr() };
+      ], nr: nr() };
       sp.r = { fluss: [
         h('p', { class: 'gb-ort', text: 'Zum Weiterdenken' }),
         h('h3', { class: 'gb-titel', tabindex: '-1', text: 'Unser Kommentar' }),
@@ -310,7 +300,7 @@
         ])
       ], unten: [h('div', { class: 'gb-zeile' }, [
         knopf('Noch einmal anders lesen', nochmal, 'voll'),
-        h('a', { class: 'gb-knopf rand', href: '#projekt' }, [h('span', { text: 'Zu unseren Arbeiten' })])
+        h('a', { class: 'gb-knopf rand', href: '#auftakt' }, [h('span', { text: 'Zurück zum Anfang' })])
       ])], nr: nr() + 1 };
     }
   }
@@ -342,20 +332,38 @@
     var f = e.querySelector('.gb-fluss'), o = f.scrollHeight - f.clientHeight;
     e.remove(); return o;
   }
+  /* Heft: Zeilenhöhe L aus der Schriftgrösse, alle Blöcke auf ganze Zeilen runden, Linien unter die Grundlinie der Schrift legen */
+  function heft(e) {
+    var f = e.querySelector('.gb-fluss'); if (!f) return;
+    var cs = getComputedStyle(e), fs = parseFloat(cs.fontSize), mn = parseFloat(cs.getPropertyValue('--minpx')) || (mobil() ? 16 : 15);
+    var sz = Math.max(mn, fs), L = Math.round(sz * 1.95);
+    e.style.setProperty('--L', L + 'px');
+    [].forEach.call(f.children, function (c) {
+      c.style.marginBottom = ''; var r = c.offsetHeight % L; if (r > 0.5) c.style.marginBottom = (L - r) + 'px';
+    });
+    var pr = h('div', { class: 'gb-text gb-probe', 'aria-hidden': 'true' }, [h('span', { class: 'gb-sonde' })]);
+    pr.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden;line-height:' + L + 'px;font-size:' + sz + 'px';
+    f.appendChild(pr);
+    var y = pr.querySelector('.gb-sonde').offsetTop - pr.offsetTop + Math.round(L * 0.17);
+    pr.remove();
+    f.style.setProperty('--ly', (y - L) + 'px');
+    var u = e.querySelector('.gb-unten');
+    if (u) { var d = u.offsetTop - f.offsetTop; u.style.setProperty('--ly', ((((y - d) % L) + L) % L - L) + 'px'); }
+  }
   function passe(e) {
     if (!e) return;
     var f = e.querySelector('.gb-fluss'); if (!f) return;
     e.style.removeProperty('--minpx');
     var stufen = mobil() ? [1, .96, .92] : [1, .94, .88, .82, .74, .66];
     for (var i = 0; i < stufen.length; i++) {
-      e.style.setProperty('--tx', String(stufen[i]));
+      e.style.setProperty('--tx', String(stufen[i])); heft(e);
       if (f.scrollHeight <= f.clientHeight + 1) break;
     }
     /* Niedrige Fenster (z. B. 1024 × 768): reicht auch die kleinste Stufe nicht, sinkt die Untergrenze der Schrift auf 14 px, dann auf 13 px */
     if (!mobil() && f.scrollHeight > f.clientHeight + 1) {
       var boeden = ['14px', '13px'];
       for (var b = 0; b < boeden.length; b++) {
-        e.style.setProperty('--minpx', boeden[b]);
+        e.style.setProperty('--minpx', boeden[b]); heft(e);
         if (f.scrollHeight <= f.clientHeight + 1) break;
       }
     }
@@ -391,7 +399,7 @@
       seiteL.replaceChildren(); if (neu.l) seiteL.appendChild(neu.l); seiteR.replaceChildren(neu.r);
       passe(neu.l); passe(neu.r); fertig(); return;
     }
-    if (mqLeise.matches || (klein && false)) {
+    if (true) {   /* Seitenwechsel als ruhiges Überblenden: keine 3D-Ebenen, kein Flackern */
       seiteL.replaceChildren(); if (neu.l) seiteL.appendChild(neu.l); seiteR.replaceChildren(neu.r);
       [neu.l, neu.r].forEach(function (x) { if (x) x.classList.add('ein'); });
       passe(neu.l); passe(neu.r);
@@ -420,54 +428,10 @@
     var t = setTimeout(fertig, DAUER + 40); beenden = function () { clearTimeout(t); fertig(); };
   }
 
-  /* ---------- Hinweis «So geht’s» ---------- */
-  function hilfeGesehen() { try { return localStorage.getItem(HILFE_KEY) === '1'; } catch (e) { return true; } }
-  function hilfeMerken() { try { localStorage.setItem(HILFE_KEY, '1'); } catch (e) { /* ohne Speicher */ } }
-  var SCHRITTE = [
-    { t: 'Du entscheidest', p: 'Zu jeder Entscheidung bekommst du zwei oder drei Möglichkeiten. Tippe eine an, oder drücke die Ziffer davor.',
-      b: function () { return [h('span', { class: 'gb-mini an' }, [h('b', { text: '1' }), 'Ich sage es ihr.']), h('span', { class: 'gb-mini' }, [h('b', { text: '2' }), 'Ich schweige.'])]; } },
-    { t: 'Dann blätterst du zum Stück', p: 'Danach siehst du die Stelle aus dem Stück mit Seitenzahl und liest, warum es dort so ausgeht. Erst dann geht es weiter.',
-      b: function () { return [h('span', { class: 'gb-mini zit', text: '«Zitat aus dem Stück» (Hebbel, S. 35)' })]; } },
-    { t: 'Zurück und Neu', p: 'Mit dem Pfeil unten links blätterst du zurück und probierst eine andere Entscheidung. «Neu beginnen» startet von vorn. Dein Stand bleibt auf diesem Gerät gespeichert.',
-      b: function () { return [h('span', { class: 'gb-rund zeig', text: '‹' }), h('span', { class: 'gb-mini', text: 'Neu beginnen' })]; } }
-  ];
-  function walkthrough() {
-    if (dialog) return;
-    var i = 0, vorher = document.activeElement;
-    var dunkel = h('div', { class: 'gb-dunkel' });
-    var karte = h('div', { class: 'gb-so', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'gb-so-t', tabindex: '-1' });
-    dunkel.appendChild(karte); buch.appendChild(dunkel); dialog = dunkel;
-    function zu() { hilfeMerken(); dunkel.remove(); dialog = null; document.removeEventListener('keydown', taste, true); if (vorher && vorher.focus) vorher.focus({ preventScroll: true }); }
-    function taste(e) {
-      if (e.key === 'Escape') { e.preventDefault(); zu(); return; }
-      if (e.key === 'Tab') {
-        var fz = [].slice.call(karte.querySelectorAll('button')); if (!fz.length) return;
-        var a = fz.indexOf(document.activeElement);
-        if (e.shiftKey && a <= 0) { e.preventDefault(); fz[fz.length - 1].focus(); }
-        else if (!e.shiftKey && (a === fz.length - 1 || a < 0)) { e.preventDefault(); fz[0].focus(); }
-      }
-    }
-    function zeichne() {
-      var st = SCHRITTE[i], letzter = i === SCHRITTE.length - 1;
-      karte.replaceChildren(
-        h('div', { class: 'gb-so-kopf' }, [h('p', { class: 'gb-ort', text: 'So geht’s · ' + (i + 1) + ' von 3' }),
-          h('div', { class: 'gb-punkte', 'aria-hidden': 'true' }, SCHRITTE.map(function (_, j) { return h('i', { class: j === i ? 'an' : '' }); }))]),
-        h('div', { class: 'gb-so-bild', 'aria-hidden': 'true' }, st.b()),
-        h('h3', { id: 'gb-so-t', text: st.t }), h('p', { text: st.p }),
-        h('div', { class: 'gb-zeile' }, [
-          h('button', { class: 'gb-link', type: 'button', onclick: zu, text: 'Überspringen' }),
-          h('button', { class: 'gb-knopf voll', type: 'button', onclick: function () { if (letzter) zu(); else { i++; zeichne(); karte.querySelector('.voll').focus(); } } }, [h('span', { text: letzter ? 'Los geht’s' : 'Weiter' })])
-        ]));
-    }
-    document.addEventListener('keydown', taste, true);
-    zeichne(); karte.querySelector('.voll').focus({ preventScroll: true });
-  }
-
   /* ---------- Steuerung ---------- */
-  btnSo.addEventListener('click', walkthrough);
   btnNeu.addEventListener('click', neuBeginnen);
   wurzel.addEventListener('keydown', function (e) {
-    if (e.ctrlKey || e.metaKey || e.altKey || dialog) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || wurzel.getAttribute('data-zustand') !== 'offen') return;
     if (e.target.closest && e.target.closest('input, textarea, select')) return;
     if (e.key === 'ArrowLeft') { e.preventDefault(); zurueck(); }
     else if (e.key === 'ArrowRight') {
@@ -482,7 +446,59 @@
   window.addEventListener('resize', function () {
     clearTimeout(rz); rz = setTimeout(function () { if (!beenden) { passe(seiteL.firstElementChild); passe(seiteR.firstElementChild); } }, 160);
   });
+  if (document.fonts && document.fonts.load) document.fonts.load('16px "Playwrite DE Grund"').then(function () { if (!beenden) { passe(seiteL.firstElementChild); passe(seiteR.firstElementChild); } });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!beenden) { passe(seiteL.firstElementChild); passe(seiteR.firstElementChild); } });
   if (!lade()) speichere();
   zeige(0, false);
+
+  /* ---------- Scroll-Auftritt: das Buch geht beim Hineinscrollen auf ----------
+     Sticky Bühne (CSS), ein rAF-Loop mit Glättung, drei Zustände: zu → oeffnend → offen. Reines Lesen von getBoundingClientRect,
+     geschrieben werden nur zwei CSS-Variablen (--e Auftritt, --o Deckel). Rückwärts scrollen schliesst das Buch wieder. */
+  var skipBtn = document.getElementById('gb-skip'), blaetter = [seiteL, seiteR];
+  var ist = { e: 0, o: 0 }, ziel = { e: 0, o: 0 }, laeuft = false, zustand = '';
+  function ss(a, b, x) { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); }
+  function setzeZustand(z) {
+    if (z === zustand) return; zustand = z; wurzel.setAttribute('data-zustand', z);
+    blaetter.forEach(function (b) { if (z === 'offen') b.removeAttribute('inert'); else b.setAttribute('inert', ''); });
+    if (skipBtn) skipBtn.hidden = z === 'offen';
+    if (satz) satz.hidden = z === 'offen';
+    btnNeu.hidden = z !== 'offen';
+  }
+  function anwenden() {
+    wurzel.style.setProperty('--e', ist.e.toFixed(4));
+    wurzel.style.setProperty('--o', ist.o.toFixed(4));
+    wurzel.style.setProperty('--lp', ss(0.82, 1, ist.o).toFixed(4));
+    /* Hilfsgrössen für Deckelschatten und Buchlicht: fa = Schwung (0 zu, 1 halb offen, 0 offen), wx/wl = Deckelweite rechts bzw. links (wl steuert auch den sichtbaren Ausschnitt des Buchs) */
+    var w = Math.PI * ist.o;
+    wurzel.style.setProperty('--fa', Math.sin(w).toFixed(4));
+    wurzel.style.setProperty('--wx', Math.max(0, Math.cos(w)).toFixed(4));
+    wurzel.style.setProperty('--wl', Math.max(0, -Math.cos(w)).toFixed(4));
+    setzeZustand(ist.o > 0.995 ? 'offen' : ist.o > 0.004 ? 'oeffnend' : 'zu');
+  }
+  function messen() {
+    var r = wurzel.getBoundingClientRect(), vh = window.innerHeight, lauf = Math.max(1, r.height - vh);
+    ziel.e = ss(0.12, 0.9, (vh - r.top) / vh);
+    ziel.o = ss(0.04, 0.4, Math.max(0, -r.top) / lauf);
+  }
+  function schleife() {
+    messen();
+    ist.e += (ziel.e - ist.e) * 0.16; ist.o += (ziel.o - ist.o) * 0.13;
+    if (Math.abs(ziel.e - ist.e) < 0.0008) ist.e = ziel.e;
+    if (Math.abs(ziel.o - ist.o) < 0.0008) ist.o = ziel.o;
+    anwenden();
+    if (ist.e !== ziel.e || ist.o !== ziel.o) requestAnimationFrame(schleife); else laeuft = false;
+  }
+  function anstossen() { if (!laeuft) { laeuft = true; requestAnimationFrame(schleife); } }
+  function ohneAnim() { return mqLeise.matches || !wurzel.classList.contains('anim'); }
+  function auftrittStart() {
+    if (mqLeise.matches) { wurzel.classList.remove('anim'); ist.e = ist.o = 1; anwenden(); return; }
+    wurzel.classList.add('anim'); messen(); ist.e = ziel.e; ist.o = ziel.o; anwenden();
+    window.addEventListener('scroll', anstossen, { passive: true }); window.addEventListener('resize', anstossen);
+  }
+  if (skipBtn) skipBtn.addEventListener('click', function () {
+    var r = wurzel.getBoundingClientRect(), vh = window.innerHeight, lauf = Math.max(1, r.height - vh);
+    window.scrollTo({ top: window.scrollY + r.top + lauf * 0.5, behavior: mqLeise.matches ? 'auto' : 'smooth' });
+  });
+  if (mqLeise.addEventListener) mqLeise.addEventListener('change', auftrittStart);
+  auftrittStart();
 })();

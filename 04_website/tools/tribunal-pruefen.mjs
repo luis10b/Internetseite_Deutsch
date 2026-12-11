@@ -1,6 +1,6 @@
 // Prüft jedes Zitat der Tribunal-Daten wörtlich gegen das Drama und nennt die Seite, auf der es beginnt.
 import fs from 'node:fs'; import vm from 'node:vm';
-const drama = fs.readFileSync(new URL('../../00_buch/maria-magdalena-drama.md', import.meta.url), 'utf8');
+const drama = fs.readFileSync(new URL('../../internetseite-deutsch/00_buch/maria-magdalena-drama.md', import.meta.url), 'utf8');
 // Seitenmarker merken, dann Markdown und Marker entfernen
 const marks = []; let plain = '';
 for (const part of drama.split(/(\*\*\[S\. \d+\]\*\*)/)) {

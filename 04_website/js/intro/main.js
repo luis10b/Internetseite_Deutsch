@@ -231,6 +231,7 @@ async function start() {
   composer.addPass(schluss);
 
   let seite = 1, tanHalb = 0.4;
+  let puffer0 = false;
   function masse() {
     const w = buehne.clientWidth, h = buehne.clientHeight;
     renderer.setSize(w, h, false);
@@ -429,7 +430,13 @@ async function start() {
       if (intro.style.background !== papier) { intro.style.background = papier; buehne.style.background = papier; }
     }
 
-    if (roh >= 1 && p >= 0.9995 && bereit) return;   // Intro vorbei: nichts mehr rendern
+    // Intro vorbei: nichts mehr rendern und die grossen Grafikpuffer (Bloom, Multisampling) freigeben. Sonst fehlen dem Browser weiter unten
+    // Kacheln im Speicher und es blitzen helle Flächen auf. Kommt man zurück, werden die Puffer wieder in voller Grösse angelegt.
+    if (roh >= 1 && p >= 0.9995 && bereit) {
+      if (!puffer0) { puffer0 = true; composer.setSize(1, 1); renderer.setSize(1, 1, false); }
+      return;
+    }
+    if (puffer0) { puffer0 = false; masse(); }
 
     const istNah = p >= SCHNITT;
     // ruhiges Atmen statt Zittern: langsame Wellen, kleine Ausschläge, nichts über 8 Hz

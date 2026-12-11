@@ -1,0 +1,202 @@
+/* Porträt als Vollbild: links Leder mit grossem Gesicht und Beziehungs-Chips, rechts die Akte auf Papier.
+   Der Übergang Leder → Papier ist ein weicher Verlauf, keine Kante. Radien 0–4 px, kein Gold, nur Leder-Braun, Dunkelbraun und Papier. */
+html.fo-offen { overflow: hidden; }
+#site .fo { position: fixed; inset: 0; z-index: 2000; display: grid; grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); color: var(--ink);
+  background: linear-gradient(90deg, #2a1812 0%, #2a1812 30%, #3a2418 37%, #7a5a40 41%, #cdb690 44.5%, #efe3c9 48%, #f4ead6 52%, #f4ead6 100%); }
+#site .fo[hidden] { display: none; }
+#site .fo-links { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: clamp(24px, 4vh, 48px) clamp(20px, 3vw, 56px) clamp(24px, 4vh, 48px) var(--rand); min-height: 0; color: #efe1c0;
+  background: radial-gradient(ellipse 60% 52% at 50% 42%, rgba(95, 58, 38, .55), rgba(42, 24, 18, 0) 72%); }
+#site .fo-anker { --d: min(40vh, 26vw); position: relative; width: var(--d); height: var(--d); flex: none; margin-block: 3vh; }
+#site .fo-bild { position: relative; width: 100%; height: 100%; border-radius: 50%; flex: none; background: var(--papier); box-shadow: 0 0 0 3px rgba(239, 225, 192, .28), 0 24px 60px rgba(0, 0, 0, .5); }
+#site .fo-bild svg { width: 100%; height: 100%; display: block; border-radius: 50%; }
+#site .fo-ringe { position: absolute; left: -22%; top: -22%; width: 144%; height: 144%; overflow: visible; pointer-events: none; }
+#site .fo-ringe circle { fill: none; stroke: rgba(239, 225, 192, .34); stroke-width: .8; transform-origin: 200px 200px; }
+#site .fo-ringe .r2 { stroke-dasharray: 2 7; stroke: rgba(239, 225, 192, .28); }
+#site .fo-ringe .r3 { stroke-dasharray: 60 22 6 22; stroke: rgba(239, 225, 192, .16); }
+#site .fo-name { text-align: center; max-width: 30ch; }
+#site .fo-name h2 { font-family: var(--t-titel); font-weight: 700; font-size: clamp(32px, 4.2vw, 62px); line-height: 1; letter-spacing: -.035em; outline: none; }
+#site .fo-rolle { margin-top: 8px; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .15em; text-transform: uppercase; color: #d9c7a8; }
+#site .fo-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 46ch; margin-top: 6px; }
+#site .fo-chip { appearance: none; display: inline-flex; align-items: center; gap: 9px; padding: 4px 14px 4px 4px; background: rgba(239, 225, 192, .08); border: 1px solid rgba(239, 225, 192, .22); border-radius: 4px; color: #efe1c0; cursor: pointer; text-align: left; font: inherit; transition: background .3s ease, border-color .3s ease, translate .3s ease; }
+#site .fo-chip:hover { background: rgba(239, 225, 192, .16); border-color: rgba(239, 225, 192, .6); translate: 0 -2px; }
+#site .fo-chip:focus-visible { outline: 2px solid #efe1c0; outline-offset: 3px; }
+#site .fo-chip b { display: block; font-family: var(--t-titel); font-weight: 600; font-size: 14.5px; line-height: 1.1; }
+#site .fo-chip small { display: block; margin-top: 2px; font-family: var(--t-mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: #d9c7a8; }
+#site .fo-av { width: 34px; height: 34px; flex: none; border-radius: 50%; overflow: hidden; background: var(--papier); }
+#site .fo-av svg { width: 100%; height: 100%; display: block; }
+
+#site .fo-rechts { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: clamp(22px, 4vh, 44px) var(--rand) clamp(20px, 3vh, 36px) clamp(8px, 2vw, 36px); }
+#site .fo-kopfzeile { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+#site .fo-zurueck { appearance: none; background: none; border: 1px solid var(--linie); border-radius: var(--r2); padding: 9px 16px; cursor: pointer; font-family: var(--t-mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); transition: background .25s ease, border-color .25s ease; }
+#site .fo-zurueck:hover { background: var(--papier-hell); border-color: var(--leder); }
+#site .fo-zurueck:focus-visible, #site .fo-reiter button:focus-visible, #site .fo-von:focus-visible, #site .fo-link:focus-visible, #site .fo-feld:focus-visible { outline: 2px solid var(--leder); outline-offset: 3px; }
+#site .fo-zurueck kbd { margin-left: 10px; font: inherit; color: var(--grau); }
+#site .fo-reiter { position: relative; display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: clamp(16px, 2.4vh, 28px); border-bottom: 1px solid var(--linie); }
+#site .fo-reiter button { appearance: none; background: none; border: 0; padding: 12px 0 13px; cursor: pointer; font-family: var(--t-titel); font-size: clamp(13px, 1vw, 15px); white-space: nowrap; font-weight: 600; letter-spacing: -.005em; color: var(--grau); transition: color .3s ease; }
+#site .fo-reiter button:hover { color: var(--ink); }
+#site .fo-reiter button[aria-selected="true"] { color: var(--ink); }
+#site .fo-strich { position: absolute; left: 0; bottom: -1px; height: 3px; width: 0; background: var(--leder); border-radius: 3px; transition: transform .55s var(--ease), width .55s var(--ease); }
+#site .fo-feld { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: clamp(18px, 3vh, 32px) 8px 8px 0; font-size: clamp(16px, 1.25vw, 19px); line-height: 1.6; scrollbar-width: thin; scrollbar-color: var(--linie) transparent; }
+#site .fo-feld > * + * { margin-top: clamp(14px, 2.2vh, 22px); }
+#site .fo-text { max-width: 58ch; }
+#site .fo-q { padding-left: 18px; border-left: 3px solid var(--leder); max-width: 62ch; }
+#site .fo-q p { font-family: var(--t-zit); font-style: italic; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.22; }
+#site .fo-q.gross { border-left-width: 4px; padding-left: 26px; }
+#site .fo-q.gross p { font-size: clamp(30px, 3.4vw, 54px); line-height: 1.1; letter-spacing: -.01em; }
+#site .fo-q footer { margin-top: 10px; font-family: var(--t-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--grau); }
+#site .fo-kopf { padding-top: 8px; }
+#site .fo-deutung { padding: 12px 16px; background: var(--papier-hell); border-left: 3px solid var(--leder); border-radius: var(--r1); max-width: 62ch; }
+#site .fo-deutung .label { display: block; margin-bottom: 4px; font-size: 10.5px; }
+#site .fo-andere { padding-top: 14px; border-top: 1px solid var(--linie); }
+#site .fo-andere:first-child { border-top: 0; padding-top: 0; }
+#site .fo-andere > * + * { margin-top: 10px; }
+#site .fo-von { appearance: none; display: inline-flex; align-items: center; gap: 10px; padding: 4px 14px 4px 4px; background: var(--karte); border: 1px solid var(--linie); border-radius: 4px; cursor: pointer; font-family: var(--t-titel); font-weight: 600; font-size: 15px; color: var(--ink); transition: border-color .25s ease, translate .25s ease; }
+#site .fo-von:hover { border-color: var(--leder); translate: 0 -1px; }
+#site .fo-von .fo-av { width: 30px; height: 30px; }
+#site .fo-von i { font-style: normal; color: var(--leder); }
+#site .fo-bez li { display: grid; grid-template-columns: 9em 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid var(--linie); font-size: 16px; line-height: 1.5; }
+#site .fo-bez b { font-family: var(--t-mono); font-weight: 500; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--leder); padding-top: 4px; }
+#site .fo-link { appearance: none; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--leder); }
+#site .fo-zeit { position: relative; }
+#site .fo-zeit::before { content: ""; position: absolute; left: 21px; top: 8px; bottom: 8px; width: 1px; background: var(--linie); transform-origin: top; }
+#site .fo-akte > li { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 22px; padding: 14px 0; }
+#site .fo-rom { display: grid; place-items: center; width: 44px; height: 44px; background: var(--papier); border: 1px solid var(--leder); border-radius: 50%; font-family: var(--t-titel); font-weight: 700; font-size: 17px; color: var(--leder); position: relative; z-index: 1; }
+
+/* ---------- Inhalte der Reiter ---------- */
+#site .fo-feld { font-size: clamp(15.5px, 1.15vw, 18px); }
+#site .fo-kopf { padding-top: clamp(6px, 1.2vh, 14px); display: flex; align-items: center; gap: 12px; }
+#site .fo-kopf::after { content: ""; flex: 1; height: 1px; background: var(--linie); }
+#site .fo-steck { display: grid; grid-template-columns: 1fr; gap: 0; }
+#site .fo-steck > div { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px 20px; padding: 11px 0; border-top: 1px solid var(--linie); }
+#site .fo-steck dt { font-family: var(--t-mono); font-weight: 500; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--leder); padding-top: 5px; }
+#site .fo-steck dd { margin: 0; font-size: .96em; line-height: 1.5; }
+#site .fo-liste { display: grid; gap: 6px; }
+#site .fo-liste li { position: relative; padding-left: 20px; line-height: 1.5; }
+#site .fo-liste li::before { content: ""; position: absolute; left: 3px; top: .72em; width: 7px; height: 1px; background: var(--leder); }
+#site .fo-vor { max-width: 66ch; }
+#site .fo-akte { display: grid; gap: 4px; }
+#site .fo-akte > li { grid-template-columns: 44px 1fr; align-items: start; }
+#site .fo-akte > li > div { display: grid; gap: 8px; min-width: 0; }
+#site .fo-akte .fo-q { margin-top: 4px; }
+#site .fo-akte .fo-q p { font-size: 19px; }
+#site .fo-szenen { font-family: var(--t-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--grau); }
+#site .fo-rolle2 { font-family: var(--t-titel); font-weight: 600; font-size: 1.12em; line-height: 1.25; letter-spacing: -.01em; }
+#site .fo-kasten { padding: 14px 18px; background: var(--papier-hell); border-left: 2px solid var(--leder); border-radius: var(--r1); max-width: 66ch; }
+#site .fo-kasten .label { display: block; margin-bottom: 4px; font-size: 10.5px; }
+#site .fo-karten { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 1500px) { #site .fo-karten { grid-template-columns: 1fr 1fr; } }
+#site .fo-karte { padding: 14px 16px; background: var(--karte); border: 1px solid var(--linie); border-radius: var(--r2); display: grid; gap: 8px; align-content: start; }
+#site .fo-karte .label { font-size: 10.5px; }
+#site .fo-karte p { font-size: .96em; line-height: 1.5; }
+#site .fo-karte .fo-q { padding-left: 12px; border-left-width: 2px; }
+#site .fo-karte .fo-q p { font-size: 17px; }
+#site .fo-von em { font-style: normal; font-family: var(--t-mono); font-weight: 500; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; color: var(--grau); padding-left: 10px; border-left: 1px solid var(--linie); }
+#site .fo-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+#site .fo-tags li { padding: 6px 12px; background: var(--karte); border: 1px solid var(--linie); border-radius: var(--r2); font-size: .94em; line-height: 1.35; }
+#site .fo-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 36px); }
+#site .fo-zwei .label { display: block; margin-bottom: 8px; }
+#site .fo-stelle { display: grid; gap: 8px; padding: 14px 0; border-top: 1px solid var(--linie); }
+#site .fo-akt { justify-self: start; font-family: var(--t-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--leder); padding: 3px 9px; border: 1px solid var(--leder); border-radius: var(--r1); }
+#site .fo-einordnung { font-size: .94em; line-height: 1.5; color: var(--grau); max-width: 62ch; }
+@media (max-width: 1180px) { #site .fo-steck > div { grid-template-columns: 7.5em 1fr; } #site .fo-zwei { grid-template-columns: 1fr; } }
+
+/* ---------- Lesbarkeit und Gliederung (11.12.): kräftige Schrift, Flächen und Ornamente statt Haarlinien ---------- */
+#site .fo { --tinte-dunkel: #2a1812; }
+#site .fo-feld { font-family: var(--t-text); font-weight: 500; font-size: clamp(16.5px, 1.2vw, 18px); line-height: 1.65; color: var(--tinte-dunkel); padding-right: 14px; }
+#site .fo-feld > * + * { margin-top: clamp(18px, 2.6vh, 28px); }
+#site .fo-feld p, #site .fo-feld li, #site .fo-feld dd { line-height: 1.65; }
+#site .fo-text { max-width: 62ch; }
+/* Kopf der Reiter: kein Strich mehr, dafür Tönung und runder Knopf */
+#site .fo-zurueck { display: inline-flex; align-items: center; gap: 10px; padding: 10px 20px 10px 14px; border-radius: 999px; border: 1px solid rgba(122, 74, 46, .45); background: var(--karte); color: var(--tinte-dunkel); font-weight: 500; box-shadow: 0 1px 0 rgba(42, 24, 18, .08), 0 6px 14px -8px rgba(42, 24, 18, .35); transition: background .25s ease, border-color .25s ease, translate .25s ease, color .25s ease; }
+#site .fo-zurueck .pf { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--leder); color: var(--papier-hell); font-size: 13px; letter-spacing: 0; line-height: 1; transition: translate .25s ease; }
+#site .fo-zurueck:hover { background: var(--papier-hell); border-color: var(--leder); translate: 0 -1px; }
+#site .fo-zurueck:hover .pf { translate: -3px 0; }
+#site .fo-zurueck kbd { margin-left: 2px; padding: 2px 8px; border-radius: 999px; background: rgba(122, 74, 46, .12); color: var(--leder); font-size: 10px; letter-spacing: .1em; }
+#site .fo-reiter { border-bottom: 0; padding: 0 14px; background: var(--papier-hell); border-radius: var(--r2); gap: 2px 20px; }
+#site .fo-reiter button { padding: 14px 0 16px; font-weight: 600; color: #5a4636; }
+#site .fo-reiter button:hover, #site .fo-reiter button[aria-selected="true"] { color: var(--tinte-dunkel); }
+#site .fo-strich { bottom: 0; height: 3px; border-radius: 0; background: var(--leder); }
+/* Abschnittskopf: kleine Raute links, Punkt-Trio rechts statt Linie */
+#site .fo-kopf { padding-top: clamp(14px, 2.4vh, 26px); gap: 14px; }
+#site .fo-kopf::before { content: ""; width: 9px; height: 9px; flex: none; background: var(--leder); rotate: 45deg; }
+#site .fo-kopf::after { flex: none; height: 5px; width: 26px; background: radial-gradient(circle, rgba(122, 74, 46, .55) 2px, transparent 2.5px) 0 50% / 9px 5px repeat-x; }
+#site .fo-kopf .label { font-family: var(--t-titel); font-weight: 700; font-size: clamp(17px, 1.45vw, 21px); letter-spacing: -.01em; text-transform: none; color: var(--tinte-dunkel); }
+/* Steckbrief als getönte Zeilen */
+#site .fo-steck { gap: 6px; }
+#site .fo-steck > div { border-top: 0; padding: 14px 18px; background: var(--papier-hell); border-radius: var(--r2); grid-template-columns: 10em 1fr; }
+#site .fo-steck > div:nth-child(even) { background: var(--karte); }
+#site .fo-steck dt { color: var(--leder); font-weight: 500; padding-top: 4px; }
+#site .fo-steck dd { font-size: 1em; }
+/* Beziehungen und andere Sichten: Karten statt Linien */
+#site .fo-andere { border-top: 0; padding: 16px 18px; background: var(--papier-hell); border-radius: var(--r2); }
+#site .fo-andere:first-child { padding-top: 16px; }
+#site .fo-karte { border: 0; background: var(--papier-hell); padding: 18px 20px; gap: 10px; }
+#site .fo-karte p { font-size: 1em; line-height: 1.65; }
+#site .fo-von { border: 0; background: var(--karte); box-shadow: 0 0 0 1px rgba(122, 74, 46, .22); }
+#site .fo-von em { border-left: 0; padding-left: 4px; color: var(--leder); }
+#site .fo-stelle { border-top: 0; padding: 18px 20px; background: var(--papier-hell); border-radius: var(--r2); gap: 12px; }
+#site .fo-akt { border: 0; background: var(--leder); color: var(--papier-hell); border-radius: var(--r1); padding: 4px 10px; }
+#site .fo-einordnung { font-size: 1em; color: #4a382b; line-height: 1.65; }
+#site .fo-tags li { border: 0; background: var(--papier-hell); padding: 8px 14px; }
+#site .fo-liste { gap: 9px; }
+#site .fo-liste li { padding-left: 24px; line-height: 1.65; }
+#site .fo-liste li::before { left: 4px; top: .78em; width: 7px; height: 7px; background: var(--leder); rotate: 45deg; }
+/* Zeitleiste als gepunktete Spur */
+#site .fo-zeit::before { width: 2px; left: 21px; background: repeating-linear-gradient(to bottom, rgba(122, 74, 46, .5) 0 2px, transparent 2px 9px); }
+#site .fo-akte > li { padding: 18px 0; }
+#site .fo-rom { border: 0; background: var(--leder); color: var(--papier-hell); }
+#site .fo-szenen { color: #5a4636; }
+/* Zitate: Cormorant nur hier, kräftig */
+#site .fo-q { background: var(--karte); padding: 16px 20px 16px 22px; border-radius: 0 var(--r2) var(--r2) 0; }
+#site .fo-q p { font-family: var(--t-zit); font-weight: 500; font-size: clamp(21px, 1.7vw, 26px); line-height: 1.28; color: var(--tinte-dunkel); }
+#site .fo-q.gross { background: none; padding: 4px 0 4px 26px; }
+#site .fo-q.gross p { font-weight: 500; }
+#site .fo-q footer { color: #5a4636; font-weight: 500; }
+#site .fo-akte .fo-q p, #site .fo-karte .fo-q p { font-size: 19px; }
+#site .fo-karte .fo-q { background: var(--karte); padding: 12px 16px; }
+#site .fo-deutung, #site .fo-kasten { border-left-width: 3px; border-left-color: var(--leder); padding: 16px 20px; max-width: 66ch; }
+#site .fo-deutung .label, #site .fo-kasten .label, #site .fo-karte .label, #site .fo-zwei .label { color: var(--leder); font-weight: 500; }
+#site .fo-kasten + .fo-kasten { margin-top: 14px; }
+#site .fo-zwei > div { padding: 18px 20px; background: var(--papier-hell); border-radius: var(--r2); }
+#site .fo-zeit, #site .fo-vor { padding-block: 4px; }
+/* Sichtbarer Fokus, ohne Gold */
+#site .fo-zurueck:focus-visible, #site .fo-reiter button:focus-visible, #site .fo-von:focus-visible, #site .fo-link:focus-visible, #site .fo-feld:focus-visible { outline: 3px solid var(--leder); outline-offset: 3px; }
+#site .fo-chip:focus-visible { outline: 3px solid #efe1c0; outline-offset: 3px; }
+@media (max-width: 1180px) { #site .fo-steck > div { grid-template-columns: 7.5em 1fr; } }
+
+/* ---------- Bewegung (nicht bei reduzierter Bewegung) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* Während der Kreis wächst läuft nur er (Bildrate), Text und Chips folgen danach */
+  #site .fo.oeffnet .fo-feld, #site .fo.oeffnet .fo-name, #site .fo.oeffnet .fo-kopfzeile, #site .fo.oeffnet .fo-reiter, #site .fo.oeffnet .fo-chips { visibility: hidden; animation: none !important; }
+  #site .fo.oeffnet .fo-bild { will-change: transform; }
+  #site .fo-ringe circle { animation: fo-dreh 90s linear infinite; }
+  #site .fo-ringe .r2 { animation-duration: 140s; animation-direction: reverse; }
+  #site .fo-ringe .r3 { animation-duration: 200s; }
+  @keyframes fo-dreh { to { transform: rotate(360deg); } }
+  /* Chips fliessen nacheinander ein */
+  #site .fo-chips .fo-chip { opacity: 0; translate: 0 10px; }
+  #site .fo-chips.ein .fo-chip { animation: fo-chip .6s var(--ease) both; animation-delay: calc(.2s + var(--n) * 70ms); }
+  @keyframes fo-chip { from { opacity: 0; translate: 0 10px; } to { opacity: 1; translate: 0 0; } }
+  /* Name und Kopfzeile nach dem Öffnen */
+  #site .fo.auf .fo-name, #site .fo.auf .fo-kopfzeile, #site .fo.auf .fo-reiter { animation: fo-ein .8s var(--ease) both; }
+  @keyframes fo-ein { from { opacity: 0; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
+  /* Inhalt: Blöcke und Wörter strömen ein, je nach Richtung von links oder rechts */
+  #site .fo-feld.neu > .fo-b { animation: fo-block .7s var(--ease) both; }
+  #site .fo-feld.neu > .fo-b:nth-child(2) { animation-delay: .12s; } #site .fo-feld.neu > .fo-b:nth-child(3) { animation-delay: .24s; } #site .fo-feld.neu > .fo-b:nth-child(4) { animation-delay: .36s; }
+  #site .fo-feld.neu > .fo-b:nth-child(n+5) { animation-delay: .48s; }
+  @keyframes fo-block { from { opacity: 0; translate: calc(var(--rt, 0) * 36px) 6px; } to { opacity: 1; translate: 0 0; } }
+  #site .fo-feld[data-richtung="1"] { --rt: 1; } #site .fo-feld[data-richtung="-1"] { --rt: -1; }
+  #site .fo-feld.neu .w { display: inline-block; animation: fo-wort .8s var(--ease) both; animation-delay: calc(.1s + var(--n) * 26ms); }
+  @keyframes fo-wort { from { opacity: 0; translate: 0 .55em; } to { opacity: 1; translate: 0 0; } }
+  #site .fo-feld.neu .fo-q.gross .w { animation-duration: 1.1s; animation-delay: calc(.25s + var(--n) * 55ms); }
+  #site .fo-feld.neu .fo-q footer, #site .fo-feld.neu .fo-bez li { animation: fo-ein .8s var(--ease) .9s both; }
+  #site .fo-feld.neu .fo-zeit::before { animation: fo-linie 1.2s var(--ease) .2s both; }
+  @keyframes fo-linie { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  /* Wechsel von Person zu Person: alles blendet ab, dann das neue Gesicht herein */
+  #site .fo .fo-bild, #site .fo .fo-name, #site .fo .fo-chips, #site .fo .fo-feld { transition: opacity .3s ease, scale .35s ease; }
+  #site .fo.wechsel .fo-bild { opacity: 0; scale: .86; } #site .fo.wechsel .fo-name, #site .fo.wechsel .fo-chips, #site .fo.wechsel .fo-feld { opacity: 0; }
+  #site .fo.rein .fo-bild { animation: fo-rein .6s var(--ease) both; }
+  @keyframes fo-rein { from { opacity: 0; scale: .86; } to { opacity: 1; scale: 1; } }
+  #site .fo.zu .fo-rechts, #site .fo.zu .fo-chips { opacity: 0; transition: opacity .35s ease; }
+}
+@media (max-width: 899px), (hover: none) { #site .fo { display: none !important; } }

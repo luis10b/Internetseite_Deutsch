@@ -62,7 +62,7 @@
 #site .tribunal .tr-blatt {
   --r: -.3deg; position: relative; color: var(--tr-tinte); padding: 26px 46px 40px; transform: rotate(var(--r)); animation: tr-auflegen .26s ease-out both;
   background-color: var(--tr-papier);
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/><feColorMatrix values='0 0 0 0 .06  0 0 0 0 .11  0 0 0 0 .16  0 0 0 .05 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");
+  background-image: url("../assets/korn-saal.png");
   box-shadow: 0 1px 1px rgba(0, 0, 0, .3), 0 3px 6px rgba(0, 0, 0, .28), 0 22px 44px rgba(0, 0, 0, .42);
 }
 @keyframes tr-auflegen { from { opacity: 0; transform: translateY(14px) rotate(calc(var(--r) - .8deg)); } to { opacity: 1; transform: translateY(0) rotate(var(--r)); } }
@@ -523,3 +523,9 @@
 #site .tribunal .tr-kommentar-blatt { background: transparent; color: var(--tr-papier); box-shadow: none; border-radius: 0; padding: 30px 0 8px; border-top: 1px solid rgba(227,166,63,.55); }
 #site .tribunal .tr-kommentar h3 { color: var(--tr-papier); }
 #site .tribunal .tr-kommentar p { color: rgba(245,239,228,.78); }
+
+/* Schlussrunde 11.12.: Beim Hineinkommen sitzt die Fallwahl (Fall I bis III) am Mac unten auf dem Tisch statt oben an dessen Kante. Nur Lage, keine Mechanik. */
+@media (min-width: 900px) and (min-height: 640px) {
+  #site .tribunal.gs-an .tr-app:has(.tr-mappen) { display: flex; flex-direction: column; }
+  #site .tribunal.gs-an .tr-app:has(.tr-mappen) > * { margin-top: auto; padding-bottom: clamp(10px, 3.5vh, 40px); }
+}

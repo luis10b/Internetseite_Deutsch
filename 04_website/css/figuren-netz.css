@@ -1,0 +1,87 @@
+/* Figuren-Netz: ein Blatt Papier bei Nacht im dunklen Leder, Kerzenlicht (Canvas), Tintenfäden mit Wort in Schreibschrift.
+   Nur Computer (breit, Maus). Schmal oder Touch: einfache Liste. Radien höchstens 4 px, kein Grün, kein Rot. */
+/* Abschnitt: volle Breite dunkles Leder, oben und unten genau die Farbe der Übergangsbänder (--fig) */
+#site { --fig: #2a1812; }
+#site .sek.figuren:not(.geschichte):not(.tribunal) { background: var(--fig); color: #efe1c0; }
+#site .figuren .h2 { color: #efe1c0; }
+#site .figuren .h2 em { color: #e9d8b4; text-shadow: 0 0 .5em rgba(205,150,95,.16); }
+#site .figuren .nr::after { background: linear-gradient(90deg, rgba(191,167,127,.2), #bfa77f); }
+#site .figuren .nr { color: #bfa77f; }
+#site .ue-fig-vor { --nach: var(--fig); height: clamp(280px, 32vw, 440px); margin-bottom: -2px; background-color: var(--fig);
+  background-image: linear-gradient(180deg, rgb(244,234,214) 0%, rgb(244,234,214) 6.3%, rgb(242,232,212) 12.5%, rgb(239,227,206) 18.8%, rgb(231,215,194) 25%, rgb(216,195,172) 31.3%, rgb(195,165,140) 37.5%, rgb(171,132,104) 43.8%, rgb(154,108,78) 50%, rgb(132,92,66) 56.3%, rgb(103,70,51) 62.5%, rgb(77,50,37) 68.8%, rgb(59,36,27) 75%, rgb(49,29,22) 81.3%, rgb(44,26,19) 87.5%, rgb(42,24,18) 93.8%, var(--fig) 100%); }
+#site .ue-fig-nach { --nach: var(--ue-papier); height: clamp(280px, 32vw, 440px); margin-top: -2px; background-color: var(--ue-papier);
+  background-image: linear-gradient(180deg, var(--fig) 0%, rgb(44,26,19) 12.5%, rgb(49,29,22) 18.7%, rgb(59,36,27) 25%, rgb(77,50,37) 31.2%, rgb(103,70,51) 37.5%, rgb(132,92,66) 43.7%, rgb(154,108,78) 50%, rgb(171,132,104) 56.2%, rgb(195,165,140) 62.5%, rgb(216,195,172) 68.7%, rgb(231,215,194) 75%, rgb(239,227,206) 81.2%, rgb(242,232,212) 87.5%, rgb(244,234,214) 93.7%, rgb(244,234,214) 100%); }
+#site .fn { display: none; }
+#site.fn-an .konst, #site.fn-an .portraets { display: none; }
+#site.fn-an .fn { display: block; }
+
+/* ---------- Liste (Handy, Touch, ohne Maus) ---------- */
+#site .fn-liste { display: grid; gap: 14px; grid-template-columns: 1fr; }
+#site .fn-karte { display: grid; grid-template-columns: 76px 1fr; gap: 6px 18px; align-items: start; padding: 18px; background: var(--karte); border-radius: var(--r2); box-shadow: 0 14px 34px -18px var(--schatten); }
+#site .fn-karte .fn-bild { position: static; width: 76px; height: 76px; margin: 0; grid-row: span 3; }
+#site .fn-karte h3 { font-family: var(--t-titel); font-weight: 600; font-size: 22px; line-height: 1.15; letter-spacing: -.015em; }
+#site .fn-karte .fn-rolle { font-family: var(--t-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--leder); }
+#site .fn-karte p { font-size: 15.5px; line-height: 1.5; }
+#site .fn-karte .fn-kz { font-family: var(--t-zit); font-style: italic; font-size: 18px; line-height: 1.25; color: var(--holz); grid-column: 1 / -1; padding-top: 8px; border-top: 1px solid var(--linie); margin-top: 6px; }
+#site .fn-karte .fn-kz small { display: block; font-family: var(--t-mono); font-style: normal; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--grau); margin-top: 4px; }
+@media (min-width: 640px) { #site .fn-liste { grid-template-columns: 1fr 1fr; } }
+
+#site .fn-bruecke, #site .fn-buehne { display: none; }
+
+/* ---------- Medaillon ---------- */
+#site .fn-bild { position: absolute; left: 0; top: 0; width: 100px; height: 100px; margin: -50px 0 0 -50px; border-radius: 50%; background: var(--papier); box-shadow: 0 0 0 2px rgba(239,225,192,.22), 0 12px 30px rgba(0,0,0,.45); transform-origin: 50% 50%; }
+#site .fn-bild svg { width: 100%; height: 100%; display: block; border-radius: 50%; }
+
+/* ---------- Bühne (nur Computer): ein Blatt Papier bei Nacht, die Maus ist die Kerze ---------- */
+@media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+  #site .fn-liste { display: none; }
+  /* Brücke: 720 svh Scrollweg (der Auftritt soll langsam wirken), darin die Bühne sticky (Scroll-Auftritt); ohne Auftritt einfach eine Bühne */
+  #site .fn-bruecke { display: block; position: relative; height: 720vh; height: 720svh; width: 100vw; margin-inline: calc(50% - 50vw); }
+  #site .fn-bruecke.fn-ohne { height: auto; }
+  #site .fn-buehne {
+    display: block; position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; user-select: none; -webkit-user-select: none;
+    background: radial-gradient(ellipse 66% 49% at 50% 51%, #e9dcc0 0%, #e3d3b2 50%, #d6c199 70%, #b79a77 82%, #7a5640 91%, #4a2e22 96%, var(--fig) 100%), var(--fig);
+  }
+  #site .fn-buehne::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url("../assets/korn-leder.png"); -webkit-mask-image: radial-gradient(ellipse 66% 49% at 50% 51%, #000 0%, #000 45%, transparent 100%); mask-image: radial-gradient(ellipse 66% 49% at 50% 51%, #000 0%, #000 45%, transparent 100%); }
+  #site .fn-ohne .fn-buehne { position: relative; height: clamp(620px, 88vh, 840px); }
+  #site .fn-linien { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; z-index: 1; }
+  #site .fn-linien path { fill: none; stroke-linecap: round; }
+  #site .fn-ruhe { stroke: #2a1812; stroke-width: 1.1; stroke-opacity: .38; transition: opacity .4s var(--ease); }
+  #site .fn-frisch { stroke: #1e100a; stroke-width: 1.6; opacity: 0; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
+  #site .fn-linien .fn-fang { stroke: transparent; stroke-width: 16px; pointer-events: stroke; cursor: help; }
+  #site .fn-wort text { font-family: var(--t-zit); font-style: italic; font-weight: 500; font-size: 21px; fill: #1e100a; text-anchor: middle; dominant-baseline: auto; paint-order: stroke; stroke: rgba(233,220,192,.9); stroke-width: 5px; stroke-linejoin: round; pointer-events: none; opacity: 0; }
+  #site .fn-nacht { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none; }
+  #site .fn-knoten { position: absolute; left: 0; top: 0; width: 0; height: 0; padding: 0; border: 0; background: none; color: #2a1812; cursor: pointer; font: inherit; z-index: 10; }
+  #site .fn-knoten .fn-bild { box-shadow: 0 0 0 1.5px rgba(42,24,18,.32), 0 10px 22px -8px rgba(42,24,18,.5); transition: box-shadow .35s var(--ease), transform .35s var(--ease); }
+  #site .fn-knoten:hover .fn-bild { box-shadow: 0 0 0 2px #8a6446, 0 12px 26px -8px rgba(42,24,18,.55); }
+  #site .fn-knoten:focus-visible { outline: none; }
+  #site .fn-knoten:focus-visible .fn-bild { box-shadow: 0 0 0 3px #e9dcc0, 0 0 0 5px #2a1812; }
+  #site .fn[data-zustand="auftritt"] .fn-knoten { pointer-events: none; cursor: default; }
+  #site .fn-name { position: absolute; left: 0; top: 0; width: 220px; margin-left: -110px; text-align: center; pointer-events: none; }
+  #site .fn-name b { display: block; font-family: var(--t-titel); font-weight: 600; font-size: 19px; letter-spacing: -.01em; line-height: 1.1; color: #2a1812; }
+  #site .fn-name small { display: block; margin-top: 3px; font-family: var(--t-mono); font-size: 10.5px; letter-spacing: .15em; text-transform: uppercase; color: #6b4126; }
+  /* über der Nacht: Hinweis, Akt, «Überspringen» */
+  #site .fn-hinweis, #site .fn-akt { position: absolute; z-index: 40; margin: 0; font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: #bfa77f; pointer-events: none; }
+  #site .fn-hinweis { left: 50%; translate: -50% 0; bottom: clamp(30px, 6vh, 64px); width: max-content; max-width: calc(100% - 48px); text-align: center; font-family: var(--t-zit); font-style: italic; font-weight: 500; font-size: clamp(21px, 2vw, 28px); letter-spacing: .01em; text-transform: none; line-height: 1.2; color: #fffaf0; text-shadow: 0 1px 14px rgba(18,10,6,.9), 0 0 3px rgba(18,10,6,.6); }
+  #site .fn-akt { left: max(24px, calc(50vw - 640px)); top: 28px; color: #d9c59c; opacity: 0; transition: opacity .5s var(--ease); }
+  #site .fn-skip { position: absolute; z-index: 40; right: max(24px, calc(50vw - 640px)); bottom: 18px; padding: 9px 14px; border: 1px solid rgba(239,225,192,.32); border-radius: 4px; background: rgba(18,10,6,.55); color: #efe1c0; font-family: var(--t-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: border-color .25s var(--ease), background .25s var(--ease); }
+  #site .fn-skip:hover { border-color: rgba(239,225,192,.7); background: rgba(18,10,6,.8); }
+  #site .fn-skip:focus-visible { outline: 2px solid rgba(239,225,192,.8); outline-offset: 3px; }
+  #site .fn-skip[hidden] { display: none; }
+  /* die Maus ist die Kerze: im freien Netz ersetzt eine kleine Flamme den Zeiger */
+  #site .fn[data-zustand="frei"] .fn-buehne, #site .fn[data-zustand="frei"] .fn-knoten, #site .fn[data-zustand="frei"] .fn-linien .fn-fang { cursor: none; }
+  #site .fn-kerze { position: absolute; left: 0; top: 0; z-index: 35; width: 0; height: 0; pointer-events: none; opacity: 0; transition: opacity .35s var(--ease); }
+  #site .fn-kerze.an { opacity: 1; }
+  #site .fn-kerze::before { content: ""; position: absolute; left: -34px; top: -40px; width: 68px; height: 68px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(236,206,166,.30) 0%, rgba(214,160,112,.12) 38%, rgba(200,140,90,0) 70%); transition: transform .35s var(--ease); }
+  #site .fn-kerze.hell::before { transform: scale(1.35); }
+  #site .fn-kerze i { position: absolute; left: -7px; top: -25px; width: 14px; height: 26px; border-radius: 50% 50% 46% 46% / 64% 64% 36% 36%;
+    background: radial-gradient(ellipse 50% 42% at 50% 74%, #fff6ea 0%, #f6e0c2 30%, #e2b88a 62%, #c68a5a 84%, rgba(180,110,70,0) 100%);
+    transform-origin: 50% 92%; animation: fn-flamme 1.9s ease-in-out infinite alternate; }
+  #site .fn-kerze i::after { content: ""; position: absolute; left: 6px; bottom: -3px; width: 2px; height: 5px; border-radius: 1px; background: #2a1812; }
+  @keyframes fn-flamme {
+    0% { transform: scale(1, 1) skewX(0deg); } 23% { transform: scale(.96, 1.06) skewX(-2.5deg); } 47% { transform: scale(1.03, .95) skewX(1.5deg); }
+    71% { transform: scale(.98, 1.04) skewX(2.5deg); } 100% { transform: scale(1.01, .98) skewX(-1deg); }
+  }
+}
+@media (prefers-reduced-motion: reduce) { #site .fn-kerze i { animation: none; } }

@@ -3,12 +3,97 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 · Justin (mit Claude)
+- Pflichtaufgabe 2: Kommunikationsmodell als Abschnitt `#modell` (`04_website/css/modell.css`, `js/modell.js`, `js/modell-daten.js`). Schaubild wie in der Vorlage, ausgefüllt, baut sich beim Scrollen auf; Kästen anklickbar mit Langtext und Textstellen. 8 Zitate geprüft (`tools/modell-pruefen.mjs`). Unter 1000 px Breite als Liste.
+
+## 2026-12-11 22:00 · Claude (Luis) · Blog: neu verteilt und überarbeitet
+- Einträge 1 bis 3 gehören Luis, 4 bis 6 Justin, 7 bis 9 Joel (je drei, leicht anderer Stil). Alle mit Luis' eigenen Antworten als Grundlage, kürzer und mit mehr Eigenem. Eintrag 4 hat ein neues Thema (Antons Vergangenheit statt Wortzählung), das Diagramm ist entfernt.
+- Alle Zitate wortwörtlich gegen `00_buch/` geprüft. @Justin @Joel: bitte eure drei Einträge lesen und die Meinungen durch eure eigenen ersetzen, sie stammen aus Luis' Antworten. Seitenzahlen mit dem gedruckten Heft abgleichen.
+
+## 2026-12-11 21:00 · Claude (Luis) · Blog-Einträge 1 bis 9 neu geschrieben
+- Alle neun Einträge nach dem Buch neu geschrieben und mit dem Humanizer-Regelwerk überarbeitet. Korrigiert: Karl ist in Eintrag 9 nicht «kleiner Bruder» und nicht «kurz vorher verhaftet» (er wurde freigesprochen); Eintrag 2 und 8 ohne erfundene Details (weisses Kleid als «Vorhersage», Klaras Ruhe).
+- 31 Zitate wortwörtlich gegen `00_buch/` geprüft (Build ohne Fehler). Das Redeanteile-Diagramm bleibt, der Text nennt nur noch ungefähre Zahlen. @Luis: Einträge lesen und in eigene Worte bringen.
+
+## 2026-12-11 21:30 · Claude (Luis) · Podcast-Skripte alle fünf Folgen neu geschrieben
+- Alle fünf Skripte nach dem Buch neu geschrieben und mit dem Humanizer-Regelwerk überarbeitet (keine Floskeln, keine Gedankenstriche ausser in Zitaten, kein Vergleich mit Gruppenchat).
+- Fehler aus der alten Fassung korrigiert: Die goldene Kette ist nur eine Frage von Klara (S. 37), im Text trägt sie niemand um den Hals. Karl wird zwischen Akt 1 und 2 verhaftet, ist in Akt 2 im Gefängnis, wird freigesprochen und kommt in Akt 3 nach Hause. Lessing, Schiller und Emilia Galotti stehen nicht im Vorwort und sind jetzt als unser Vergleich markiert.
+- 96 Zitate wortwörtlich gegen `00_buch/` geprüft (Build ohne Fehler). Word-Dateien neu erzeugt. Offen: `SEITEN-PRUEFEN.md` mit der gedruckten Reclam-Ausgabe abgleichen. @Joel @Justin: bitte die Folgen einmal laut lesen.
+
+## 2026-12-11 (abends) · Justin (mit Claude)
+- «Du bist Klara»: Buch öffnet sich beim Hereinscrollen (Deckel klappt auf, Bühne bleibt stehen, «Buch gleich öffnen» überspringt; reduzierte Bewegung = ohne Auftritt). Seiten wie ein liniertes Heft mit Handschrift (Playwrite DE Grund, lokal in `assets/fonts/`), Text liegt auf den Linien.
+- Geschichte durch den Humanizer (Szenen, Entscheidungen, Enden; Zitate unverändert, `node tools/geschichte-pruefen.mjs` grün). Die Hilfe-Box «Die Dargebotene Hand 143» und der Hinweis auf der Titelseite sind entfernt.
+- Kritik-Durchgang: Logikbrüche behoben (Hochzeitskleid der Mutter nicht mehr im Ende «Ehe», Vater-Ende ohne doppeltes Geständnis, Friedrich gesteht Klara alles, Tempus-/Grammatikfehler).
+- Übergang unten in den Kommentar: Farbe läuft aus, keine Kante mehr.
+
+## 2026-12-11 · Justin (mit Claude)
+- Figuren-Netz, dritter Schritt: Die Maus ist jetzt sichtbar eine Kerze (kleine Flamme statt Zeiger, weich auslaufendes warmes Licht). Das Netz bewegt sich wieder mit der Maus (vorne mehr als hinten) und atmet leicht, die Fäden gehen mit. Beim Auftritt glimmt zuerst ein Funke auf Klara, Figuren treten weich ins Licht.
+- Figuren-Netz, zweiter Schritt: Scroll-Auftritt. Beim Hereinscrollen bleibt die Bühne stehen, die Kerze wird bei Klara entzündet und die Feder schreibt die zwölf Beziehungen in der Reihenfolge der Handlung (oben links: Erster/Zweiter/Dritter Akt). Danach ist das Netz frei (Maus, Tab, Klick). «Überspringen» unten rechts. Einmal geschrieben bleibt es geschrieben; Handy und reduzierte Bewegung ohne Auftritt.
+- Figuren-Netz neu: «Ein Blatt Papier bei Nacht». Die Maus ist die Kerze (Lichtkreis, ausserhalb ist es dunkel, die Namen bleiben ahnbar). Die Beziehungen sind Tintenfäden; auf jedem Faden steht ein Wort in Schreibschrift (z. B. «Schwur», «Duell»), beim Darüberfahren zeigt ein Hinweis das Zitat mit Seite. Hover oder Tab auf eine Figur hebt die Kerze und schreibt ihre Fäden frisch. Die Porträts sind jetzt koloriert (gedämpfte Farben, kein Grün, kein Rot). Kein 3D mehr, die Figuren stehen fest.
+- Daten: jede Beziehung hat jetzt Wort, Akt, Reihenfolge in der Handlung und ein Zitat; `node 04_website/tools/figuren-pruefen.mjs` prüft 238 Zitate, alles stimmt.
+- Handy: unverändert die Liste, mit farbigen Porträts.
+
+## 2026-12-10 11:20 · Claude (Luis)
+- Podcast: alle fünf Skripte gesprochener formuliert (keine Doppelpunkte in den Sprechtexten), Zitate wortwörtlich gegen `00_buch/` geprüft, Seitenliste `SEITEN-PRUEFEN.md` aktualisiert. Nur diese Dateien, Justins Website ist unverändert.
+- Aufnahme: eingesprochen wird von Luis, Joel und Justin selbst.
+- Die fünf Skripte gibt es auch als Word-Dateien in `01_pflicht/04_podcast/word/` (gleicher Inhalt wie die `.md`-Dateien).
+
+## 2026-12-08 (Nacht) · Justin (mit Claude)
+- Figuren: Porträts stark ausgebaut. Pro Figur (alle 8, auch Adam und Wolfram) sieben Reiter: Steckbrief (8 Punkte), Akte (Vorgeschichte, Rolle in Akt I bis III, Wandel, Schicksal), Beziehungen (zu jeder anderen Figur + Sicht der anderen), Innenleben (Motive, Ehrbegriff, Wünsche, Ängste), Schuld, Themen (Deutung, Ehre, Moral, Schuld, Enge), Stellen (6 bis 8 Zitate mit Seite). Texte je rund 2400 Wörter in `js/figuren-text-<id>.js`, geschrieben aus dem Buchtext; was nicht im Text steht, ist als «im Text nicht angegeben» oder «Deutung:» gekennzeichnet. `tools/figuren-pruefen.mjs` prüft jetzt 226 Zitate und den Aufbau jeder Datei.
+- Offen: Fliesstext-Kurzzitate (z. B. in Steckbriefen) werden nicht automatisch geprüft, nur die Zitat-Felder; Justin/Luis bitte stichprobenartig lesen.
+
+## 2026-12-08 (nachts, Runde 3) · Justin (mit Claude)
+- Tinder-Flamme neu gezeichnet (Spitze nach links, Innenaussparung, Verlauf), im Startbild, in der Kopfzeile und in den Tabs.
+- Bildfläche der Karten fest: Porträt hat eigene Fläche, Text liegt auf dunklem Verlauf darunter; im geöffneten Profil Porträt komplett sichtbar.
+- Ruckeln: Handy-Ebene mit will-change, Schatten-Filter vom Porträt entfernt; Scroll- und Swipe-Messung bei 1440: Median 16,7 ms, keine Frames über 25 ms.
+
+## 2026-12-08 (nachts, Runde 2) · Justin (mit Claude)
+- «Tinder-Profile» steht jetzt direkt nach «Themen» und vor «Warum Maria Magdalena» (Menü 09, danach 10–14). Der beige Verlauf fliesst oben und unten weich in die Papierabschnitte, keine Bänder nötig.
+- Die App heisst «Tinder»: Startbild mit eigener Flammen-Zeichnung, Swipe-Oberfläche mit Tabs unten, Knöpfe Nein / Super-Like (Taste S) / Ja, Match-Bildschirm im Flammen-Verlauf. App-Fläche mit runden Karten, Chips und Knöpfen in serifenloser App-Schrift; die Seite drumherum bleibt bei minimalen Radien.
+- Profile übersichtlicher: Bio in kurzen Absätzen, Abschnitte «Über mich», «Sucht», «Prompts», «Rote Flaggen», «Interessen», Zitat, Deutung, jeweils mit Überschrift, Chips und Luft.
+- Zitate geprüft (30, alle stimmen). Offen: Safari, Touchpad, echtes Gerät.
+
+## 2026-12-08 (nachts) · Justin (mit Claude)
+- Neuer Abschnitt ganz unten «Dating-Profile» (`#profile`, Menü «13 Dating-Profile», vor den Quellen): scroll-gesteuerter Walkthrough nach dem Muster des Saals. Ein Handy fährt in die Mitte, Sperrbild, App «Gefunden?» (eigenes Zeichen, kein Markenzeichen), dann sieben Karten (Leonhard, Friedrich, Karl, Wolfram, Adam, Anton, Klara). Wischen per Maus, Pfeiltasten oder Knöpfe Nein/Ja, Hinweis-Geste einmal; Karte antippen oder hochziehen öffnet das ausführliche Profil (Bio, Sucht, Prompts, Rote Flaggen, Interessen, Zitat, Deutung). Match-Moment nur bei Leonhard, Friedrich und Klara, ironisch kommentiert. Knöpfe «Überspringen» (erst zum bereiten Handy, dann aus dem Abschnitt) und «Zurück zum Anfang».
+- Neu: `css/profile.css`, `js/profile.js`, `js/profile-daten.js`, `tools/profile-pruefen.mjs` (30 Zitate wörtlich gegen das Drama geprüft, Seiten stimmen). Hintergrund Papierbeige, oben und unten weich in die Seite verlaufen. Handy und reduzierte Bewegung: kein Scrub, das Handy steht fertig da.
+- Profile sind frei erfunden und zugespitzt; Zitate stehen wörtlich mit Seite, alles andere ist als Deutung gekennzeichnet.
+- Offen: Safari, Touchpad und echtes Gerät nicht geprüft.
+
+## 2026-12-08 (spät) · Justin (mit Claude)
+- Auftakt: die kleine Kerze oben links ist entfernt (SVG und ihr CSS). Sonst unverändert, die Naht zum Intro bleibt ohne Linie. Die Lesekerze rechts bleibt.
+
+## 2026-12-08 (abends) · Justin (mit Claude)
+- Figuren: Klick öffnet jetzt ein Vollbild-Porträt. Der Kreis wächst aus dem Medaillon, das Gesicht fährt gross nach links, rechts liegt die Akte mit sechs Reitern (Zitat, Selbstbild, Sicht der anderen, Stand und Rolle, Konflikt und Schuld, Entwicklung). Pfeiltasten wechseln die Reiter, Esc schliesst, Beziehungs-Chips wechseln zur anderen Person. Neu: `js/figuren-portraet.js`, `css/figuren-portraet.css`. Zitate weiter von `tools/figuren-pruefen.mjs` geprüft.
+
+## 2026-12-08 (später) · Justin (mit Claude)
+- Figuren-Abschnitt randlos: dunkles Leder in voller Breite, oben und unten mit je einem eigenen Übergangsband (`ue-fig-vor`, `ue-fig-nach`) wie die anderen Abschnitte; Netz ohne Kasten. Prüfung bei 1440 und 1280, keine Lücken, kein Seitenüberlauf.
+
+## 2026-12-08 · Justin (mit Claude)
+- Website: Abschnitt «Figuren» neu als Netz (Obsidian-Stil, dreht sich mit der Maus) mit 8 gezeichneten Porträts (Klara, Anton, Mutter, Karl, Leonhard, Sekretär Friedrich, Wolfram, Adam). Klick fliegt in die Figur und öffnet ein Blatt mit fünf Sichten (Selbstbild, Sicht der anderen, Stand, Konflikt, Entwicklung). 40 Zitate automatisch wörtlich gegen `00_buch/` geprüft (`04_website/tools/figuren-pruefen.mjs`). Handy: einfache Liste. Gerichtssaal, Menü, Buch, Intro unverändert.
+- Nicht geprüft: Safari, Touchpad, echtes Handy.
+
 ## JJJJ-MM-TT HH:MM · Name (mit/ohne Claude)
 - Was gemacht / geändert
 - Offene Fragen: @Name …
 ```
 
 ---
+
+
+
+
+## 2026-12-11 · Justin (mit Claude)
+- «Unsere Blogs» steht jetzt direkt unter dem Kommunikationsmodell (vor «Du bist Klara»); Menü, Faden und Nummern angepasst.
+
+## 2026-12-11 · Justin (mit Claude)
+- Blog-Abschnitt heisst jetzt «Unsere Blogs». Der Abschnitt «Kritik» soll fast ans Ende vor «Quellen»; er ist noch nicht im Repo, beim Einbau dort platzieren.
+
+## 2026-12-11 · Justin (mit Claude)
+- Pflichtaufgabe 5: Blog als Abschnitt `#blog` «Lesetagebuch» (nach Interpretation): 9 Karten als scroll-gesteuertes Karussell (`04_website/css/blog.css`, `js/blog.js`, `js/blog-daten.js`), Pfeile, Punkte, Drag, Lesezeichenband; unter 1000 px Liste. Menü und Faden ergänzt, Karte in «Unsere Arbeiten» auf «fertig».
+- Texte gegen den Buchtext geprüft (`node 04_website/tools/blog-pruefen.mjs`: 34 Zitate, alle wörtlich und mit richtiger Seite). Korrigiert: E3 (Apotheker-Konkurs: Leonhard rechtfertigt sich, fragt nicht von sich aus), E4 (tausend Taler: Gebhard, Anton erzählt es Leonhard), E7 («Darüber kann kein Mann weg» wird von «Ärmste!» gefolgt, also nicht Ablehnung), E1 (Reihenfolge Widmung/Vorwort), kleine Unschärfen in E5, E8, E9. Namen der Verfasser nicht mehr angezeigt.
+- Rohtext: `01_pflicht/05_blog/blog-final.md` (massgeblich).
+
+## 2026-12-11 · Claude (Luis)
+- Podcast-Skripte Folge 1–5 überarbeitet: Gruppenchat-Vergleich und die Sätze «Am Ende könnt ihr …» entfernt, Quizfragen am Ende weg, Sprache durchgehend gesprochener und einfacher. Fakten und Zitate unverändert (Build prüft alle Zitate wörtlich). Word-Dateien neu erzeugt. @Luis liest sie noch einmal durch und passt an, was nicht nach ihm klingt.
 
 ## 2026-12-08 03:00 · Justin (mit Claude)
 - Naht Intro → Auftakt: die Linie war die Oberkante des Kerzenlicht-Glühens im Titelblatt (Maske stand an der Blattkante noch bei 66 %); Maske blendet jetzt bis zur Blattkante ganz aus, Kante weg.
@@ -70,6 +155,12 @@ Neueste Einträge **oben**. Format:
 
 ---
 
+## 2026-12-08 · Justin (mit Claude)
+- Wahlaufgaben komplett: fünf stehen mit Kommentar auf der Seite (Nr. 2 Porträt, 3 Tinder, 4 Tagebuch, 9 «Du bist Klara», 10 «Wer ist schuld?»). Kommentare einheitlich (Aufgabe und Form, Idee und Aufbau, am Stück belegt, Deutung und Fachbegriffe, Grenzen und KI), `04_website/css/kommentar.css`.
+- Neu: Klaras Tagebuch (7 Einträge, Sätze gegen den Buchtext geprüft und korrigiert). Übersicht «Unsere Arbeiten»: Wahlbereich nach Auftrag-Nummern, Status fertig.
+- Prüfung: `node 04_website/tools/kommentare-pruefen.mjs` (25 Zitate wörtlich, Seiten stimmen).
+- Offen: Nr. 9 «Ein anderes Ende» (Karte «folgt»). Seitenzahlen sind aus der Textdatei, Abgleich mit dem gedruckten Heft steht noch aus.
+
 ## 2026-12-07 19:00 · Luis (mit Claude)
 - Podcast: Skripte 1–5 **neu geschrieben** (zweite Fassung): mehr Dreier-Dialog, je eine **Schlüsselstelle** (Raster: «Schlüsselstellen benannt und erklärt»), Alltagsbilder, Zwischenfazit, Rätselpause, Rahmen. `STILANALYSE.md` Teil 3 (Drei-Sprecher-Format Baywatch Berlin, Gesamtauswertung, Abgleich mit Bewertungsraster).
 - Fehler in der ersten Fassung korrigiert: Folge 3, «Er oder der Tod!» sagt Klara zum Sekretär (II,5), nicht über «den Mann, den sie nicht mehr liebt». Folge 3: Karl ist im Text nicht als «Geselle» belegt, gestrichen.
@@ -97,3 +188,15 @@ Neueste Einträge **oben**. Format:
 ## 2026-12-06 · Luis (mit Claude)
 - Repo angelegt: Ordner für alle Aufgaben, Auftrag zusammengefasst (`AUFTRAG.md`), Regeln für Claudes (`CLAUDE.md`), Dramentext mit Reclam-Seitenzahlen in `00_buch/`.
 - Offene Fragen: @Justin Website-Grundstruktur in `04_website/` hochladen. @Joel @Justin Aufgaben in `STATUS.md` verteilen.
+
+## 2026-12-11 · Justin (mit Claude) · Endrunde
+- Genau 4 Wahlaufgaben; Klaras Tagebuch und Platzhalter «Ein anderes Ende» entfernt; alle Kommentare eingeklappt (`<details>`, Tastatur bedienbar).
+- Neu: Auge unter «Auf einen Blick» (folgt der Maus), Titel-Zeichnung und Randnotiz, Zeitstrahl in «Epoche», Sprechblase im Schlusswort, KI-Tafel «20 %» bei den Quellen, Figuren-Auftritt doppelt so lang, Übergänge um die Tinder-Profile. Handlung und Themen sprachlich überarbeitet (Humanizer), Themen mit Belegen. Disclaimer im Tribunal entfernt.
+- Hinweis: Die 20 % KI stehen auf Justins Wunsch laut Arbeitsblatt-Vorgabe auf der Seite; die Absprache vom 6.12. (Grenze entfällt) bleibt gültig, der Text sagt offen, dass Design und Bau deutlich mehr KI enthalten.
+
+## 2026-12-11 (Abend) · Justin (mit Claude)
+- Wahlaufgaben heissen überall «Wahlelement 1–4». «Du bist Klara»: neues Leinen-Cover mit Prägung, Deckelschwung mit Schatten und Licht, Rückseite als Vorsatzpapier (kein Aufblitzen), «So geht's» ersetzt durch einen Satz mit «Überspringen», «Neu beginnen» im offenen Buch.
+- Porträt-Ansicht: ohne Gelb, kräftigere Schrift, ruhigere Trenner, runder Zurück-Knopf, Texte ohne Gedankenstrich-Einschübe (Zitate wörtlich).
+
+## 2026-12-11 (Abend) · Justin (mit Claude)
+- Pflichtaufgabe 3 Interpretation: Thema «Ehre als Gefängnis: Wer ist schuld an Klaras Tod?», Leitthese, 5 Teilthesen mit 17 geprüften Textstellen (Seitenzahlen gegen `00_buch` abgeglichen), Bezüge Zeitgeschichte, Autor, Vergleich, Gegenwart, Gegenposition, Fazit. Abschnitt nach «Handlung», Leitlinie zeichnet sich beim Scrollen. Menü neu nummeriert.

@@ -10,21 +10,24 @@
   --ue-holz: #2a1812;        /* Anfang von #schluss */
   --ue-holz-ende: #3a1c15;   /* Ende von #schluss */
 }
-#site .ue { display: block; position: relative; margin: 0; padding: 0; border: 0; pointer-events: none; overflow: hidden; --nach: var(--ue-papier); }
+/* Jedes Band überlappt seine Nachbarn um 1 px (Anfangs- und Endfarbe stimmen mit ihnen überein): bei krummen Seitenhöhen und
+   beim Scrollen über die klebende Buchbühne blitzt so nie eine Papierzeile zwischen zwei dunklen Flächen durch. */
+#site .ue { display: block; position: relative; z-index: 1; margin: -1px 0; padding: 0; padding: 0; border: 0; pointer-events: none; --nach: var(--ue-papier); }
 /* Auftakt → Projekt: Papier hellt sich auf */
 #site .ue-auftakt { height: clamp(40px, 6vw, 80px); }
 
 /* Projekt → Buch: Papier verläuft in warmes Leder und Dunkel, Lampenglanz wie am Kopf der Geschichte */
-#site .ue-buch { --nach: var(--ue-buch); height: clamp(260px, 30vw, 360px);
+#site .ue-buch { --nach: var(--ue-buch); height: clamp(260px, 30vw, 360px); margin-bottom: -2px;
   background:
     radial-gradient(ellipse 46% 70% at 50% 100%, rgba(226, 140, 88, .30), rgba(226, 140, 88, 0) 72%),
     linear-gradient(180deg, #f4ead6 0%, #e9d9bd 14%, #c9ab86 30%, #a47958 44%, #7a4a35 58%, #4d2c1f 76%, #2d1912 90%, var(--ue-buch) 100%); }
 
 /* Buch → Auf einen Blick: aus dem Dunkel ans Licht, Kerzenschein in der Mitte */
-#site .ue-aus-buch { --nach: var(--ue-papier); height: clamp(240px, 28vw, 340px);
+#site .ue-aus-buch { --nach: var(--ue-papier); height: clamp(320px, 36vw, 460px);
+  /* beginnt exakt in der Farbe des Kommentarbands darüber (#2a1812), sonst entsteht eine Kante */
   background:
-    radial-gradient(ellipse 42% 60% at 50% 70%, rgba(227, 166, 63, .30), rgba(227, 166, 63, 0) 72%),
-    linear-gradient(180deg, var(--ue-buch) 0%, #3b2118 22%, #7a4a35 42%, #b79a77 62%, #e3d2b3 82%, var(--ue-papier) 100%); }
+    radial-gradient(ellipse 50% 46% at 50% 62%, rgba(226, 140, 88, .16), rgba(226, 140, 88, 0) 72%),
+    linear-gradient(180deg, #2a1812 0%, #2e1b14 8%, #38201a 16%, #472a1f 24%, #5b3828 32%, #734b36 40%, #8d6449 48%, #a77f61 56%, #bf9c7d 64%, #d3b899 72%, #e2cfb2 80%, #ede0c7 88%, #f2e7d2 94%, var(--ue-papier) 100%); }
 
 /* Auf einen Blick → Saal: Papier dämmert in Holz und Kerzenlicht */
 #site .ue-saal { --nach: var(--ue-saal); height: clamp(280px, 34vw, 400px);

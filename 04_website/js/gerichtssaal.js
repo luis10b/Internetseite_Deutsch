@@ -483,12 +483,14 @@ function start() {
     bereit = true; laden.classList.add('fertig'); setTimeout(() => { laden.hidden = true; }, 900);
 
     /* Gezeichnet wird nur, solange der Saal offen ist */
+    let frei = false, freiT = 0;   // Zeichenfläche nach 2 s Pause auf 1 px verkleinern: spart Grafikspeicher für den Rest der Seite
     const an = () => {
+      clearTimeout(freiT); if (frei) { frei = false; masse(); }
       if (raf || document.hidden) return;
       zuletzt = performance.now(); raf = requestAnimationFrame(bildSicher);
       addEventListener('pointermove', onMaus, { passive: true }); addEventListener('deviceorientation', onNeigen, { passive: true });
     };
-    const aus = () => { cancelAnimationFrame(raf); raf = 0; removeEventListener('pointermove', onMaus); removeEventListener('deviceorientation', onNeigen); };
+    const aus = () => { clearTimeout(freiT); freiT = setTimeout(() => { if (!raf) { frei = true; renderer.setSize(1, 1, false); } }, 2000); cancelAnimationFrame(raf); raf = 0; removeEventListener('pointermove', onMaus); removeEventListener('deviceorientation', onNeigen); };
     starteBild = an; stoppeBild = aus;
     const onSicht = () => { if (document.hidden) aus(); else if (Steuer.zustand() !== 'zu') an(); };
     document.addEventListener('visibilitychange', onSicht);
