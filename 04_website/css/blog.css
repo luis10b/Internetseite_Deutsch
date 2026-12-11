@@ -1,0 +1,70 @@
+/* Pflichtaufgabe 5: Lesetagebuch. Sticky Bühne in hoher Brücke, Karten fächern sich vom Scrollstand aus auf.
+   Unter 1000 px und bei reduzierter Bewegung: einfache Liste. */
+#site .sek.bl:not(.geschichte):not(.tribunal) { --bl-n: 9; position: relative; padding-block: 0; background: transparent; }
+#site .bl .bl-bruecke { position: relative; height: calc(100vh + (var(--bl-n) - 1) * 72vh); }
+#site .bl .bl-buehne { position: sticky; top: 0; height: 100vh; min-height: 560px; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; }
+
+#site .bl .bl-kopf { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: clamp(20px, 3.4vh, 38px) clamp(24px, 5vw, 80px) 0; position: relative; z-index: 200; }
+#site .bl .bl-kopf .nr { margin-bottom: 8px; }
+#site .bl .bl-h2 { font-family: var(--t-titel); font-weight: 700; font-size: clamp(30px, 4.4vw, 64px); line-height: 1; letter-spacing: -.03em; color: var(--holz-dunkel); }
+#site .bl .bl-h2 em { font-style: normal; color: var(--leder); }
+#site .bl .bl-skip { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--leder); background: none; border: 0; border-bottom: 1px solid var(--linie); padding: 6px 2px; cursor: pointer; margin-bottom: 8px; transition: border-color .3s var(--ease), color .3s var(--ease); }
+#site .bl .bl-skip:hover { color: var(--holz-dunkel); border-color: var(--leder); }
+
+/* Bühne mit Karten */
+#site .bl .bl-karten-huelle { position: relative; min-height: 0; }
+#site .bl .bl-karten { position: absolute; inset: 0; margin: 0; padding: 0; perspective: 1900px; perspective-origin: 50% 40%; touch-action: pan-y; cursor: grab; }
+#site .bl .bl-karten.zieht { cursor: grabbing; user-select: none; }
+#site .bl .bl-k { --d: 0; --dim: 0; position: absolute; left: 50%; top: 50%; width: min(70vw, 940px); height: min(74%, 600px); margin: 0; will-change: transform, opacity; transform-style: preserve-3d; list-style: none; }
+#site .bl .bl-papier { position: relative; height: 100%; display: flex; flex-direction: column; padding: clamp(20px, 2.6vw, 34px) clamp(26px, 3.4vw, 50px) clamp(18px, 2.2vw, 28px) clamp(54px, 5.4vw, 84px); border: 1px solid var(--linie); border-radius: var(--r2); color: var(--holz-dunkel);
+  background:
+    linear-gradient(90deg, transparent calc(clamp(54px, 5.4vw, 84px) - 14px), rgba(122,74,46,.28) calc(clamp(54px, 5.4vw, 84px) - 14px), rgba(122,74,46,.28) calc(clamp(54px, 5.4vw, 84px) - 13px), transparent calc(clamp(54px, 5.4vw, 84px) - 13px)),
+    repeating-linear-gradient(180deg, transparent 0, transparent 27px, rgba(107,65,38,.07) 27px, rgba(107,65,38,.07) 28px),
+    var(--karte);
+  box-shadow: 0 1px 0 #efe3c8, 3px 3px 0 -1px #f0e4cb, 3px 3px 0 0 var(--linie), 7px 7px 0 -1px #e9dcbf, 7px 7px 0 0 var(--linie), 0 38px 60px -34px rgba(42,24,18,.5); }
+#site .bl .bl-papier::before { content: ""; position: absolute; left: clamp(14px, 1.6vw, 24px); top: 0; bottom: 0; width: 14px; background: radial-gradient(circle at 50% 50%, rgba(42,24,18,.2) 0 4px, transparent 5px) 0 18px / 14px 64px repeat-y; opacity: .7; }
+#site .bl .bl-papier::after { content: ""; position: absolute; inset: 0; background: #2a1812; opacity: var(--dim); pointer-events: none; border-radius: inherit; transition: none; }
+#site .bl .bl-nr { position: absolute; right: clamp(20px, 2.6vw, 38px); top: clamp(4px, 1vw, 14px); font-family: var(--t-titel); font-weight: 700; font-size: clamp(96px, 12vw, 190px); line-height: 1; letter-spacing: -.06em; color: var(--messing); opacity: .2; pointer-events: none; translate: var(--par, 0px) 0; }
+#site .bl .bl-eintrag { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--leder); }
+#site .bl .bl-titel { position: relative; margin: 6px 0 4px; max-width: 82%; font-family: var(--t-titel); font-weight: 700; font-size: clamp(22px, 2.5vw, 37px); line-height: 1.12; letter-spacing: -.02em; display: grid; }
+#site .bl .bl-titel > * { grid-area: 1 / 1; }
+#site .bl .bl-geist { visibility: hidden; }
+#site .bl .bl-tipp::after { content: ""; display: inline-block; width: 2px; height: .9em; margin-left: 3px; vertical-align: -.08em; background: var(--leder); opacity: 0; }
+#site .bl .bl-schreibt .bl-tipp::after { opacity: 1; animation: bl-blink .7s steps(1) infinite; }
+@keyframes bl-blink { 50% { opacity: 0; } }
+#site .bl .bl-gelesen { font-family: var(--t-zit); font-style: italic; font-size: clamp(15px, 1.2vw, 18px); color: var(--grau); padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--linie); }
+#site .bl .bl-text { flex: 1; min-height: 0; overflow: auto; padding-right: 10px; font-family: var(--t-text); font-size: clamp(14.5px, 1.1vw, 16.5px); line-height: 1.58; scrollbar-width: thin; scrollbar-color: rgba(107,65,38,.35) transparent; overscroll-behavior: contain; }
+#site .bl .bl-text p + p { margin-top: .75em; }
+#site .bl .bl-text a { color: var(--leder); text-decoration: underline; text-decoration-color: rgba(168,128,60,.6); text-underline-offset: 3px; }
+#site .bl .bl-text a:hover { color: var(--holz-dunkel); }
+/* Zitate: dezent hinterlegt, Beleg klein in Mono */
+#site .bl .bl-text q { quotes: none; font-family: var(--t-zit); font-style: italic; font-size: 1.12em; line-height: 1.3; color: var(--holz); background: linear-gradient(transparent 58%, rgba(168,128,60,.24) 58%); padding-inline: 1px; }
+#site .bl .bl-text cite { font-style: normal; font-family: var(--t-mono); font-size: .76em; letter-spacing: .04em; color: var(--leder); white-space: nowrap; }
+
+/* Bedienung: Pfeile, Lesezeichenband, Punkte */
+#site .bl .bl-pfeil { position: absolute; top: 50%; translate: 0 -50%; z-index: 150; width: 48px; height: 48px; display: grid; place-items: center; background: var(--papier-hell); border: 1px solid var(--linie); border-radius: 50%; color: var(--leder); cursor: pointer; box-shadow: 0 10px 22px -14px var(--schatten); transition: background .3s var(--ease), color .3s var(--ease), opacity .3s var(--ease); }
+#site .bl .bl-pfeil:hover:not(:disabled) { background: var(--leder); color: var(--papier-hell); }
+#site .bl .bl-pfeil:disabled { opacity: .25; cursor: default; }
+#site .bl .bl-pfeil svg { width: 20px; height: 20px; }
+#site .bl .bl-zurueck { left: clamp(10px, 2.4vw, 40px); } #site .bl .bl-vor { right: clamp(10px, 2.4vw, 40px); }
+#site .bl .bl-fuss { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 0 0 clamp(18px, 3.2vh, 34px); position: relative; z-index: 200; }
+#site .bl .bl-punkte { display: flex; gap: 8px; list-style: none; margin: 0; padding: 0; }
+#site .bl .bl-punkte button { width: 26px; height: 26px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; padding: 0; }
+#site .bl .bl-punkte button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgba(107,65,38,.28); transition: transform .35s var(--ease), background .35s var(--ease); }
+#site .bl .bl-punkte button:hover::before { background: var(--leder); }
+#site .bl .bl-punkte button[aria-current="true"]::before { background: var(--leder); transform: scale(1.55); }
+#site .bl .bl-stand { font-family: var(--t-mono); font-size: 11.5px; letter-spacing: .18em; color: var(--grau); min-width: 5.5em; }
+/* Lesezeichenband am Kopf der Bühne: wächst mit dem Lesefortschritt */
+#site .bl .bl-band { position: absolute; top: 0; right: clamp(70px, 9vw, 150px); z-index: 210; width: 22px; height: calc(34px + var(--prog, 0) * 70px); background: linear-gradient(90deg, #6b4126, #8a5a3a 50%, #6b4126); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 9px), 0 100%); box-shadow: 0 6px 12px rgba(0,0,0,.3); pointer-events: none; }
+
+/* Statisch: schmal, ohne JS, reduzierte Bewegung */
+@media (max-width: 999px) { #site .bl .bl-bruecke { height: auto; } #site .bl .bl-buehne { position: static; height: auto; min-height: 0; overflow: visible; display: block; padding-block: var(--luft); } }
+#site .bl.bl-statisch .bl-bruecke, html:not(.js) #site .bl .bl-bruecke { height: auto; }
+#site .bl.bl-statisch .bl-buehne, html:not(.js) #site .bl .bl-buehne { position: static; height: auto; min-height: 0; overflow: visible; display: block; padding-block: var(--luft); }
+#site .bl.bl-statisch .bl-karten, html:not(.js) #site .bl .bl-karten { position: relative; perspective: none; display: grid; gap: 28px; padding: 28px clamp(16px, 4vw, 48px) 0; cursor: auto; max-width: 56rem; margin-inline: auto; }
+#site .bl.bl-statisch .bl-k, html:not(.js) #site .bl .bl-k { position: static; width: auto; height: auto; transform: none !important; opacity: 1 !important; }
+#site .bl.bl-statisch .bl-papier { padding-left: clamp(40px, 8vw, 70px); } #site .bl.bl-statisch .bl-nr { font-size: 84px; }
+#site .bl.bl-statisch .bl-text { overflow: visible; }
+#site .bl.bl-statisch .bl-papier::after { display: none; }
+#site .bl.bl-statisch .bl-pfeil, #site .bl.bl-statisch .bl-fuss, #site .bl.bl-statisch .bl-band, #site .bl.bl-statisch .bl-skip { display: none; }
+#site .bl.bl-statisch .bl-kopf { padding: 0 clamp(16px, 4vw, 48px); max-width: 56rem; margin-inline: auto; }
