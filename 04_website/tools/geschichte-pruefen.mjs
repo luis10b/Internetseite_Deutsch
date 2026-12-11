@@ -1,7 +1,7 @@
 // Prüft «Du bist Klara»: (1) jedes Zitat wörtlich im Drama, Seite = Marker, (2) alle Pfade der Geschichte, (3) Lesezeit des Hauptwegs.
 // Aufruf: node tools/geschichte-pruefen.mjs
 import fs from 'node:fs'; import vm from 'node:vm';
-const drama = fs.readFileSync(new URL('../../00_buch/maria-magdalena-drama.md', import.meta.url), 'utf8');
+const drama = fs.readFileSync(new URL('../../internetseite-deutsch/00_buch/maria-magdalena-drama.md', import.meta.url), 'utf8');
 const marks = []; let plain = '';
 for (const part of drama.split(/(\*\*\[S\. \d+\]\*\*)/)) {
   const m = part.match(/\[S\. (\d+)\]/);

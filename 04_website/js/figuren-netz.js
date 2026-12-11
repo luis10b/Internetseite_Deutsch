@@ -107,7 +107,7 @@
       if (skip === document.activeElement) byId.klara.b.focus({ preventScroll: true });
     }
     skip.hidden = geschrieben;
-    hinweis.textContent = geschrieben ? 'Die Maus ist die Kerze · Klick auf eine Figur öffnet ihr Porträt · Esc führt zurück' : 'Scrollen entzündet die Kerze';
+    hinweis.textContent = geschrieben ? 'Die Maus ist die Kerze. Klick auf eine Figur, öffne ihr Porträt.' : 'Scrolle, und die Kerze wird entzündet.';
     D.figuren.forEach(function (f) { f.b.tabIndex = geschrieben ? 0 : -1; });
   }
   skip.addEventListener('click', function () {

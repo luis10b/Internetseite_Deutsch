@@ -1,0 +1,116 @@
+/* Endrunde 11.12.2026: Auge, Titel-Zeichnung, Randnotiz, Zeitstrahl, Sprechblase, KI-Tafel, Übergänge um die Profile.
+   Braun und Papier, kein Gold, Radien höchstens 4 px (Sprechblase 6 px). */
+
+/* ---------- Übergänge um die Tinder-Profile: Beige → Holz → Papier ---------- */
+#site .ue-profil-vor { --nach: var(--ue-holz); height: clamp(220px, 24vw, 320px); margin-top: -1px;
+  background: linear-gradient(180deg, #ead9b6 0%, #dcc6a0 12%, #bf9c76 28%, #94684a 46%, #6a4330 62%, #46291e 80%, #321d15 92%, var(--ue-holz) 100%); }
+#site .ue-profil-nach { --nach: var(--ue-papier); height: clamp(220px, 24vw, 320px); margin-bottom: -1px;
+  background: linear-gradient(180deg, var(--ue-holz) 0%, #35201a 10%, #4d2c1f 26%, #7a4a35 46%, #b79a77 66%, #e3d2b3 84%, var(--ue-papier) 100%); }
+#site .profile { background: linear-gradient(180deg, var(--papier) 0, #ead9b6 520px, #ead9b6 100%); }
+
+/* ---------- Auf einen Blick: das Auge ---------- */
+#site .auge { grid-column: 1 / -1; margin: clamp(56px, 8vw, 120px) auto 0; width: min(560px, 100%); text-align: center; }
+#site .auge svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 14px 18px rgba(42,24,18,.16)); }
+#site .auge figcaption { margin-top: 18px; font: italic 500 clamp(18px, 1.6vw, 22px)/1.35 var(--t-zit); color: var(--leder); }
+
+/* ---------- Warum Maria Magdalena? ---------- */
+#site .titel-bild { margin-top: clamp(20px, 3vw, 40px); width: min(260px, 70%); }
+#site .titel-bild svg { width: 100%; height: auto; overflow: visible; color: var(--ink); }
+#site .titel-bild .tb-ring { fill: none; stroke: var(--leder); stroke-width: 1; stroke-opacity: .32; stroke-dasharray: 1 2.6; stroke-dasharray: 2 5; }
+#site .titel-bild .tb-ring2 { stroke-opacity: .16; stroke-dasharray: 1 7; }
+#site .titel-bild .tb-boden { stroke: var(--ink); stroke-width: 1.4; stroke-linecap: round; fill: none; }
+#site .titel-bild .tb-strich { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#site .titel-bild .tb-schraeg path { fill: none; stroke: var(--leder); stroke-width: .9; stroke-opacity: .42; }
+#site .titel-bild .tb-traene path { fill: var(--leder); fill-opacity: .8; }
+#site .titel-bild .tb-welle ellipse { fill: none; stroke: var(--leder); stroke-width: 1; stroke-opacity: .55; }
+.js #site .titel-bild .tb-strich path[pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.js #site .titel-bild.in .tb-strich path[pathLength] { stroke-dashoffset: 0; transition: stroke-dashoffset 2.4s var(--ease) .3s; }
+.js #site .titel-bild .tb-traene path { opacity: 0; transform: translateY(-14px); }
+.js #site .titel-bild.in .tb-traene path { animation: tb-fall 4.2s var(--ease) 2.2s infinite; }
+.js #site .titel-bild.in .tb-traene path + path { animation-delay: 3.4s; }
+.js #site .titel-bild .tb-welle ellipse { opacity: 0; transform-box: fill-box; transform-origin: center; }
+.js #site .titel-bild.in .tb-welle ellipse { animation: tb-welle 4.2s ease-out 2.9s infinite; }
+.js #site .titel-bild.in .tb-welle ellipse + ellipse { animation-delay: 3.05s; }
+@keyframes tb-fall { 0% { opacity: 0; transform: translateY(-14px); } 12% { opacity: .9; } 55% { opacity: .9; transform: translateY(78px); } 62%, 100% { opacity: 0; transform: translateY(86px); } }
+@keyframes tb-welle { 0%, 55% { opacity: 0; transform: scale(.4); } 62% { opacity: .8; } 100% { opacity: 0; transform: scale(1.5); } }
+@media (prefers-reduced-motion: reduce) { .js #site .titel-bild .tb-traene path, .js #site .titel-bild .tb-welle ellipse { animation: none !important; } .js #site .titel-bild .tb-traene path { opacity: .8; transform: none; } }
+
+#site .rand-note { position: relative; margin-top: clamp(40px, 5vw, 64px); max-width: 52ch; padding: 4px 0 4px 28px; border-left: 1px solid rgba(122,74,46,.5); }
+#site .rand-note::before { content: ""; position: absolute; left: -5px; top: 12px; width: 9px; height: 9px; border: 1px solid var(--leder); border-radius: 50%; background: var(--papier); }
+#site .rn-label { display: block; font: 500 11px/1 var(--t-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--leder); margin-bottom: 12px; }
+#site .rand-note .rn-text { font: italic 500 clamp(22px, 2.1vw, 28px)/1.3 var(--t-zit); color: var(--ink); max-width: 30ch; }
+#site .rn-titel { white-space: nowrap; }
+#site .rn-e { color: var(--leder); text-decoration: underline wavy var(--leder); text-decoration-thickness: 1px; text-underline-offset: 6px; }
+#site .rand-note .rn-sub { margin-top: 10px; font: 400 15px/1.55 var(--t-text); color: var(--grau); max-width: 44ch; }
+
+/* ---------- Epoche: Zeitstrahl ---------- */
+#site .epoche .nr::after { background: var(--leder); height: 1px; border-radius: 0; }
+#site .zeitstrahl { margin-top: clamp(56px, 8vw, 110px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(20px, 3vw, 44px); position: relative; }
+#site .zs-phase { font: 500 11px/1.4 var(--t-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--grau); margin-bottom: 18px; position: relative; }
+#site .zs-p1 { grid-column: 1 / 3; grid-row: 1; }
+#site .zs-p2 { grid-column: 3; grid-row: 1; }
+#site .zs-phase span { display: inline-block; padding-bottom: 8px; border-bottom: 1px solid rgba(122,74,46,.4); width: 100%; }
+#site .zs { display: contents; }
+#site .zs-st { grid-row: 2; position: relative; padding: 38px 4px 0 0; display: block; }
+#site .zs-st:nth-child(1) { grid-column: 1; } #site .zs-st:nth-child(2) { grid-column: 2; } #site .zs-st:nth-child(3) { grid-column: 3; }
+#site .zs-pkt { position: absolute; left: 0; top: 4px; width: 15px; height: 15px; border: 1.5px solid var(--leder); border-radius: 50%; background: var(--papier); z-index: 2; }
+#site .zs-h .zs-pkt { background: var(--holz-dunkel); border-color: var(--holz-dunkel); box-shadow: 0 0 0 5px rgba(42,24,18,.14); }
+#site .zs-pf { position: absolute; left: 21px; right: calc(-1 * clamp(20px, 3vw, 44px) + 6px); top: 11px; height: 1px; background: var(--leder); opacity: .75; }
+#site .zs-pf::after { content: ""; position: absolute; right: -2px; top: -4px; width: 8px; height: 8px; border-top: 1px solid var(--leder); border-right: 1px solid var(--leder); transform: rotate(45deg); transform-origin: center; }
+#site .zs-pf::after { right: 0; top: -3.5px; }
+#site .zs-wende b { position: absolute; left: 50%; top: -22px; translate: -50% 0; background: var(--papier); padding: 0 10px; font: italic 500 18px/1 var(--t-zit); color: var(--leder); letter-spacing: .02em; }
+#site .zs-wende { height: 1.5px; opacity: 1; }
+#site .zs-st .label { margin-bottom: 8px; }
+#site .zs-st .h4 { margin-bottom: 12px; }
+#site .zs-st .h4 i { font-family: var(--t-zit); font-weight: 500; font-size: 1.12em; }
+#site .zs-st p:last-child { font-size: 16px; line-height: 1.6; max-width: 36ch; color: var(--ink); }
+#site .zs-h { background: var(--holz-dunkel); color: var(--papier-hell); padding: 38px 26px 30px; margin-top: -10px; border-radius: var(--r2); box-shadow: 0 18px 40px -16px rgba(42,24,18,.55); }
+#site .zs-h .zs-pkt { left: 22px; top: 14px; background: var(--papier-hell); border-color: var(--papier-hell); }
+#site .zs-h .label { color: rgba(247,239,223,.7); } #site .zs-h .h4, #site .zs-h p { color: var(--papier-hell) !important; }
+#site .vw { grid-column: 1 / -1; grid-row: 3; margin-top: clamp(40px, 5vw, 72px); padding: 6px 0 6px clamp(20px, 3vw, 40px); border-left: 1px solid rgba(122,74,46,.5); max-width: 74ch; }
+#site .vw p { font: italic 500 clamp(21px, 1.9vw, 26px)/1.4 var(--t-zit); max-width: 56ch; color: var(--ink); }
+#site .vw q { quotes: "«" "»"; color: var(--leder); }
+#site .vw q::after { content: " (S. " attr(data-v) ")"; font: 400 .55em var(--t-mono); font-style: normal; color: var(--grau); letter-spacing: .04em; }
+#site .vw footer { margin-top: 14px; }
+@media (max-width: 899px) {
+  #site .zeitstrahl { display: block; padding-left: 34px; border-left: 0; position: relative; }
+  #site .zeitstrahl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 150px; width: 1px; background: var(--leder); opacity: .55; }
+  #site .zs-phase { display: none; }
+  #site .zs { display: block; }
+  #site .zs-st { padding: 0 0 36px; }
+  #site .zs-st .zs-pkt { left: -34px; top: 2px; } #site .zs-pf { display: none; }
+  #site .zs-h { padding: 24px 22px; margin: 0; } #site .zs-h .zs-pkt { left: -34px; top: 26px; background: var(--holz-dunkel); border-color: var(--holz-dunkel); }
+  #site .vw { margin-left: -34px; }
+}
+
+/* ---------- Schlusswort: weisse Sprechblase, kein Gold ---------- */
+#site .schluss .nr, #site .schluss .label { color: rgba(247,239,223,.72); }
+#site .schluss .nr::after, #site .nr-ohne::after { display: none; }
+#site .schluss :focus-visible { outline-color: var(--papier-hell); }
+#site .gross-zitat.blase { position: relative; width: fit-content; max-width: min(100%, 1040px); margin: clamp(48px, 7vw, 100px) 0 clamp(60px, 6vw, 90px); padding: clamp(30px, 4.6vw, 70px) clamp(28px, 5vw, 84px); background: #fffdf8; border-radius: 6px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.55), 0 2px 0 rgba(255,255,255,.4) inset; color: var(--ink); }
+#site .gross-zitat.blase p { color: var(--ink); font-size: clamp(34px, 6.2vw, 104px); line-height: 1; }
+#site .gross-zitat.blase::after { content: ""; position: absolute; left: clamp(40px, 7vw, 110px); bottom: -34px; width: 44px; height: 36px; background: #fffdf8; clip-path: polygon(0 0, 100% 0, 18% 100%); }
+#site .gross-zitat.blase footer { margin-top: clamp(18px, 2.4vw, 32px); color: var(--grau); }
+#site .gross-zitat.blase footer::before { content: ""; display: block; width: 36px; height: 1px; background: rgba(42,24,18,.4); margin-bottom: 14px; }
+#site .schluss .deutung { margin-top: clamp(30px, 4vw, 56px); }
+
+/* ---------- Quellen mit KI-Tafel ---------- */
+#site .q-zeile { display: grid; gap: clamp(32px, 4vw, 56px); align-items: start; }
+@media (min-width: 1000px) { #site .q-zeile { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(48px, 6vw, 110px); } }
+#site .ki-tafel { position: relative; padding: clamp(26px, 3vw, 40px); background: var(--karte); border: 1px solid rgba(122,74,46,.35); border-radius: var(--r2); box-shadow: 0 22px 44px -22px var(--schatten); }
+#site .ki-tafel::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(122,74,46,.18); border-radius: 2px; pointer-events: none; }
+#site .ki-zahl { font: 600 clamp(72px, 8vw, 118px)/.9 var(--t-zit); letter-spacing: -.03em; color: var(--holz-dunkel); }
+#site .ki-titel { margin-top: 10px; font: 600 12px/1.4 var(--t-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--leder); }
+#site .ki-titel span { color: var(--grau); font-weight: 500; }
+#site .ki-text { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--linie); font-size: 16px; line-height: 1.65; color: var(--ink); max-width: 46ch; }
+#site .ki-koop { margin-top: 22px; font: italic 500 clamp(20px, 1.7vw, 23px)/1.3 var(--t-zit); color: var(--leder); }
+
+/* ---------- Fuss: «Zurück zum Anfang» in Weiss ---------- */
+#site .fuss a { color: #fffdf8; border-bottom-color: rgba(255,253,248,.7); }
+#site .fuss a:hover, #site .fuss a:focus-visible { color: #fffdf8; border-bottom-color: #fffdf8; opacity: .8; }
+#site .fuss :focus-visible { outline-color: #fffdf8; }
+
+/* ---------- Themen: Belege im Text ---------- */
+#site .thema q { quotes: "«" "»"; font-family: var(--t-zit); font-style: italic; font-weight: 500; font-size: 1.12em; color: var(--leder); }
+#site .thema q[data-s]::after { content: " (S. " attr(data-s) ")"; font: 400 .66em var(--t-mono); font-style: normal; color: var(--grau); letter-spacing: .02em; }
+#site .zs-h .h4 i { color: #e3cfa8 !important; }

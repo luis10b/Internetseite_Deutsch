@@ -1,7 +1,7 @@
 // Prüft die Figuren-Daten: jedes Zitat wörtlich gegen das Drama (mit der Seite, auf der es beginnt),
 // dazu den Aufbau jedes Porträts (js/figuren-text-<id>.js). Aufruf: node tools/figuren-pruefen.mjs [id]
 import fs from 'node:fs'; import vm from 'node:vm';
-const drama = fs.readFileSync(new URL('../../00_buch/maria-magdalena-drama.md', import.meta.url), 'utf8');
+const drama = fs.readFileSync(new URL('../../internetseite-deutsch/00_buch/maria-magdalena-drama.md', import.meta.url), 'utf8');
 const marks = []; let plain = '';
 for (const part of drama.split(/(\*\*\[S\. \d+\]\*\*)/)) {
   const m = part.match(/\[S\. (\d+)\]/);
