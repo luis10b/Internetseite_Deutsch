@@ -1,6 +1,6 @@
 # Eintrag 1: Schon vor dem ersten Akt steht viel im Heft
 
-*Gelesen: Titelblatt, Widmung, Vorwort*
+*Von Luis · Gelesen: Titelblatt, Widmung, Vorwort*
 
 Bevor das Stück überhaupt anfängt, muss man sich durch eine Widmung und ein langes Vorwort lesen. Die Widmung geht an König Christian VIII. von Dänemark, «in tiefster Ehrfurcht gewidmet» (Widmung, **S. 29**). Das klingt erst mal ziemlich unterwürfig. Hebbel hat von diesem König aber ein Stipendium bekommen und konnte damit nach Paris, also ist es wohl auch ein Dankeschön.
 

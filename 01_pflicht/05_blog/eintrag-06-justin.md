@@ -1,0 +1,9 @@
+# Eintrag 6: Der Schwur an der Toten
+
+*Von Justin · Gelesen: Erster Akt, Ende*
+
+Der Schluss von Akt 1 war für mich der härteste Moment bis dahin. Anton sagt zu Klara: «Fass die Hand der Toten und schwöre mir, dass du bist, was du sein sollst!» (I,7; **S. 60**) Klara spricht jedes Wort einzeln nach: «Ich – schwöre – dir – dass – ich – dir – nie – Schande – machen – will!» (I,7; **S. 60**) Anton sagt «Gut!», setzt den Hut auf und meint: «Es ist schönes Wetter!» (I,7; **S. 60**)
+
+Das wirkt kalt, gerade weil die Lage schon so schlimm ist. Ganz egal ist ihm die Mutter aber wohl nicht, kurz vorher sagt er zu ihr «Gute Nacht, Therese!» (I,7; **S. 58**). Dass er Klara zum Schwur drängt, verstehe ich sogar. Er hat gerade seine Frau verloren, der Sohn ist verhaftet, und Klara ist die Einzige, auf die er noch zählt. Das ist meine Deutung. Trotzdem hätte er sie nicht ausgerechnet an der Toten schwören lassen müssen. Klara hat ein Geheimnis, und der Schwur macht es noch schwerer.
+
+Wer am Ende schuld ist, lässt sich diskutieren. Auf unserer Seite kann man das selbst probieren: Im [Tribunal «Wer ist schuld?»](../../04_website/index.html#tribunal) urteilt man über die Figuren, und in [«Du bist Klara»](../../04_website/geschichte.html) sieht man, wie wenig Spielraum Klara hat.

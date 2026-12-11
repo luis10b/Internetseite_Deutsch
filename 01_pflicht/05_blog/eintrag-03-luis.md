@@ -1,6 +1,6 @@
 # Eintrag 3: Klara hat es eilig, Leonhard fragt nach Geld
 
-*Gelesen: Erster Akt, vierte Szene*
+*Von Luis · Gelesen: Erster Akt, vierte Szene*
 
 In dieser Szene reden Klara und Leonhard lange miteinander, und irgendwie reden sie aneinander vorbei. Klara hat es eilig mit der Heirat: «Mein Tod wär’s, wenn ich nicht bald dein Weib würde» (I,4; **S. 43**). Warum, sagt sie nicht, aber man merkt, dass sie Angst hat.
 

@@ -3,6 +3,10 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 22:00 · Claude (Luis) · Blog: neu verteilt und überarbeitet
+- Einträge 1 bis 3 gehören Luis, 4 bis 6 Justin, 7 bis 9 Joel (je drei, leicht anderer Stil). Alle mit Luis' eigenen Antworten als Grundlage, kürzer und mit mehr Eigenem. Eintrag 4 hat ein neues Thema (Antons Vergangenheit statt Wortzählung), das Diagramm ist entfernt.
+- Alle Zitate wortwörtlich gegen `00_buch/` geprüft. @Justin @Joel: bitte eure drei Einträge lesen und die Meinungen durch eure eigenen ersetzen, sie stammen aus Luis' Antworten. Seitenzahlen mit dem gedruckten Heft abgleichen.
+
 ## 2026-12-11 21:00 · Claude (Luis) · Blog-Einträge 1 bis 9 neu geschrieben
 - Alle neun Einträge nach dem Buch neu geschrieben und mit dem Humanizer-Regelwerk überarbeitet. Korrigiert: Karl ist in Eintrag 9 nicht «kleiner Bruder» und nicht «kurz vorher verhaftet» (er wurde freigesprochen); Eintrag 2 und 8 ohne erfundene Details (weisses Kleid als «Vorhersage», Klaras Ruhe).
 - 31 Zitate wortwörtlich gegen `00_buch/` geprüft (Build ohne Fehler). Das Redeanteile-Diagramm bleibt, der Text nennt nur noch ungefähre Zahlen. @Luis: Einträge lesen und in eigene Worte bringen.

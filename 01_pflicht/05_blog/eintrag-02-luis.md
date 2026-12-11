@@ -1,6 +1,6 @@
 # Eintrag 2: Das Kleid der Mutter
 
-*Gelesen: Erster Akt, erste Szene*
+*Von Luis · Gelesen: Erster Akt, erste Szene*
 
 Das Stück fängt mit einem Gespräch über ein Kleid an. Die Mutter war schwer krank und geht heute zum Abendmahl, und dafür hat sie ihr Hochzeitskleid angezogen. Sie sagt dazu: «Dies Kleid war schon zehnmal aus der Mode, und kam immer wieder hinein.» (I,1; **S. 35**)
 
