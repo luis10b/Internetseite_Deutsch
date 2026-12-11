@@ -8,7 +8,7 @@
   --g-t: 'Instrument Sans', system-ui, sans-serif;
   --g-m: 'DM Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   --h: min(86vh, 900px); --h: min(86svh, 900px);
-  --tbase: clamp(15px, calc(var(--h) * .03), 19px);
+  --tbase: clamp(14px, calc(var(--h) * .0255), 18px);
   --minpx: 15px;
   /* Szenen-Farben, Standard = Tag. Je Bild über data-ton überschrieben (die Bilder werden beim Blättern gleichzeitig mit verschiedenen Tönen gezeigt) */
   --papier: #f6efe2; --tinte: #1d1410; --leise: #5b4a3f; --linie: #d9cbb4; --akzent: #b4623f; --kerze: #b4561f; --tinte-auf: #f6efe2;
@@ -19,17 +19,24 @@
 
 /* ───────── Abschnitt: Lesezimmer im Lampenlicht ───────── */
 #site section.geschichte {
-  position: relative; display: block; min-height: 0; border: 0; overflow-x: clip; color: var(--g-papier);
-  padding: clamp(18px, 3vh, 34px) clamp(12px, 2vw, 28px) clamp(44px, 7vh, 70px);
-  padding-inline: clamp(12px, 3.4vw, 44px);
-  font-family: var(--g-t);
+  position: relative; display: block; min-height: 0; border: 0; overflow-x: clip; color: var(--g-papier); padding: 0;
+  font-family: var(--g-t); background: linear-gradient(180deg, #1d120d 0%, #2a1812 100%);
+}
+#geschichte .gs-buehne {
+  position: relative; display: flex; align-items: center; justify-content: center; min-height: 100vh; min-height: 100svh; box-sizing: border-box;
+  padding: clamp(18px, 3vh, 34px) clamp(12px, 3.4vw, 44px) clamp(44px, 7vh, 70px);
   background:
     radial-gradient(ellipse 46% 40% at 50% 0%, rgba(var(--g-lampe), .30), rgba(var(--g-lampe), 0) 72%),
     radial-gradient(ellipse 62% 52% at 50% 46%, rgba(var(--g-lampe), .17), rgba(var(--g-lampe), 0) 74%),
     radial-gradient(ellipse 130% 70% at 50% 118%, rgba(0, 0, 0, .55), rgba(0, 0, 0, 0) 62%),
     repeating-linear-gradient(180deg, rgba(255, 235, 215, .016) 0 3px, rgba(0, 0, 0, .06) 3px 4px, rgba(0, 0, 0, 0) 4px 11px),
-    linear-gradient(180deg, #1d120d 0%, #2e1b13 100%);
+    linear-gradient(180deg, #1d120d 0%, #2a1812 100%);
 }
+/* Auslaufen nach unten: die Bühne endet in der Farbe des Folgeabschnitts, ohne Kante */
+#geschichte .gs-buehne::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: clamp(90px, 14vh, 160px); pointer-events: none;
+  background: linear-gradient(180deg, rgba(42, 24, 18, 0), #2a1812 92%); }
+#geschichte + .km-sek, #geschichte + .ue { margin-top: -1px; border-top: 0; }
+
 #geschichte :focus-visible { outline: 3px solid var(--g-siegel); outline-offset: 3px; box-shadow: 0 0 0 5px var(--g-papier); border-radius: 4px; }
 #geschichte .gb-pg :focus-visible, #geschichte .gb-dunkel :focus-visible { box-shadow: 0 0 0 5px var(--g-papier); }
 #geschichte .gs-rahmen {
@@ -110,8 +117,6 @@
 #geschichte .gb-fluss { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(29, 20, 16, .28) transparent; padding: 3px 8px 3px 3px; margin: -3px -8px -3px -3px; }
 #geschichte .gb-fluss.mehr { -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 34px), transparent); mask-image: linear-gradient(180deg, #000 calc(100% - 34px), transparent); }
 #geschichte .gb-pg-r .gb-fluss, #geschichte .gb-pg-l .gb-fluss { display: flex; flex-direction: column; }
-#geschichte .gb-pg-l .gb-fluss > :first-child { margin-top: auto; }
-#geschichte .gb-pg-l .gb-fluss > :last-child { margin-bottom: auto; }
 #geschichte .gb-unten { flex: none; padding-top: clamp(8px, 1.4vh, 14px); }
 #geschichte .gb-fuss { flex: none; display: flex; align-items: center; justify-content: center; position: relative; min-height: 48px; margin-top: 4px; }
 #geschichte .gb-folio { font: 500 12px/1 var(--g-m); letter-spacing: .12em; color: var(--g-leise); opacity: .8; }
@@ -376,3 +381,79 @@
   #geschichte .gb-pg.ein { animation: gb-ein 220ms ease both !important; }
   #geschichte .gb-dunkel { animation: none !important; }
 }
+
+
+/* ───────── Heft: liniertes Papier, Handschrift (Playwrite DE Grund, lokal), Text exakt auf den Linien ───────── */
+@font-face { font-family: 'Playwrite DE Grund'; font-style: normal; font-weight: 400; font-display: swap; src: url(../assets/fonts/playwrite-de-grund-400.woff2) format('woff2'); }
+#geschichte { --g-hand: 'Playwrite DE Grund', 'Bradley Hand', 'Segoe Print', cursive; --g-lin: rgba(120, 86, 66, .34); }
+#geschichte .gb-pg { --L: 30px; }
+#geschichte .gb-fluss, #geschichte .gb-unten {
+  --ly: 0px; background-image: linear-gradient(180deg, transparent calc(var(--L) - 1.4px), var(--g-lin) calc(var(--L) - 1.4px));
+  background-size: 100% var(--L); background-position: 0 var(--ly); background-repeat: repeat-y; background-attachment: local;
+}
+#geschichte .gb-fluss { padding: 0 8px 0 0; margin: 0 -8px 0 0; }
+#geschichte .gb-fluss > * { margin-top: 0; margin-bottom: 0; }
+#geschichte .gb-pg::before { content: ""; position: absolute; top: 0; bottom: 0; left: clamp(9px, 1.4vw, 20px); width: 1.5px; background: rgba(195, 38, 43, .38); pointer-events: none; }
+#geschichte .gb-pg-r::before { left: clamp(20px, 2.6vw, 40px); }
+#geschichte .gb-text, #geschichte .gb-zitat blockquote, #geschichte .gb-label, #geschichte .gb-warum p:last-child, #geschichte .gb-brief, #geschichte .gb-kommentar, #geschichte .gb-weg-zeile, #geschichte .gb-stueck-satz, #geschichte .gb-gewaehlt span:last-child {
+  font-family: var(--g-hand); font-weight: 400;
+}
+#geschichte .gb-text { line-height: var(--L); font-size: max(var(--minpx), 1em); hyphens: auto; max-width: none; }
+#geschichte .gb-text p { margin: 0; text-indent: 1.5em; }
+#geschichte .gb-text p:first-child { text-indent: 0; }
+#geschichte .gb-ort, #geschichte .gb-kopfzeile { line-height: var(--L); margin: 0; }
+#geschichte .gb-titel { line-height: var(--L); margin: 0; }
+#geschichte .gb-titel.gross { line-height: calc(var(--L) * 2); }
+#geschichte .gb-zitat blockquote, #geschichte .gb-weg-zeile { line-height: calc(var(--L) * .9); }
+#geschichte .gb-warum { padding: 0; }
+#geschichte .gb-warum p:last-child { line-height: var(--L); }
+#geschichte .gb-opt .gb-label { line-height: 1.5; }
+#geschichte .gb-folge, #geschichte .gb-these, #geschichte .gb-frage { line-height: var(--L); margin: 0; }
+#geschichte .gb-zitat, #geschichte .gb-brief, #geschichte .gb-gewaehlt, #geschichte .gb-kommentar, #geschichte .gb-wege, #geschichte .gb-bild, #geschichte .gb-streifen {
+  background-color: rgba(244, 236, 221, .88);
+}
+#geschichte .gb-fund, #geschichte .gb-warum { margin: 0; }
+
+/* ───────── Buchdeckel und Scroll-Auftritt ───────── */
+#geschichte { --e: 1; --o: 1; --lp: 1; }
+#geschichte.anim { --e: 0; --o: 0; --lp: 0; }
+#geschichte.anim { height: calc(100svh + 125svh); }
+@supports not (height: 1svh) { #geschichte.anim { height: 225vh; } }
+#geschichte.anim .gs-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 0; overflow: hidden; }
+#geschichte.anim .gs-kopf, #geschichte.anim .gs-steuer { opacity: calc(var(--o) * 1.2); }
+#geschichte.anim .gb { transform: perspective(1800px) translateX(calc((1 - var(--o)) * -25%)) rotateX(calc((1 - var(--e)) * 24deg)) scale(calc(.8 + .2 * var(--e)));
+  transform-origin: 50% 60%; opacity: calc(.15 + .85 * var(--e));
+  clip-path: inset(-80px -80px -80px calc(50% * (1 - var(--o)) * (1 - var(--o)))); }
+#geschichte.anim[data-zustand="offen"] .gb { clip-path: none; }
+#geschichte.anim .gb-links { opacity: var(--lp); }
+#geschichte.anim .gb-band, #geschichte.anim .gb-bar { opacity: var(--lp); }
+.gb-umschlag { display: none; }
+#geschichte.anim .gb-umschlag {
+  display: block; position: absolute; z-index: 9; top: -14px; bottom: -14px; left: 50%; width: calc(50% + 14px); transform-origin: 0 50%; transform-style: preserve-3d;
+  transform: rotateY(calc(var(--o) * -180deg)); pointer-events: none; will-change: transform; opacity: calc(1 - var(--lp));
+}
+#geschichte .gb-um-vorn, #geschichte .gb-um-hinten { position: absolute; inset: 0; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+#geschichte .gb-um-vorn {
+  border-radius: 6px 26px 26px 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; color: #ecd6c1;
+  background: radial-gradient(120% 90% at 30% 0%, rgba(255, 190, 150, .16), rgba(255, 190, 150, 0) 55%), linear-gradient(135deg, #6d2c20 0%, #4e1f16 55%, #3a150f 100%);
+  box-shadow: 0 2px 0 rgba(255, 214, 180, .16) inset, 0 -2px 0 rgba(0, 0, 0, .35) inset, 0 30px 50px -16px rgba(0, 0, 0, .7);
+}
+#geschichte .gb-um-vorn::before { content: ""; position: absolute; inset: 12px 12px 12px 22px; border-radius: 4px 18px 18px 4px; border: 1px solid rgba(255, 214, 180, .22); }
+#geschichte .gb-um-vorn::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 7%; background: linear-gradient(90deg, rgba(0, 0, 0, .38), rgba(0, 0, 0, 0)); border-radius: 6px 0 0 6px; }
+#geschichte .gb-um-etikett { font: 500 12px/1 var(--g-m); letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+#geschichte .gb-um-titel { font: 700 clamp(34px, 5.4vw, 78px)/.96 var(--g-d); letter-spacing: -.03em; color: #f1dcc6; text-shadow: 0 -1px 0 rgba(0, 0, 0, .5), 0 1px 0 rgba(255, 214, 180, .18); }
+#geschichte .gb-um-zeile { font: 500 13px/1 var(--g-m); letter-spacing: .08em; opacity: .8; }
+#geschichte .gb-um-hinten { transform: rotateY(180deg); border-radius: 6px 0 0 6px; width: calc(100% - 14px); }
+#geschichte .gs-skip { position: absolute; z-index: 10; left: 50%; bottom: clamp(14px, 3vh, 30px); transform: translateX(-50%); min-height: 44px; padding: 0 22px; border-radius: 4px; cursor: pointer;
+  font: 500 15px/1 var(--g-t); color: var(--g-papier); background: rgba(244, 236, 221, .1); border: 1.5px solid rgba(244, 236, 221, .38); }
+#geschichte .gs-skip:hover { background: rgba(244, 236, 221, .2); }
+#geschichte .gs-skip[hidden] { display: none; }
+#geschichte:not(.anim) .gs-skip { display: none; }
+@media (max-width: 699px) {
+  #geschichte.anim .gb { transform: perspective(1400px) rotateX(calc((1 - var(--e)) * 18deg)) scale(calc(.82 + .18 * var(--e))); clip-path: none; }
+  #geschichte.anim .gb-umschlag { left: -9px; width: calc(100% + 18px); top: -9px; bottom: -9px; }
+  #geschichte .gb-um-hinten { width: 100%; }
+  #geschichte .gs-skip { bottom: 12px; min-height: 48px; font-size: 16px; }
+  #geschichte.anim .gs-steuer { position: relative; z-index: 11; }
+}
+@media (prefers-reduced-motion: reduce) { #geschichte .gb-umschlag { display: none !important; } }

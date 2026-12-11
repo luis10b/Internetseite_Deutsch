@@ -20,7 +20,7 @@ window.GESCHICHTE = {
       ],
       fund: {
         z: [{ wer: 'Klara', z: 'mein Brautkleid ist’s nicht mehr, es ist nun mein Leichenkleid, und damit soll man nicht spielen', s: '35' }],
-        warum: 'Hebbel eröffnet das Stück mit einem Gegenstand. Hochzeit und Tod hängen am selben Stoff: Für eine Frau dieser Stadt ist das Kleid der Anfang ihres Lebens und zugleich das Tuch, in dem man sie begräbt. Mehr Wege sind im Stoff nicht vorgesehen.'
+        warum: 'Hebbel eröffnet das Stück mit einem Gegenstand. Hochzeit und Tod hängen am selben Stoff: Für eine Frau dieser Stadt ist das Kleid der Anfang ihres Lebens und zugleich das Tuch, in dem man sie begräbt.'
       },
       weiter: 'leonhard1'
     },
@@ -71,11 +71,11 @@ window.GESCHICHTE = {
         { id: 'a', label: 'Du weichst aus: «Vater, Er ist schrecklich!»', kurz: 'Du schweigst über dein Geheimnis.', ziel: 'schwur',
           folge: 'Er nimmt dein Ausweichen als Antwort.',
           beleg: { z: [{ wer: 'Meister Anton', z: 'Kannst nicht? Kannst nicht? Was ist das? Bist du –', s: '59' }, { wer: 'Klara', z: 'Vater, Er ist schrecklich!', s: '59' }],
-            warum: 'Klara spricht das Wort das ganze Stück lang nie aus. Das Geheimnis ist bei Hebbel keine Mitteilung, es liegt als Druck unter allem, was sie sagt. Das Publikum versteht es, die Figuren im Raum dürfen es nicht verstehen.' } },
+            warum: 'Klara spricht das Wort das ganze Stück lang nie aus. Das Geheimnis liegt als Druck unter allem, was sie sagt. Das Publikum versteht es, die Figuren im Raum dürfen es nicht verstehen.' } },
         { id: 'b', label: 'Du sagst es ihm: Du bekommst ein Kind von Leonhard.', kurz: 'Du sagst es dem Vater.', ziel: 'schwur', flag: 'vaterWeiss',
           folge: 'Er sagt eine Weile nichts. Dann wird seine Stimme sehr sanft.',
           beleg: { z: [{ wer: 'Meister Anton', z: 'oder sag mir, es kommt mir so vor, dass du’s schon bist!', s: '60' }, { wer: 'Meister Anton', z: 'alles, alles kann ich ertragen und hab’s bewiesen, nur nicht die Schande!', s: '65' }],
-            warum: 'Dein Vater ahnt es längst, er will das Wort nur nicht hören. Dass du es aussprichst, ändert die Lage nicht, sondern macht sie amtlich. Für ihn zählt, was die Nachbarn sehen werden, und nicht, was dir geschehen ist.' } }
+            warum: 'Dein Vater ahnt es längst, er will das Wort nur nicht hören. Dass du es aussprichst, macht die Lage amtlich, mehr ändert sich nicht. Ihn beschäftigt, was die Nachbarn sehen werden, kaum, was dir geschehen ist.' } }
       ]
     },
 
@@ -147,7 +147,7 @@ window.GESCHICHTE = {
       ],
       fund: {
         z: [{ wer: 'Klara', z: 'Nein, darüber kann kein Mann weg! Und wenn – Könntest du selbst darüber hinweg?', s: '76' }, { wer: 'Klara', z: 'Du müsstest dich selbst einriegeln in deine Hölle, wenn man dir von außen die Tore öffnen wollte', s: '77' }],
-        warum: 'Hebbel verwirft diesen Ausgang von innen. Es ist nicht allein Friedrich, der nicht darüber hinwegkommt: Klara hat die Massstäbe der Stadt so tief gelernt, dass sie sich selbst einsperrt, auch wenn man ihr von aussen die Tür aufmacht.'
+        warum: 'Hebbel verwirft diesen Ausgang von innen: Klara hat die Massstäbe der Stadt so tief gelernt, dass sie sich selbst einsperrt, auch wenn man ihr von aussen die Tür aufmacht.'
       },
       weiter: 'gang', weiterLabel: 'Du schiebst den Gedanken weg'
     },
@@ -178,11 +178,11 @@ window.GESCHICHTE = {
         { id: 'a', label: '«Nein, das kann ich nicht schwören.»', kurz: 'Du sagst ihm die Wahrheit.', ziel: 'nein',
           folge: 'Er hört es und nickt, wie man bei einem Preis nickt.',
           beleg: { z: [{ wer: 'Klara', z: 'Nein, das kann ich nicht schwören! Aber dies kann ich schwören: ob ich dich liebe, ob ich dich nicht liebe, nie sollst du’s erfahren!', s: '80' }],
-            warum: 'Klara lügt auch jetzt nicht. Sie bietet etwas an, das die Liebe ersetzen soll: Arbeit, Schweigen, Dienst. Es ist das Angebot, sich selbst abzuschaffen, und es zeigt, wie wenig eine Frau hier zu bieten hat ausser Unterwerfung.' } },
+            warum: 'Klara lügt auch jetzt nicht. Sie bietet etwas an, das die Liebe ersetzen soll: Arbeit und Schweigen. Es ist das Angebot, sich selbst abzuschaffen, und es zeigt, wie wenig eine Frau hier zu bieten hat ausser Unterwerfung.' } },
         { id: 'b', label: '«Ja. Ich liebe dich.»', kurz: 'Du lügst.', ziel: 'nein',
           folge: 'Er lächelt dünn. Es kostet ihn nichts, dir zu glauben.',
           beleg: { z: [{ wer: 'Leonhard', z: 'ich habe schon ein Wort gegeben und eins empfangen', s: '82' }],
-            warum: 'Die Frage ist ein Vorwand, er hat sich längst anders entschieden. Ob du ja oder nein sagst, ändert nichts, weil Leonhard nicht nach Liebe fragt, sondern nach einem Grund, dich ohne Mühe wegzuschicken.' } },
+            warum: 'Die Frage ist ein Vorwand, er hat sich längst anders entschieden. Ob du ja oder nein sagst, ändert nichts, weil Leonhard nur einen Grund braucht, dich ohne Mühe wegzuschicken.' } },
         { id: 'c', label: '«Ich sage dem Bürgermeister, was du getan hast.»', kurz: 'Du drohst ihm.', ziel: 'nein',
           folge: 'Für einen Moment hat er Angst. Dann fällt ihm ein, wer ihm glauben wird.',
           beleg: { z: [{ wer: 'Leonhard', z: 'aber du wirst einsehen – mit dem Bürgermeister ist nicht zu spaßen!', s: '82' }],
@@ -204,11 +204,11 @@ window.GESCHICHTE = {
         { id: 'a', label: 'Du gehst.', kurz: 'Du gehst.', ziel: 'heim',
           folge: 'Hinter dir fällt nichts zu. Es bleibt einfach offen.',
           beleg: { z: [{ wer: 'Klara', z: 'Fort von hier! Der Mensch kann sprechen!', s: '84' }, { wer: 'Klara', z: 'Ich danke dir, wie ich einer Schlange danken würde', s: '83' }],
-            warum: 'Klara geht, weil ihr gegen die Unterwerfung nur noch die Würde bleibt: Sie dankt ihm und lässt ihn stehen. Es ist ihr stärkster Auftritt im Stück, und Hebbel führt sie damit nicht in die Rettung, sondern aus der Tür.' } },
+            warum: 'Klara geht, weil ihr gegen die Unterwerfung nur noch die Würde bleibt: Sie dankt ihm und lässt ihn stehen. Es ist ihr stärkster Auftritt im Stück. Er führt sie aus der Tür, aber nicht in die Rettung.' } },
         { id: 'b', label: 'Du bleibst stehen und wartest.', kurz: 'Du bleibst stehen.', ziel: 'pistolen',
           folge: 'Leonhard sagt etwas vor sich hin. Dann klopft jemand, ohne zu klopfen.',
           beleg: { z: [{ wer: 'Leonhard', z: 'Ich muss! Ich muss sie heiraten!', s: '84' }, { wer: 'Leonhard', z: 'Ich muss ihr nach!', s: '84' }],
-            warum: 'Leonhard schwankt im Stück tatsächlich, aber nur, weil ihn das Gerede stört, und in dem Moment ist Klara fort. Wärst du geblieben, hätte keine Einsicht ihn bewegt. Das wirklich Entscheidende im nächsten Schritt wäre Gewalt.' } }
+            warum: 'Leonhard schwankt im Stück tatsächlich, aber nur, weil ihn das Gerede stört, und in dem Moment ist Klara fort. Wärst du geblieben, hätte keine Einsicht ihn bewegt. Was ihn bewegt hätte, wäre Gewalt.' } }
       ]
     },
 
@@ -310,13 +310,12 @@ window.GESCHICHTE = {
       art: 'ende', titel: 'Der Brunnen', ort: 'Nacht', ton: 'nacht', ende: 'brunnen',
       text: [
         'Du gehst mit dem Krug hinaus. Der Mond steht hoch, die Gasse ist still. Die Tür zur Stube bleibt hinter dir angelehnt, und Karl singt noch.',
-        'Hier hört diese Geschichte für dich auf, und das Stück macht es genauso. Es zeigt nicht, was draussen geschieht. Es zeigt, wer danach in die Stube tritt: ein Bruder, ein Mann, der sich kaum aufrecht hält, und zuletzt der Vater, der als Letzter spricht.'
+        'Hier hört diese Geschichte für dich auf, und das Stück macht es genauso. Was draussen geschieht, zeigt es nicht. Es zeigt, wer danach in die Stube tritt: ein Bruder, ein Mann, der sich kaum aufrecht hält, und zuletzt der Vater, der das letzte Wort hat.'
       ],
       fund: {
         z: [{ wer: 'Meister Anton', z: 'Ich verstehe die Welt nicht mehr!', s: '95' }],
-        warum: 'Das ist der letzte Satz des Dramas. Er gehört nicht Klara, sondern dem Mann, der ihr den Schwur abverlangt hat. Er ändert sich nicht einmal jetzt. Er versteht die Welt nicht, die er selbst mit gebaut hat.'
+        warum: 'Das ist der letzte Satz des Dramas. Gesprochen wird er von dem Mann, der ihr den Schwur abverlangt hat. Er ändert sich nicht einmal jetzt. Er versteht die Welt nicht, die er selbst mit gebaut hat.'
       },
-      hilfe: true,
       weiter: 'aufloesung', weiterLabel: 'Zur Auflösung'
     },
 
@@ -329,7 +328,7 @@ window.GESCHICHTE = {
       ],
       fund: {
         z: [{ wer: 'Klara', z: 'ob ich dich liebe, ob ich dich nicht liebe, nie sollst du’s erfahren!', s: '80' }],
-        warum: 'Hebbel lässt diese Ehe nie zustande kommen. Er lässt Klara aber im Stück ausführlich beschreiben, wie sie wäre, und er macht klar: Selbst ein erreichtes Ja rettet nur den Namen, nicht die Frau.'
+        warum: 'Hebbel lässt diese Ehe nie zustande kommen. Er lässt Klara aber im Stück ausführlich beschreiben, wie sie wäre, und er macht klar: Selbst ein erreichtes Ja rettet nur den Namen, die Frau nicht.'
       },
       weiter: 'aufloesung', weiterLabel: 'Zur Auflösung'
     },
@@ -371,8 +370,8 @@ window.GESCHICHTE = {
     entscheidungen: ['leonhard1', 'brief', 'schwur', 'sekretaer', 'leonhard2', 'nein', 'heim', 'wasser'],
     enden: {
       brunnen: { titel: 'Der Brunnen', zeile: 'Du bist dem Stück bis zum letzten Satz gefolgt.', deutung: 'Du bist Hebbels Klara gefolgt. Das Stück nennt sich «bürgerliches Trauerspiel»: Eine Familie geht an den eigenen Regeln zugrunde, und keine dieser Regeln ist böse gemeint.' },
-      ehe: { titel: 'Der Name', zeile: 'Du hast ein Ja gewonnen. Es kam mit der Pistole.', deutung: 'Das ist die Lösung, die das Stück nicht zulässt, und sie bringt Klara genau dorthin, wo sie sich selbst hingestellt hat: in ein Leben, in dem sie schweigt. Ein erzwungenes Ja rettet den Namen, nicht die Frau.' },
-      vater: { titel: 'Platz machen', zeile: 'Du hast dem Vater die Wahrheit gesagt, und er hat getan, was er angekündigt hatte.', deutung: 'Ehrlichkeit nützt nichts gegen einen Schwur, der auf Ehre gebaut ist. Der Vater kann nicht anders, und das ist es, was Hebbel zeigt.' },
+      ehe: { titel: 'Der Name', zeile: 'Du hast ein Ja gewonnen. Es kam mit der Pistole.', deutung: 'Das ist die Lösung, die das Stück nicht zulässt, und sie bringt Klara genau dorthin, wo sie sich selbst hingestellt hat: in ein Leben, in dem sie schweigt. Ein erzwungenes Ja rettet den Namen, die Frau nicht.' },
+      vater: { titel: 'Platz machen', zeile: 'Du hast dem Vater die Wahrheit gesagt, und er hat getan, was er angekündigt hatte.', deutung: 'Ehrlichkeit nützt nichts gegen einen Schwur, der auf Ehre gebaut ist. Der Vater kann nicht anders, und genau das zeigt Hebbel.' },
       karl: { titel: 'Karls Faust', zeile: 'Du hast den Bruder zu Hilfe gerufen. Er hat geholfen, wie er kann.', deutung: 'Auch der Sohn, der ausbrechen will, benutzt die Logik der Gewalt, die er am Vater verachtet. Wer Ehre mit Fäusten verteidigt, bleibt in der Welt der Ehre.' }
     },
     stueck: 'Hebbel hat Klara keinen Ausgang gelassen. Wohin du sie auch geführt hast, hinter jeder Tür stand dieselbe Moral: der Vater, der seine Ehre höher hält als seine Tochter, Leonhard, der Gerede und Karriere gegen sie aufrechnet, Friedrich, der liebt und doch nicht darüber hinwegkann, Karl, der nur Fäuste kennt, und Klara selbst, die dieselben Regeln in sich trägt. Niemand ist ein Monster, und das macht es schlimmer: Alle handeln, wie es in ihrer Stadt üblich ist.',

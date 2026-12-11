@@ -3,6 +3,11 @@
 Neueste Einträge **oben**. Format:
 
 ```
+## 2026-12-11 (abends) · Justin (mit Claude)
+- «Du bist Klara»: Buch öffnet sich beim Hereinscrollen (Deckel klappt auf, Bühne bleibt stehen, «Buch gleich öffnen» überspringt; reduzierte Bewegung = ohne Auftritt). Seiten wie ein liniertes Heft mit Handschrift (Playwrite DE Grund, lokal in `assets/fonts/`), Text liegt auf den Linien.
+- Geschichte durch den Humanizer (Szenen, Entscheidungen, Enden; Zitate unverändert, `node tools/geschichte-pruefen.mjs` grün). Die Hilfe-Box «Die Dargebotene Hand 143» und der Hinweis auf der Titelseite sind entfernt.
+- Übergang unten in den Kommentar: Farbe läuft aus, keine Kante mehr.
+
 ## 2026-12-11 · Justin (mit Claude)
 - Figuren-Netz, dritter Schritt: Die Maus ist jetzt sichtbar eine Kerze (kleine Flamme statt Zeiger, weich auslaufendes warmes Licht). Das Netz bewegt sich wieder mit der Maus (vorne mehr als hinten) und atmet leicht, die Fäden gehen mit. Beim Auftritt glimmt zuerst ein Funke auf Klara, Figuren treten weich ins Licht.
 - Figuren-Netz, zweiter Schritt: Scroll-Auftritt. Beim Hereinscrollen bleibt die Bühne stehen, die Kerze wird bei Klara entzündet und die Feder schreibt die zwölf Beziehungen in der Reihenfolge der Handlung (oben links: Erster/Zweiter/Dritter Akt). Danach ist das Netz frei (Maus, Tab, Klick). «Überspringen» unten rechts. Einmal geschrieben bleibt es geschrieben; Handy und reduzierte Bewegung ohne Auftritt.

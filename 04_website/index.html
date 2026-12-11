@@ -13,7 +13,7 @@
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="css/intro.css?v=20261208j">
 <link rel="stylesheet" href="css/site.css?v=20261208j">
-<link rel="stylesheet" href="css/geschichte-buch.css?v=20261208j">
+<link rel="stylesheet" href="css/geschichte-buch.css?v=20261211a">
 <link rel="stylesheet" href="css/tribunal.css?v=20261208j">
 <link rel="stylesheet" href="css/gerichtssaal.css?v=20261208j">
 <link rel="stylesheet" href="css/uebergaenge.css?v=20261208j">
@@ -177,9 +177,10 @@
 
 <!-- ===== W1 GESCHICHTE: «Du bist Klara» als Buch ===== -->
 <section id="geschichte" class="sek geschichte" aria-labelledby="h-geschichte">
+  <div class="gs-buehne">
   <div class="gs-rahmen">
     <div class="gs-kopf">
-      <p class="gs-nr">W1 · Interaktive Geschichte</p>
+      <p class="gs-nr">Nr. 9 · Interaktive Geschichte</p>
       <h2 id="h-geschichte">Du bist Klara</h2>
     </div>
     <div class="gs-steuer">
@@ -192,11 +193,17 @@
         <div class="gb-seite gb-rechts"><noscript><p style="padding:2rem;color:#1d1410">Diese Geschichte braucht JavaScript.</p></noscript></div>
         <div class="gb-mess" aria-hidden="true"></div>
         <div class="gb-blatt" hidden aria-hidden="true"><div class="gb-papier gb-vorn"></div><div class="gb-papier gb-hinten"></div></div>
+        <div class="gb-umschlag" aria-hidden="true">
+          <div class="gb-um-vorn"><span class="gb-um-etikett">Nach Friedrich Hebbel</span><span class="gb-um-titel">Du bist<br>Klara</span><span class="gb-um-zeile">Maria Magdalena, 1844</span></div>
+          <div class="gb-um-hinten gb-papier"></div>
+        </div>
       </div>
       <div class="gb-band" aria-hidden="true"></div>
       <div class="gb-bar" role="progressbar" aria-label="Fortschritt der Geschichte" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="gb-balken"></span></div>
     </div>
+    <button type="button" id="gb-skip" class="gs-skip">Buch gleich öffnen</button>
     <p id="gb-live" class="gb-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></p>
+  </div>
   </div>
 </section>
 
@@ -842,9 +849,9 @@
 
 <script src="js/intro/laden.js?v=20261208j"></script>
 <script type="module" src="js/intro/main.js?v=20261208j"></script>
-<script src="js/geschichte-daten.js?v=20261208j"></script>
+<script src="js/geschichte-daten.js?v=20261211a"></script>
 <script src="js/geschichte-szenen.js?v=20261208j"></script>
-<script src="js/geschichte-buch.js?v=20261208j"></script>
+<script src="js/geschichte-buch.js?v=20261211a"></script>
 <script src="js/tribunal-daten.js?v=20261208j"></script>
 <script src="js/tribunal.js?v=20261208j"></script>
 <script type="module" src="js/gerichtssaal.js?v=20261208j"></script>

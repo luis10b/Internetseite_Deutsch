@@ -68,12 +68,6 @@
     if (mitWarum && f.warum) teile.push(h('div', { class: 'gb-warum' }, [h('p', { class: 'gb-kopfzeile', text: 'Warum das so kommt' }), h('p', { text: f.warum })]));
     return h('section', { class: 'gb-fund' }, teile);
   }
-  function hilfe() {
-    return h('aside', { class: 'gb-hilfe', 'aria-label': 'Hilfe' }, [
-      h('p', { text: 'Wenn dich diese Geschichte beschäftigt, oder wenn du selbst an einen Punkt kommst, an dem es nicht mehr weitergeht: Sprich mit jemandem. Die Dargebotene Hand ist Tag und Nacht erreichbar, anonym und kostenlos.' }),
-      h('p', { class: 'gb-hilfe-zeile' }, [h('a', { href: 'tel:143', text: 'Telefon 143' }), ' · ', h('a', { href: 'https://www.143.ch', rel: 'noopener', target: '_blank', text: 'www.143.ch' })])
-    ]);
-  }
   function kopfzeilen(ort, titel, gross) {
     return [h('p', { class: 'gb-ort', text: ort }), h('h3', { class: 'gb-titel' + (gross ? ' gross' : ''), tabindex: '-1' }, typeof titel === 'string' ? [titel] : titel)];
   }
@@ -134,7 +128,7 @@
 
   /* ---------- Zeitdruck (nur sichtbar, nur im Bild, nie bei geöffnetem Hinweis) ---------- */
   function stoppeTimer() { if (timer) { clearInterval(timer); timer = null; } }
-  function imBild() { var r = buch.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight; }
+  function imBild() { var r = buch.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight && wurzel.getAttribute('data-zustand') !== 'zu'; }
   function starteTimer(t) {
     var gesamt = t.node.zeit * 1000, rest = gesamt, letzte = Date.now();
     timer = setInterval(function () {
@@ -176,7 +170,6 @@
         h('p', { text: 'Du bist die Tochter eines Tischlers in einer mittleren Stadt. Etwas hat dich verändert, und niemand im Haus weiss davon. Du entscheidest, was du sagst, was du tust und was du lässt.' }),
         h('p', { text: 'Etwa zehn Minuten. Nach jeder Entscheidung blätterst du zur Stelle aus dem Stück und liest, warum sie dort so ausgeht.' })
       ]),
-      h('p', { class: 'gb-hinweis', text: 'Hinweis: Die Geschichte erzählt vom Suizid einer jungen Frau, ohne Einzelheiten und ohne Wertung. Wenn dich das gerade belastet, lies sie lieber später.' })
     ]), unten: a, nr: nr() + 1 };
   }
 
@@ -205,7 +198,6 @@
     if (node.abweichung) fl.splice(1, 0, h('p', { class: 'gb-abweichung', text: 'Hier weicht die Geschichte vom Stück ab' }));
     fl.push(textBlock(node));
     if (node.briefEigen) fl.push(h('div', { class: 'gb-brief eigen' }, node.briefEigen.map(function (t) { return h('p', { text: t }); })));
-    if (node.hilfe) fl.push(hilfe());
     sp.r = { fluss: fl, unten: [knopf(node.weiterLabel || 'Weiter', weiter, 'voll', { 'data-pfeil': '1' })], nr: nr() + 1 };
   }
 
@@ -300,7 +292,7 @@
         h('p', { class: 'gb-ort', text: 'Auflösung · Das Stück' }), h('h3', { class: 'gb-titel klein', text: 'Was das Stück daraus macht' }),
         h('div', { class: 'gb-text' }, [h('p', { text: A.stueck })]),
         h('h4', { class: 'gb-kopfzeile', text: 'These fürs Gespräch' }), h('p', { class: 'gb-these', text: A.these })
-      ], unten: [hilfe()], nr: nr() };
+      ], nr: nr() };
       sp.r = { fluss: [
         h('p', { class: 'gb-ort', text: 'Zum Weiterdenken' }),
         h('h3', { class: 'gb-titel', tabindex: '-1', text: 'Unser Kommentar' }),
@@ -342,20 +334,38 @@
     var f = e.querySelector('.gb-fluss'), o = f.scrollHeight - f.clientHeight;
     e.remove(); return o;
   }
+  /* Heft: Zeilenhöhe L aus der Schriftgrösse, alle Blöcke auf ganze Zeilen runden, Linien unter die Grundlinie der Schrift legen */
+  function heft(e) {
+    var f = e.querySelector('.gb-fluss'); if (!f) return;
+    var cs = getComputedStyle(e), fs = parseFloat(cs.fontSize), mn = parseFloat(cs.getPropertyValue('--minpx')) || (mobil() ? 16 : 15);
+    var sz = Math.max(mn, fs), L = Math.round(sz * 1.95);
+    e.style.setProperty('--L', L + 'px');
+    [].forEach.call(f.children, function (c) {
+      c.style.marginBottom = ''; var r = c.offsetHeight % L; if (r > 0.5) c.style.marginBottom = (L - r) + 'px';
+    });
+    var pr = h('div', { class: 'gb-text gb-probe', 'aria-hidden': 'true' }, [h('span', { class: 'gb-sonde' })]);
+    pr.style.cssText = 'position:absolute;left:0;top:0;visibility:hidden;line-height:' + L + 'px;font-size:' + sz + 'px';
+    f.appendChild(pr);
+    var y = pr.querySelector('.gb-sonde').offsetTop - pr.offsetTop + Math.round(L * 0.17);
+    pr.remove();
+    f.style.setProperty('--ly', (y - L) + 'px');
+    var u = e.querySelector('.gb-unten');
+    if (u) { var d = u.offsetTop - f.offsetTop; u.style.setProperty('--ly', ((((y - d) % L) + L) % L - L) + 'px'); }
+  }
   function passe(e) {
     if (!e) return;
     var f = e.querySelector('.gb-fluss'); if (!f) return;
     e.style.removeProperty('--minpx');
     var stufen = mobil() ? [1, .96, .92] : [1, .94, .88, .82, .74, .66];
     for (var i = 0; i < stufen.length; i++) {
-      e.style.setProperty('--tx', String(stufen[i]));
+      e.style.setProperty('--tx', String(stufen[i])); heft(e);
       if (f.scrollHeight <= f.clientHeight + 1) break;
     }
     /* Niedrige Fenster (z. B. 1024 × 768): reicht auch die kleinste Stufe nicht, sinkt die Untergrenze der Schrift auf 14 px, dann auf 13 px */
     if (!mobil() && f.scrollHeight > f.clientHeight + 1) {
       var boeden = ['14px', '13px'];
       for (var b = 0; b < boeden.length; b++) {
-        e.style.setProperty('--minpx', boeden[b]);
+        e.style.setProperty('--minpx', boeden[b]); heft(e);
         if (f.scrollHeight <= f.clientHeight + 1) break;
       }
     }
@@ -482,7 +492,52 @@
   window.addEventListener('resize', function () {
     clearTimeout(rz); rz = setTimeout(function () { if (!beenden) { passe(seiteL.firstElementChild); passe(seiteR.firstElementChild); } }, 160);
   });
+  if (document.fonts && document.fonts.load) document.fonts.load('16px "Playwrite DE Grund"').then(function () { if (!beenden) { passe(seiteL.firstElementChild); passe(seiteR.firstElementChild); } });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!beenden) { passe(seiteL.firstElementChild); passe(seiteR.firstElementChild); } });
   if (!lade()) speichere();
   zeige(0, false);
+
+  /* ---------- Scroll-Auftritt: das Buch geht beim Hineinscrollen auf ----------
+     Sticky Bühne (CSS), ein rAF-Loop mit Glättung, drei Zustände: zu → oeffnend → offen. Reines Lesen von getBoundingClientRect,
+     geschrieben werden nur zwei CSS-Variablen (--e Auftritt, --o Deckel). Rückwärts scrollen schliesst das Buch wieder. */
+  var skipBtn = document.getElementById('gb-skip'), blaetter = [seiteL, seiteR];
+  var ist = { e: 0, o: 0 }, ziel = { e: 0, o: 0 }, laeuft = false, zustand = '';
+  function ss(a, b, x) { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); }
+  function setzeZustand(z) {
+    if (z === zustand) return; zustand = z; wurzel.setAttribute('data-zustand', z);
+    blaetter.forEach(function (b) { if (z === 'offen') b.removeAttribute('inert'); else b.setAttribute('inert', ''); });
+    if (skipBtn) skipBtn.hidden = z === 'offen';
+  }
+  function anwenden() {
+    wurzel.style.setProperty('--e', ist.e.toFixed(4));
+    wurzel.style.setProperty('--o', ist.o.toFixed(4));
+    wurzel.style.setProperty('--lp', ss(0.82, 1, ist.o).toFixed(4));
+    setzeZustand(ist.o > 0.995 ? 'offen' : ist.o > 0.004 ? 'oeffnend' : 'zu');
+  }
+  function messen() {
+    var r = wurzel.getBoundingClientRect(), vh = window.innerHeight, lauf = Math.max(1, r.height - vh);
+    ziel.e = ss(0.12, 0.9, (vh - r.top) / vh);
+    ziel.o = ss(0.04, 0.4, Math.max(0, -r.top) / lauf);
+  }
+  function schleife() {
+    messen();
+    ist.e += (ziel.e - ist.e) * 0.16; ist.o += (ziel.o - ist.o) * 0.13;
+    if (Math.abs(ziel.e - ist.e) < 0.0008) ist.e = ziel.e;
+    if (Math.abs(ziel.o - ist.o) < 0.0008) ist.o = ziel.o;
+    anwenden();
+    if (ist.e !== ziel.e || ist.o !== ziel.o) requestAnimationFrame(schleife); else laeuft = false;
+  }
+  function anstossen() { if (!laeuft) { laeuft = true; requestAnimationFrame(schleife); } }
+  function ohneAnim() { return mqLeise.matches || !wurzel.classList.contains('anim'); }
+  function auftrittStart() {
+    if (mqLeise.matches) { wurzel.classList.remove('anim'); ist.e = ist.o = 1; anwenden(); return; }
+    wurzel.classList.add('anim'); messen(); ist.e = ziel.e; ist.o = ziel.o; anwenden();
+    window.addEventListener('scroll', anstossen, { passive: true }); window.addEventListener('resize', anstossen);
+  }
+  if (skipBtn) skipBtn.addEventListener('click', function () {
+    var r = wurzel.getBoundingClientRect(), vh = window.innerHeight, lauf = Math.max(1, r.height - vh);
+    window.scrollTo({ top: window.scrollY + r.top + lauf * 0.5, behavior: mqLeise.matches ? 'auto' : 'smooth' });
+  });
+  if (mqLeise.addEventListener) mqLeise.addEventListener('change', auftrittStart);
+  auftrittStart();
 })();

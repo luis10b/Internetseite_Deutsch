@@ -15,7 +15,7 @@ Bitte nach jeder Arbeit aktualisieren. Status: `offen` · `in Arbeit` · `Entwur
 | Pflicht | 4 Podcast: Seitenzahlen mit gedrucktem Reclam-Heft vergleichen (`01_pflicht/04_podcast/SEITEN-PRUEFEN.md`) | Luis | offen |
 | Pflicht | 5 Blog Einträge 1–9 | | offen (0/9) |
 | Pflicht | 6 Eigene Inhalte | | offen |
-| Wahl | Nr. 9 interaktive Geschichte «Du bist Klara» (Buch, 4 Enden), Kommentar `#km-geschichte` | Justin | auf Website (Kommentar 8.12.) |
+| Wahl | Nr. 9 interaktive Geschichte «Du bist Klara» (Buch, 4 Enden), Kommentar `#km-geschichte` | Justin | auf Website (Scroll-Buch, Heft-Look, Humanizer 11.12.) |
 | Wahl | Nr. 10 Gerichtsverhandlung «Wer ist schuld?» (3 Fälle, 3D-Saal), Kommentar im Saal-Abschnitt | Justin | auf Website (Kommentar 8.12.) |
 | Wahl | Nr. 2 Porträt aus mehreren Sichten (`#figuren`), Kommentar `#km-portraet` | Justin | auf Website (Kommentar 8.12.) |
 | Wahl | Nr. 3 Tinder-Profile (`#profile`), Kommentar `#km-profile` | Justin | auf Website (Kommentar 8.12.) |
